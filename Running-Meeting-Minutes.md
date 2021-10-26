@@ -1,19 +1,19 @@
 # October 27, 2021 9:00am-10:00am
-**Present: **<br>
-**Absent: **<br>
+**Present** <br>
+**Absent** <br>
 ## Agenda
-_GitHub Repository Tour_<br>
+* _GitHub Repository Tour_<br>
 [Notes here]<br>
-_Go through some of mapping together, including GitHub workflow (490?)_<br>
+* _Go through some of mapping together, including GitHub workflow (490?)_<br>
 [Notes here]<br>
-_Decide_<br>
-1. How frequently and for how long we will meet once we're doing the actual mapping work
+* _Need to decide_<br>
+1. How frequently and for how long we will meet once we're doing the actual mapping work <br>
 [Notes here]<br>
-2. When we will reach out for collaboration, and where it makes sense to do this
+2. When we will reach out for collaboration, and where it makes sense to do this <br>
 [Notes here]<br>
-3. How we will divide the work
+3. How we will divide the work <br>
 [Notes here]<br>
-**Action Items**
+## Action Items
 * [item 1]
 * [item 2]
 
