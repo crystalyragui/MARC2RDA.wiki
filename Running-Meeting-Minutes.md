@@ -11,7 +11,9 @@
 [Notes here]<br>
 2. When we will reach out for collaboration, and where it makes sense to do this <br>
 [Notes here]<br>
-3. How we will divide the work <br>
+3. How we will divide the work, should we do it in stages, starting with the core elements? <br>
+[Notes here]<br>
+4. Should we alter the timeline/revise the project outline? <br>
 [Notes here]<br>
 ## Action Items
 * [item 1]
