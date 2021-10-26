@@ -1,3 +1,22 @@
+# October 27, 2021 9:00am-10:00am
+**Present: **<br>
+**Absent: **<br>
+## Agenda
+_GitHub Repository Tour_<br>
+[Notes here]<br>
+_Go through some of mapping together, including GitHub workflow (490?)_<br>
+[Notes here]<br>
+_Decide_<br>
+1. How frequently and for how long we will meet once we're doing the actual mapping work
+[Notes here]<br>
+2. When we will reach out for collaboration, and where it makes sense to do this
+[Notes here]<br>
+3. How we will divide the work
+[Notes here]<br>
+**Action Items**
+* [item 1]
+* [item 2]
+
 # October 13, 2021 10:00am-11:00am 
 
 ## Present: Cate Gerhart, Benjamin Riesenberg, Jian Ping Lee, Adam Schiff, Crystal Clements, Theo Gerontakos 
