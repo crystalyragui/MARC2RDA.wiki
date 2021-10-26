@@ -8,7 +8,9 @@ This is a project of the Metadata and Cataloging Initiatives Unit of the Catalog
 Changes to GitHub instructions (in PDF format to easily include screenshots) can be made [here.](https://docs.google.com/document/d/16wvAdmBgvGb1esU_5XGWY9Jhs19XNt7kdPhJjLArUic/edit?usp=sharing)<br>
 ### Communication
 Please post issues and related discussions [here.](https://github.com/uwlib-cams/MARC2RDA/issues)<br>
-[Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)
+[Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)<br>
+[Join Zoom Meeting](https://washington.zoom.us/j/99130062577) <br>
+Meeting ID: 991 3006 2577
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
