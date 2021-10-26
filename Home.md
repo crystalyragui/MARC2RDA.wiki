@@ -9,8 +9,7 @@ Changes to GitHub instructions (in PDF format to easily include screenshots) can
 ### Communication
 Please post issues and related discussions [here.](https://github.com/uwlib-cams/MARC2RDA/issues)<br>
 [Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)<br>
-[Join Zoom Meeting](https://washington.zoom.us/j/99130062577) <br>
-Meeting ID: 991 3006 2577
+[Join Zoom Meeting](https://washington.zoom.us/j/99130062577) Meeting ID: 991 3006 2577
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
