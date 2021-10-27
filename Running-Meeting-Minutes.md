@@ -1,5 +1,5 @@
 # October 27, 2021 9:00am-10:00am
-**Present** <br>
+**Present** Crystal C., Benjamin R., Adam S., Theo G., Jian L., Junghae L., Melissa M. <br>
 **Absent** <br>
 ## Agenda
 * _GitHub Repository Tour_<br>
