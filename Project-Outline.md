@@ -1,8 +1,9 @@
 # MARC-to-RDA-RDF Mapping  
-July 1 2021-June 30 2022 
+July 1 2021-TBD 
 ## Outline
 ### General/Administrative 
 Regular bi-weekly meetings starting week of July 5 (CEC will schedule & facilitate) <br>
+Starting in November, weekly working meetings, 90 minutes <br>
 Teams Channel/SharePoint Folder/GitHub Repository  <br>
 Staffweb Project Folder <br>
 ### Starting Point
