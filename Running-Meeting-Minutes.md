@@ -1,23 +1,120 @@
 # October 27, 2021 9:00am-10:00am
-**Present** Crystal C., Benjamin R., Adam S., Theo G., Jian L., Junghae L., Melissa M. <br>
-**Absent** <br>
-## Agenda
-* _GitHub Repository Tour_<br>
-[Notes here]<br>
-* _Go through some of mapping together, including GitHub workflow (490?)_<br>
-[Notes here]<br>
-* _Need to decide_<br>
-1. How frequently and for how long we will meet once we're doing the actual mapping work <br>
-[Notes here]<br>
-2. When we will reach out for collaboration, and where it makes sense to do this <br>
-[Notes here]<br>
-3. How we will divide the work, should we do it in stages, starting with the core elements? <br>
-[Notes here]<br>
-4. Should we alter the timeline/revise the project outline? <br>
-[Notes here]<br>
+# 2021-10-27
+**Present**  
+Crystal, Theo, Adam, Jian, Melissa, Junghae, Benjamin
+**Absent**  
+Cate
+## Agenda/notes
+### GitHub [repository](https://github.com/uwlib-cams/MARC2RDA) tour
+- There is a README with essential stats, but...
+- The [wiki](https://github.com/uwlib-cams/MARC2RDA/wiki) is really the "main page"
+  - Essential info is there including meeting minutes, project outline, Zoom link
+- Back to the repo:
+  - [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)
+  - [Working Documents](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents): Only one file at this time but we will in all likelihood be breaking this up and creating *multiple* spreadsheets 
+
+### Go through the mapping
+- We're going to do this today, but first let's talk about some decisions we need to make...
+- We'll come back to this (see below)
+
+### Decisions
+1. How frequently and for how long we will meet once we're doing the actual mapping work
+  - CEC: Meet weekly at first?
+  - TG: Yes, weekly sounds good at the outset
+  - CEC: Yeah, I thought we could meet weekly while we are all getting up and running, let's meet for 1.5 hours initially at least
+
+2. When we will reach out for collaboration, and where it makes sense to do this
+  - CEC: I think we should be comfortable with the workflow and have it well underway before we ask others to join
+  - AS: Yeah, makes sense to know what we are doing before reaching out
+  - TG: There is an item here with the British Library:
+    - They may be interested in contributing
+  - BR: Create a doc to add names as we think of people we may want to reach out too
+    - Let add these to SharePoint > MARC to RDA > Admin > outreach
+  - TG: Note, do we want our Zoom link in the public repository's wiki?
+
+3. How we will divide the work, should we do it in stages, starting with the core elements?
+  - How to do this? Do it in stages? Split it up and do it until it's done?
+  - Who'll map?
+    - Theo, Adam, Crystal, Jian, Junghae
+	- Benjamin and Melissa: Will not sign on for much mapping, only enough to understand what is happening, hope to support in other ways
+	- Where to start our mapping? "Core"?
+	  - AS: I don't think "core" is really a thing anymore... 
+	  - CEC: I'm referring to "core" as elements that appear in our MARC data
+	  - AS: New RDA says that, essentially, agents creating metadata decide what is core 
+	  - AS: Start with BIBCO/CONSER standard records?
+	  - CEC: Yeah, let's start with those and move out from there 
+	  - All: Sounds good!
+	  - CEC: Note that I don't have serials experience. Does anyone know serials? (re: the CSR)
+	  - Jian: I've done serials before
+	- TG: What is happening with diachronic works? Who knows about this??
+	  - AS: Serials could be an area where we specifically reach out for help
+	- CEC: OK, so, perhaps meet next week and divvy up the BSR/CSR? Oops, Adam out next week; let's divvy it up today 
+		- CEC will add links to BSR/CSR to wiki
+
+4. Should we alter the timeline/revise the project outline?
+  - See [existing outline](https://github.com/uwlib-cams/MARC2RDA/wiki/Project-Outline): As of today's meeting it seems outdated, the timeline seems overly aggressive
+  - BR: Is a deadline really what we need right now?
+  - Junghae: Perhaps deadlines for stages?
+  - \[CEC adds/makes changes to project outline\]
+  - CEC: Hmm... this needs more work; perhaps let's work on this asynchronously in a Google doc and then post
+  - CEC will create a Google doc for this
+
+### Going through the workflow (continued from above)
+CEC provides a demo using the [GitHub for Desktop](https://desktop.github.com/) user interface  
+Note that [we have instructions](https://github.com/uwlib-cams/MARC2RDA/blob/main/Instructions/GitHub%20Beginner%20Instructions.pdf)!
+- Use Show in Explorer to open working docs
+- Look at the way that GitHub for desktop shows changes to a file
+- Adding a commit message
+- Clicking "commit" to stage changes
+- Fetch if you haven't fetched recently
+- Then push your commit
+- View the repository online and confirm
+
+More notes on the GitHub workflow:
+- Commit and push frequently, don't work for a week and then commit 
+- Remember to fetch changes before you begin working
+- Q: Is it okay for two people to work on the same file at the same time?
+   - Yes, it should be okay
+   - But do we want the file to be this big?
+
+Ideas about splitting up the mapping:
+- How do people feel about how it should be split up and displayed for you?
+  - TG: Perhaps organize around the structure of the BSR and CSR?
+  - AS: How easy will it be to combined spreadsheets later?
+  - AS: If you are working on one field, you shouldn't need to jump all over the spreadsheet, so really working in one huge sheet might not be that bad?
+  - CEC: Hm... A sheet for the 7XX fields, a sheet for the 2XX fields, etc.?
+  - AS: Thinking about combining later, maybe minimize the breaking up?
+  - CEC: We are adding another column for "milestone"
+    - BR: What's this again?
+	- CEC: This would be where you would refer to the phase or stage of the project; GitHub project management refers to them as [milestones](https://github.com/uwlib-cams/MARC2RDA/milestones)
+  - Junghae: Would it be good to have a column for who is working on the field?
+    - AS: Or will we track these somewhere else?? These will be assigned in advance right?
+	- Jian: Perhaps let's create another tab in the spreadsheet to track this 
+  - BR: Note on pushing CSV data to GitHub: You can't push a CSV file with multiple tabs; one tab = one .csv file
+  - Junghae: When we are making our files, can we combine related fields, like combining 1XX and 7XX fields in one file?
+    - CEC: The mappings will have to be separate, but we could combine like with like 
+	- AS: I don't think there would be an easy way to copy everything you did in a 1XX into a 7XX 
+	- AS: It'd be interesting to see whether 1XX and 7XX mappings come out very differently 
+  - Multiple: What about review!? We are going to need more eyes on this
+    - CEC: For a first pass, I don't know whether review will be practical
+
+What's next?
+- TG: What about trying the 490 and then meeting in 2 weeks when Adam is back?
+- CEC: Let's do a little now to get started, then work independently, then meet next and discuss 
+
+We wrapped up looking at the mapping for series statement
+- Starting at ROW 26131
+- Important idea: Let's not delete rows, let's add "D" or "DELETE" etc. in a column to note this 
 ## Action Items
-* [item 1]
-* [item 2]
+* Split the big spreadsheet into many, smaller spreadsheets (CEC)
+* Schedule working meetings (CEC)
+* Map the 490 field independently before the next meeting (2 weeks from now) (all mappers)
+* Look into security concerns about Zoom link (CEC)
+* Outreach documentation: put in sharepoint (CEC/TG)
+* Identify mappers on project roster
+* Add milestones/project board? (CEC)
+* Add links to other mappings to resources sections (CEC)
+* Revise project outline (CEC draft and send to all to review)
 
 # October 13, 2021 10:00am-11:00am 
 
