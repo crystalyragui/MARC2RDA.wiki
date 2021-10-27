@@ -1,7 +1,7 @@
 # October 27, 2021 9:00am-10:00am
 # 2021-10-27
 **Present**  
-Crystal, Theo, Adam, Jian, Melissa, Junghae, Benjamin
+Crystal, Theo, Adam, Jian, Melissa, Junghae, Benjamin<br>
 **Absent**  
 Cate
 ## Agenda/notes
