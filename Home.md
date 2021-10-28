@@ -1,5 +1,5 @@
 # MARC2RDA
-Mapping between MARC21 and RDA-RDF
+July 2021-TBD
 ## About
 This is a project of the Metadata and Cataloging Initiatives Unit of the Cataloging and Metadata Services Department at the University of Washington Libraries initiated in 2021 to create a more robust mapping between the MARC21 bibliographic format and RDA-RDF, with the goal of facilitating a future project to create a corresponding data conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
 ## Contributing
@@ -13,6 +13,10 @@ Please post issues and related discussions [here.](https://github.com/uwlib-cams
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
+[RDA Registry RDA to MARC21 Mapping](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)<br>
+[TMQ/RIMMF Mapping](https://github.com/uwlib-cams/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
+[Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
+[Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
 [Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
 [Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
