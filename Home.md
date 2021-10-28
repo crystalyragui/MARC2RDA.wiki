@@ -6,7 +6,7 @@ This is a project of the Metadata and Cataloging Initiatives Unit of the Catalog
 [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)<br>
 [Working documents folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents)<br>
 Changes to GitHub instructions (in PDF format to easily include screenshots) can be made [here.](https://docs.google.com/document/d/16wvAdmBgvGb1esU_5XGWY9Jhs19XNt7kdPhJjLArUic/edit?usp=sharing)<br>
-We are currently holding 90-minute working meetings via Zoom every other week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
+We are currently holding 90-minute working meetings via Zoom every week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
 ### Communication
 Please post and discuss issues [here.](https://github.com/uwlib-cams/MARC2RDA/issues)<br>
 [Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)<br>
