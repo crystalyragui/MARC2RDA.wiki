@@ -1,6 +1,6 @@
 # November 10, 2021 10:00am-11:30am
-**Present**
-**Absent**
+**Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Melissa M., Benjamin R.<br>
+**Absent**Cate G.<br>
 ## Agenda/Notes
 ### Overview of GitHub Project page/Issues/Labels/Milestones/Discussions
 ### Review 490 mapping homework
