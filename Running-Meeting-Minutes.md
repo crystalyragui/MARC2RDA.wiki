@@ -1,3 +1,12 @@
+# November 10, 2021 10:00am-11:30am
+**Present**
+**Absent**
+## Agenda/Notes
+### Overview of GitHub Project page/Issues/Labels/Milestones/Discussions
+### Review 490 mapping homework
+### Begin Outreach Efforts
+### Mappers volunteer for initial sections
+### Action items/Next steps
 # October 27, 2021 9:00am-10:00am
 # 2021-10-27
 **Present**  
