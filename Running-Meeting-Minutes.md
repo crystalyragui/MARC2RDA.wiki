@@ -1,12 +1,22 @@
 # November 10, 2021 10:00am-11:30am
 **Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Melissa M., Benjamin R.<br>
-**Absent**Cate G.<br>
+**Absent** Cate G.<br>
 ## Agenda/Notes
 ### Overview of GitHub Project page/Issues/Labels/Milestones/Discussions
 ### Review 490 mapping homework
 ### Begin Outreach Efforts
 ### Mappers volunteer for initial sections
 ### Action items/Next steps
+## Meeting Notes for Nov 10
+- Reviewed features of the Github project site, especially the Project Management Board.
+- Various levels of interactivity possible between the Github modules, like between the Project Management Board and the Issues.
+- Issues were reviewed. They can be filtered when viewing. Use labels and other ways (like milestones) of organizing issues. 
+- Discussion are enabled but we have no specific use for them yet.
+- We then reviewed MARC 490 spreadsheet homework. Opened the spreadsheet and attempted to go through subfield by subfield.
+- Some subfields were present that don't exist in the MARC specification.
+- Our Git workflow was reviewed. We should pull, then add/commit, then push.
+- We favor making changes to actual spreadsheet rather than creating and working-in separate worksheets.
+- Next steps: (1) We should all select our own field. (2) We will continue discussing the 490 next time.
 # October 27, 2021 9:00am-10:00am
 # 2021-10-27
 **Present**  
