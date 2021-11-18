@@ -1,3 +1,12 @@
+# November 18, 2021 10:00am-11:30am
+**Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Benjamin R.<br>
+**Absent** Cate G., Melissa M.<br>
+## Agenda/Notes
+### Continue discussing and mapping 490
+### Mappers self-select sections
+### Action items/Next steps
+## Meeting Notes for Nov 18
+We discussed GitHub as a project mgmt tool.
 # November 10, 2021 10:00am-11:30am
 **Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Melissa M., Benjamin R.<br>
 **Absent** Cate G.<br>
