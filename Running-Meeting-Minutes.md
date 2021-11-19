@@ -1,12 +1,35 @@
-# November 18, 2021 10:00am-11:30am
-**Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Benjamin R.<br>
-**Absent** Cate G., Melissa M.<br>
+# November 18, 2021 2:00pm-3:30pm
+**Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Benjamin R., Melissa M.<br>
+**Absent** Cate G.<br>
 ## Agenda/Notes
 ### Continue discussing and mapping 490
 ### Mappers self-select sections
 ### Action items/Next steps
+Everyone grab a MARC field and work on mapping it before the next meeting. <br>
+Benjamin will email the RDA listserv about why the range of "has series statement" isn't "Nomen". <br>
 ## Meeting Notes for Nov 18
-We discussed GitHub as a project mgmt tool.
+We discussed GitHub as a project mgmt tool.<br>
+Worked on 490 field “has series statement” <br>
+### Discussions:
+#### what a nomen is and it isn’t
+•	Definition of a nomen: A label for any RDA entity except a nomen. A label includes a name, title, access point, or identifier.
+•	If the range of a property is nomen then it is an instance of a nomen?
+•	Series statement does not have a range, but it could be a nomen
+o	Benjamin sent email to the RDA list to ask why series statement does not have a range or range of a nomen
+•	Value of the series statement is a Nomen, with a nomen string
+•	IRI is not a nomen.
+#### Is it structured or unconstructed description important?
+•	It will use to identify if they include punctuation or not.
+•	If a series statement only has subfield a, it is still structured description.
+#### Issues: MARC records may not have the correct punctuations, e.g., lacking subfield a in front of the second subfield “a” for parallel series statement
+•	Add MARC Tag conditions for records with ISBD punctuation: LDR18 = a or i
+•	How to indicate putting all subfields together?
+o	MARSubfield use * for all (any subfields)
+•	Justification for mapping chose not to use sub-properties because number of conditions is not sustainable for transformation.
+#### Scheme of nomen=ISBD
+TG: everything we get is a nomen string? Need to add a field for nomen.<br>
+CC: We need to understand the RDA elements better than we do.
+
 # November 10, 2021 10:00am-11:30am
 **Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Melissa M., Benjamin R.<br>
 **Absent** Cate G.<br>
