@@ -4,7 +4,7 @@
 ## Agenda/Notes
 ### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
 ### Mappers self-select sections
-### Review Gordon Dunsire's response to BMR email after last meeting regarding Nomens
+### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528)
 * BMR's original message: 
 -------------------------------------------
 Original Message:
