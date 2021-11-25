@@ -24,8 +24,8 @@ General questions, announcements, and discussion that doesn't center around an i
 [Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
 [Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
-[PCC RDA BIBCO Standard Record](https://www.loc.gov/aba/pcc/bibco/documents/PCC-RDA-BSR.pdf)
-[PCC RDA CONSER Standard Record](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)
+[PCC RDA BIBCO Standard Record](https://www.loc.gov/aba/pcc/bibco/documents/PCC-RDA-BSR.pdf)<br>
+[PCC RDA CONSER Standard Record](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)<br>
 ### Tools
 [GitHub for Desktop](https://desktop.github.com/)<br>
 # Project Roster
