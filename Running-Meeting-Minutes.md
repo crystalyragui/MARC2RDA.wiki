@@ -27,7 +27,31 @@ Notetaker: Benjamin
 - [...]
 ### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
 ### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528), revise 490 mapping document accordingly (correspondence details below)
-
+- Any thoughts on the correspondence?
+- TG: A key statement of GD's response is that *a Nomen should refer to an RDA Entity as a whole*
+   - CEC: Okay, but what RDA Entities?
+   - TG: If it's a name for the thing (the RDA Entity) as a whole. So, for example, something like a contents note isn't an appellation of the thing as a whole
+   - For example (we think):
+```
+<> a rdac:Agent, 
+   rdaproperty:hasBirthplace <Place> . # obviously fudging the examples here 
+<> a rdac:Place ,
+   rdaproperty:hasAppellation <Nomen> . 
+<> a rdac:Nomen ,
+   rdaproperty:hasNomenString "The Nomen string is here! Finally!"@en .
+```
+- We also noted that (again, I think), GD said that we don't really have to create any Nomens! (Was this just in the context of converting legacy data? What was the context for this again??)
+- Also *seems to be* recommending the use of object and datatype properties...
+   - (He also seemed interested in people using these when we communicated with him for BFWE...)
+   - We may want to clarify our practices
+- Example of object/datatype:
+   - RDA prop with range Nomen
+   - We decide to enter literal values for it
+   - You'd expect that there would only be an object property, since there is a range, BUT
+   - We should look and see whether there is a datatype property for the given element, and if so we should use this
+   - (But is it strange to have a datatype property available when there is a range for the property??)
+   - \#futuregoals
+   - Maybe only make these decisions for props in application profiles
 #### BMR's original message: 
 Original Message:  
 Sent: Nov 18, 2021 05:20 PM  
@@ -47,8 +71,8 @@ _:01 a rdac:C10012 ; # Nomen
 BUT there are a few details which make me wonder if such an implementation would actually be correct, in terms of the RDA/RDF ontology, intended use of RDA/RDF properties, etc.  
 One is the fact that rdam:P30106 has no rdfs:range.  
 Another is the fact that Toolkit guidance for series statement includes…  
-"Recording an IRI  
-This recording method is not applicable to this element."  
+> "Recording an IRI  
+> This recording method is not applicable to this element."  
 …which would seem to me to indicate that the element (the RDF property rdam:P30106) should not be used to express a relationship between a resource which has rdf:type Manifestation and one which has rdf:type Nomen.  
 Any thoughts on whether use of rdam:P30106 as per the above code snippet would be "correct"? Thanks all!  
 Sincerely,  
