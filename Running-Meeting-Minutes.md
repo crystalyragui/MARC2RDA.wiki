@@ -25,7 +25,7 @@ Notetaker: Benjamin
 ### Mappers self-select sections
 - Some discussion was had, some issues were selected
 - [...]
-### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528), revise 490 mapping document accordingly (correspondence details [below](#bmrs-original-message))
+### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528), revise 490 mapping document accordingly (correspondence details [below](#correspondence-with-gordon-dunsire))
 - Any thoughts on the correspondence?
 - TG: A key statement of GD's response is that *a Nomen should refer to an RDA Entity as a whole*
    - CEC: Okay, but what RDA Entities?
@@ -60,9 +60,12 @@ Notetaker: Benjamin
       - TG: Might be preferable to substitute some other kind of punctuation or separator instead of outputting "$..."
       - CEC: OK but we couldn't use anything that is *also* ISBD punctuation, because other literal values in the data will include ISBD punctuation...
       - TG: But would it really do great damage? It would be an RDA dataset, ISBD punctuation isn't required
+- 📢 IMPORTANT NOTE: The assumption with this mapping is that values are values for the RDA properties given (no intermediate blank nodes or resources)
 ### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
+- saving this until next time
 ### Action items/Next steps
-
+- saving this until next time
+### Correspondence with Gordon Dunsire
 #### BMR's original message: 
 **Sent: Nov 18, 2021 05:20 PM**  
 **From: Benjamin Riesenberg**  
