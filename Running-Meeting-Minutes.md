@@ -2,6 +2,7 @@
 **Present**<br>
 **Absent**<br>
 ## Agenda/Notes
+### Update on project management stuff
 ### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
 ### Mappers self-select sections
 ### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528)
@@ -72,7 +73,7 @@ Correct usage is:
 Gordon Dunsire
 ------------------------------
 
-* Revise 490 mapping document accordingly
+* Revise 490 mapping document accordingly!
 ### Action items/Next steps
 # November 18, 2021 2:00pm-3:30pm
 **Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Benjamin R., Melissa M.<br>
