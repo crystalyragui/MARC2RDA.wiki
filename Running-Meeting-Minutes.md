@@ -25,8 +25,7 @@ Notetaker: Benjamin
 ### Mappers self-select sections
 - Some discussion was had, some issues were selected
 - [...]
-### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
-### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528), revise 490 mapping document accordingly (correspondence details below)
+### Review Gordon Dunsire's response to BMR email after last meeting [regarding Nomens](https://github.com/uwlib-cams/MARC2RDA/issues/25#issuecomment-965659528), revise 490 mapping document accordingly (correspondence details [below](#bmrs-original-message))
 - Any thoughts on the correspondence?
 - TG: A key statement of GD's response is that *a Nomen should refer to an RDA Entity as a whole*
    - CEC: Okay, but what RDA Entities?
@@ -52,11 +51,22 @@ Notetaker: Benjamin
    - (But is it strange to have a datatype property available when there is a range for the property??)
    - \#futuregoals
    - Maybe only make these decisions for props in application profiles
+- Okay, so now we need to fix our 490 mapping  
+   - NOTE that in correspondence with GD he said that a series statement is never a structured description because it is transcribed  
+   - BUT we are talking about using values from MARC that include subfield information so that we will be noting 'structured' for some of these 490 mappings
+   - See 2021-12-02 commit [**need link here**]() for changes to 490 mapping  
+   - Discussion around retaining MARC subfields\*
+      - "Retaining MARC subfields" = outputting subfield labels to literal value?
+      - TG: Might be preferable to substitute some other kind of punctuation or separator instead of outputting "$..."
+      - CEC: OK but we couldn't use anything that is *also* ISBD punctuation, because other literal values in the data will include ISBD punctuation...
+      - TG: But would it really do great damage? It would be an RDA dataset, ISBD punctuation isn't required
+### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
+### Action items/Next steps
+
 #### BMR's original message: 
-Original Message:  
-Sent: Nov 18, 2021 05:20 PM  
-From: Benjamin Riesenberg  
-Subject: Possible to express relationship to Nomen resource using RDA/RDF properties with no range?  
+**Sent: Nov 18, 2021 05:20 PM**  
+**From: Benjamin Riesenberg**  
+**Subject: Possible to express relationship to Nomen resource using RDA/RDF properties with no range?**  
 Hello all:   
 A group of colleagues and I were looking at the RDA element "has series statement" [Toolkit link] recently. We were considering using this element in a linked-data implementation. An initial question was, "Would the value of this element (in an LD implementation, the object of a triple with rdam:P30106 as predicate) be a resource typed as rdac:Nomen? Looking at [Recording methods], and considering a series statement which is a string-structured or unstructured-we saw the following statements:  
 - "a structured description of an RDA Entity is a string that is a kind of Nomen"
@@ -73,12 +83,13 @@ One is the fact that rdam:P30106 has no rdfs:range.
 Another is the fact that Toolkit guidance for series statement includes…  
 > "Recording an IRI  
 > This recording method is not applicable to this element."  
+
 …which would seem to me to indicate that the element (the RDF property rdam:P30106) should not be used to express a relationship between a resource which has rdf:type Manifestation and one which has rdf:type Nomen.  
 Any thoughts on whether use of rdam:P30106 as per the above code snippet would be "correct"? Thanks all!  
 Sincerely,  
 Benjamin Riesenberg  
 #### GD's response:
-Benjamin and colleagues  
+**Benjamin and colleagues**  
 The Recording methods guidance sets the context: the methods are for recording "the data value of an RDA element".  
 The specific guidance "An unstructured description of an RDA entity is a string that is a kind of Nomen" refers to a string that references an instance of an entity as a whole, rather than one of the elements used in the metadata description set for the instance. This is reinforced by the definition of Nomen as "a label for any RDA entity except a nomen". In other words, such a string or label is an appellation for the instance, and strictly speaking the string is the data value of an appellation element for the instance of the entity.  
 There is fuller guidance on the association of recording methods for an entity and appellations/nomens of the entity in Recording methods and nomens.  
@@ -98,8 +109,7 @@ Correct usage is:
 ```
 <> rdam:P30106 "Series statement string" .
 ```
-### Action items/Next steps
-- [...]
+
 # November 18, 2021 2:00pm-3:30pm
 **Present**Crystal C., Junghae L., Theo G., Adam S., Jian L., Benjamin R., Melissa M.<br>
 **Absent** Cate G.<br>
