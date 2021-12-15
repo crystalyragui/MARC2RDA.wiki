@@ -1,3 +1,10 @@
+# December 16, 2021 2:00pm-3:30pm
+Present:
+Absent:
+Notetaker:
+## Agenda/Notes
+### [Issue 79](https://github.com/uwlib-cams/MARC2RDA/issues/79)
+### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
 # December 02, 2021 2:00pm-3:30pm
 Present: Crystal, Theo, Junghae, Benjamin, Melissa  
 Absent: Adam, Jian  
