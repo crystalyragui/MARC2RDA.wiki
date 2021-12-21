@@ -1,10 +1,17 @@
-# December 16, 2021 2:00pm-3:30pm
+# January 6, 2022 7:00am-8:30am
 Present:
 Absent:
-Notetaker:
+## Agenda/Notes
+### Project Onboarding: Welcome Sita!
+# December 16, 2021 2:00pm-3:30pm
+Present: Crystal, Melissa, Junghae, Jian
+Absent: Theo, Adam
+Notetaker: Crystal
 ## Agenda/Notes
 ### [Issue 79](https://github.com/uwlib-cams/MARC2RDA/issues/79)
+* See issue for details
 ### [Issue 26](https://github.com/uwlib-cams/MARC2RDA/issues/26)
+* See issue for details
 # December 02, 2021 2:00pm-3:30pm
 Present: Crystal, Theo, Junghae, Benjamin, Melissa  
 Absent: Adam, Jian  
