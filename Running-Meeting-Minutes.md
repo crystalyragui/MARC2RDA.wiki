@@ -1,5 +1,5 @@
 # January 6, 2022 7:00am-8:30am
-Present: Sita, Crystal, Theo, Adam, Jian, Junghae
+Present: Sita, Crystal, Theo, Adam, Jian, Junghae<br>
 Absent: Melissa
 ## Agenda/Notes
 ### Project Onboarding: Welcome Sita!
@@ -10,7 +10,7 @@ Absent: Melissa
 * Crystal will send out a when-to-meet poll to schedule another working meeting, and determine how we will schedule working meetings now that we span many time zones
 
 # December 16, 2021 2:00pm-3:30pm
-Present: Crystal, Melissa, Junghae, Jian
+Present: Crystal, Melissa, Junghae, Jian<br>
 Absent: Theo, Adam
 Notetaker: Crystal
 ## Agenda/Notes
