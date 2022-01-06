@@ -1,8 +1,14 @@
 # January 6, 2022 7:00am-8:30am
-Present:
-Absent:
+Present: Sita, Crystal, Theo, Adam, Jian, Junghae
+Absent: Melissa
 ## Agenda/Notes
 ### Project Onboarding: Welcome Sita!
+* Reviewed GitHub repository and mapping
+### Action items
+* Sita will ask colleague how they changed mapping spreadsheet into a transform/machine-readable document for their mapping of relator terms
+* Sita will choose a field to work on and we will meet to go over it together
+* Crystal will send out a when-to-meet poll to schedule another working meeting, and determine how we will schedule working meetings now that we span many time zones
+
 # December 16, 2021 2:00pm-3:30pm
 Present: Crystal, Melissa, Junghae, Jian
 Absent: Theo, Adam
