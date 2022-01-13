@@ -1,3 +1,20 @@
+# January 13, 2022 2:00pm-3:30pm
+Present: <br>
+Absent: <br>
+### Welcome Laura!
+* Tour GitHub repository and mapping spreadsheet
+### Working Meetings
+* Propose change to Wednesday mornings? Seems like a good time for Sita and maybe everyone else? Want to avoid multiple working meetings per week and also make sure everyone can attend. Alternate Wednesday mornings and Thursday afternoons?
+### Ideas for smoother onboarding process? Further spreadsheet instructions?
+### Issues
+#### Call numbers: to include or not? Where?
+* https://github.com/uwlib-cams/MARC2RDA/issues/82
+* https://github.com/uwlib-cams/MARC2RDA/issues/21
+#### Control subfields
+* https://github.com/uwlib-cams/MARC2RDA/issues/20
+* CEC proposes to add a spreadsheet to the working documents for control subfields in [Appendix A](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) of MARC Bibliographic. Then we can refer out to this as control subfields occur in other fields. Does this make sense? 
+* Would map to provenance information, however we find RDA-RDF deals with that?
+### Action items
 # January 6, 2022 7:00am-8:30am
 Present: Sita, Crystal, Theo, Adam, Jian, Junghae<br>
 Absent: Melissa
