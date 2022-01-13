@@ -1,6 +1,6 @@
 # January 13, 2022 2:00pm-3:30pm
-Present: <br>
-Absent: <br>
+Present: Crystal, Jian, Melissa, Junghae<br>
+Absent: Theo, Adam, Laura, Sita<br>
 ### Welcome Laura!
 * Tour GitHub repository and mapping spreadsheet
 ### Working Meetings
@@ -15,6 +15,11 @@ Absent: <br>
 * CEC proposes to add a spreadsheet to the working documents for control subfields in [Appendix A](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) of MARC Bibliographic. Then we can refer out to this as control subfields occur in other fields. Does this make sense? 
 * Would map to provenance information, however we find RDA-RDF deals with that?
 ### Action items
+* Move meetings to Wednesday mornings CEC
+* Make video of spreadsheet fill-out work for onboarding CEC
+* Improve spreadsheet instructions/documentation for filling out spreadsheet columns MCM
+* Need more opinions/agreement about call number issues
+* Make a bucket for repeated subfields that are always the same, incl. appendix A, $3, etc. and link from all spreadsheets so we don't have to repeat ourselves
 # January 6, 2022 7:00am-8:30am
 Present: Sita, Crystal, Theo, Adam, Jian, Junghae<br>
 Absent: Melissa
