@@ -15,6 +15,8 @@ Absent: Theo, Adam, Laura, Sita<br>
 * CEC proposes to add a spreadsheet to the working documents for control subfields in [Appendix A](https://www.loc.gov/marc/bibliographic/ecbdcntf.html) of MARC Bibliographic. Then we can refer out to this as control subfields occur in other fields. Does this make sense? 
 * Would map to provenance information, however we find RDA-RDF deals with that?
 ### Action items
+* JPL will change 100 mappings to give each independent condition its own row
+* CEC will add $4 conditions to 700 mapping
 * Move meetings to Wednesday mornings CEC
 * Email TG about timespans CEC
 * Make video of spreadsheet fill-out work for onboarding CEC
