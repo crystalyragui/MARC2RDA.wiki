@@ -16,6 +16,7 @@ Absent: Theo, Adam, Laura, Sita<br>
 * Would map to provenance information, however we find RDA-RDF deals with that?
 ### Action items
 * Move meetings to Wednesday mornings CEC
+* Email TG about timespans CEC
 * Make video of spreadsheet fill-out work for onboarding CEC
 * Improve spreadsheet instructions/documentation for filling out spreadsheet columns MCM
 * Need more opinions/agreement about call number issues
