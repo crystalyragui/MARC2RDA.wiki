@@ -1,4 +1,5 @@
-# January 19, 2022 8:00am-9:30am Pacific Standard Time [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+# January 19, 2022 8:00am-9:30am Pacific Standard Time 
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
 Absent: <br>
 ### Welcome Laura!
