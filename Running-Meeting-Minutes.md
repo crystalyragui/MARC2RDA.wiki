@@ -1,3 +1,21 @@
+# January 19, 2022 8:00am-9:30am Pacific Standard Time [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Welcome Laura!
+* Tour GitHub repository and mapping spreadsheet
+### Working meeting times and onboarding materials feedback requested by Crystal
+* CEC is working on a demonstration video of filling out the spreadsheet
+* MCM is working on improving spreadsheet documentation/instructions
+### Issues
+#### Call numbers: include or not?
+* https://github.com/uwlib-cams/MARC2RDA/issues/82
+* https://github.com/uwlib-cams/MARC2RDA/issues/21
+#### Timespans: when is a date a timespan vs a string?
+* https://github.com/uwlib-cams/MARC2RDA/issues/323
+* https://github.com/uwlib-cams/MARC2RDA/issues/79
+### Practice session: 007
+* https://github.com/uwlib-cams/MARC2RDA/issues/49
+### Action Items
 # January 13, 2022 2:00pm-3:30pm
 Present: Crystal, Jian, Melissa, Junghae<br>
 Absent: Theo, Adam, Laura, Sita<br>
