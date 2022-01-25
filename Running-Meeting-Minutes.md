@@ -1,3 +1,13 @@
+# January 26, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Repeated MARC elements
+* Sita: "TAG 007 has coded data that also is recorded elsewhere in the bibliographic record. That is the information is also recorded in another TAG like 3XX, 5XX etc.
+Sometimes you have to combine all those TAGS for the mapping to RDA."
+### Go through Sita's findings/how to push changes to GitHub
+### Action Items (previous action items have been converted to issues/assigned to folks in GitHub):
+
 # January 19, 2022 8:00am-9:30am Pacific Standard Time 
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
