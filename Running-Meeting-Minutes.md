@@ -1,15 +1,22 @@
 # January 26, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Crystal, Laura, Sita, Junghae, Theo, Jian <br>
-Absent: Adam, Melissa, <br>
+Absent: Adam, Melissa <br>
 ### Repeated MARC elements
 * Sita: "TAG 007 has coded data that also is recorded elsewhere in the bibliographic record. That is the information is also recorded in another TAG like 3XX, 5XX etc.
 Sometimes you have to combine all those TAGS for the mapping to RDA."
 * TG: Don't be afraid of redundancy, write as few conditions as possible
+* General decision: Map the redundant data, push any issues of redundancy downstream.
 ### Go through Sita's findings/how to push changes to GitHub
+* Will do another time, or maybe outside the general working meeting.
 ### Laura's questions
+* Are we mapping just manifestations? Or all entities? 
+* All entities present in the MARC are being mapped to all relevant RDA entities.
+* Are we using pull requests?
+* No, we're just committing changes and pushing them to the master branch. 
 ### Action Items (previous action items have been converted to issues/assigned to folks in GitHub):
-
+* CEC will create an [issue](https://github.com/uwlib-cams/MARC2RDA/issues/327) about the $0's and $1's, assign to everyone and put on the agenda for next week's discussion
+* Laura will claim the 500 field and start working on it (thank you Laura!)
 # January 19, 2022 8:00am-9:30am Pacific Standard Time 
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
