@@ -20,6 +20,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [TMQ/RIMMF Mapping](https://github.com/uwlib-cams/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
 [Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
+[MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
 [Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
 [Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
