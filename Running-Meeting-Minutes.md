@@ -1,10 +1,17 @@
 # February 2, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
-Absent: <br>
+Present: Crystal, Sita, Jian, Adam, Theo, Junghae <br>
+Absent: Melissa <br>
+### Questions about 007
+Base material? Material? Mount? Non-projected graphic materials, primary and secondary support materials. Primary support = base material. Secondary support = Mount. 
+Unknown/Other as values = not mapped/recorded in RDA. We want only valuable values. Provenance information?
+MARC to BIBFRAME conversion is a good resource! 
 ### [0's and 1's](https://github.com/uwlib-cams/MARC2RDA/issues/327)
 * [discussion document for brain splat](https://docs.google.com/document/d/1vSKnzE5qVKCbuzammNogNAjLOCnlIqIQm-uae4ubkmM/edit#)
 ### Action Items
+* Add MARC2BF conversion to resources section (CEC)
+* Add cleaned-up version of $0 and $1 discussion to notes (CEC)
+* Think about "how we will map" $0's and $1's for next week (all)
 # January 26, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Crystal, Laura, Sita, Junghae, Theo, Jian <br>
