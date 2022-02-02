@@ -3,6 +3,7 @@
 Present: <br>
 Absent: <br>
 ### [0's and 1's](https://github.com/uwlib-cams/MARC2RDA/issues/327)
+* [discussion document for brain splat](https://docs.google.com/document/d/1vSKnzE5qVKCbuzammNogNAjLOCnlIqIQm-uae4ubkmM/edit#)
 ### Action Items
 # January 26, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
