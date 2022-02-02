@@ -8,6 +8,7 @@ Unknown/Other as values = not mapped/recorded in RDA. We want only valuable valu
 MARC to BIBFRAME conversion is a good resource! 
 ### [0's and 1's](https://github.com/uwlib-cams/MARC2RDA/issues/327)
 * [discussion document for brain splat](https://docs.google.com/document/d/1vSKnzE5qVKCbuzammNogNAjLOCnlIqIQm-uae4ubkmM/edit#)
+* issue converted to discussion, for details of meeting discussion see [this comment](https://github.com/uwlib-cams/MARC2RDA/discussions/328?converting=1?converting=1#discussioncomment-2100407)
 ### Action Items
 * Add MARC2BF conversion to resources section (CEC)
 * Add cleaned-up version of $0 and $1 discussion to notes (CEC)
