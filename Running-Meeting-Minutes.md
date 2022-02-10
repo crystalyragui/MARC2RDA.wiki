@@ -1,9 +1,18 @@
 # February 9, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: Sita, Jian, Adam, Theo, Junghae, Laura, Crystal <br>
+Absent: Melissa <br>
+### $0's and $1's, continued
+* Lots of discussion about real-world objects vs. authorities, which URI's/identifiers go where, and how the identifier recording method is supposed to work in RDA.
+* General confusion. We decided to table these issues until later so we can get some work done.
+* Discussed spreadsheet "Not mapped" column and "DELETE" notes, and the idea of retaining original RSC mapping choices rather than overwriting them when we think they're incorrect. Adding another row rather than adding new columns? Let's revisit next week.
+* Idea of a "status" column rather than "Not mapped" or adding deletion notes in notes columns. Human-readable statuses so we know what's been worked on, what we want to get rid of, what we still need to review. Revisit next week.
 ### Action items 
+* We will all think about reconfiguring the spreadsheet/better defining how we use it before next week's meeting as we go about our mapping work.
+* Theo and Crystal will work on hiring and onboarding another student worker.
 # February 2, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: Crystal, Sita, Jian, Adam, Theo, Junghae <br>
+Present: Crystal, Sita, Jian, Adam, Theo, Junghae, Laura <br>
 Absent: Melissa <br>
 ### Questions about 007
 Base material? Material? Mount? Non-projected graphic materials, primary and secondary support materials. Primary support = base material. Secondary support = Mount. 
