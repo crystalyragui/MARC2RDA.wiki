@@ -1,3 +1,11 @@
+# February 16, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Spreadsheet review
+* Tracking original RSC mappings vs. changes
+* Status column?
+### Action items
 # February 9, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Sita, Jian, Adam, Theo, Junghae, Laura, Crystal <br>
