@@ -1,6 +1,6 @@
 # February 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: Crystal, Sita, Junghae, Adam, Theo, Laur a<br>
+Present: Crystal, Sita, Junghae, Adam, Theo, Laura <br>
 Absent: Melissa <br>
 ### Update on new student
 ### Spreadsheet review
@@ -8,6 +8,12 @@ Absent: Melissa <br>
 * Status column?
 ### 500 Notes: Mapping discussion
 ### Action items
+* Everyone will change their "Not Mapped" column to a "Status" column
+* Crystal will change spreadsheets that aren't assigned to anyone and add instructions for "Status" to Melissa's documentation
+* Laura will see if anyone from PCC is aware of receiving [this document](http://www.rda-rsc.org/sites/all/files/RSCAnalysisPCCURIGuidelines.pdf), or if they have plans to respond one way or another
+* Everyone will think on these discussions for next week:
+> * [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+> * [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
 # February 9, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Sita, Jian, Adam, Theo, Junghae, Laura, Crystal <br>
