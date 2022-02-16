@@ -2,6 +2,7 @@
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
 Absent: <br>
+### Update on new student
 ### Spreadsheet review
 * Tracking original RSC mappings vs. changes
 * Status column?
