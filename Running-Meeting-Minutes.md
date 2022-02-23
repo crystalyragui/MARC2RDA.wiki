@@ -3,6 +3,9 @@
 Present: <br>
 Absent: <br>
 ### [.txt vs .csv](https://github.com/uwlib-cams/MARC2RDA/discussions/332)
+### How is "Status" going?
+### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
 ### Action items
 # February 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
