@@ -4,6 +4,7 @@ Present: <br>
 Absent: <br>
 ### [.txt vs .csv](https://github.com/uwlib-cams/MARC2RDA/discussions/332)
 ### How is "Status" going?
+### [Labels inconsistent between old and new toolkit](https://github.com/uwlib-cams/MARC2RDA/discussions/333)
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
 ### Action items
