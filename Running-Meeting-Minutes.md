@@ -1,13 +1,22 @@
 # February 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
-Absent: <br>
+Present: Jian, Adam, Sita, Junghae, Crystal<br>
+Absent: Laura, Theo, Melissa<br>
 ### [.txt vs .csv](https://github.com/uwlib-cams/MARC2RDA/discussions/332)
+* We will switch from .csv to .txt
 ### How is "Status" going?
+* Status is great.
+* Laura suggested adding a "done" status in an email--good idea!
 ### [Labels inconsistent between old and new toolkit](https://github.com/uwlib-cams/MARC2RDA/discussions/333)
+* We will put multiple values for the same marc subfield condition with OR relationships in the same cell, using | as delimiter
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+* tabled
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
+* tabled
 ### Action items
+* Crystal will make the switch from .csv to .txt and figure out how to get .txt files to open more easily in Excel
+* Crystal will add "done" to status
+* Crystal will update spreadsheet instructions for multiple values in one cell
 # February 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Crystal, Sita, Junghae, Adam, Theo, Laura <br>
