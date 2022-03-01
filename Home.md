@@ -22,7 +22,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
-[MARC 21 to BIBFRAME 2.0 Conversion Specifications(https://www.loc.gov/bibframe/mtbf/)
+[MARC 21 to BIBFRAME 2.0 Conversion Specifications](https://www.loc.gov/bibframe/mtbf/)
 [Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
 [Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
@@ -39,5 +39,6 @@ General questions, announcements, and discussion that doesn't center around an i
 -Jian Lee [JianPLee](https://github.com/JianPLee), Mapping Contributor<br>
 -Junghae Lee [junghaelee](https://github.com/junghaelee), Mapping Contributor<br>
 -Melissa Morgan [mcm104](https://github.com/mcm104), Metadata Consultant, Mapping Contributor<br>
+-Zhuo Pan, Mapping Contributor<br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant<br>
 -Benjamin Riesenberg [briesenberg07](https://github.com/briesenberg07), Metadata Consultant<br>
