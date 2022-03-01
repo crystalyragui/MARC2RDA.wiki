@@ -39,6 +39,6 @@ General questions, announcements, and discussion that doesn't center around an i
 -Jian Lee [JianPLee](https://github.com/JianPLee), Mapping Contributor<br>
 -Junghae Lee [junghaelee](https://github.com/junghaelee), Mapping Contributor<br>
 -Melissa Morgan [mcm104](https://github.com/mcm104), Metadata Consultant, Mapping Contributor<br>
--Zhuo Pan, Mapping Contributor<br>
+-Zhuo Pan, [pan-zhuo](https://github.com/pan-zhuo), Mapping Contributor<br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant<br>
 -Benjamin Riesenberg [briesenberg07](https://github.com/briesenberg07), Metadata Consultant<br>
