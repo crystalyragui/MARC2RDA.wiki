@@ -1,9 +1,27 @@
 # March 2, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
+Present: Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo <br>
+Absent: Adam, Melissa <br>
 ### Introduce Zhuo Pan :)
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+* We will probably end up having to decide between PCC's and RSC's interpretations.
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
+* Table to March 16.
+### Next week's meeting time
+* Determined to meet at the same time next week, rather than 7am PST. Needed to move meeting due to a conflict with ALA LDAG meeting that many of us want to attend
+### [007 Question](https://github.com/uwlib-cams/MARC2RDA/issues/49#issuecomment-1056473431)
+#### Original question: I wonder what the RDA property is for 'category of material' in 007 field. 007 is a physical description fixed field. Is the information at manifestation level only? RDA property Category of manifestation?
+#### Discussion:
+* Category of manifestation? Media type? Carrier? Content? All? 
+* What are our guiding principles? Do we want to create a lossless conversion from MARC, or the best RDA we can create? Can we pursue both goals?
+* Is round-tripping back to MARC one of our goals?
+* Could be good to consult the TMQ mapping alongside the BIBFRAME mapping for extra guidance on these and similarly challenging areas
+* Add question marks to mappings we're not sure about so they can be reviewed by another person and discussed at end of milestone?
+* When we categorize something as "not mapped", we ought to provide a reason in our "Justification for Mapping" column
 ### Action items
+* Everyone will read [Gordon's paper](http://www.rda-rsc.org/sites/all/files/RSCAnalysisPCCURIGuidelines.pdf)
+* Laura will follow up on PCC's response to above paper (Thank you Laura!)
+* Crystal will email Adam a summary of action items
 # February 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Jian, Adam, Sita, Junghae, Crystal<br>
