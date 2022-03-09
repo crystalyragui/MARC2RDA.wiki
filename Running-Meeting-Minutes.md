@@ -5,6 +5,11 @@ Absent: <br>
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 * Gordon Dunsire's [Alignment of RDA vocabulary IRIs with the MARC 21 encoding standard](http://www.rda-rsc.org/sites/all/files/RSCAnalysisPCCURIGuidelines.pdf)
 * PCC LDAC's [response](https://docs.google.com/document/d/1L94g62O0zJuoKQj-1ijA3DLxIu51f3Ht4YmnbqOkVBQ/edit?pli=1)
+### Zhuo's questions about 041 Mapping
+* Languages for parts of expressions
+* Languages for the original (different expression from the one being described)
+* 2's, 6's, 8's: Save for later?
+* Obsolete data & subfields, such as multiple language codes in one subfield
 ### Action items
 # March 2, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
