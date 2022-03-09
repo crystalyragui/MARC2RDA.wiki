@@ -1,16 +1,33 @@
 # March 9, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
-Present: <br>
-Absent: <br>
+Present: Sita, Zhuo, Crystal, Jian, Junghae, Adam, Theo, Laura <br>
+Absent: Melissa <br>
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 * Gordon Dunsire's [Alignment of RDA vocabulary IRIs with the MARC 21 encoding standard](http://www.rda-rsc.org/sites/all/files/RSCAnalysisPCCURIGuidelines.pdf)
 * PCC LDAC's [response](https://docs.google.com/document/d/1L94g62O0zJuoKQj-1ijA3DLxIu51f3Ht4YmnbqOkVBQ/edit?pli=1)
+* Meeting discussion: 
+RSC publishes RDA vocabulary IRI's as skos:Concepts and specifies that they are to be treated as RWO's <br>
+Skos:Concept does not define itself as being RWO or authorities defined in knowledge organization schemes, it can be used as both as far as we can tell from the [spec](https://www.w3.org/TR/skos-reference/#concepts)<br>
+PCC/PoCo decided that all URI's classed as skos:Concept will be treated in MARC as authorities, and entered in $0. This works with VIAF, id.loc, etc. pretty well, because those vocabularies have been careful to type authorities as skos:Concept (because of PCC/PoCo guidance?)<br>
+RSC asked them to reconsider, since their vocabularies for RWO's are typed as skos:Concepts and RSC thinks that as RWO URI's, it makes more sense to put them in $1. <br>
+PCC said no, and these URI's will continue to appear in MARC (when they are included) in $0. <br>
+Most MARC records will only include labels and codes for RDA vocabularies, not URI's. <br>
+PCC guidance applies to MARC fields, not to RDA conversion. We could map RDA VES URI's as RWO's and make them direct values of properties, rather than identifiers for authorities. <br>
+We could also reach out to RSC and/or PCC/PoCo to ask them to reconsider use of skos:Concept. Unlikely to be successful, since they're both a little bit right. <br>
+We could also map the RDA VES URI's as authorities (which would be more complex, and would go against RSC's explicit instructions to treat them as RWO's)<br>
+Discussion will continue next week, we went over time limit (eek!)<br>
+
 ### Zhuo's questions about 041 Mapping
 * Languages for parts of expressions
 * Languages for the original (different expression from the one being described)
 * 2's, 6's, 8's: Save for later?
 * Obsolete data & subfields, such as multiple language codes in one subfield
+* Tabled until next week (Crystal will follow up today, Zhuo had to leave on time for class)
 ### Action items
+* Discussion of $6's and $8's should be on our radar (March 30?)
+* Discussion of [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) pushed to March 23
+* [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328) will continue next week
+* Crystal will follow up with Zhuo
 # March 2, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
 Present: Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo <br>
