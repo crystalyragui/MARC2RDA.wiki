@@ -5,7 +5,7 @@ Absent: Melissa <br>
 ### [$1's and $0's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 * Gordon Dunsire's [Alignment of RDA vocabulary IRIs with the MARC 21 encoding standard](http://www.rda-rsc.org/sites/all/files/RSCAnalysisPCCURIGuidelines.pdf)
 * PCC LDAC's [response](https://docs.google.com/document/d/1L94g62O0zJuoKQj-1ijA3DLxIu51f3Ht4YmnbqOkVBQ/edit?pli=1)
-* Meeting discussion: 
+* Meeting discussion: <br>
 RSC publishes RDA vocabulary IRI's as skos:Concepts and specifies that they are to be treated as RWO's <br>
 Skos:Concept does not define itself as being RWO or authorities defined in knowledge organization schemes, it can be used as both as far as we can tell from the [spec](https://www.w3.org/TR/skos-reference/#concepts)<br>
 PCC/PoCo decided that all URI's classed as skos:Concept will be treated in MARC as authorities, and entered in $0. This works with VIAF, id.loc, etc. pretty well, because those vocabularies have been careful to type authorities as skos:Concept (because of PCC/PoCo guidance?)<br>
