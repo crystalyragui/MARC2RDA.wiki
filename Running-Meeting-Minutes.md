@@ -1,3 +1,10 @@
+# March 16, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Continue $0's and $1's discussion from last week
+### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
+### Action items
 # March 9, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
 Present: Sita, Zhuo, Crystal, Jian, Junghae, Adam, Theo, Laura <br>
