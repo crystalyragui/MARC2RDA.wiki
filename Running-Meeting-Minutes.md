@@ -18,11 +18,20 @@ Absent: <br>
 Present: Laura, Crystal, Zhuo, Sita, Adam, Theo, Junghae<br>
 Absent: Jian, Melissa<br>
 ### Continue $0's and $1's discussion from last week
+* When $2 contains "rda", and a URI is in $0, we will treat as if it were a RWO in $1. Making them direct values of properties rather than identifiers for authorities. 
+* When $2 does not contain "rda", $0 values will be mapped like this:
+`[entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0] `
+* In these scenarios, when $1 is present, it will be the URI for entity2. 
+* When $1 is not present, we need to decide how entity2 will look. Node with label derived from $0 value to facilitate reconciliation? Mint a URI? Plan to go out and fetch a URI?
+* Whether $1 is present or not, we need to decide what property relates entity2 to the value of $0. 
+* We will think on these questions and try to decide on them at meeting on 2022-03-23
 ### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
+* Add a status for when MARC is more specific than LRM/RDA/RDF as far as we can tell, "loss"
+* Ran out of time, will discuss questions next week. 
 ### Action items
 * All will review [043 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/76#issue-1063028878), so we can go over and decide next week what we want final product to look like
 * Crystal will add "loss" status
-* We will revisit 041 at start of meeting next week
+* We will revisit 041 at start of meeting next week. We can also discuss asynchronously in issue comments.
 * Prepare for discussion of [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
 * Prepare for deciding RE: $0's: How will we represent "entity2" and what property will link between that entity and $0 value? Where:
 > [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]  
