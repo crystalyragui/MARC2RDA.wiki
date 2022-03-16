@@ -1,10 +1,31 @@
-# March 16, 2022 8:00am - 9:30am Pacific Standard Time
+# March 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
 Absent: <br>
+### We are making a lot of decisions about specific situations we're encountering as we map. Where should such decisions be recorded? 
+* Instructions? 
+* Individual discussions/issues? 
+* New Wiki page? 
+* Repeating notes within mapping spreadsheet?
+### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
+### Continue $0's and $1's discussion from last week, specifically:
+* How will we represent "entity2" and what property will link between that entity and $0 value?
+> [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]
+### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
+* We might not get this far. If we don't get to this, move to next week's meeting.
+# March 16, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: Laura, Crystal, Zhuo, Sita, Adam, Theo, Junghae<br>
+Absent: Jian, Melissa<br>
 ### Continue $0's and $1's discussion from last week
 ### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
 ### Action items
+* All will review [043 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/76#issue-1063028878), so we can go over and decide next week what we want final product to look like
+* Crystal will add "loss" status
+* We will revisit 041 at start of meeting next week
+* Prepare for discussion of [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
+* Prepare for deciding RE: $0's: How will we represent "entity2" and what property will link between that entity and $0 value? Where:
+> [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]  
 # March 9, 2022 9:00am - 10:00am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/9am)
 Present: Sita, Zhuo, Crystal, Jian, Junghae, Adam, Theo, Laura <br>
