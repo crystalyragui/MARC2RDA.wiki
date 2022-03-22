@@ -2,17 +2,22 @@
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
 Absent: <br>
-### We are making a lot of decisions about specific situations we're encountering as we map. Where should such decisions be recorded? 
+### Review 043 Mapping
+* What do we want spreadsheet to look like? Any outstanding questions?
+### We are making a lot of decisions about specific situations we're encountering as we map. Example: _When $2 contains "rda" in the 3xx fields, we will treat the URI's as RWO's._ Where should such decisions be recorded? 
 * Instructions? 
 * Individual discussions/issues? 
-* New Wiki page? 
+* New Wiki page that functions as an index? 
 * Repeating notes within mapping spreadsheet?
 ### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
+* Plan to follow up on details asynchronously. 
+* Should we have labels for "asynchronous discussion needed" and "meeting discussion needed" for issues/questions/discussions? In order to use our time most effectively?
 ### Continue $0's and $1's discussion from last week, specifically:
 * How will we represent "entity2" and what property will link between that entity and $0 value?
 > [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
 * We might not get this far. If we don't get to this, move to next week's meeting.
+### Action items
 # March 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Laura, Crystal, Zhuo, Sita, Adam, Theo, Junghae<br>
