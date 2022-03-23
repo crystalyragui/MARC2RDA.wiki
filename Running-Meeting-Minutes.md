@@ -20,6 +20,7 @@ Absent: <br>
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
 * We might not get this far. If we don't get to this, move to next week's meeting.
 ### Action items
+* Review https://www.rdatoolkit.org/sites/default/files/2022-03/Addendum_March2022_Release.pdf 
 # March 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Laura, Crystal, Zhuo, Sita, Adam, Theo, Junghae<br>
