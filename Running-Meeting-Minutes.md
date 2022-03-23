@@ -1,26 +1,35 @@
 # March 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
-Absent: <br>
+Present: Zhuo, Adam, Theo, Laura, Junghae, Jian, Crystal<br>
+Absent: Melissa<br>
 ### LD4 Conference Proposal
-* Anyone want to do a talk on the mapping project? [Proposal submission form.](https://docs.google.com/forms/d/e/1FAIpQLScZpHpK-KJ05wUJcKxmBSBh38hSI5z7-AoPobgDDz2MlO_ldQ/viewform) Crystal will submit a proposal.
+* Anyone want to do a talk on the mapping project? [Proposal submission form.](https://docs.google.com/forms/d/e/1FAIpQLScZpHpK-KJ05wUJcKxmBSBh38hSI5z7-AoPobgDDz2MlO_ldQ/viewform) 
+* Crystal will submit a proposal.
+* Crystal will create a brainstorming document and share with others, everyone is welcome to collaborate.
 ### Review 043 Mapping
 * What do we want spreadsheet to look like? Any outstanding questions?
+* Justifications for "delete", reasons we didn't map, should go in notes-Uncategorized rather than Justification for Mapping.
+* Mappers should add transformation notes whenever possible, as they are very useful.
+* Crystal will add two new statuses, "reviewed" and "done"
+* We need a syntax for conditions! Theo will collect examples and make a list, and link to instructions documentation.
 ### We are making a lot of decisions about specific situations we're encountering as we map. Example: _When $2 contains "rda" in the 3xx fields, we will treat the URI's as RWO's._ Where should such decisions be recorded? 
-* Instructions? 
-* Individual discussions/issues? 
-* New Wiki page that functions as an index? 
-* Repeating notes within mapping spreadsheet?
+* New Wiki page that functions as an index. Numbered/organized. Crystal will create. 
 ### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
 * Plan to follow up on details asynchronously. 
-* Should we have labels for "asynchronous discussion needed" and "meeting discussion needed" for issues/questions/discussions? In order to use our time most effectively?
+* Should we have labels for "asynchronous discussion needed" and "meeting discussion needed" for issues/questions/discussions? In order to use our time most effectively? Yes. Crystal will create.
 ### Continue [$0's and $1's discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328) from last week, specifically:
 * How will we represent "entity2" and what property will link between that entity and $0 value?
 > [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
-* We might not get this far. If we don't get to this, move to next week's meeting.
+* We will (for now), map as notes on manifestations, with status "?". We will need to make our best guesses as we go through the mapping, and revisit later. Laura will add solution to discussion and move on for now.
 ### Action items
-* Review https://www.rdatoolkit.org/sites/default/files/2022-03/Addendum_March2022_Release.pdf 
+* Crystal will start and share a brainstorming document for an LD4 conference proposal.
+* Crystal will add two new statuses, "reviewed" and "done".
+* Theo will collect and make documentation on a syntax for conditions.
+* Crystal will create a decisions index.
+* Crystal will replace label "discussion needed" with two new labels, "asynchronous discussion needed" and "meeting discussion needed"
+* Laura will record temporary solution to [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
+* Everyone: Review https://www.rdatoolkit.org/sites/default/files/2022-03/Addendum_March2022_Release.pdf and think of solutions to $0's and $1's discussion for next week, when we will _briefly_ discuss and decide on next steps. Particularly need to figure out how to identify the entity that is the object of the property between the resource and the value, and the subject of the property that links to the value of $0. Is it a typed and strategically labeled blank node, do we mint URI's, is there another solution within MADSRDF? Do we need to ask RSC? 
 # March 16, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Laura, Crystal, Zhuo, Sita, Adam, Theo, Junghae<br>
