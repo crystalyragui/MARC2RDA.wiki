@@ -2,6 +2,8 @@
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: <br>
 Absent: <br>
+### LD4 Conference Proposal
+* Anyone want to do a talk on the mapping project? (Proposal submission form)[https://docs.google.com/forms/d/e/1FAIpQLScZpHpK-KJ05wUJcKxmBSBh38hSI5z7-AoPobgDDz2MlO_ldQ/viewform] Crystal will submit a proposal.
 ### Review 043 Mapping
 * What do we want spreadsheet to look like? Any outstanding questions?
 ### We are making a lot of decisions about specific situations we're encountering as we map. Example: _When $2 contains "rda" in the 3xx fields, we will treat the URI's as RWO's._ Where should such decisions be recorded? 
