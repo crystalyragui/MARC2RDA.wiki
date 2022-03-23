@@ -14,7 +14,7 @@ Absent: <br>
 ### [Zhuo's 041 questions](https://github.com/uwlib-cams/MARC2RDA/issues/74#issuecomment-1068599810)
 * Plan to follow up on details asynchronously. 
 * Should we have labels for "asynchronous discussion needed" and "meeting discussion needed" for issues/questions/discussions? In order to use our time most effectively?
-### Continue $0's and $1's discussion from last week, specifically:
+### Continue ($0's and $1's discussion)[https://github.com/uwlib-cams/MARC2RDA/discussions/328] from last week, specifically:
 * How will we represent "entity2" and what property will link between that entity and $0 value?
 > [entity]-->[property indicated]-->[entity2]-->[property indicating relationship between entity2 and an authority for entity 2]-->[value of $0]
 ### [500's and 700's and things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) 
