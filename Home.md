@@ -12,6 +12,7 @@ Please post and discuss issues [here.](https://github.com/uwlib-cams/MARC2RDA/is
 [Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)<br>
 General questions, announcements, and discussion that doesn't center around an issue goes [here.](https://github.com/uwlib-cams/MARC2RDA/discussions)<br>
 [Project Management Board](https://github.com/uwlib-cams/MARC2RDA/discussions)<br>
+[Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)
 [Internal UW folder for outreach efforts](https://teams.microsoft.com/_#/school/files/MARC%20to%20RDA?threadId=19%3Ac8c0da51181f4dc38bbdcba7e0b518de%40thread.tacv2&ctx=channel&context=outreach&rootfolder=%252Fsites%252Fog_library_cams%252FShared%2520Documents%252FMARC%2520to%2520RDA%252FAdmin%252Foutreach)
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
