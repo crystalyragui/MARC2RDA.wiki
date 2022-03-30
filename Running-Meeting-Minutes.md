@@ -1,3 +1,19 @@
+# March 30, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Announcements
+* LD4 Conference Proposal is drafted, Crystal will submit at end of day April 7th.
+* New Status values: "reviewed" and "done" added
+* New labels: RSC Question, community engagement, asynchronous discussion needed, meeting discussion needed
+* Theo progress on conditions syntax?
+* Discussion facilitation tool: "stack"
+### Continue [$0's and $1's discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+1. We are getting into a lot of details in our discussion. Do we have a current, coherent outline of open questions we need to answer for the mapping?
+2. Would additional documentation section, maybe within the discussion, be useful? Or just links in comments as we have been doing?
+3. What are our options for how to treat $0/$1 in mapping?
+4. Can we use meeting time to lay out what our questions and options are, and asynchronous communication to decide what to do from there?
+### Action Items
 # March 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Zhuo, Adam, Theo, Laura, Junghae, Jian, Crystal<br>
