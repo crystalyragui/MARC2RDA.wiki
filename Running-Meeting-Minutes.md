@@ -1,7 +1,7 @@
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
-Absent: <br>
+Present: Adam, Crystal, Jian, Junghae, Laura, Theo, Zhuo <br>
+Absent: Melissa <br>
 ### Announcements
 * LD4 Conference Proposal is drafted, Crystal will submit at end of day April 7th.
 * New Status values: "reviewed" and "done" added
@@ -13,7 +13,13 @@ Absent: <br>
 2. Would additional documentation section, maybe within the discussion, be useful? Or just links in comments as we have been doing?
 3. What are our options for how to treat $0/$1 in mapping?
 4. Can we use meeting time to lay out what our questions and options are, and asynchronous communication to decide what to do from there?
+* We made a decision! See [comment in discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-2471776) for summary.
 ### Action Items
+* CEC will document $0/$1 decision in discussion and decisions index.
+* ZP will create a document with evidence for our decision to treat $0's and $1's both as direct values of mapping properties when only one of them exists. When he is done, we will review as a group and send off to the RSC to check with them about that choice.
+* TG will work on a syntax for conditions
+* TG will investigate URI squatting etiquette, particularly regarding decision on $0's and $1's (example 2 in discussion of Option A)
+* CEC will work on draft of LD4 conference proposal, and submit on April 7th
 # March 23, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Zhuo, Adam, Theo, Laura, Junghae, Jian, Crystal<br>
