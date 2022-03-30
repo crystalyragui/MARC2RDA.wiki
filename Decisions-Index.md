@@ -1,39 +1,38 @@
 # I. Documentation
 ## I.A. Spreadsheet
-I.A.1. "Delete" status: Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2022-03-23_ <br>
-I.A.2. Add transformation notes whenever possible. _2022-03-23_ <br>
-I.A.3. If we decide to exclude a MARC field/subfield, recording "not mapped", we ought to provide a reason. In "Notes--Uncategorized" column. _2022-03-23_ <br>
+**I.A.1.** "Delete" status: Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2022-03-23_ <br>
+**I.A.2.** Add transformation notes whenever possible. _2022-03-23_ <br>
+**I.A.3.** If we decide to exclude a MARC field/subfield, recording "not mapped", we ought to provide a reason. In "Notes--Uncategorized" column. _2022-03-23_ <br>
 ### I.A.4. Syntax
-I.A.4.a. Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
-I.A.4.b. Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row. _2022-01-06_ <br>
-I.A.4.c. Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
+**I.A.4.a.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
+**I.A.4.b.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row. _2022-01-06_ <br>
+**I.A.4.c.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
 ## I.B. Versioning
-I.B.1. We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
+**I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
 ## I.C. LRM/RDA/RDF Data Structure
-I.C.1. Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are values for the RDA properties given. If otherwise, a transformation note is required. <br>
+**I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are values for the RDA properties given. If otherwise, a transformation note is required. <br>
 # II. Mappings
 ## II.A. Redundancy
-II.A.1. Write as few conditions as possible. <br>
-II.A.2. Map the redundant data, push any duplicate triple issues downstream. _2022-01-26_ <br>
+**II.A.1.** Write as few conditions as possible. <br>
+**II.A.2.** Map the redundant data, push any duplicate triple issues downstream. _2022-01-26_ <br>
 ## II.B. 500 Notes
-II.B.1. We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
+**II.B.1.** We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
 ## II.C. $0/$1
 ### II.C.1. Triple structure for $0/$1 mapping in situations where the object of a triple statement is an RDA Entity
 _For information on rationale and other ideas we considered, see [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328). For more specific decision documentation see [this comment](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-2471776) in the discussion._ <br>
-II.C.1.a. When $a and either $0 or $1 (but not both) exist in the same MARC field, we will create two triples with the same subject and predicate, and the values of $a and $0/$1 as direct values. _2022-03-30_ <br>
+**II.C.1.a.** When $a and either $0 or $1 (but not both) exist in the same MARC field, we will create two triples with the same subject and predicate, and the values of $a and $0/$1 as direct values. _2022-03-30_ <br>
 _Example:_ <br>
 `[Entity] [predicate] [$a value].`<br>
 `[Entity] [predicate] [$0 or $1 value].`<br>
-II.C.1.b. When $a, $0, and $1 all exist, we will create the group of triples below. [predicate] will be the mapping predicate, as used in the above example. [predicate1] will be one of the RDA properties that links a RWO and an appellation for a RWO, as appropriate for the RDA Entity class, such as "has authorized access point for Person". [predicate2] will be one of the RDA properties that links a RWO to a metadata work describing the object, as appropriate for the RDA Entity class, such as "is Person described by metadata Work". _2022-03-30_ <br>
+**II.C.1.b.** When $a, $0, and $1 all exist, we will create the group of triples below. [predicate] will be the mapping predicate, as used in the above example. [predicate1] will be one of the RDA properties that links a RWO and an appellation for a RWO, as appropriate for the RDA Entity class, such as "has authorized access point for Person". [predicate2] will be one of the RDA properties that links a RWO to a metadata work describing the object, as appropriate for the RDA Entity class, such as "is Person described by metadata Work". _2022-03-30_ <br>
 _Example:_ <br>
 `[Entity] [predicate] [$1 value].` <br>
 `[$1 value] [predicate1] [$a value].` <br>
 `[$1 value] [predicate2] [$0 value].`<br>
-
 ## II.D. Control Fields
-II.D.1. Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
+**II.D.1.** Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
 # III. Workflow
 ## III.A GitHub
-II.A.1. Push changes directly to Master branch. We're not utilizing pull requests. _2022-01-26_ <br>
+**II.A.1.** Push changes directly to Master branch. We're not utilizing pull requests. _2022-01-26_ <br>
 
 
