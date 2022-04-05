@@ -1,3 +1,14 @@
+# April 6, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present:  <br>
+Absent:  <br>
+### Logistics
+* Meeting times ok to extend through this month? Do we still need the full 1.5 hours or could we change to 1 hour? Are weekly meetings still useful?
+### Onboarding and Outreach
+* Anyone have feedback on onboarding process? 
+* LD4 conference: Crystal will ask for more collaborators if proposal for talk is accepted
+* Crystal will reach out to RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group inviting them to collaborate once any feedback from today is implemented in onboarding materials/process.
+### Action items
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Jian, Junghae, Laura, Theo, Zhuo <br>
