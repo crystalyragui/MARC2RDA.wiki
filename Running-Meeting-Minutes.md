@@ -10,7 +10,7 @@ Absent:  <br>
 * LD4 conference: Crystal will ask for more collaborators if proposal for talk is accepted
 * Crystal will reach out to RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group inviting them to collaborate once any feedback from today is implemented in onboarding materials/process.
 ### Recording conditions in the spreadsheet
-* Theo's report; current practice; discussion on prescribed practice
+* Theo's [report](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Non-Mapping%20Documents/conditions/conditionReport-2022-04-05.txt); current practice; discussion on prescribed practice
 ### Action items
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
