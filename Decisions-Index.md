@@ -4,9 +4,13 @@
 **I.A.2.** Add transformation notes whenever possible. _2022-03-23_ <br>
 **I.A.3.** If we decide to exclude a MARC field/subfield, recording "not mapped", we ought to provide a reason. In "Notes--Uncategorized" column. _2022-03-23_ <br>
 ### I.A.4. Syntax
-**I.A.4.a.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
-**I.A.4.b.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row. _2022-01-06_ <br>
-**I.A.4.c.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
+#### I.A.4.a. Condition Layering
+**I.A.4.a.i. Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
+**I.A.4.a.ii.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row. _2022-01-06_ <br>
+**I.A.4.a.iii.** New sets of MARCTagCondition/ConditionValue columns may be added as needed to create more layered conditions with AND relationships to one another. When you do this, let the rest of the team know so all spreadsheets contain uniform columns. _2022-04-06_ <br>
+**I.A.4.b.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
+**I.A.4.c.** Updated [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells. _2022-04-06_ <br>
+**I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ <br>
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
 ## I.C. LRM/RDA/RDF Data Structure
