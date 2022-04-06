@@ -1,18 +1,41 @@
 # April 6, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present:  <br>
-Absent:  <br>
+Present: Adam, Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo <br>
+Absent:  Melissa <br>
 ### Logistics
-* Meeting times ok to extend through this month? Do we still need the full 1.5 hours or could we change to 1 hour? Are weekly meetings still useful?
+* Meeting times ok to extend through this month? Do we still need the full 1.5 hours or could we change to 1 hour? Are weekly meetings still useful?<br>
+_Yes, we'll extend same meeting times through the end of Spring, then revisit._
 * If you want to provide feedback on the [LD4 Conference proposal](https://docs.google.com/document/d/1DdgqXXzBoCDAK08PlGXxIBLPsmuoomK2NCT3CqkuSSU/edit?usp=sharing), please do so by the end of the day tomorrow. Crystal cleaned it up yesterday.
 ### Onboarding and Outreach
-* Anyone have feedback on onboarding process? 
+* Anyone have feedback on onboarding process? <br>
+_Laura: Walk through a mapping we've already done, including managing Excel/spreadsheet manager of choice. There is a lot to absorb, make sure they're aware of decisions index/active discussions/active issues being commented on._ 
 * LD4 conference: Crystal will ask for more collaborators if proposal for talk is accepted.
 * Crystal will reach out to RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group inviting them to collaborate once any feedback from today is implemented in onboarding materials/process.
 ### Recording conditions in the spreadsheet
-* Theo's [report](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Non-Mapping%20Documents/conditions/conditionReport-2022-04-05.txt); current practice; discussion on prescribed practice
+* Theo's [report](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Non-Mapping%20Documents/conditions/conditionReport-2022-04-05.txt); current practice; discussion on prescribed practice <br>
+_Includes operators/value node constraints. Need to add to instructions: indicators shouldn't be conditions if they're already specified in the row. Don't repeat information already expressed by other columns in the same row. Spaces are important. Crystal will create human-readable instructions based on TG's documentation. Including examples with whole rows for context. <br>
+Adding columns to spreadsheets is ok if more AND conditions are needed._
 ### When we can't find anything in RDA Registry, as in [this example](https://github.com/uwlib-cams/MARC2RDA/issues/49), what is our plan? Should we use the [Open Metadata Registry](https://github.com/jonphipps/Metadata-Registry)? Any outside vocabularies? Use unstructured descriptions? Ask RSC?
+* Should we add supplemental URI values (from outside RDA Registry) when no appropriate RDA IRI is available? <br>
+_If a value makes sense, we should leave it as-is. <br>
+URI's from other vocabularies are ok where no RDA IRI is available. We need to document our preferred sources of outside IRI's in the decisions index. Crystal will open a discussion where we can all ask for sources to be added, and discuss strategies around this issue. We will ask RSC about this practice, add "RSC question" to discussion. <br>
+IRI's for values are ok. Still considering practice of using outside IRI's as subjects of triples (aka IRI squatting). Outside properties are out of scope for this mapping and should not be used. Maybe we'll add some later as a supplement, but for now, mapping to RDA Registry properties is enough work._
+* Should mapping supply label values in addition to IRI's, or should implementation pull labels from sources using URI's? <br>
+_We decided that where IRI's and labels are both available, we will map to the IRI and rely on implementers to pull labels from sources. <br>
+We will discuss the label issue further, might add implementation suggestions for the mapping. URI's break/deprecate, and labels change. Does our mapping anticipate this, or is this a linked data implementation issue we don't need to be concerned with right now? For now, we'll map to URI's, rely on them to supply labels, and leave broken links for implementers to worry about. Crystal will open a discussion on the labels question._
 ### Action items
+* CEC schedule meetings through end of Spring
+* CEC review Wiki home page, make sure we're ready to onboard new folks
+* CEC email RDA/MARC21 Alignment Task Force to see if they want to help with mapping
+* CEC put together more coherent outreach plan
+* CEC consult with TG and make human-readable instructions for conditions. Include full-row examples
+* CEC add decision about adding condition columns to index
+* CEC create outside vocabularies discussion
+* CEC add outside URI decisions to index
+* TG investigate URI squatting
+* CEC create label/URI/both discussion
+* Everyone: review LD4 conference proposal if desired, deadline is end of day (5:00 PST) tomorrrow
+* CEC submit LD4 conference proposal 6:00 PST 2022-04-07
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Jian, Junghae, Laura, Theo, Zhuo <br>
