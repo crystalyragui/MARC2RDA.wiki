@@ -9,6 +9,8 @@ Absent:  <br>
 * Anyone have feedback on onboarding process? 
 * LD4 conference: Crystal will ask for more collaborators if proposal for talk is accepted
 * Crystal will reach out to RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group inviting them to collaborate once any feedback from today is implemented in onboarding materials/process.
+### Recording conditions in the spreadsheet
+* Theo's report; current practice; discussion on prescribed practice
 ### Action items
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
