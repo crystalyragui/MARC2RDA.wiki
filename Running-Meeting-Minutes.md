@@ -4,6 +4,7 @@ Present:  <br>
 Absent:  <br>
 ### Logistics
 * Meeting times ok to extend through this month? Do we still need the full 1.5 hours or could we change to 1 hour? Are weekly meetings still useful?
+* If you want to provide feedback on the [LD4 Conference proposal](https://docs.google.com/document/d/1DdgqXXzBoCDAK08PlGXxIBLPsmuoomK2NCT3CqkuSSU/edit?usp=sharing), please do so by the end of the day tomorrow.
 ### Onboarding and Outreach
 * Anyone have feedback on onboarding process? 
 * LD4 conference: Crystal will ask for more collaborators if proposal for talk is accepted
