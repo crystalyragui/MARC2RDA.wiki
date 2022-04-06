@@ -11,7 +11,7 @@ Absent:  <br>
 * Crystal will reach out to RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group inviting them to collaborate once any feedback from today is implemented in onboarding materials/process.
 ### Recording conditions in the spreadsheet
 * Theo's [report](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Non-Mapping%20Documents/conditions/conditionReport-2022-04-05.txt); current practice; discussion on prescribed practice
-### When we can't find anything in RDA Registry, as in [this example](https://github.com/uwlib-cams/MARC2RDA/issues/49), what is our plan? Should we use the Open Metadata Registry? Any outside vocabularies? Use unstructured descriptions? Ask RSC?
+### When we can't find anything in RDA Registry, as in [this example](https://github.com/uwlib-cams/MARC2RDA/issues/49), what is our plan? Should we use the [Open Metadata Registry](https://github.com/jonphipps/Metadata-Registry)? Any outside vocabularies? Use unstructured descriptions? Ask RSC?
 ### Action items
 # March 30, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
