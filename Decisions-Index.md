@@ -24,6 +24,12 @@
 ## II.C. $0/$1
 ### II.C.1. Triple structure for $0/$1 mapping in situations where the object of a triple statement is an RDA Entity
 _For information on rationale and other ideas we considered, see [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328). For more specific decision documentation see [this comment](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-2471776) in the discussion._ <br>
+## II.D. Properties and IRI's from Outside the RDA Registry
+### II.D.1. IRI's
+**II.D.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRI's from other sources may be used. _2022-04-06_ <br>
+**II.D.1.b.** Prefer the following sources, in this order, for supplying outside IRI's:
+* [Library of Congress](https://id.loc.gov/)
+* [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/)  
 **II.C.1.a.** When $a and either $0 or $1 (but not both) exist in the same MARC field, we will create two triples with the same subject and predicate, and the values of $a and $0/$1 as direct values. _2022-03-30_ <br>
 _Example:_ <br>
 `[Entity] [predicate] [$a value].`<br>
