@@ -7,6 +7,8 @@ Absent: <br>
 * RSC RDA/MARC21 alignment task force emailed, no responses yet
 * Instructions updated with conditions
 * Lots of open discussions
+### Push changes today?
+* CEC is ready to take subfields 0, 1, 2, 3, 5, 6, and 8 out of all the current spreadsheets and put them in the appendix, as planned. Would like to be able to do that today, don't want to create a bunch of Git conflicts. 
 ### Obsolete character positions/subfields
 * SK question: TAG 008 has [OBSOLETE] characterPositionLabels. What to do with? Should it be mapped or ignored? 
 * CEC thinks: If they've been removed from database by OCLC (cleaned up), don't map. If examples of use exist in legacy data, then map. Should we have some instructions for how to investigate?
