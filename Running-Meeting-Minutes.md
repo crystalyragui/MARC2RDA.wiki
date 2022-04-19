@@ -7,6 +7,7 @@ Absent: <br>
 * GD and SZ interested in joining meetings/mapping efforts, hooray!
 * Crystal created additional spreadsheet for numeric and control subfields, so they will no longer appear in other spreadsheets. Please pull the changes.
 ### If new folks at meeting, quick tour/q&a
+### Propose same talk as LD4 conference for [IGELU conference](https://igelu.org/call-for-presentations/) in September? Anyone interested? Casting wider net for mapping participants would be the goal, unless someone has a different idea 
 ### [Labels](https://github.com/uwlib-cams/MARC2RDA/discussions/338)
 ### Action items
 # April 13, 2022 8:00am - 9:30am Pacific Standard Time
