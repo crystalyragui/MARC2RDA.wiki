@@ -1,16 +1,34 @@
 # April 20, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
-Absent: <br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Theo, Zhuo<br>
+Absent: Melissa <br>
 ### Updates
 * Damian I. got back to us: RSC/Technical Working Group can't be formally involved in mapping. "Ideally, NDMSO would be the body to formulate the mapping and would then submit it to the RSC for their consideration, and after formal back and forth, the mapping would be published by NDMSO. However, the RSC recognizes the importance of your work and would be more than happy to serve in a consultancy role via the Technical Working Group regarding specific questions you may have or to review the mapping when you feel it is ready to be published." Thoughts?
+> There is a formal protocol agreement between RSC and NDMSO, RSC will only endorse a mapping with agreement from the body in charge of the other standard. Formal endorsement isn't essential, but Crystal will contact NDMSO to see if they're interested in our work/endorsing the mapping, and again once we're ready to publish.
 * GD and SZ interested in joining meetings/mapping efforts, hooray!
+> GD clarified role as consultant on discussions, lending expertise on RDA & answering questions.
+> SZ should be here next week and we can see about what role they want to take on then
 * Crystal created additional spreadsheet for numeric and control subfields, so they will no longer appear in other spreadsheets. Please pull the changes.
 ### If new folks at meeting, quick tour/q&a
+* Gordon will take a look at decisions index
 ### Propose same talk as LD4 conference for [IGELU conference](https://igelu.org/call-for-presentations/) in September? Anyone interested? Casting wider net for mapping participants would be the goal, unless someone has a different idea 
+* General support for idea. Crystal will draft a proposal and share. Laura mentioned it would be a good idea to link somehow to ex libris customers/products.
 ### [Labels](https://github.com/uwlib-cams/MARC2RDA/discussions/338)
-### [500's/things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330)
+* Adopted decision to stick with decision from last week. Crystal will make sure it's recorded in index.
+### [500's/things that don't map to a single entity easily](https://github.com/uwlib-cams/MARC2RDA/discussions/330) (also included discussion on 521)
+* Semantics on note elements are very relaxed, so mapping needs to be relaxed too. 500 can always be stretched to be about a manifestation.
+* Question to ask ourselves when mapping questions arise: Is the result going to be an obvious error?
+* For provenance information: Reify triples, record provenance information as quads
+* Idea to map all notes to manifestation due to impracticality of differentiating notes based on uncontrolled string contents was discussed.
+* For subfields containing uncontrolled strings in notes fields, would be good to publish a string encoding scheme to recommend for implementers, for uniform output on "note on manifestation"
+* Will continue discussion on 521 asynchronously, and revisit at meeting next week.
 ### Action items
+* Crystal will contact NDMSO
+* Crystal will draft IGELU conference proposal and share on repository
+* Gordon will look at [decisions index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) (thank you!)
+* Junghae will assemble all the obsolete fields/subfields/character positions and email OCLC to ask whether any are present in the database [issue](https://github.com/uwlib-cams/MARC2RDA/issues/339)
+* Crystal will make sure labels discussion decision is in index.
+* All will review/continue discussion on 521. Crystal will transfer discussion from issue and create the discussion.
 # April 13, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Jian, Junghae, Sita, Theo, Zhuo<br>
