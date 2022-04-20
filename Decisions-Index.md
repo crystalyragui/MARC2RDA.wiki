@@ -14,7 +14,8 @@
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
 ## I.C. LRM/RDA/RDF Data Structure
-**I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are values for the RDA properties given. If otherwise, a transformation note is required. <br>
+**I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
+**I.C.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
