@@ -34,10 +34,10 @@ _Example:_ <br>
 `[Entity] [predicate] [$1 value].` <br>
 `[$1 value] [predicate1] [$a value].` <br>
 `[$1 value] [predicate2] [$0 value].`<br>
-## II.D. Properties and IRI's from Outside the RDA Registry
-### II.D.1. IRI's
-**II.D.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRI's from other sources may be used. _2022-04-06_ <br>
-#### II.D.1.b. Prefer the following sources, in this order, for supplying outside IRI's: <br>
+## II.D. Properties and IRIs from Outside the RDA Registry
+### II.D.1. IRIs
+**II.D.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used. _2022-04-06_ <br>
+#### II.D.1.b. Prefer the following sources, in this order, for supplying outside IRIs: <br>
 **II.D.1.b.i.** [Library of Congress](https://id.loc.gov/) <br>
 **II.D.1.b.ii.** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/) <br>
 ### II.D.2. Properties
