@@ -1,14 +1,31 @@
+# May 4, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### Excel spreadsheet issues [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/355)
+### Action items
 # April 27, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
-Present: <br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo <br>
 Absent: <br>
 ### Welcome & tour for SZ
 ### Updates:
 * Emailed, but haven't heard back yet from NDMSO
-* Drafted IGELU conference proposal
+* Drafted [IGELU conference proposal](https://github.com/uwlib-cams/MARC2RDA/issues/350)
 ### Excel quote marks etc.
+* Opening .txt files from file explorer using Excel as default, or clicking and dragging from file explorer to Excel, is wreaking havoc on values including / or : by converting them to dates/times
+* Opening using file-->open in Excel is causing rogue "" marks. Maybe caused by things like return or tabs in content of cells? Text delimiters/qualifiers causing headaches. Laura and Theo will investigate asynchronously and report back next week.
 ### [521 Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/349)
+* RDA has multiple elements for audience. Which do we want to use? How to handle $b and $3?
+* What about PCC Policy Statements and MGD? These can always change. We should incorporate usages into mappings but map to most correct RDA rather than preference of PCC (when the two are different). We definitely need to add them to references and take them into consideration.
+* GD: audience for manifestation element comes from LRM. Meant for accessibility stuff/carrier types. RSC soft-deprecated specific notes, such as "has note on audience of manifestation" in favor of using general notes ("has note on manifestation"). Can add boilerplate language to note values for differentiated MARC notes. Can use indicators in some cases to decide WEMI level of note. Potentially use MARC Report to extract contents of fields/subfields/various indicators to check out values when making decisions. Note fields are all the same from data processing point of view, unrealistic to have high semantic expectations of note fields. Open Metadata Registry MARC vocabulary project exists (about 10 years out of date). Shows how we can build up boilerplate content from MARC21 using captions taken from MARC manual etc. 
+* Subfields a, b, and 3 will all be one concatenated value of the same property (note on manifestation/expression depending on indicator 1 value), with "according to:" and "applies to" language. 
+* This avoids the problem of multiple parts of the same statement floating around separately, getting jumbled between repeated fields. This problem is common to many MARC fields
+* We don't have any school/public librarians in this group--521 content could be especially important to them.
 ### Action items
+* Laura and Theo will investigate Excel text delimiter/qualifier issues and report back next week.
+* Crystal will add general notes discussion to decisions index/521 discussion
+* Crystal will add LC-PCC-PS and MGD links to resources section of Wiki
 # April 20, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Theo, Zhuo<br>
