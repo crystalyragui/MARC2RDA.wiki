@@ -6,6 +6,7 @@ Absent: <br>
 ### Updates:
 * Emailed, but haven't heard back yet from NDMSO
 * Drafted IGELU conference proposal
+### Excel quote marks
 ### [521 Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/349)
 ### Action items
 # April 20, 2022 8:00am - 9:30am Pacific Standard Time
