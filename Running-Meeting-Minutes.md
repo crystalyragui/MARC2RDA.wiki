@@ -1,3 +1,13 @@
+# April 27, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
+Present: <br>
+Absent: <br>
+### Welcome & tour for SZ
+### Updates:
+* Emailed, but haven't heard back yet from NDMSO
+* Drafted IGELU conference proposal
+### [521 Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/349)
+### Action items
 # April 20, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Theo, Zhuo<br>
