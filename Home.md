@@ -21,6 +21,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [TMQ/RIMMF Mapping](https://github.com/uwlib-cams/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
 [Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
+[LC-PCC-PS (policy statements)](https://access.rdatoolkit.org/PolicyStatement/Index?externalId=en-US_lc_ps_landing)<br>
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
 [MARC 21 to BIBFRAME 2.0 Conversion Specifications](https://www.loc.gov/bibframe/mtbf/)<br>
@@ -29,6 +30,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
 [PCC RDA BIBCO Standard Record](https://www.loc.gov/aba/pcc/bibco/documents/PCC-RDA-BSR.pdf)<br>
 [PCC RDA CONSER Standard Record](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)<br>
+[PCC Metadata Guidance Documentation (MGD)](https://www.loc.gov/aba/rda/mgd/)<br>
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
 ### Tools
 [GitHub for Desktop](https://desktop.github.com/)<br>
