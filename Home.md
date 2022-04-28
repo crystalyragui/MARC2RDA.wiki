@@ -47,3 +47,4 @@ General questions, announcements, and discussion that doesn't center around an i
 -Zhuo Pan [pan-zhuo](https://github.com/pan-zhuo), Mapping Contributor<br>
 -Benjamin Riesenberg [briesenberg07](https://github.com/briesenberg07), Metadata Consultant, General<br>
 -Adam Schiff [AdamSchiff](https://github.com/AdamSchiff), Mapping Contributor<br>
+-Sofia Zapounidou [szapoun](https://github.com/szapoun), Mapping Contributor<br>
