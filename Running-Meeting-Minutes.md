@@ -3,6 +3,7 @@
 Present: <br>
 Absent: <br>
 ### Excel spreadsheet issues [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/355)
+### Personas [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/340)
 ### Action items
 # April 27, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
