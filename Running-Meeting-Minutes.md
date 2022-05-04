@@ -1,13 +1,29 @@
 # May 4, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: Adam, Theo<br>
+Present: Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Zhuo <br>
+Absent: Adam, Theo <br>
 ### Follow-ups:
 * How's [obsolete](https://github.com/uwlib-cams/MARC2RDA/issues/339) spreadsheet issue going? Should Crystal follow up with Melissa about it? 
+> Yes, Crystal should follow up with MCM
 * Are we ready to discuss Excel spreadsheet issues, or would Laura prefer to wait until next week when Theo returns?
 ### Excel spreadsheet issues [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/355)
+> Issues with some commonly used characters, etc., and numbers converting to dates. Laura gave an update and will continue working on it this week. Crystal will email TG to remind and ask MCM to take a look
 ### Personas [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/340)
+> Went over discussion, GD elaborated on Nomens/parts of nomens: authorized access points/access points generally are a special case for string encoding schemes, where Nomens for WEM entities concatenate strings based on other nomen strings. Individual parts are also nomens. While local SES's only allow one authorized access point per persona, RDA has no such restriction and allows for differences between localized authorized access points. VIAF is an example of this kind of thing, bringing together many authorized labels for the same persona. Related to LRM: manifestations/expressions/works all have creators, doesn't elevate creation of work over other WEM levels of creation. 
+> Persona --> Nomen --> part of nomen for manifestation/expression/work will be SZ's approach in local work
+### GitHub/.txt file workflow
+* Changes being overwritten sometimes, example: 5xx spreadsheet. CEC needs to remove numeric and control subfields from 5xx again and overwrite into new spreadsheet. Check others as well. 
+* Push changes frequently, pull changes frequently, always pull before we push.
+* Zhuo will check to see whether work on 5xx was overwritten. If so, Crystal will look into options for switching over to Google Sheets or making instructions more explicit, or separating spreadsheets into individual MARC fields
+* Sofia and Crystal will meet separately when Sofia is ready to do some mapping to review spreadsheet and GitHub workflow
+* Gordon shared [RDA Registry maintenance and workflow presentation](http://www.gordondunsire.com/pubs/pres/RDARegistryMaintenance.pptx), which gives more info on using csv files for RDA
 ### Action items
+* Crystal will remind Melissa to look into/fix [obsolete] tags and ask her to take a look at the spreadsheet issues discussion as well
+* Laura and Theo will continue to work on spreadsheet issues, Crystal will email Theo a reminder since he missed today's meeting
+* Crystal will review/revise 5xx and numeric and control subfields spreadsheets
+* Everyone should pull/push changes frequently
+* Zhuo will check to see whether work on 5xx was overwritten
+* Crystal will look into other collaborative spreadsheet editing workflows if Zhuo's changes were overwritten in 5XX
 # April 27, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-netherlands-the-hague-ga-atlanta/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo <br>
