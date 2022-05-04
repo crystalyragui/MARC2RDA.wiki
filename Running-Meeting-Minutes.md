@@ -1,7 +1,7 @@
 # May 4, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: Theo<br>
+Absent: Adam, Theo<br>
 ### Follow-ups:
 * How's [obsolete](https://github.com/uwlib-cams/MARC2RDA/issues/339) spreadsheet issue going? Should Crystal follow up with Melissa about it? 
 * Are we ready to discuss Excel spreadsheet issues, or would Laura prefer to wait until next week when Theo returns?
