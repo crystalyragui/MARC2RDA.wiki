@@ -30,7 +30,8 @@ General questions, announcements, and discussion that doesn't center around an i
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
 [PCC RDA BIBCO Standard Record](https://www.loc.gov/aba/pcc/bibco/documents/PCC-RDA-BSR.pdf)<br>
 [PCC RDA CONSER Standard Record](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)<br>
-[PCC Metadata Guidance Documentation (MGD)](https://www.loc.gov/aba/rda/mgd/)<br>
+[PCC RDA Metadata Guidance Documentation (MGD)](https://www.loc.gov/aba/rda/mgd/)<br>
+[PCC RDA MGD: Relationship Labels](https://www.loc.gov/aba/rda/mgd/relationshipLabels/index.html)<br>
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
 ### Tools
 [GitHub for Desktop](https://desktop.github.com/)<br>
