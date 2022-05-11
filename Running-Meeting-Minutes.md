@@ -1,3 +1,20 @@
+# May 11, 2022 8:00am - 9:30am Pacific Standard Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: Gordon <br>
+### [SWIB 2022](https://github.com/uwlib-cams/MARC2RDA/issues/356)
+### Reminder: [IGeLU 2022 proposal](https://github.com/uwlib-cams/MARC2RDA/issues/350) will be submitted tomorrow, get comments in today!
+### Haven't heard back about LD4 proposal yet
+### Proposal: Spreadsheets, GitHub, and a globally-dispersed team have made our work more difficult than it needs to be. We should switch to Google sheets for day-to-day mapping work, and Crystal will push changes from there to GitHub periodically.
+* This will remove the need for anyone to clone/push/pull changes between the GitHub repo and their machine
+* This will eliminate concerns about editing conflicts
+* Periodic pushes to GitHub will alleviate versioning concerns
+* We will continue to use GitHub for project management, discussions, and documentation
+* GitHub's "Issues" and "Discussions" are superior to comments in Google Sheets. (this was a major reason behind choosing GitHub in the first place). Should we have a best practice against entering comments/having discussions in Sheets?
+### [765 Original Language Entry](https://github.com/uwlib-cams/MARC2RDA/issues/271)
+### [Aggregates](https://github.com/uwlib-cams/MARC2RDA/discussions/354)
+* Should we wait on Gordon for this one?
+### Action Items
 # May 4, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Zhuo <br>
