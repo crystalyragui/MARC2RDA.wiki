@@ -1,3 +1,20 @@
+# May 18, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### Announcements
+* LD4 Conference Proposal was accepted 
+* IGeLU conference proposal was submitted
+* [Google Drive spreadsheets](https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA) are ready, mappers no longer need to worry about pushing/pulling changes to/from GitHub
+    * Adding links to GitHub issue from first notes (uncategorized) cell, and links to spreadsheets from GitHub issues (can replace links to old working documents), would be very helpful. Sofia has already done this for [issue 129](https://github.com/uwlib-cams/MARC2RDA/issues/129)
+    * Keep discussions/questions/decisions in GitHub rather than in Google Sheets comments 
+    * Google sheets are meant to make mapping work easier. Make any formatting/stylistic changes you'd like 
+    * Crystal added control and numeric subfields back into spreadsheets, it wasn't working in practice. We should add approaches to decisions index so we can apply decisions uniformly throughout the mapping. Crystal hasn't gotten to this, if someone else wants to do it, it would be a great contribution
+* Theo and Erin working on finding grants for conversion code writing
+### [Aggregates](https://github.com/uwlib-cams/MARC2RDA/discussions/354): Zhuo
+### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
+### Action items
+
 # May 11, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
