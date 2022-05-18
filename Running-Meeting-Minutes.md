@@ -1,6 +1,6 @@
 # May 18, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
 Absent: <br>
 ### Announcements
 * LD4 Conference Proposal was accepted 
@@ -12,9 +12,35 @@ Absent: <br>
     * Crystal added control and numeric subfields back into spreadsheets, it wasn't working in practice. We should add approaches to decisions index so we can apply decisions uniformly throughout the mapping. Crystal hasn't gotten to this, if someone else wants to do it, it would be a great contribution
 * Theo and Erin working on finding grants for conversion code writing
 ### [Aggregates](https://github.com/uwlib-cams/MARC2RDA/discussions/354): Zhuo
+* Discussion today
+    * Need a unified approach to URI's for aggregating works. LC-PCC-PS and LC-PCC-MGD not in agreement.
+    * How can we use MARC conditions to indicate whether a resource is an aggregate when it's important to determine in the mapping?
+        * Data quality is poor, encompasses many decades of different cataloging practice
+        * Identify as well as we can from what is there
+        * Standards for aggregates etc. only really apply from here on
+        * RIMMF 3 has done work on this, consult what we have from them
+    * Aggregate != Collection. Aggregate = Manifestation of multiple Expressions. Collection = Collection of Items - out of scope re: aggregates
+        * Part != aggregated expression. Part-ness inherited by expressions
+        * Parallel aggregate = aggregated and aggregating work
+        * Aggregates require aggregating work
+        * Representative expressions intended to help identify works through expression elements/access points in absence of other distinguishing characteristics
+    * 041
+        * Determine whether we're dealing with an aggregate
+        * Aggregating expressions do not have language
+        * For non-aggregates with a single $a: language of expression (create the expression)
+        * Where RDA mapping is unclear/might be incorrect in some cases, transform to notes on manifestations
+    * Gordon working with ISBD, finding it's nearly impossible to find examples of things that are not aggregates. Novels, produced materials, art are often not aggregates. Most published materials are.
+    * Gordon working on paper RE: reification of entities, stay tuned
+    * Stop at the entities being directly described in a MARC record for minting IRI's. Going further and creating duplicate IRI's, (example: 041__$a eng $h rus --> [IRI for English expression] is translation of [IRI for Russian Expression not directly described in this MARC record] will result in duplicate IRI's for the same Russian Expression that can't be deduplicated by a machine. Notes are more useful in these cases.
+    * Minimum Viable Product mindset
+    * Concerns expressed about notes, undifferentiated from one another being used when things don't fit well. Need a plan for leaving breadecrumbs for developers/retaining incoming metadata so humans and machines can potentially improve data later on (including MARC tag and OCLC number or something like that)
+    * It's possible to extend RDA. But don't misuse existing RDA elements/classes 
 ### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
+* Did not get to this, will discuss asynchronously and in meeting June 1
 ### Action items
-
+* Crystal will set up a meeting about the LD4 conference presentation
+* Crystal will email Theo a list of the control/numeric subfields
+* Theo will set up issues & discussions for each control/numeric subfield
 # May 11, 2022 8:00am - 9:30am Pacific Standard Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
