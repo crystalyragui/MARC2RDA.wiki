@@ -3,6 +3,7 @@
 Present: <br>
 Absent: <br>
 ### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
+### [Obsolete MARC tags](https://github.com/uwlib-cams/MARC2RDA/issues/339): Junghae
 ### Aggregates discussion continued
 ### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
 ### Action items
