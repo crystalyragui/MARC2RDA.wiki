@@ -1,3 +1,12 @@
+# June 1, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
+### Aggregates discussion continued
+### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
+### Action items
+# May 25, 2022: NO MEETING
 # May 18, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
