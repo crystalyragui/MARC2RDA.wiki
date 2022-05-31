@@ -6,6 +6,7 @@ Absent: Theo,<br>
 * IGeLU proposal accepted
 * Theo and Erin are considering grant opportunities
 * Crystal and Theo are testing an idea for automated conversion of google sheets into csv using Python, stay tuned
+### Weekly meetings through end of August?
 ### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
 ### [Obsolete MARC tags](https://github.com/uwlib-cams/MARC2RDA/issues/339): Junghae
 ### Aggregates discussion continued
