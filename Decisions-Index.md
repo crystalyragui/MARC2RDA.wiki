@@ -3,16 +3,18 @@
 **I.A.1.** "Delete" status: Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2022-03-23_ <br>
 **I.A.2.** Add transformation notes whenever possible. _2022-03-23_ <br>
 **I.A.3.** If we decide to exclude a MARC field/subfield, recording "not mapped", we ought to provide a reason. In "Notes--Uncategorized" column. _2022-03-23_ <br>
+**I.A.4.** Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issues should be located and tracked in GitHub. _2022-05-18_ <br>
 ### I.A.4. Syntax
 #### I.A.4.a. Condition Layering
 **I.A.4.a.i.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
 **I.A.4.a.ii.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row. _2022-01-06_ <br>
-**I.A.4.a.iii.** New sets of MARCTagCondition/ConditionValue columns may be added as needed to create more layered conditions with AND relationships to one another. When you do this, let the rest of the team know so all spreadsheets contain uniform columns. _2022-04-06_ <br>
+**I.A.4.a.iii.** New sets of MARCTagCondition/ConditionValue columns may be added as needed to create more layered conditions with AND relationships to one another. _2022-04-06_ <br>
 **I.A.4.b.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
 **I.A.4.c.** Updated [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells. _2022-04-06_ <br>
 **I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ <br>
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
+**I.B.2.** Draft versioning will rely on Google Sheets, with frequent pushes to GitHub by Crystal. _2022-05-18_ <br>
 ## I.C. LRM/RDA/RDF Data Structure
 **I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
 **I.C.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
@@ -46,6 +48,8 @@ _Example:_ <br>
 **II.E.1.** Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
 # III. Workflow
 ## III.A GitHub
-**II.A.1.** Push changes directly to Master branch. We're not utilizing pull requests. _2022-01-26_ <br>
+**III.A.1.** Crystal will push changes directly to Master branch every other week. We're not utilizing pull requests. _2022-01-26_ <br>
+## III.B Google Sheets
+**III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
 
 
