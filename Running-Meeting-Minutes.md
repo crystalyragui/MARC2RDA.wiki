@@ -1,3 +1,18 @@
+# June 8, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### Updates
+* Milestone timelines
+* Google to GitHub Python conversion update
+* Grant application(s)
+### SWIB proposal?
+* We might have something cool to show off and will likely have gotten a MVP started by then
+* Community engagement efforts: How much do we want to do to encourage people to use LRM/RDA/RDF?
+### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
+### MVP/Transformation 
+* In the interest of moving towards a minimum viable product for transformation to accompany mapping, should we record some requirements for this MVP?
+### Action Items
 # June 1, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Zhuo<br>
