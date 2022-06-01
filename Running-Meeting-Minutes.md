@@ -1,20 +1,33 @@
 # June 1, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: Theo,<br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Zhuo<br>
+Absent: Theo<br>
 ### Updates
 * IGeLU proposal accepted
 * Theo and Erin are considering grant opportunities
 * Crystal and Theo are testing an idea for automated conversion of google sheets into csv using Python, stay tuned
 ### Weekly meetings through end of August?
 ### [Datatype properties?](https://github.com/uwlib-cams/MARC2RDA/issues/129): Sofia
+* Sofia will record datatype properties in 264 spreadsheet
+* We should use datatype properties as they are appropriate
+* Many of us do not have a good grasp on how to use datatype properties, instructions would be useful
 ### [Obsolete MARC tags](https://github.com/uwlib-cams/MARC2RDA/issues/339): Junghae
-### Aggregates discussion continued
+* We will table this for now. Basically, OCLC said we need to figure out whether obsolete fields are in Worldcat or not on our own. Since these fields are not a top priority, we will address downstream as needed.
+### Aggregates discussion continued 
+* Detailed notes in [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354)
+* See [Final Report of the Working Group on Aggregates](https://www.ifla.org/wp-content/uploads/2019/05/assets/cataloguing/frbrrg/AggregatesFinalReport.pdf) for additional context
 ### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
+* Didn't get to this. Next meeting.
 ### MVP/Transformation 
 * In the interest of moving towards a minimum viable product for transformation to accompany mapping, should we record some requirements for this MVP?
+* Didn't get to this. Next meeting.
 ### Action items
 * Crystal will review milestones and propose soft deadlines for them
+* Crystal will extend scheduling for meetings, we'll meet on a weekly basis through the end of August
+* Crystal and Melissa will work on fixing errors in the 008 spreadsheet
+* Laura will take on the 505
+* Theo and Erin will work on grants
+* Theo and Crystal will work on automating Google Sheets --> GitHub CSV workflow for more frequent updates
 # May 25, 2022: NO MEETING
 # May 18, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
