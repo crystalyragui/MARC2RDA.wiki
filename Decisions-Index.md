@@ -51,6 +51,7 @@ _Example:_ <br>
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Crystal will push changes directly to Master branch every other week. We're not utilizing pull requests. _2022-01-26_ <br>
+**III.A.2.** When we close an issue, if it isn't self-explanatory, we will include a note and link to related decisions recorded in the decisions index at the time of issue-closing. _2022-06-08_ <br>
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
 
