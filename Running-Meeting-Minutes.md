@@ -7,7 +7,7 @@ Absent: Gordon, <br>
 * Google to GitHub Python conversion update
 * Grant application(s)
 ### SWIB proposal?
-* We might have something cool to show off and will likely have gotten a MVP started by then
+* We might have something cool to show off and will likely have a MVP by end of November/early December
 * Community engagement efforts: How much do we want to do to encourage people to use LRM/RDA/RDF?
 ### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
 ### MVP/Transformation 
