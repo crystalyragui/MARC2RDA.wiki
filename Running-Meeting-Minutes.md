@@ -1,7 +1,7 @@
 # June 8, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: <br>
+Absent: Gordon, <br>
 ### Updates
 * Milestone timelines
 * Google to GitHub Python conversion update
