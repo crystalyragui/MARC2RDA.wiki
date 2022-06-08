@@ -46,6 +46,8 @@ _Example:_ <br>
 **II.D.2.a.** Assigning properties from outside the RDA Registry is out of scope at this time. Assign the next-most-specific appropriate RDA property and record "loss" in the Status column. We will compile these later and send to RSC for advice. _2022-04-06_ <br>
 ## II.E. Control Fields
 **II.E.1.** Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
+## II.F. Obsolete Fields/Subfields/Character Positions
+**II.F.1.** We will need to check on whether obsolete fields/subfields/character positions are being used in source data ourselves. Since they are obsolete, we will not prioritize this work right now, and will put off mapping obsolete fields/subfields/character positions until at least the end of the PCC RDA BSR/CSR milestones. _2022-06-01_ <br>
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Crystal will push changes directly to Master branch every other week. We're not utilizing pull requests. _2022-01-26_ <br>
