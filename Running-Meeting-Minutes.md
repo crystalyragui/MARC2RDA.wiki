@@ -6,6 +6,7 @@ Absent: Gordon, <br>
 * Milestone timelines
 * Google to GitHub Python conversion update
 * Grant application(s)
+### 007/008 working spreadsheets: Sita
 ### SWIB proposal?
 * We might have something cool to show off and will likely have a MVP by end of November/early December
 * Community engagement efforts: How much do we want to do to encourage people to use LRM/RDA/RDF?
