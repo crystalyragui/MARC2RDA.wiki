@@ -1,7 +1,12 @@
+# June 15, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present:  <br>
+Absent: Gordon <br>
+### Action items
 # June 8, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: Gordon, Jian, <br>
+Present: Adam, Crystal, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo <br>
+Absent: Gordon, Jian <br>
 ### Updates
 * Milestone timelines
 * Google to GitHub Python conversion update
@@ -11,9 +16,29 @@ Absent: Gordon, Jian, <br>
 * We might have something cool to show off and will likely have a MVP by end of November/early December
 * Community engagement efforts: How much do we want to do to encourage people to use LRM/RDA/RDF?
 ### Notes discussion: how to leave breadcrumbs for future humans/machines to improve data
+* National Library of Greece's work using LRM/RDA/RDF in Wikibase: qualifiers; internal notes with the goal of being able to convert back into MARC
+* BIBFRAME's note type vocabulary
+* RDA elements can be subtyped
+* Unconstrained RDA elements
+* Gordon's MARC properties in Open Metadata Registry
 ### MVP/Transformation 
 * In the interest of moving towards a minimum viable product for transformation to accompany mapping, should we record some requirements for this MVP?
+* Expressed interest in helping to write transform: Theo, Crystal, Laura, Zhuo
+* Theo will ask Benjamin, but they likely don't have time
+* Use cases
 ### Action Items
+* Theo will create a discussion about grant proposals 
+* Theo will run the transformation from Google Sheets to .csv and push changes
+* Theo, Crystal, anyone else who's interested will view output to check for any errors/problems
+* Crystal will draft a SWIB proposal
+* Crystal will delete the copy of 008 spreadsheet
+* Crystal will create discussions for breadcrumbs and Transform MVP
+* Crystal will start an issue for a spec for our mapping syntax
+* We will work on/prioritize numeric and control subfields so we can complete all the other mappings
+### LD4 Discovery Affinity Group
+* Laura: Meeting from yesterday was interesting, discussing UI design based on internal relationships between records, had questions about how RDA treats relationships 
+* [Notes](https://docs.google.com/document/d/1426Qiv5a2MoL9NcoJ9vidD5GVGFGpfQ1tbU7szFtd2Q/edit?usp=sharing)
+* [Recording](https://drive.google.com/file/d/1g94eNA9xL9ooTh1dIuN3HVegNlEANAD9/view?usp=sharing)
 # June 1, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Zhuo<br>
