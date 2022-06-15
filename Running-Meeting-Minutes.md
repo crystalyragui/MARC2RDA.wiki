@@ -5,6 +5,7 @@ Absent: Gordon, Sofia <br>
 ### Updates
 * [SWIB proposal](https://github.com/uwlib-cams/MARC2RDA/issues/356)
 * GitHub pushes from Google Sheets
+### Datatype/Object Properties & related decision(s)
 ### [MVP](https://github.com/uwlib-cams/MARC2RDA/discussions/366)/[Transform/Test Data](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
 ### [Notes/Breadcrumbs Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
 ### Action items
