@@ -1,14 +1,41 @@
+# June 22, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### Updates/Reminders
+* Crystal is submitting the [SWIB proposal](https://github.com/uwlib-cams/MARC2RDA/issues/356) tomorrow 6/23
+### [Datatype/Object properties](https://github.com/uwlib-cams/MARC2RDA/issues/129)
+### [CSV output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv) review
+### [Notes/Breadcrumbs Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
+### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
+### [Transform Code & Output](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
+### Action items
 # June 15, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:  <br>
-Absent: Gordon, Sofia <br>
+Present:  Adam, Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo<br>
+Absent: Gordon, Melissa, Sofia <br>
 ### Updates
 * [SWIB proposal](https://github.com/uwlib-cams/MARC2RDA/issues/356)
 * GitHub pushes from Google Sheets
+    * Everyone will review the .csv versions of the mappings they have worked on.
+    * Crystal/Zhuo will look at the rest of the .csv output documents
+    * Crystal will delete older outputs from pre-Python workflow
 ### Datatype/Object Properties & related decision(s)
+* We discussed and are leaning towards recommending the use of datatype/object properties as part of implementation documentation and transform process, but not recording the datatype/object IRI's in the mapping documents.
+* Sofia and Gordon both have valuable expertise on the subject, so we put off any decision until next week.
+* Once a decision is made, Crystal will record in the index.
 ### [MVP](https://github.com/uwlib-cams/MARC2RDA/discussions/366)/[Transform/Test Data](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
+* We will discuss conceptual/content-related aspects of the transform in one discussion, and technical aspects in another.
+* Theo and Zhuo will do the transform together (if anyone else wants to participate, let Theo know). It should not be too complex; the time-consuming thing is the mapping
+* Let's decide what goes in the MVP and prioritize those things ASAP
+* :loudspeaker: Workflow change: A column/status was added to the project board. After a mapping is reviewed, and before it is marked done, it will be "ready for transform". 
 ### [Notes/Breadcrumbs Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
+* Gordon added to the discussion. Those present needed another week to asynchronously discuss and digest. Tabled until next week.
 ### Action items
+* Provide feedback on the SWIB proposal
+* Review .csv output
+* Think about & discuss MVP for Transform, Notes/Breadcrumbs
+* Reminder: Work on the control & numeric subfields
 # June 8, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo <br>
