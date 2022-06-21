@@ -33,6 +33,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [PCC RDA Metadata Guidance Documentation (MGD)](https://www.loc.gov/aba/rda/mgd/)<br>
 [PCC RDA MGD: Relationship Labels](https://www.loc.gov/aba/rda/mgd/relationshipLabels/index.html)<br>
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
+[Stack Overflow explanation of datatype vs. object properties](https://stackoverflow.com/questions/17724983/how-can-i-recognize-object-properties-vs-datatype-properties)
 ### Tools
 [GitHub for Desktop](https://desktop.github.com/)<br>
 # Project Roster
