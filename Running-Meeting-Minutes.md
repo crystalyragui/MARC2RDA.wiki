@@ -1,16 +1,29 @@
 # June 22, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
+Present: Crystal, Gordon, Jian, Laura, Sita, Sofia, Theo, Zhuo<br>
+Absent: Adam, Junghae, Melissa <br>
 ### Updates/Reminders
 * Crystal is submitting the [SWIB proposal](https://github.com/uwlib-cams/MARC2RDA/issues/356) tomorrow 6/23
 ### [Datatype/Object properties](https://github.com/uwlib-cams/MARC2RDA/issues/129)
+* Datatype/object properties should be used.
+* Recording method clearly defines whether a datatype or object property should be used, so that can function as a basis for programmatically updating URI's in the spreadsheets and populating the transform
+* IRI as the only recording method = object property. Any other combination of/single recording method(s) = datatype property.
 ### [CSV output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv) review
 * Crystal checked [700](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv/007.csv#L1), noticed all notes are not present (was that on purpose?) and an extra column to the left of "Status"
+* Please put further feedback/discussion in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/369)
 ### [Notes/Breadcrumbs Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
+* We've excluded reification of every triple as an option at this point, so this discussion is seeking alternatives to that
+* Alternative to data provenance
+* Discussed the need for, and lack of community leadership on, entity/identifier management in open linked data environment generally
+* Open-source, public approach is desirable
+* See discussion for more detailed explanation
 ### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
+* Didn't get to this.
 ### [Transform Code & Output](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
+* Didn't get to this
 ### Action items
+* Theo will provide feedback/work on SWIB proposal today
+* Crystal will create a discussion for CSV output feedback, and everyone will take a look at their CSV output this week. Theo will do another transform on Friday. [Link to discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/369)
 # June 15, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present:  Adam, Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo<br>
