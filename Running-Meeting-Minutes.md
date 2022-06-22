@@ -6,7 +6,7 @@ Absent: <br>
 * Crystal is submitting the [SWIB proposal](https://github.com/uwlib-cams/MARC2RDA/issues/356) tomorrow 6/23
 ### [Datatype/Object properties](https://github.com/uwlib-cams/MARC2RDA/issues/129)
 ### [CSV output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv) review
-* Crystal checked [700](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv/007.csv#L1), didn't see anything concerning but did notice an extra column to the left of "Status"
+* Crystal checked [700](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/Draft%20Field%20By%20Field%20Spreadsheets/csv/007.csv#L1), noticed all notes are not present (was that on purpose?) and an extra column to the left of "Status"
 ### [Notes/Breadcrumbs Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
 ### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
 ### [Transform Code & Output](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
