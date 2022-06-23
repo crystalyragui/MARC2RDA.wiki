@@ -1,11 +1,10 @@
 # MARC2RDA
 July 2021-TBD
 ## About
-This is a project of the Metadata and Cataloging Initiatives Unit of the Cataloging and Metadata Services Department at the University of Washington Libraries initiated in 2021 to create a more robust mapping between the MARC21 bibliographic format and RDA-RDF, with the goal of facilitating a future project to create a corresponding data conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
+This is a project of the Metadata and Cataloging Initiatives Unit of the Cataloging and Metadata Services Department at the University of Washington Libraries initiated in 2021 to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
 ## Contributing
 [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)<br>
 [Working documents folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents)<br>
-Changes to GitHub instructions (in PDF format to easily include screenshots) can be made [here.](https://docs.google.com/document/d/16wvAdmBgvGb1esU_5XGWY9Jhs19XNt7kdPhJjLArUic/edit?usp=sharing)<br>
 We are currently holding 90-minute working meetings via Zoom every week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
 ### Communication
 Please post and discuss issues [here.](https://github.com/uwlib-cams/MARC2RDA/issues)<br>
@@ -34,8 +33,6 @@ General questions, announcements, and discussion that doesn't center around an i
 [PCC RDA MGD: Relationship Labels](https://www.loc.gov/aba/rda/mgd/relationshipLabels/index.html)<br>
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
 [Stack Overflow explanation of datatype vs. object properties](https://stackoverflow.com/questions/17724983/how-can-i-recognize-object-properties-vs-datatype-properties)
-### Tools
-[GitHub for Desktop](https://desktop.github.com/)<br>
 # Project Roster
 -Laura Akerman, [lake44me](https://github.com/lake44me), Mapping Contributor<br>
 -Sita Bhagwandin [SitaKB](https://github.com/SitaKB), Mapping Contributor<br>
