@@ -14,10 +14,13 @@
 **I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ <br>
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
-**I.B.2.** Draft versioning will rely on Google Sheets, with frequent pushes to GitHub by Crystal. _2022-05-18_ <br>
+**I.B.2.** Draft versioning will rely on Google Sheets, with frequent semi-automated pushes to GitHub by Theo. _2022-06-22_ <br>
 ## I.C. LRM/RDA/RDF Data Structure
 **I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
 **I.C.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
+### I.C.3. Datatype/Object Properties
+**I.C.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
+**I.C.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
