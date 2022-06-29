@@ -1,3 +1,22 @@
+# June 29, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+### Updates
+* SWIB proposal submitted
+* LD4 presentation coming up, lots of attendees registered
+### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
+### Subfields 5, 6, and 8
+#### 6 and 8
+* These are holding things up--how do we want to treat them?
+* Laura: To me, the question whether to map subfield 8 or not comes down to how much desire we have to demonstrate a mapping that could be “backward converted” to MARC21.  It’s very rare to see one of these actually used.   But, we have to figure out, for subfield 6, if we have non-roman content, how to model the romanized and non-roman (original) data in the linked fields.  This would involve connecting the linked 8xx fields to the fields they are paired with, which would be a conditional mapping I think
+#### 5
+* In a significant subset of MARC fields, $5 means the field content is specific to a particular institution's copy/item.
+* Laura: How do we begin to address item relationships (which would involve, most likely, “minting” URIs and associating them with whatever data or identifiers we have about an item)?  This would be of most interest to rare book catalogers/archivists.  This is not only for note fields – name added entries for “former owner” are another example.   Item relationships are also a part of the range of 7xx tags shared with MARC Holdings Format (76x – 78x).  
+### Minting URIs (part of Reification)
+* Laura: Example, 505 -  If I wanted to try to demo out an additional mapping for “enhanced” contents notes (gnashes teeth) so that indexing of titles and names as such at a keyword level could be done for subfields t and r (something our and many other discovery systems do), I think there’s no way to practically do this other than mint URIs for both the contained parts (works) and the responsibility aspects – or to have blank nodes. 
+* Laura: Then there’s the challenge of how to do an ordered list in RDF and could tables of contents be made to fit
+### Action items
 # June 22, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Jian, Laura, Sita, Sofia, Theo, Zhuo<br>
@@ -16,7 +35,7 @@ Absent: Adam, Junghae, Melissa <br>
 * Alternative to data provenance
 * Discussed the need for, and lack of community leadership on, entity/identifier management in open linked data environment generally
 * Open-source, public approach is desirable
-* See discussion for more detailed explanation
+* See discussion for more detail
 ### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
 * Didn't get to this.
 ### [Transform Code & Output](https://github.com/uwlib-cams/MARC2RDA/discussions/368)
