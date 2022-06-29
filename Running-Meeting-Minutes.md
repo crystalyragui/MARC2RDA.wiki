@@ -1,22 +1,55 @@
-# June 29, 2022 8:00am - 9:30am Pacific Daylight Time
+# July 13, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
 Absent: <br>
+### Updates/Reminders
+* Check-in on $5, 6, 8
+* Review MVP priorities
+* LD4 presentation is tomorrow!
+* Remember to review CSV output
+### Action items
+# July 6, 2022 NO MEETING
+# June 29, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
+Absent: Adam, Melissa<br>
 ### Updates
 * SWIB proposal submitted
 * LD4 presentation coming up, lots of attendees registered
+* Crystal will be out of town from July 1-11. Back July 12. Will not be checking email.
+* No meeting next week.
 ### [MVP Conceptual/Content](https://github.com/uwlib-cams/MARC2RDA/discussions/366)
+* Transform should have no trouble keeping up with mapping
+* Crystal will assign Priority labels to some fields, and keep an eye on the discussion
+* Aside from "Priority" fields, PCC RDA BSR = MVP
+* Right now, Theo and Zhuo working on XSLT. Anyone else who wants to be involved, contact Theo (tgis@uw.edu)
 ### Subfields 5, 6, and 8
 #### 6 and 8
 * These are holding things up--how do we want to treat them?
 * Laura: To me, the question whether to map subfield 8 or not comes down to how much desire we have to demonstrate a mapping that could be “backward converted” to MARC21.  It’s very rare to see one of these actually used.   But, we have to figure out, for subfield 6, if we have non-roman content, how to model the romanized and non-roman (original) data in the linked fields.  This would involve connecting the linked 8xx fields to the fields they are paired with, which would be a conditional mapping I think
+* Adam is the one with expertise on $8. Crystal assigned, hopefully he will have time to take a look
+* Sofia can do $6. EU Publication Office uses $6 a lot, and records are available through British Library. She sees $6 used in serials records
+* $6 doesn't appear in Connexion, but populates when you push to ILS such as Alma
+* Gordon: Both vernacular and transliterated/romanized script versions are Nomens, related by a script relationship. Would need to reify nomens to make statements about script. We don't really need to spell out script information since current technology is capable of recognizing script on its own.
+* A lot of $8 is sequence-related, which may or may not matter in RDA-RDF
 #### 5
 * In a significant subset of MARC fields, $5 means the field content is specific to a particular institution's copy/item.
 * Laura: How do we begin to address item relationships (which would involve, most likely, “minting” URIs and associating them with whatever data or identifiers we have about an item)?  This would be of most interest to rare book catalogers/archivists.  This is not only for note fields – name added entries for “former owner” are another example.   Item relationships are also a part of the range of 7xx tags shared with MARC Holdings Format (76x – 78x).  
+* Crystal and Laura assigned to $5
 ### Minting URIs (part of Reification)
 * Laura: Example, 505 -  If I wanted to try to demo out an additional mapping for “enhanced” contents notes (gnashes teeth) so that indexing of titles and names as such at a keyword level could be done for subfields t and r (something our and many other discovery systems do), I think there’s no way to practically do this other than mint URIs for both the contained parts (works) and the responsibility aspects – or to have blank nodes. 
 * Laura: Then there’s the challenge of how to do an ordered list in RDF and could tables of contents be made to fit
+* Gordon: There are 3 options for tables of contents: 1) Transcribe the TOC as manifestation statement. 2) Add a structured note for TOC. 3) Describe each of the contents as a separate expression.
+* We want to preserve the ability to keyword index on titles and authors in 505's
+* We can add subproperties to official RDA elements. Possible to publish locally and use them in the mapping.
+* Create a local list, publish, use, and contact NARDAC to add to community in RDA Toolkit, then potentially ask RDA Steering Committee to add properties
+* Pushing downstream for now.
 ### Action items
+* Crystal will prioritize some fields for MVP with "Priority" label. Aside from that, BSR milestone = MVP
+* Everyone review Theo's CSV output and participate in [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/369)!
+* Crystal will follow up with Adam RE: $8
+* Sofia will work on $6
+* Crystal and Laura will work on $5
 # June 22, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Jian, Laura, Sita, Sofia, Theo, Zhuo<br>
