@@ -7,6 +7,9 @@ Absent: <br>
 * Review MVP priorities
 * LD4 presentation is tomorrow!
 * Remember to review CSV output
+### $8
+* Review Adam's take on the $8
+* Should we exclude this subfield from the mapping, and add it to a list of questions for the RSC? Does Gordon have thoughts on what we ought to do with this data?
 ### Action items
 # July 6, 2022 NO MEETING
 # June 29, 2022 8:00am - 9:30am Pacific Daylight Time
