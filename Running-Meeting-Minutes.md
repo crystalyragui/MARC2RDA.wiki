@@ -3,14 +3,17 @@
 Present: <br>
 Absent: <br>
 ### Updates/Reminders
-* Check-in on $5, 6, 8
-* Review MVP priorities
-* LD4 presentation is tomorrow!
-* Remember to review CSV output
+* [$5 issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) has not been changed since a couple of weeks ago, Crystal will get on it in the coming week
+* [LD4 presentation](https://2022ld4conferenceonlinkedda.sched.com/event/13sdY) is tomorrow at 9am PDT
+* Remember to review your CSV output and [send feedback to Theo through this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/369)
 ### $8
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/343)
 * Review Adam's take on the $8
 * Should we exclude this subfield from the mapping, and add it to a list of questions for the RSC? Does Gordon have thoughts on what we ought to do with this data?
+### $6 
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
 ### Action items
+* Crystal will identify and record MVP priorities
 # July 6, 2022 NO MEETING
 # June 29, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
