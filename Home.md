@@ -48,5 +48,6 @@ General questions, announcements, and discussion that doesn't center around an i
 -Adam Schiff [AdamSchiff](https://github.com/AdamSchiff), Mapping Contributor<br>
 -Sofia Zapounidou [szapoun](https://github.com/szapoun), Mapping Contributor<br>
 # Outreach
-* [LD4 2022 Conference Presentation recording](https://www.youtube.com/watch?v=O5C_q8LYnCA)
-* [Slides](https://github.com/uwlib-cams/MARC2RDA/blob/main/Presentation%20Slides/LD4%20Conference%20Presentation%202022.07.pdf)
+* LD4 2022 Conference Presentation 
+    * [Recording](https://www.youtube.com/watch?v=O5C_q8LYnCA)
+    * [Slides](https://github.com/uwlib-cams/MARC2RDA/blob/main/Presentation%20Slides/LD4%20Conference%20Presentation%202022.07.pdf)
