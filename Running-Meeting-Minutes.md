@@ -1,19 +1,53 @@
-# July 13, 2022 8:00am - 9:30am Pacific Daylight Time
+# July 20, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
 Absent: <br>
 ### Updates/Reminders
-* [$5 issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) has not been changed since a couple of weeks ago, Crystal will get on it in the coming week
+* IGELU presentation is coming up in September (Crystal, Jian, and Laura presenting)
+* MVP priorities
+### $5 
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345)
+### $6
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action Items
+# July 13, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
+Absent: Melissa<br>
+### Updates/Reminders
 * [LD4 presentation](https://2022ld4conferenceonlinkedda.sched.com/event/13sdY) is tomorrow at 9am PDT
 * Remember to review your CSV output and [send feedback to Theo through this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/369)
+### $5
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345)
+* "holding of" --> Collection Work 
+* Gordon has lots of experience here and can send a visual representation of the model, which has already been implemented in Scotland
+* Item (exemplar) --> holding of --> Manifestation --> Expression --> Collection Work
+* This model has some problems:
+    * Multiple exemplars of the same manifestation in the same collection
+    * Different states of the same manifestation/expression (depending on your opinion) treated as same or different manifestations
+* So, what is the safest mapping for $5?
+    * Note on collection manifestation, note on manifestation with boilerplate added to indicate institutional owner of item to which the note applies, note on the item itself (when that can be determined)
+* Everyone will send examples of places where this can go wrong to Theo so they can be accounted for in the transform and mapping
 ### $8
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/343)
 * Review Adam's take on the $8
 * Should we exclude this subfield from the mapping, and add it to a list of questions for the RSC? Does Gordon have thoughts on what we ought to do with this data?
+* :loudspeaker: Decision: $8 will be excluded from the mapping until a use case is provided
 ### $6 
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+* Sofia did a lot of work, described in the issue. 
+* Nomens linking with script and orientation
+* Left-to-right is not identified because it's the default. 
+* Many don't have a script identification code...
+* Rule = depending on linking tag, do same mapping
+* RDA/LRM = language of manifestation is reflected in titles and names
+* Do we want to use Nomen here, or not? Don't want to create blank nodes and also don't want to deal with the complexity of minting IRI's for ephemeral/experimental data. We should have minting URI's as a recommendation for implementers at production? Do blank nodes stand in until then to avoid IRI pollution?
 ### Action items
 * Crystal will identify and record MVP priorities
+* Gordon will follow up on the $5 discussion, providing a visual representation of the related collection work model
+* All will continue discussions and look over $5 and $6, thinking about proposals for paths forward next week
+* Junghae, Theo, and Crystal will present to LD4 conference on Thursday
+* Continue mapping work
 # July 6, 2022 NO MEETING
 # June 29, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
