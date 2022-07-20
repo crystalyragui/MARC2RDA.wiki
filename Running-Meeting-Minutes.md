@@ -1,15 +1,49 @@
-# July 20, 2022 8:00am - 9:30am Pacific Daylight Time
+# July 27, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
 Absent: <br>
 ### Updates/Reminders
+### $5 : Entity modeling
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+### $6: Modeling nomens
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action items
+# July 20, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
+### Updates/Reminders
 * IGELU presentation is coming up in September (Crystal, Jian, and Laura presenting)
+    * Crystal, Jian & Laura will set up a separate meeting to discuss
+    * Content should be pretty similar to the LD4 presentation, won't be too much work
 * MVP priorities
+    * Crystal will do it this week
 ### $5 
-* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345)
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+* Laura: $5 codes correspond to URI's for institutions, and should be used
+* Potential alternative to more expanded/collection manifestation model = 
+    `rda:Item ownedByOrSimilarProperty [URI for institution].
+    rda:Item hasNoteOnItemOrSimilarProperty [Note string]`
+* 583: Can identify an item. $5 = item is owned by an agent
+* Situations differ: note on item, owner of item, custodial history, etc.
+* Approaches for unambiguous single items vs. multiple items. MARC issues with ambiguous entity boundaries
+* DCRM/rare books community discussion on this from many years ago left it alone
+* GD: Build in collection level descriptions. WEMI-lock for collection level description. Complexity in this approach can be left to machines
+* Baseline for 5xx = note on manifestation
+* Bottom layer for notes can be manifestations, we can build more complexity on top by customizing as it's possible/safe
+* We will take another week (at least) to think about $5
+* Sample data would be useful, particularly outside of the University of Washington/500 notes
 ### $6
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+* SZ: Two questions: Do we want to skip $6 data when it's about an entity with an authority, as BIBFRAME does? Do we want to mint Nomens? Under what conditions?
+* :loudspeaker: Decision: We will preserve $6 data, even for entities where authorities exist
+* It follows from this decision that we will need to mint nomens sometimes. Further thought and discussion is needed regarding modeling options.
+* It is necessary to create Nomens when we want to say things about nomen strings.
+* When 880's exist, we know it refers to the same entity as the corresponding tag
+* Note for next week: Gordon and Sofia may not be able to make it. If they are missing, postpone further discussion until next meeting.
 ### Action Items
+* Crystal identify MVP priorities
+* Gordon send visual materials for $5 discussion
+* All send Theo examples of $5 (outside of 500 field)
 # July 13, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
