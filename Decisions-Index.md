@@ -53,6 +53,8 @@ _Example:_ <br>
 **II.F.1.** We will need to check on whether obsolete fields/subfields/character positions are being used in source data ourselves. Since they are obsolete, we will not prioritize this work right now, and will put off mapping obsolete fields/subfields/character positions until at least the end of the PCC RDA BSR/CSR milestones. _2022-06-01_ <br>
 ## II.G. $8
 **II.G.1.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
+## II.H. $6
+**II.H.1.** We will preserve $6 data, even for entities where authorities exist. _2022-07-20_ <br>
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Crystal will push changes directly to Master branch every other week. We're not utilizing pull requests. _2022-01-26_ <br>
