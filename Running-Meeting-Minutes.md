@@ -3,6 +3,7 @@
 Present: <br>
 Absent: <br>
 ### Updates/Reminders
+### Revisit question of representing Aggregates in our spreadsheets
 ### $5 : Entity modeling
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
 ### $6: Modeling nomens
