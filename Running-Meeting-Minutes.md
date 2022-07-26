@@ -5,9 +5,9 @@ Absent: <br>
 ### Updates/Reminders
 ### Revisit question of representing Aggregates in our spreadsheets
 * See Gordon's [Reification of MARC 21 Bibliographic records](https://github.com/uwlib-cams/MARC2RDA/files/8958378/Reification.of.MARC.21.Bibliographic.records.docx)
+### $6: Modeling nomens
 ### $5 : Entity modeling
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
-### $6: Modeling nomens
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
 ### Action items
 # July 20, 2022 8:00am - 9:30am Pacific Daylight Time
