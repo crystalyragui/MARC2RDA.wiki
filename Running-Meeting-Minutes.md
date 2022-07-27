@@ -1,15 +1,69 @@
+# August 3, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+### Meeting Structure (10 minutes total)
+* Fuzzy areas: (2 minutes)
+    * Taking turns talking and listening
+    * Starting and ending meetings on time
+    * Over-packing agendas and tabling many items
+    * Getting sidetracked
+* Options: (3 minutes)
+    * Hand-raising, stack, rules of order, or some other form of taking turns talking and listening during complex discussions
+    * Assigning times to agenda items
+    * Rotating timekeeping and note-taking duties so Crystal can facilitate more effectively
+    * Establishing a "backburner" section in our meeting notes for ideas/topics that get us sidetracked but are important to remember and discuss at a more appropriate time
+* Crystal can implement some, all, or none of these if the group desires
+* Vote/try to get consensus or start asynchronous discussion so we can decide next week (5 minutes)
+### Identify field for group review next week (5 minutes)
+### Aggregate Detection and mapping strategy (25 minutes)
+### $5 (25 minutes total)
+* Project management/workflow question: If this (or another similar thing) is holding up a mapping going to review and transform, should we send it through to transform and loop it back to in-progress, or wait until we've worked out the best way to do it? (5 minutes)
+    * Considerations:
+        * Presentation of MVP at end of year
+        * Sanity of mappers
+        * Duplicating work for transformers
+        * Expanding project management work
+* $5 Entity modeling (20 minutes)
+    * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+### $6: Modeling nomens (25 minutes)
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action items
 # July 27, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-### Updates/Reminders
+Present: Adam, Benjamin, Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo <br>
+Absent: Gordon, Sofia <br>
 ### Revisit question of representing Aggregates in our spreadsheets
 * See Gordon's [Reification of MARC 21 Bibliographic records](https://github.com/uwlib-cams/MARC2RDA/files/8958378/Reification.of.MARC.21.Bibliographic.records.docx)
+#### Modeling Aggregates in RDA-RDF
+* Non-aggregates use W-E-M-I structure
+* Aggregates use aggregating works (locked with aggregating expressions), aggregated expressions (which are expressions of works in themselves), manifestations (work manifested --> aggregating work), items
+* Different types of aggregates: collection vs. augmenting vs. parallel
+* An application profile in Sinopia Stage where experimental data can be created natively in RDA would be useful for modeling this out, as those present do not have a firm grasp of what the RDA-RDF ought to look like for various types of aggregates
+* :loudspeaker: Decision: We will model aggregates according to Official RDA guidelines, using aggregating works and aggregated expressions, where they can be detected
+#### Detecting Aggregates in legacy MARC21
+* We can't detect aggregates very well currently. So, most aggregates that come through will be transformed as singleton WE descriptions. Manifestation and Item level descriptions won't be bad, but WE will be incorrect
+* We need to identify MARC conditions for aggregates (potentially multiple types) so we can ignore them for this first layer of the mapping. Then we can return to them and do separate modeling for aggregates. Too overwhelming to try to map all at once
+* Possible ways to detect:
+    * Multiple 7xx fields with second indicator 2
+    * 505 under certain conditions, such as distinct $r values
+    * Record type/fixed fields?
+* LC recently indicated to the MARC Advisory Committee through the MARC Listserv that they want to represent works and expressions in MARC bibliographic records rather than in authority records. This will make detection and mapping more complicated for us if/when it is implemented 
+#### Transforming MARC21 to RDA-RDF when aggregates are involved
+* :loudspeaker: Decision: For now, we will weed out aggregates when possible in order to focus on a baseline mapping of a singleton expression using the W-E-M-I model. These will be addressed later, as they cannot be ignored.
+* When we do include aggregates, we may want to identify sets of MARC21 conditions which safely indicate aggregates (of various types? or one aggregate model to rule them all?) and run them through a separate transform made for the purpose. 
+* Could list these conditions in separate documents, and indicate them in the main mapping using the transformation notes column or conditions column
+* Could also duplicate the entire mapping
+* Will need more thought to determine which will be the least tedious, including transformation code writers in decisionmaking. Will likely follow a similar pattern when we introduce serials (CSR is the milestone prioritized after the BSR)
+* Theo reminds us that we're not only mapping MARC21--we're also starting with descriptions created under the old RDA Toolkit or earlier content standards--the entities we're trying to identify didn't exist as they do in Official RDA at the time of creation for most of our legacy MARC21 data. Some distinctions just won't be possible to make
 ### $6: Modeling nomens
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+* Tabled
 ### $5 : Entity modeling
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+* Question about this for next week: If a mapping is being held up from transform just because of $5 or some other lingering open question, can we move it to "awaiting review" and to "ready for transform"?
+    * (Maybe add a label "move back to to-do after transform"?)
+* Tabled
 ### Action items
+* Crystal will set up a meeting in a week or so with Laura and Jian about IGELU presentation
 # July 20, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
