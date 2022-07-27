@@ -21,6 +21,8 @@
 ### I.C.3. Datatype/Object Properties
 **I.C.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
 **I.C.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
+### I.C.4. Aggregates
+**I.C.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
@@ -55,9 +57,15 @@ _Example:_ <br>
 **II.G.1.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
 ## II.H. $6
 **II.H.1.** We will preserve $6 data, even for entities where authorities exist. _2022-07-20_ <br>
+## II.I. Priorities
+### II.I.1. Milestones
+**II.I.1.a.** Current milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once we have MVP done]. _2022-07-27_ <br>
+### II.I.2. Entity Types and Structures
+**II.I.2.a.** We will focus initial mapping of MVP and BSR Milestones on singleton Work-Expression entities (non-aggregates), with aggregates and serials integrated in layers afterward. _2022-07-27_ <br>
+**II.I.2.b.** We will create a set of conditions to identify and exclude aggregates, serials, collections etc., adding them back and treating them appropriately in stages. _2022-07-27_ <br>
 # III. Workflow
 ## III.A GitHub
-**III.A.1.** Crystal will push changes directly to Master branch every other week. We're not utilizing pull requests. _2022-01-26_ <br>
+**III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
 **III.A.2.** When we close an issue, if it isn't self-explanatory, we will include a note and link to related decisions recorded in the decisions index at the time of issue-closing. _2022-06-08_ <br>
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
