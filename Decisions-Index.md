@@ -69,5 +69,20 @@ _Example:_ <br>
 **III.A.2.** When we close an issue, if it isn't self-explanatory, we will include a note and link to related decisions recorded in the decisions index at the time of issue-closing. _2022-06-08_ <br>
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
+## III.C Transformation
+**III.C.1.** Select fields to code, field by field. Select field using the main project board. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform" following the procedure below in (III.C.4). 2022-07-28. <br>
+**III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform." <br>
+**III.C.3.**   When selecting a field to code in "Awaiting Review" or "Review in Progress": <br>
+**III.C.3.a.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX [awaitingReview OR reviewInProgress] #[issueNumber]." Example: "Code for field 100 awaitingReview #102." <br> 
+**III.C.3.b.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-aw" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress"). <br>
+**III.C.4.** When selecting a field to code in "Ready for Transform": <br> 
+**III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). <br>
+**III.C.4.b.** Do not commit until the coding is complete.  <br>
+**III.C.5.** Pending decisions regarding the trabsformation workflow <br>
+**III.C.5.a.** UNDECIDED: what to do about issue labels when done.  <br>
+**III.C.5.b.** UNDETERMINED: how to indicate a field is DONE beside moving it on the project board; for example, it's possible we can "close" the issue using a commit message. <br>
+**III.C.5.c.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE."
+**III.C.5.d.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 
+
 
 
