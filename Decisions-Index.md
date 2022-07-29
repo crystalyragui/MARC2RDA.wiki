@@ -70,7 +70,7 @@ _Example:_ <br>
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
 ## III.C Transformation
-**III.C.1.** Select fields to code, field by field. Select field using the main project board. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform" following the procedure below in (III.C.4). 2022-07-28.
+###III.C.1. Select fields to code, field by field. Select field using the main project board. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform" following the procedure below in (III.C.4). 2022-07-28. <br>
 **III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform."
 **III.C.3.**   When selecting a field to code in "Awaiting Review" or "Review in Progress":
 **III.C.3.a.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX [awaitingReview OR reviewInProgress] #[issueNumber]." Example: "Code for field 100 awaitingReview #102." <br> 
