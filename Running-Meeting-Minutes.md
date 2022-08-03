@@ -1,3 +1,13 @@
+# August 10, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: Sofia <br>
+### Review agenda, assign timekeeper and notetaker (5 minutes)
+### Aggregates discussion update (5 minutes)
+*Quick review of conditions that have been added, reminder to asynchronously participate so we can finalize soon
+### $5 modeling decision (30 minutes)
+### Review mapping of 245 field (45 minutes)
+### Action items
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Junghae, Laura, Melissa, Sita, Zhuo <br>
@@ -62,6 +72,8 @@ Actual time: 8:48am - 9:31am <br>
         * That note could go to all of those items, or to the manifestation - which way should the transform go?
     * Tabled
 ### Action items
+* Accumulate aggregate-identifying conditions in aggregates discussion
+* Prepare to make a decision on $5 next week
 ### Backburner
 # July 27, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
