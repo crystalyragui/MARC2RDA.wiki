@@ -1,12 +1,14 @@
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-### Meeting Structure (10 minutes total)
-* Fuzzy areas: (2 minutes)
+Present:  <br>
+Absent: Sofia, Theo <br>
+### Meeting Structure (15 minutes total)
+* Fuzzy areas: (5 minutes)
     * Taking turns talking and listening
     * Starting and ending meetings on time
     * Over-packing agendas and tabling many items
     * Getting sidetracked
-* Options: (3 minutes)
+* Options: (5 minutes)
     * Hand-raising, stack, rules of order, or some other form of taking turns talking and listening during complex discussions
     * Assigning times to agenda items
     * Rotating timekeeping and note-taking duties so Crystal can facilitate more effectively
@@ -15,18 +17,17 @@
 * Vote/try to get consensus or start asynchronous discussion so we can decide next week (5 minutes)
 ### Identify field for group review next week (5 minutes)
 ### Aggregate Detection and mapping strategy (25 minutes)
-### $5 (25 minutes total)
+### $5 (35 minutes total)
 * Project management/workflow question: If this (or another similar thing) is holding up a mapping going to review and transform, should we send it through to transform and loop it back to in-progress, or wait until we've worked out the best way to do it? (5 minutes)
     * Considerations:
         * Presentation of MVP at end of year
         * Sanity of mappers
         * Duplicating work for transformers
         * Expanding project management work
-* $5 Entity modeling (20 minutes)
+* $5 Entity modeling (30 minutes)
     * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
-### $6: Modeling nomens (25 minutes)
-* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
 ### Action items
+### Backburner
 # July 27, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Benjamin, Crystal, Jian, Junghae, Laura, Sita, Theo, Zhuo <br>
