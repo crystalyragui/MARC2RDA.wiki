@@ -67,6 +67,14 @@ _Example:_ <br>
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
 **III.A.2.** When we close an issue, if it isn't self-explanatory, we will include a note and link to related decisions recorded in the decisions index at the time of issue-closing. _2022-06-08_ <br>
+### III.A.3. Issue Phases
+**III.A.3.a.** Project issues begin in the "to-do" category of the GitHub project, and are prioritized using Milestones. <br>
+**III.A.3.b.** Issues are self-assigned, and moved to "in progress" category at that time. <br>
+**III.A.3.c.** Once a first pass is complete, mappers move issue to "awaiting review". <br>
+**III.A.3.d. ** If one or a few open questions are holding up the first pass, a mapper may move the issue to "almost done" column, adding a note in the issue explaining what needs to be done in order to complete a first pass. The self-assigned mapper will finish the mapping when the open questions are answered, or will find someone else to adopt the issue. Crystal will monitor "almost done" column to make sure nothing lingers unnecessarily. Once a first pass is complete, these issues move to "awaiting review". _2022-08-03_ <br>
+**III.A.3.e.** Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-08-03_ <br>
+**III.A.3.f.** Transformers select issues from "ready for transform" and write code for them. Once code is complete, issue is closed and automatically moved to "done". <br>
+**III.A.3.g.** If changes are needed after an issue has been moved to "done", the issue is re-opened and re-assigned, and moved to the appropriate column. Notes should be made in the issue to indicate to mappers that transformation code needs to be adjusted/checked against any changes. <br>
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
 ## III.C Transformation
@@ -83,6 +91,10 @@ _Example:_ <br>
 **III.C.5.b.** UNDETERMINED: how to indicate a field is DONE beside moving it on the project board; for example, it's possible we can "close" the issue using a commit message. 2022-07-28 <br>
 **III.C.5.c.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
 **III.C.5.d.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 2022-07-28 <br>
-
+# IV. Meeting Norms
+**IV.A.** We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
+**IV.B.** Agendas, set by Crystal and edited by anyone, will include time limits for items. Unused time can be rolled over to the next item. _2022-08-03_ <br>
+**IV.C.** Timekeeper and note-taker will be assigned at the start of each meeting (as separate duties). Note-taking should rotate between UW members. Notes may be amended by anyone after each meeting. _2022-08-03_ <br>
+**IV.D.** Off-topic but important items will be noted in a "Backburner" section of the notes/agenda in an effort to keep conversations focused. _2022-08-03_ <br>
 
 
