@@ -1,8 +1,10 @@
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:  <br>
+Present: Adam, Crystal, Gordon, Junghae, Laura, Melissa, Sita, Zhuo <br>
 Absent: Sofia, Theo <br>
 ### Meeting Structure (15 minutes total)
+Goal time: 8:00am - 8:15am <br>
+Actual time: 8:00am - 8:11am <br>
 * Fuzzy areas: (5 minutes)
     * Taking turns talking and listening
     * Starting and ending meetings on time
@@ -10,22 +12,55 @@ Absent: Sofia, Theo <br>
     * Getting sidetracked
 * Options: (5 minutes)
     * Hand-raising, stack, rules of order, or some other form of taking turns talking and listening during complex discussions
+        * Majority agrees to utilize hand-raising feature of Zoom
     * Assigning times to agenda items
+        * No objections
     * Rotating timekeeping and note-taking duties so Crystal can facilitate more effectively
+        * Rotation would be amongst UW members
+        * No objections
+        * Melissa volunteers for note-taking today
     * Establishing a "backburner" section in our meeting notes for ideas/topics that get us sidetracked but are important to remember and discuss at a more appropriate time
+        * No objections
 * Crystal can implement some, all, or none of these if the group desires
+    * :loudspeaker: Decision: hand-raising, assigning times to agenda items, rotating timekeeping/note-taking duties amongst UW members, and establishing "backburner" section will be implemented today and going forward.
 * Vote/try to get consensus or start asynchronous discussion so we can decide next week (5 minutes)
+
 ### Identify field for group review next week (5 minutes)
+Goal time: 8:15am - 8:20am <br>
+Actual time: 8:11am - 8:14am <br>
+* Group decides on 245
+
 ### Aggregate Detection and mapping strategy (25 minutes)
+Goal time: 8:20am - 8:45am <br>
+Actual time: 8:14am - 8:48am <br>
+* NACO discussing the use of 075 to identify type of entity, but will mostly be used for things excluded from RDA as persons
+    * May also be new code list for RDA entities, so one could use 075 to explicitly state if the record is for a Work or Expression
+    * This is for authority records, not for bib records
+* Goal is to make as robust a list as we can for detecting aggregates
+    * Brainstormed a beginning list; see [Discussion #354](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-3317754)
+
 ### $5 (35 minutes total)
+Goal time: 8:45am - 9:20am <br>
+Actual time: 8:48am - 9:31am <br>
 * Project management/workflow question: If this (or another similar thing) is holding up a mapping going to review and transform, should we send it through to transform and loop it back to in-progress, or wait until we've worked out the best way to do it? (5 minutes)
     * Considerations:
         * Presentation of MVP at end of year
         * Sanity of mappers
         * Duplicating work for transformers
         * Expanding project management work
+    * :loudspeaker: Decision: [New column added](https://github.com/uwlib-cams/MARC2RDA/projects/1#column-19095604) for fields that are waiting for decisions - "almost done"
+        * Add explanation for why it's in the "almost done" column in the field's GitHub issue
+        * Won't review them until they are done
 * $5 Entity modeling (30 minutes)
     * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+    * What counts as a collection? Does it have to be a specific, named collection, or can it refer to a whole library's collection?
+        * It can refer to a whole library's collection
+    * If there is a $5, you can assume it's part of that agent's collection
+    * We can "make up" the name of the collection; e.g. Stanford might not call their holdings "the Stanford Library collection", but we can "make it up" for our mapping
+    * Should we be able to describe an institution's holdings rather than having to describe distinct items?
+    * If an institution makes one note about multiple items in one record, where does that go in our mapping?
+        * That note could go to all of those items, or to the manifestation - which way should the transform go?
+    * Tabled
 ### Action items
 ### Backburner
 # July 27, 2022 8:00am - 9:30am Pacific Daylight Time
