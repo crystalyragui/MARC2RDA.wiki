@@ -15,7 +15,9 @@ Absent: Sofia, Theo <br>
   * Delete 'has title of manifestation' since it is redundant.
   * Leave 'has title of work' for now with a question mark. Will revisit later.
     * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work... But, this is not always reliable. 
-
+  * Parallel elements are deprecated. 
+    * Delete 'has parallel other title information' and 'has parallel title proper.'
+    * All parallel titles should not be treated as titles proper but as titles of manifestations or variant titles.
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
 Discusion:  code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
