@@ -5,6 +5,7 @@ Absent: Sofia, Theo <br>
 ### Review agenda, assign timekeeper and notetaker (5 minutes)
 ### [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354) update (5 minutes)
 *Quick review of conditions that have been added, reminder to asynchronously participate so we can finalize soon
+- 300 $e: There are cases where you have a book and you have an exact same content of the book in CD-ROM. It is the same work in a different format. It is not an aggregate, but a multipart manifestation. So, it is not practical to use 300 $e to detect an aggregate. 
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (45 minutes)
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
