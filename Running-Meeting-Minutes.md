@@ -10,10 +10,12 @@ Absent: Sofia, Theo <br>
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (45 minutes)
 * Sita originally mapped the 245 field. 
 * Discussions
-  * Decided to keep 'title proper.'
-  * Deleted 'title of manifestation' since it is redundant.
-  * Leave 'title of work' for now with a question mark.
-    * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work. But, this is not reliable. 
+  * Focus on a nonaggregate work if it is detectable.  
+  * Keep 'has title proper.'
+  * Delete 'has title of manifestation' since it is redundant.
+  * Leave 'has title of work' for now with a question mark. Will revisit later.
+    * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work... But, this is not always reliable. 
+
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
 Discusion:  code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
