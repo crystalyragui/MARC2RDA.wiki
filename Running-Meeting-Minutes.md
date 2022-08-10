@@ -5,9 +5,15 @@ Absent: Sofia, Theo <br>
 ### Review agenda, assign timekeeper and notetaker (5 minutes)
 ### [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354) update (5 minutes)
 *Quick review of conditions that have been added, reminder to asynchronously participate so we can finalize soon
-- 300 $e: There are cases where you have a book and you have an exact same content of the book in CD-ROM. It is the same work in a different format. It is not an aggregate, but a multipart manifestation. So, it is not practical to use 300 $e to detect an aggregate. 
-- ISBD punctuations: With RDA, we keep punctuations and transcribe as found. So ISBD punctuations (=, /, etc.) do not necessarily help to figure things out any more.
+* 300 $e: There are cases where you have a book and you have an exact same content of the book in CD-ROM. It is the same work in a different format. It is not an aggregate, but a multipart manifestation. So, it is not practical to use 300 $e to detect an aggregate. 
+* ISBD punctuations: With RDA, we keep punctuations and transcribe as found. So ISBD punctuations (=, /, etc.) do not necessarily help to figure things out any more.
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (45 minutes)
+* Sita originally mapped the 245 field. 
+* Discussions
+  * Decided to keep 'title proper.'
+  * Deleted 'title of manifestation' since it is redundant.
+  * Leave 'title of work' for now with a question mark.
+    * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work. But, this is not reliable. 
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
 Discusion:  code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
