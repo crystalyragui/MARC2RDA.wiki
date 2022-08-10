@@ -12,6 +12,7 @@ Discusion:  code in $5 and relation to id.loc.gov organizations list vs. how it'
  -- IRIS for "Real World Objects" - id.loc.gov SKOS Concepts use leads to confusion. Authorities, labels, SKOS concepts... not RWO URIs. Codes were treated as SKOS notations.  VIAF RWO URI is treated as exact match but that doesn't seem correct.  Could be related to RDA Nomen.  A related corporate body agent could be a RWO.  
 Laura's example bypasses the issue by just including the code parenthetically in a note about the minted collection manifestation.  No agreement on this example.
 ### Action items
+*Add 245 issues (e.g. parallel titles, "other title information") to future agenda/discussion
 *Continue discussion on $5 in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the $5. Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of $5 implied item is appropriate in mapping.
 
 
