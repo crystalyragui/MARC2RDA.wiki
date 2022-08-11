@@ -5,27 +5,29 @@ Absent: Sofia, Theo <br>
 ### Review agenda, assign timekeeper and notetaker (5 minutes)
 ### [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354) update (5 minutes)
 *Quick review of conditions that have been added, reminder to asynchronously participate so we can finalize soon
-* 300 $e: There are cases where you have a book and you have an exact same content of the book in CD-ROM. It is the same work in a different format. It is not an aggregate, but a multipart manifestation. So, it is not practical to use 300 $e to detect an aggregate. 
+* 300 $e: There are cases where you have a book and you have an exact same content of the book in CD-ROM.  It is the same work in a different format.  It is not an aggregate, but a multipart manifestation.  So, it is not practical to use 300 $e to detect an aggregate. 
 * ISBD punctuations: With RDA, we keep punctuations and transcribe as found. So ISBD punctuations (=, /, etc.) do not necessarily help to figure things out any more.
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (45 minutes)
 * Sita originally mapped the 245 field. 
-* Discussions
+* Discussion:
   * Focus on a nonaggregate work if it is detectable.  
   * Keep 'has title proper.'
   * Delete 'has title of manifestation' since it is redundant.
   * Leave 'has title of work' for now with a question mark. Will revisit later.
-    * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work... But, this is not always reliable. 
+    * If there is no 130 or 240, that draws inferences that the title proper recorded is the same as the preferred title of work...  But, this is not always reliable. 
   * Parallel elements are deprecated. 
     * Delete 'has parallel other title information' and 'has parallel title proper.'
     * All parallel titles should not be treated as titles proper but as titles of manifestations or variant titles.
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
-Discusion:  code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
- -- IRIS for "Real World Objects" - id.loc.gov SKOS Concepts use leads to confusion. Authorities, labels, SKOS concepts... not RWO URIs. Codes were treated as SKOS notations.  VIAF RWO URI is treated as exact match but that doesn't seem correct.  Could be related to RDA Nomen.  A related corporate body agent could be a RWO.  
-Laura's example bypasses the issue by just including the code parenthetically in a note about the minted collection manifestation.  No agreement on this example.
+* Discussion:  
+  * code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
+  * https://www.loc.gov/marc/organizations/ is the non-Linked Data Service for the MARC Organization Codes.
+  * IRIs for "Real World Objects" - id.loc.gov SKOS Concepts use leads to confusion.  Authorities, labels, SKOS concepts... not RWO URIs. Codes were treated as SKOS notations.  VIAF RWO URI is treated as exact match but that doesn't seem correct.  Could be related to RDA Nomen.  A related corporate body agent could be a RWO.  
+  * Laura's example bypasses the issue by just including the code parenthetically in a note about the minted collection manifestation. No agreement on this example.
 ### Action items
-*Add 245 issues (e.g. parallel titles, "other title information") to future agenda/discussion
-*Continue discussion on $5 in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the $5. Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of $5 implied item is appropriate in mapping.
+* Add 245 issues (e.g. parallel titles, "other title information") to future agenda/discussion
+* Continue discussion on  in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the . Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of  implied item is appropriate in mapping.
 
 
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
