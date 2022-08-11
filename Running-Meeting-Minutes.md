@@ -21,13 +21,12 @@ Absent: Sofia, Theo <br>
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
 * Discussion:  
-  * code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ .
-  * https://www.loc.gov/marc/organizations/ is the non-Linked Data Service for the MARC Organization Codes.
+  * code in $5 and relation to id.loc.gov organizations list vs. how it's expressed - use authorized code in https://www.loc.gov/marc/organizations/ (non-Linked Data Service for the MARC Organization Codes).
   * IRIs for "Real World Objects" - id.loc.gov SKOS Concepts use leads to confusion.  Authorities, labels, SKOS concepts... not RWO URIs. Codes were treated as SKOS notations.  VIAF RWO URI is treated as exact match but that doesn't seem correct.  Could be related to RDA Nomen.  A related corporate body agent could be a RWO.  
   * Laura's example bypasses the issue by just including the code parenthetically in a note about the minted collection manifestation. No agreement on this example.
 ### Action items
 * Add 245 issues (e.g. parallel titles, "other title information") to future agenda/discussion
-* Continue discussion on  in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the . Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of  implied item is appropriate in mapping.
+* Continue discussion on $5 in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the $5. Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of implied item is appropriate in mapping.
 
 
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
