@@ -1,6 +1,6 @@
 # August 10, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: Adam, Crystal, Gordon, Junghae, Laura, Melissa, Sita, Zhuo <br>
+Present: Adam, Benjamin, Crystal, Gordon, Junghae, Laura, Melissa, Sita, Zhuo <br>
 Absent: Sofia, Theo <br>
 ### Review agenda, assign timekeeper and notetaker (5 minutes)
 ### [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354) update (5 minutes)
@@ -26,7 +26,8 @@ Absent: Sofia, Theo <br>
   * Laura's example bypasses the issue by just including the code parenthetically in a note about the minted collection manifestation. No agreement on this example.
 ### Action items
 * Add 245 issues (e.g. parallel titles, "other title information") to future agenda/discussion
-* Continue discussion on $5 in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the $5. Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of implied item is appropriate in mapping.
+* Continue discussion on $5 in its discussion page, clarify relation of different code lists and which to reference, and whether organization RWO URI should be introduced into mapped RDA.  
+  * Laura will reformat her example to be more readable.  Anyone (including Laura) can provide additional suggestions showing different mappings for the $5. Plan to resolve questions in the discussion page and be ready to decide ("vote"?) which model to follow when use of implied item is appropriate in mapping.
 
 
 # August 3, 2022 8:00am - 9:30am Pacific Daylight Time
