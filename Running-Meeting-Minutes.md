@@ -11,6 +11,7 @@ Absent: Benjamin, Junghae<br>
 * Mint an item for each $5 that occurs, assert that it is holding of collection manifestation
 * Use model shown in Gordon's diagram: item-->collection manifestation-->collection work-->agent-->nomen
 * Some statements with $5 are not at an item level. We will treat these separately and address them as they arise
+* Crystal posted summary for comments in discussion [here](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3417516)
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (50 minutes)
 * Parallel fields are soft deprecated in RDA, so we will not map them
 * 245 $b: Cannot rely on punctuation; subfield b should just map to other title information, retaining whatever punctuation is present, as teasing out more specific values is not possible to do reliably. Converted subfield a to a single element, and subfield b to a single element, preventing false information downstream
