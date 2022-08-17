@@ -1,12 +1,35 @@
 # August 17, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
+Present: Adam, Crystal, Gordon, Jian, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
+Absent: Benjamin, Junghae<br>
 ### Review agenda, assign timekeeper and notetaker (5 minutes)
+* Timekeeper: Sita
+* Notes: Jian
 ### $5 modeling decision (30 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+* To identify institutions: Preprocess id.loc [Cultural Heritage Organizations](https://id.loc.gov/vocabulary/organizations.html) data, including institution codes and IRI's, and use to generate collection works and manifestations associated with the agents identified in $5's. Publish somewhere for reuse
+* Mint an item for each $5 that occurs, assert that it is holding of collection manifestation
+* Use model shown in Gordon's diagram: item-->collection manifestation-->collection work-->agent-->nomen
+* Some statements with $5 are not at an item level. We will treat these separately and address them as they arise
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (50 minutes)
+* Parallel fields are soft deprecated in RDA, so we will not map them
+* 245 $b: Cannot rely on punctuation; subfield b should just map to other title information, retaining whatever punctuation is present, as teasing out more specific values is not possible to do reliably. Converted subfield a to a single element, and subfield b to a single element, preventing false information downstream
+* Retain existing punctuations for sub a, b, and c 
+* Subfield c mapped to statement of responsibility relating to the title proper
+Delete has title of work, has statement of responsibility, etc. only keep statement of responsibility relating to the title proper
+* Subfield d and e not mapped
+* Subfied f and g: 
+    * Subfield f and g are used for archival collections
+    * Gordon: Subfield f and g should map to has date of manifestation
+    * Adam: subfield f could be part of the title so it would display with the title proper together like in a MARC record
+    * 264 sub c and 245 subfield f don’t seem to be used at the same time in a record. 
+    * Both mapping to has date of manifestation is fine.
+    * Decision: map to has date of manifestation
+* Subfield h:
+    * Recording method is structured. It is used in AACR2 record as general material designation (GMD)
+    * No decision has been made. Will revisit this next week.
 ### Action items
+* Crystal will summarize $5 discussion for asynchronous review and finalization
 # August 10, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Benjamin, Crystal, Gordon, Junghae, Laura, Melissa, Sita, Zhuo <br>
