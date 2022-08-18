@@ -1,3 +1,20 @@
+2022-08-18
+Present: Theo, Zhuo
+
+Agenda and Notes
+1. Review Zhuo's 030--Code--code vs. spreadsheet--issue tracking--can we run it?
+2. $5--collection module-->assign to Zhuo?
+<www.marc2rda.edu/ColWor/aealjj>  rdfs:type  rdac:Work ;
+          hasMan  <www.marc2rda.edu/ColMan/aealjj> ;
+          hasNameOrWhatever “Collection of [lookup label in "Organizations scheme in MADSRDF format serialized as XML."]”
+          hasAgentEtc  <www.marc2rda.edu/agent/{gen-ID}>.
+<www.marc2rda.edu/agent/{gen-ID}> properties  values ;
+          hasAppellationEtc
+<www.marc2rda.edu/Nomen/{gen-ID}> [info about Nomen] .
+<www.marc2rda.edu/ColMan/aealjj> rdamd:hasAppellofMan “Collection of {aealjj-Label}” ;
+          manOfWork  <www.marc2rda.edu/ColWor/{$5}>  .
+
+
 2022-08-04
 Present: Theo, Zhuo
 Regrets: Benjamin
