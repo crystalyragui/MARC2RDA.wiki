@@ -2,17 +2,29 @@
 Present: Theo, Zhuo
 
 Agenda and Notes
-1. Review Zhuo's 030--Code--code vs. spreadsheet--issue tracking--can we run it?
-2. $5--collection module-->assign to Zhuo?
-<www.marc2rda.edu/ColWor/aealjj>  rdfs:type  rdac:Work ;
-          hasMan  <www.marc2rda.edu/ColMan/aealjj> ;
-          hasNameOrWhatever “Collection of [lookup label in "Organizations scheme in MADSRDF format serialized as XML."]”
-          hasAgentEtc  <www.marc2rda.edu/agent/{gen-ID}>.
-<www.marc2rda.edu/agent/{gen-ID}> properties  values ;
-          hasAppellationEtc
-<www.marc2rda.edu/Nomen/{gen-ID}> [info about Nomen] .
-<www.marc2rda.edu/ColMan/aealjj> rdamd:hasAppellofMan “Collection of {aealjj-Label}” ;
-          manOfWork  <www.marc2rda.edu/ColWor/{$5}>  .
+1. Review Zhuo's 030--Code--code vs. spreadsheet--issue tracking--can we run it?<br/>
+The code looks perfect.<br/>
+code v spreadsheet looks fine<br/>
+issue tracking has correct label<br/>
+no attempt to run; will attempt outside meeting.<br/>
+2. $5--collection module-->assign to Zhuo!<br/>
+The output of tihs module will look somethng like the following:<br/>
+<www.marc2rda.edu/ColWor/aealjj>  rdfs:type  rdac:Work ;<br/>
+          hasMan  <www.marc2rda.edu/ColMan/aealjj> ;<br/>
+          hasNameOrWhatever “Collection of [lookup label in "Organizations scheme in MADSRDF format serialized as XML."]”<br/>
+          hasAgentEtc  <www.marc2rda.edu/agent/aealjj>;<br/>
+          moreProperties  moreValues . #if applicable<br/>
+<www.marc2rda.edu/agent/aealjj> properties  values ;<br/>
+          hasAppellationEtc <http://id.loc.gov/vocabulary/organizations/aealjj> .<br/>
+<www.marc2rda.edu/ColMan/aealjj> rdamd:hasAppellofMan “Collection of {aealjj-Label}” ;<br/>
+          manOfWork  <www.marc2rda.edu/ColWor/aealjj>  ;<br/>
+          moreProperties  moreValues .  #if applicable <br/><br/>
+Zhuo will first attempt to download the data.<br/>
+Then Zhuo will try to access the data over http.<br/>
+At the meeting it was established that http GET could retrieve the RDF/XML but only with the header accept: application/rdf+xml.<br/>
+Theo isn't sure how to incorporate headers into document requests using a URL. Zhuo will experiment.
+
+
 
 
 2022-08-04
