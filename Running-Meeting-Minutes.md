@@ -1,3 +1,36 @@
+# August 24, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### $5 modeling decision finalization (15 minutes)
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+* Summary from last week:
+> # $5 Related to Items
+> This mapping will apply when $5 indicates an item-level statement (most times)
+> 
+> ## Preliminary processing for cultural heritage organizations and their collections
+> Prior to transformation:
+> 
+> 1. Take information from id.loc’s Code List for Cultural Heritage Organizations
+> 2. Reconcile appellations against NAF (prefer?) or mint corporate bodies for each nomen
+> 3. Mint one collection work for each organization using boilerplate for appellations based on institution label in the code list and identifiers based on codes
+> 4. Mint one collection manifestation for each collection work using similar boilerplate, including identifiers based on codes
+> 5. Publish for re-use (Wikidata?)
+> 
+> ## MARC2RDA Mapping
+> During transformation, when $5 is encountered and this mapping is indicated,
+> 
+> 1. Mint one item for each occurrence of $5
+> 2. Relate the item to the published collection manifestation that corresponds to the code value in $5
+> 
+> ## Illustration of model:
+> ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png)
+### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (50 minutes)
+### Summarize where we are for $6, set stage for resolving that [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action items
 # August 17, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
