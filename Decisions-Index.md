@@ -23,6 +23,8 @@
 **I.C.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
 ### I.C.4. Aggregates
 **I.C.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
+### I.C.5. Items
+**I.C.5.a.** User advisory: This mapping and transform mints a new item for each field with $5, even when they occur with the same values within the same MARC record. This avoids conflating distinct items within the same collections, but runs the risk of duplicating entities for the same items. Users may want to consolidate these item IRIs or further link to item information. _2022-08-24_ <br>
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
@@ -63,6 +65,18 @@ _Example:_ <br>
 ### II.I.2. Entity Types and Structures
 **II.I.2.a.** We will focus initial mapping of MVP and BSR Milestones on singleton Work-Expression entities (non-aggregates), with aggregates and serials integrated in layers afterward. _2022-07-27_ <br>
 **II.I.2.b.** We will create a set of conditions to identify and exclude aggregates, serials, collections etc., adding them back and treating them appropriately in stages. _2022-07-27_ <br>
+## II.J. $5
+### II.J.1. Preliminary processing for cultural heritage organizations and their collections _2022-08-24_
+**II.J.1.a.** Take information from id.loc's Code List for Cultural Heritage Organizations <br>
+**II.J.1.b.** Mint corporate body IRI for each nomen <br>
+**II.J.1.c.** Mint one collection work IRI for each organization using boilerplate for appellations based on institution label in code list and identifiers based on codes <br>
+**II.J.1.d.** Mint one collection manifestation for each collection work using similar boilerplate, including identifiers based on codes <br>
+**II.J.1.e.** Publish somewhere for re-use (Wikidata?) <br>
+### II.J.2. When $5 indicates that a statement applies to an item entity
+**II.J.2.a.** Mint one item entity/IRI for each occurrence of $5 _2022-08-24_ <br>
+**II.J.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5 _2022-08-24_ <br>
+**II.J.2.c.** Illustration of model:
+> ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png)
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
@@ -96,5 +110,6 @@ _Example:_ <br>
 **IV.B.** Agendas, set by Crystal and edited by anyone, will include time limits for items. Unused time can be rolled over to the next item. _2022-08-03_ <br>
 **IV.C.** Timekeeper and note-taker will be assigned at the start of each meeting (as separate duties). Note-taking should rotate between UW members. Notes may be amended by anyone after each meeting. _2022-08-03_ <br>
 **IV.D.** Off-topic but important items will be noted in a "Backburner" section of the notes/agenda in an effort to keep conversations focused. _2022-08-03_ <br>
+
 
 
