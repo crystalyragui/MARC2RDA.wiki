@@ -1,9 +1,9 @@
 # August 24, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
-Notes: <br>
+Present: Crystal, Theo, Gordon, Laura, Jian, Zhuo, Sofia, Sita, ???<br>
+Absent: Adam, ???<br>
+Timekeeper: ?<br>
+Notes: Laura<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### $5 modeling decision finalization (15 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
@@ -34,6 +34,7 @@ Notes: <br>
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (50 minutes)
 ### Summarize where we are for $6, set stage for resolving that [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
 ### Action items
+
 # August 17, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
