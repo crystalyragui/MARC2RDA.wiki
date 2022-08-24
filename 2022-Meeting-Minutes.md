@@ -1,8 +1,8 @@
 # August 24, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: Crystal, Theo, Gordon, Laura, Jian, Zhuo, Sofia, Sita, ???<br>
-Absent: Adam, ???<br>
-Timekeeper: ?<br>
+Present: Crystal, Gordon, Jian, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
+Absent: Adam, Benjamin<br>
+Timekeeper: Sita<br>
 Notes: Laura<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### $5 modeling decision finalization (15 minutes)
@@ -15,7 +15,7 @@ Notes: Laura<br>
 > Prior to transformation:
 > 
 > 1. Take information from id.loc’s Code List for Cultural Heritage Organizations
-> 2. Reconcile appellations against NAF (prefer?) or mint corporate bodies for each nomen
+> 2. Mint corporate bodies for each nomen
 > 3. Mint one collection work for each organization using boilerplate for appellations based on institution label in the code list and identifiers based on codes
 > 4. Mint one collection manifestation for each collection work using similar boilerplate, including identifiers based on codes
 > 5. Publish for re-use (Wikidata?)
@@ -30,11 +30,15 @@ Notes: Laura<br>
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png)
 *  We will take information from the MARC Code List for Organizations and attempt to go further - could lookup in id.loc.gov Cultural Heritage Organizations, but no direct link to NAF, so might require manual effort or possibly use of Viaf/Wikidata to map from there to an IRI for the organization (id.loc.gov - agents).  At the minimum, we include the MARC Code list code in a Nomen/nomen string as appellation for the organization we mint an IRI for, that is the collector of the (collection) work we mint. 
 *  We should document this under Decisions, with at least one example mapping fully worked out in RDA (Laura volunteers) and an advisory for users of the transformation alerting them that the process mints a new item for each field with $5 and that they may want to do consolidation of these IRIs or further linkage to item information if contained in the record, if they want to make item description more specific, since there is no entity at the "holdings" level for manifestations in RDA.  Mappers can then reference this decision in the spreadsheets if appropriate to the field, rather than providing detailed mapping/transform information in each one.
-
 ### Review mapping of [245 field](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?usp=sharing) (50 minutes)
+* Will finish asynchronously
 ### Summarize where we are for $6, set stage for resolving that [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+* tabled
 ### Action items
-
+* Gordon will come up with a list of 245 subfields to be used in access points for manifestations
+* Laura will work out an example of the $5 model to include in decisions index
+* Crystal will record $5 decision in index
+* All will finish 245 review asynchronously
 # August 17, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
