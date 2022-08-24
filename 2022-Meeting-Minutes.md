@@ -7,6 +7,7 @@ Notes: Laura<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### $5 modeling decision finalization (15 minutes)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/345) and [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/361)
+* :loudspeaker: Decision: Below description of $5 modeling will be recorded, and we will revisit/add to it for different situations as they arise
 * Summary from last week:
 > # $5 Related to Items
 > This mapping will apply when $5 indicates an item-level statement (most times)
