@@ -1,6 +1,15 @@
 ## 2022-08-18
-####Present: Theo, Zhuo
-###Agenda and Notes
+#### Present: Theo, Zhuo
+### Agenda and Notes
+1. Zhuo will continue working on the "preprocessing" i.e. the "external dataset for organizations."
+2. Zhuo and Theo will code fields from the board as needed.
+3. We will not pursue accessing the Code List for Cultural Heritage Organizations over http this year; we will use the bulk download. This means we will niss updates to the LC data, so we should pursue this next year for certain. For now, we want to demonstrate how the mapping can guide a transform but the end of November.
+4. Theo will be away from work until the week of September 5.
+5. Next meeting Thursday, September 8 
+<br><br><br>
+## 2022-08-18
+#### Present: Theo, Zhuo
+### Agenda and Notes
 1. Review Zhuo's 030--Code--code vs. spreadsheet--issue tracking--can we run it?<br/>
 * The code looks perfect.<br/>
 * code v spreadsheet looks fine<br/>
