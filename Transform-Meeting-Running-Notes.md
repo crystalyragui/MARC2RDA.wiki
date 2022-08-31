@@ -1,4 +1,4 @@
-## 2022-08-18
+## 2022-08-31
 #### Present: Theo, Zhuo
 ### Agenda and Notes
 1. Zhuo will continue working on the "preprocessing" i.e. the "external dataset for organizations."
