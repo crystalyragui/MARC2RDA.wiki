@@ -3,7 +3,7 @@
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
 Absent: Benjamin, Melissa<br>
 Timekeeper: Crystal <br>
-Notes: <br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements
 * SWIB 2022 proposal accepted, with feedback from reviewers
