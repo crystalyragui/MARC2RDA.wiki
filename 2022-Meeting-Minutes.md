@@ -1,3 +1,15 @@
+# August 31, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements
+* SWIB 2022 proposal accepted, with feedback from reviewers
+* Zhuo and Theo have written code and put up initial data for preprocessing collections from institutions based on institution codes
+### Review and discuss $6 [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action items
 # August 24, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Jian, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
