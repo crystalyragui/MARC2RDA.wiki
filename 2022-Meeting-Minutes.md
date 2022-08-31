@@ -1,8 +1,8 @@
 # August 31, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
+Absent: Benjamin, Melissa<br>
+Timekeeper: Crystal <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements
@@ -10,6 +10,10 @@ Notes: <br>
 * Zhuo and Theo have written code and put up initial data for preprocessing collections from institutions based on institution codes
 * Gordon may miss all September meetings. He may pop up at a meeting, but he will follow on github.
 * Gordon recommends examples as graphs rather than one of the text-based serializations.
+### $5 Follow-up
+* For preprocessed collection data based on org codes, GD points out importance of including ISO codes in addition to LC and normalized codes as identifiers for agents
+* Broader/narrower corporate body relationships present in organization metadata already as SKOS/MADS, and can be aligned with RDA properties for different entities
+* Naming conventions for collections: GD suggests collection works formulated as "[Name of Organization]. Collection" and collection manifestations as "Collection ([Name of Organization])"
 ### Review and discuss $6 [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
 * A difficult case:
 * 880 ## $6 520-00 $a [Non-latin data]--> no Romanized form entered (that's what the terminal "-00" represents).
