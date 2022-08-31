@@ -8,8 +8,34 @@ Notes: <br>
 ### Announcements
 * SWIB 2022 proposal accepted, with feedback from reviewers
 * Zhuo and Theo have written code and put up initial data for preprocessing collections from institutions based on institution codes
+* Gordon may miss all September meetings. He may pop up at a meeting, but he will follow on github.
+* Gordon recommends examples as graphs rather than one of the text-based serializations.
 ### Review and discuss $6 [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+* A difficult case:
+* 880 ## $6 520-00 $a [Non-latin data]--> no Romanized form entered (that's what the terminal "-00" represents).
+* How do we map that?
+* Of note: OCLC always adds a paired field < > .
+* Some systems don't display the 880 as an 880 but as the paired primary field. Alma and Primo are examples. To see the actual record in Primo, select  "Staff View" of the record.
+* Of note: the pairs that display in OCLC Connexion are just for cataloger convenience; they are not "real."
+* So: the "real" data does contain an 880, even if it is not "linked" to a Romanized form. <br><br>
+* So there are 2 cases with $6:
+* 1. We have a MARC21 field and 880 with links to it. 
+*    We can set up Nomens.
+*    Which string goes to the original  need to be determined, or we need a nomen for the 245 and another for the 880.
+*    We have to determine which nomen is derived from another.
+* 2. We have a MARC21 880 field not linked to another field.
+*    A different mapping rule required.
+*    We'll need to treat each case separately.<br><br>
+* So we'll either set-up Nomen instances or use direct string values with language tags; but that latter approach removes relations between the strings.<br><br>
+* For some MARC fields, like 520, it doesn't matter which comes first or is primary and which is derived.
+* For some MARC fields, like 100, it will not be possible to determine which is primary and which is derived.<br>
+* Remember we can set base directions.<br><br>
+* Should we differentiate fields that require the string "original" from those that don't?
+* Should we favor a common approach, maybe retain the string relation, and reduce number of nomen instances minted?<br><br>
+* We need a plan for the various options. Let's take time next meeting and look at a few different options. We can continue discussing next week. 
 ### Action items
+* prepare for discussions next week: continue dicussions about $6 and MARC 245.
+<br><br><br>
 # August 24, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Jian, Junghae, Laura, Melissa, Sita, Sofia, Theo, Zhuo<br>
