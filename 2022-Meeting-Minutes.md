@@ -1,3 +1,14 @@
+# September 7, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda and Volunteer for Roles (5 minutes)
+### Announcements/Updates
+* [IGELU Presentation](https://mtgsked.com/p/32886/s)
+### Review and discuss $6 [issue](https://github.com/uwlib-cams/MARC2RDA/issues/344)
+### Action items
 # August 31, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
