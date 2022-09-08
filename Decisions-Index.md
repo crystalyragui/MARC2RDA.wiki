@@ -80,7 +80,7 @@ _Example:_ <br>
 >
 **II.J.2.d.** Example mapping of multiple MARC fields with $5:
 >
-ex:Manifestation1 rdamo:P30103 ex:Item1
+>ex:Manifestation1 rdamo:P30103 ex:Item1
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI)
 
 ex:Item1 rdaid:P40028 "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."
