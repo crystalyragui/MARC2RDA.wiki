@@ -76,7 +76,7 @@ _Example:_ <br>
 **II.J.2.a.** Mint one item entity/IRI for each occurrence of $5 _2022-08-24_ <br>
 **II.J.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5 _2022-08-24_ <br>
 **II.J.2.c.** Illustration of model:
-> ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png)
+> ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 **II.J.2.d.** Example mapping of multiple MARC fields with $5:
 `ex:Manifestation1 rdamo:P30103 ex:Item1*
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI)
