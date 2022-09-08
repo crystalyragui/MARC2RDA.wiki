@@ -79,8 +79,8 @@ _Example:_ <br>
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
 **II.J.2.d.** Example mapping of multiple MARC fields with $5:
-
-`ex:Manifestation1 rdamo:P30103 ex:Item1*
+>
+ex:Manifestation1 rdamo:P30103 ex:Item1
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI)
 
 ex:Item1 rdaid:P40028 "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."
@@ -131,7 +131,8 @@ ex:Nomen1 rdand:P80033 “GEU-T”
 **Minted nomen for collection owner agent – is identifier for agent of – code (content of subfield 5)
 
 ex:Nomen1 rdano:P80069 "https://www.loc.gov/marc/organizations/"
-**minted nomen for collection owner agent - scheme of nomen - unstructured (stringified) URL for MARC Code List for Organizations.`
+**minted nomen for collection owner agent - scheme of nomen - unstructured (stringified) URL for MARC Code List for Organizations.
+>
 **II.J.2.e.** Statement to be added to mapping documentation:
 > This mapping generates a different item URI for each field containing, for example, a $5 indicating item-specific data, in order to establish a relationship with a manifestation and apply notes or other relations according to the field content. The result may easily have redundant item IRIs when only a single item exists, since practice at many institutions results in $5 in multiple fields in a description of, for example, rare materials or archives. Data in MARC is not sufficient to identify specific items or relate item data from different parts of the record with specific generated IRI identifiers. Item data may thus require manual reconciliation after conversion, depending on the institution's needs.
 # III. Workflow
