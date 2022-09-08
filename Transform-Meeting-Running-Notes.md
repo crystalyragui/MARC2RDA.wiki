@@ -1,11 +1,12 @@
 ## 2022-09-08
-#### Present: Theo, Zhuo, Benjamin
+#### Present: Theo, Zhuo
 ### Agenda and Notes
-1. Anything Zhuo would like to talk about?
-2. Naming conventions for m2r-xxx-named.xsl
-3. $5 update
-4. Timeline considerations
-5. workflow considerations
+1. Anything Zhuo would like to talk about? (still working on $5 preprocessing)
+2. Naming conventions for m2r-xxx-named.xsl (a) record decision in a README.md file in //Working Documents/Transformation Code (in the git repo). (b) move decisions into the README. (c) Theo will create the README. (d) the convention for named templates: @name="F264-x2-abc".
+3. $5 update (Done in #1 above). (a) No progress made on $5 coding in the m2r transforms. 
+4. Timeline considerations. (a) We want to have an MVP by mid-November. 
+5. workflow considerations. (a) when done, commit with a message that references the issue; if issue 32, reference it with "#32" (see decision inex III.c). Team seems to be on the same page on workflow and selecting fields to work on; how to complete them is not entirely resolved.
+6. Upcoming week: Theo will work on 264 and the README. Zhu will work on $5 preprocessing; if he finishes that, will select something to code from the project board.
 <br><br><br>
 ## 2022-08-31
 #### Present: Theo, Zhuo
