@@ -1,9 +1,11 @@
 ## 2022-09-08
 #### Present: Theo, Zhuo
 ### Agenda and Notes
-1. Naming conventions for m2r-xxx-named.xsl
-2. $5 update
-3. Timeline considerations
+1. Anything Zhuo would like to talk about?
+2. Naming conventions for m2r-xxx-named.xsl
+3. $5 update
+4. Timeline considerations
+5. workflow considerations
 <br><br><br>
 ## 2022-08-31
 #### Present: Theo, Zhuo
