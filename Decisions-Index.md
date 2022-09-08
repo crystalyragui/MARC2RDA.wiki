@@ -82,37 +82,54 @@ _Example:_ <br>
 >
 >ex:Manifestation1 rdamo:P30103 ex:Item1
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI)
+
 ex:Item1 rdaid:P40028 "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."
 ** minted item IRI - has note on item – string, content of 500 subfield a
+
 ex:Manifestation1 rdamo:P30103 ex:Item2
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for second 500
+
 ex:Item2 rdaid:P40028 "Frequent annotations, no longer legible because of washing."
 ** minted item IRI - has note on item - string, content of second 500 subfield a
+
 ex:Manifestation1 rdamo:P30103 ex:Item3
 ** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for 561.
+
 ex:Item3 rdaid:P40028 "From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351)."
 ** additional minted item IRI - has note on item - string, content of 561 subfield a
+
 ex:Manifestation1 rdamo:P30103 ex:Item4
 **Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for 700
+
 ex:Item4 rdaio:P40019 ex:Agent1
 **ex:Item4 (minted IRI) - former owner agent - ex:Agent1 (minted IRI) or RWO agent IRI from id.loc.gov if this can be verified
+
 ex:Agent1 rdaao:P50403 ex:Nomen1 // or id.loc.gov agent IRI
 ** minted Agent IRI - authorized access point for agent - id.loc.gov agent IRI if this can be determined, or supply a Nomen with Nomen string, scheme of Nomen, etc.
+
 **for each of the minted items, generate more statements following this pattern:
+
 ex:CollectionManifestation1/geut rdamo:P30460 ex:Item //(1, 2, etc.)
 ** minted collection manifestation IRI using the normalized version of code in $5 – holding – minted item IRI
+
 ex:CollectionManifestation1/geut rdamd:P30277 "Collection of Candler School of Theology"
 **minted collection manifestation IRI - has appellation of manifestation - "Collection of [name of organization assigned the code in $5]" - Organization name harvested from the MARC Code List for Organizations
+
 ex:CollectionManifestation/geut rdamo:P30135 ex:CollectionWork/geut
 **minted collection manifestation IRI – has work manifested – minted (collection) Work IRI
+
 ex:CollectionWork/geut rdawd:P10329 "Collection of Candler School of Theology"
 **minted (collection) work IRI - has appellation of work - "Collection of [name of organization assigned the code in $5]" - Organization name harvested from the MARC Code List for Organizations
+
 ex:CollectionWork/geut rdawo/P10631 ex:CollectorCorporateBody1/geut
 **minted collection Work IRI – collector corporate body – minted collector corporate body IRI
+
 ex:CollectorCorporateBody1/geut rdaa:P50383rdaa ex:Nomen1
 **minted collector corporate body – identifier for agent – minted Nomen for identifer.
+
 ex:Nomen1 rdand:P80033 “GEU-T”
 **Minted nomen for collection owner agent – is identifier for agent of – code (content of subfield 5)
+
 ex:Nomen1 rdano:P80069 "https://www.loc.gov/marc/organizations/"
 **minted nomen for collection owner agent - scheme of nomen - unstructured (stringified) URL for MARC Code List for Organizations.
 >
