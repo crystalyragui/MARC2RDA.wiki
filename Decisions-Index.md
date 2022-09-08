@@ -79,8 +79,9 @@ _Example:_ <br>
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
 **II.J.2.d.** Example mapping of multiple MARC fields with $5:
-**Fragments of MARC record containing multiple $5:
 >
+Fragments of MARC record containing multiple $5:
+
 001 990000266450302486
 035 a| (OCoLC)13719724
 245 1 0a| Eusebium Pamphili De euangelica praeparatione latinum ex graeco beatissime pater iussu tuo effeci...
