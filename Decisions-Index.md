@@ -74,78 +74,28 @@ _Example:_ <br>
 **II.J.1.e.** Publish somewhere for re-use (Wikidata?) <br>
 ### II.J.2. When $5 indicates that a statement applies to an item entity
 **II.J.2.a.** Mint one item entity/IRI for each occurrence of $5 _2022-08-24_ <br>
+**II.J.2.a.i.** Statement to add to mapping documentation upon release: "This mapping generates a distinct rda:Item IRI for each field indicating item-specific data, such as $5. This may result in redundant rda:Item IRIs when only a single item exists. Data in MARC is not sufficient to identify specific items or relate item data from different parts of a record with specific generated IRIs. Manual reconciliation after conversion at the institution level is recommended.
 **II.J.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5 _2022-08-24_ <br>
 **II.J.2.c.** Illustration of model:
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
-**II.J.2.d.** Example mapping of multiple MARC fields with $5:
+**II.J.2.d.** Example Mapping: MARC Record with Multiple $5's _2022-09-13_ <br>
+_Example MARC:_ <br>
+> `500 a| Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red. 5| GEU-T` <br>
+`561 1 a| From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351). 5| GEU-T` <br>
+`700 1 a| Sunderland, Charles Spencer, c| Earl of, d| 1674-1722, e| former owner. 0| http://id.loc.gov/authorities/names/n81131857 1| http://id.loc.gov/rwo/agents/n81131857 5| GEU-T` <br>
 >
-Fragments of MARC record containing multiple $5:
-
-001 990000266450302486
-035 a| (OCoLC)13719724
-245 1 0a| Eusebium Pamphili De euangelica praeparatione latinum ex graeco beatissime pater iussu tuo effeci...
-500 a| Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red. 5| GEU-T
-500 a| Frequent annotations, no longer legible because of washing. 5| GEU-T
-561 1 a| From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351). 5| GEU-T
-700 1 a| Sunderland, Charles Spencer, c| Earl of, d| 1674-1722, e| former owner. 5| GEU-T
-
-RDA statements:
-ex:Manifestation1 rdamo:P30103 ex:Item1
-** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI)
-
-ex:Item1 rdaid:P40028 "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."
-** minted item IRI - has note on item – string, content of 500 subfield a
-
-ex:Manifestation1 rdamo:P30103 ex:Item2
-** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for second 500
-
-ex:Item2 rdaid:P40028 "Frequent annotations, no longer legible because of washing."
-** minted item IRI - has note on item - string, content of second 500 subfield a
-
-ex:Manifestation1 rdamo:P30103 ex:Item3
-** Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for 561.
-
-ex:Item3 rdaid:P40028 "From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351)."
-** additional minted item IRI - has note on item - string, content of 561 subfield a
-
-ex:Manifestation1 rdamo:P30103 ex:Item4
-**Manifestation (minted IRI) - has exemplar of manifestation - item (minted IRI) for 700
-
-ex:Item4 rdaio:P40019 ex:Agent1
-**ex:Item4 (minted IRI) - former owner agent - ex:Agent1 (minted IRI) or RWO agent IRI from id.loc.gov if this can be verified
-
-ex:Agent1 rdaao:P50403 ex:Nomen1 // or id.loc.gov agent IRI
-** minted Agent IRI - authorized access point for agent - id.loc.gov agent IRI if this can be determined, or supply a Nomen with Nomen string, scheme of Nomen, etc.
-
-**for each of the minted items, generate more statements following this pattern:
-
-ex:CollectionManifestation1/geut rdamo:P30460 ex:Item //(1, 2, etc.)
-** minted collection manifestation IRI using the normalized version of code in $5 – holding – minted item IRI
-
-ex:CollectionManifestation1/geut rdamd:P30277 "Collection of Candler School of Theology"
-**minted collection manifestation IRI - has appellation of manifestation - "Collection of [name of organization assigned the code in $5]" - Organization name harvested from the MARC Code List for Organizations
-
-ex:CollectionManifestation/geut rdamo:P30135 ex:CollectionWork/geut
-**minted collection manifestation IRI – has work manifested – minted (collection) Work IRI
-
-ex:CollectionWork/geut rdawd:P10329 "Collection of Candler School of Theology"
-**minted (collection) work IRI - has appellation of work - "Collection of [name of organization assigned the code in $5]" - Organization name harvested from the MARC Code List for Organizations
-
-ex:CollectionWork/geut rdawo/P10631 ex:CollectorCorporateBody1/geut
-**minted collection Work IRI – collector corporate body – minted collector corporate body IRI
-
-ex:CollectorCorporateBody1/geut rdaa:P50383rdaa ex:Nomen1
-**minted collector corporate body – identifier for agent – minted Nomen for identifer.
-
-ex:Nomen1 rdand:P80033 “GEU-T”
-**Minted nomen for collection owner agent – is identifier for agent of – code (content of subfield 5)
-
-ex:Nomen1 rdano:P80069 "https://www.loc.gov/marc/organizations/"
-**minted nomen for collection owner agent - scheme of nomen - unstructured (stringified) URL for MARC Code List for Organizations.
->
-**II.J.2.e.** Statement to be added to mapping documentation:
-> This mapping generates a different item URI for each field containing, for example, a $5 indicating item-specific data, in order to establish a relationship with a manifestation and apply notes or other relations according to the field content. The result may easily have redundant item IRIs when only a single item exists, since practice at many institutions results in $5 in multiple fields in a description of, for example, rare materials or archives. Data in MARC is not sufficient to identify specific items or relate item data from different parts of the record with specific generated IRI identifiers. Item data may thus require manual reconciliation after conversion, depending on the institution's needs.
+_Resulting LRM/RDA/RDF Triples:_ <br>
+> 
+`ex:Manifestation1[MintIRI] rdamo:P30103[has exemplar of manifestation] ex:Item1[MintIRI]` <br>
+`ex:Item1 rdaid:P40028[has note on item] "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."` <br>
+`ex:Manifestation1 rdamo:P30103[has exemplar of manifestation] ex:Item2[MintIRI]` <br>
+`ex:Item2 rdaid:P40028[has note on item] "From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351)."` <br>
+`ex:Manifestation1 rdamo:P30103[has exemplar of manifestation] ex:Item3[MintIRI]` <br>
+`ex:Item3 rdaio:P40080[has former owner person] http://id.loc.gov/rwo/agents/n81131857` <br>
+`ex:CollectionManifestation1/geut[previously minted IRI, see decision II.J.1.] rdamo:P30460[holding] ex:Item1` <br>
+`ex:CollectionManifestation1/geut rdamo:P30460[holding] ex:Item2` <br>
+`ex:CollectionManifestation1/geut rdamo:P30460[holding] ex:Item3` <br>
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
