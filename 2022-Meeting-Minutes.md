@@ -12,6 +12,8 @@ Notes: <br>
 ### Discussion/modeling of $6 (70 minutes or remaining time)
 * Review last week's discussion
 * Attempt to finish modeling decisions
+** Do we need to mint nomen for every 880 combo?  If nomen is the range of property, yes.
+** If range is unstructured string, do we need to reify the string in order to make statement about equivalence of latin and vernacular versions of the note or that one is translitaration of another.
 ### Action items
 * Put link to recording and final presentation slides for IGELU into GitHub (Crystal)
 * Add 880 to Drive spreadsheets (Crystal)
