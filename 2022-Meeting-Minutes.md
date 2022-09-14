@@ -1,3 +1,17 @@
+# September 14, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### [$5 Example in Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iij2-when-5-indicates-that-a-statement-applies-to-an-item-entity) (15 minutes)
+* Original written by Laura, revised by Crystal: Does this seem complete enough? Are changes ok with Laura? 
+* Graphs/charts going forward? How much code do we want in decisions vs. in the actual code?
+### Discussion/modeling of $6 (70 minutes or remaining time)
+* Review last week's discussion
+* Attempt to finish modeling decisions
+### Action items
 # September 7, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Jian, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
