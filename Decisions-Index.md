@@ -79,7 +79,7 @@ _Example:_ <br>
 **II.J.2.c.** Illustration of model:
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
-**II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/files/9577426/Example.MARC.subfield.5.in.multiple.fields.mapping.txt) <br>
+**II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) <br>
 
 # III. Workflow
 ## III.A GitHub
