@@ -79,23 +79,8 @@ _Example:_ <br>
 **II.J.2.c.** Illustration of model:
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
-**II.J.2.d.** Example Mapping: MARC Record with Multiple $5's _2022-09-13_ <br>
-_Example MARC:_ <br>
-> `500 a| Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red. 5| GEU-T` <br>
-`561 1 a| From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351). 5| GEU-T` <br>
-`700 1 a| Sunderland, Charles Spencer, c| Earl of, d| 1674-1722, e| former owner. 0| http://id.loc.gov/authorities/names/n81131857 1| http://id.loc.gov/rwo/agents/n81131857 5| GEU-T` <br>
->
-_Resulting LRM/RDA/RDF Triples:_ <br>
-> 
-`ex:Manifestation1[MintIRI] rdamo:P30103[has exemplar of manifestation] ex:Item1[MintIRI]` <br>
-`ex:Item1 rdaid:P40028[has note on item] "Initial letter E illuminated in blue, green, gold, purple and black; elaborately decorated at foot of page with coat of arms. Initials supplied in red."` <br>
-`ex:Manifestation1 rdamo:P30103[has exemplar of manifestation] ex:Item2[MintIRI]` <br>
-`ex:Item2 rdaid:P40028[has note on item] "From the collection of Charles Spenser, 3rd Earl of Sunderland (Puttick and Simpson, Sale II, April 22, 1882, lot 4351)."` <br>
-`ex:Manifestation1 rdamo:P30103[has exemplar of manifestation] ex:Item3[MintIRI]` <br>
-`ex:Item3 rdaio:P40080[has former owner person] http://id.loc.gov/rwo/agents/n81131857` <br>
-`ex:CollectionManifestation1/geut[previously minted IRI, see decision II.J.1.] rdamo:P30460[holding] ex:Item1` <br>
-`ex:CollectionManifestation1/geut rdamo:P30460[holding] ex:Item2` <br>
-`ex:CollectionManifestation1/geut rdamo:P30460[holding] ex:Item3` <br>
+**II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/files/9577426/Example.MARC.subfield.5.in.multiple.fields.mapping.txt) <br>
+
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
