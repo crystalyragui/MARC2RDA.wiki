@@ -9,10 +9,10 @@ Notes: <br>
 * From Benjamin: Melissa and I would like to present an overview of the [sinopia_maps [github.com]](https://urldefense.com/v3/__https:/github.com/uwlib-cams/sinopia_maps/wiki__;!!K-Hz7m0Vt54!lce0Da_UEijgJhAxVEewYXaNteXi8LQDEpBmG7SzXnDc_RXkjy0KdH7lZcJ_SAk-8ykTR63JHzLF$) project and ask whether any MARC2RDA group members have interest in designing, reviewing, and/or testing templates, or whether there are any other ways in which Sinopia template design and MARC2RDA might overlap to mutual benefit. We were thinking we’d present for 15-20 minutes and then—depending on interest—take some time for Q&A/discussion.
 # September 21, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
-Notes: <br>
+Present: Crystal, Laura, Sita, Zhuo, Theo<br>
+Absent: Adam, Gordon, Jian, Junghae, Sophia<br>
+Timekeeper: Sita<br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Updates/Announcements (10 minutes)
 * Crystal is still working on:
@@ -23,6 +23,12 @@ Notes: <br>
     * [Documentation of decisions](https://github.com/uwlib-cams/MARC2RDA/discussions/378)
     * [Source](https://github.com/uwlib-cams/MARC2RDA/discussions/379)
 ### Review process (10 minutes)
+* What is a reviewer mentioned in Decision Index III.A.3.e?
+    * All mappers are potential reviewers. Mapper can self-select any field "awaiting review" and review -- unless that mapper put the field into "awaiting review." We can't review our own work.
+        * When a review is stalled due to complications, the reviewer can tag the field (via the project board or the associated issue) "meeting discussion needed"
+    * What is a "review"? It is mostly about accuracy; completeness is also a consideration.
+        * Anything that needs to be changed, just change it in the spreadsheet. If there's uncertainty, tag as "meeting discussion needed."
+    * Crystal will edit the text in the Decision Index I.A.3.
 ### Application profiles item for next week (5 minutes)
 * We can have this presentation and q&a about the sinopia maps project during our meeting if there is significant interest in participating, or schedule it outside the meeting if there is only interest from a couple of us. Who is interested in working on application profiles for native LRM/RDA/RDF?
 * Relevance to this project: In order to house any data from the transform in Sinopia (which is an option...a good one, since it would be very openly available), we need application profiles in the same shape as our data. Additionally, if we want our transform to be adopted, it will be beneficial for there to be a way for others to create native LRM/RDA/RDF without creating their own application profiles from scratch (a time and resource barrier for most)
