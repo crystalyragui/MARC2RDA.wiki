@@ -67,6 +67,10 @@ Notes: Theo<br>
     * Throw out to be safe?
     * ?
 ### Action items
+* Crystal will add 880 to Drive spreadsheets
+* Crystal will draft example documentation for $6 decision and share with everyone
+* Crystal will update review process documentation in decisions index
+* Laura will edit example output for $5 to include second 500 field
 # September 14, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Jian, Laura, Sita, Sofia<br>
