@@ -89,8 +89,8 @@ _Example:_ <br>
 **III.A.3.a.** Project issues begin in the "to-do" category of the GitHub project, and are prioritized using Milestones. <br>
 **III.A.3.b.** Issues are self-assigned, and moved to "in progress" category at that time. <br>
 **III.A.3.c.** Once a first pass is complete, mappers move issue to "awaiting review". <br>
-**III.A.3.d. ** If one or a few open questions are holding up the first pass, a mapper may move the issue to "almost done" column, adding a note in the issue explaining what needs to be done in order to complete a first pass. The self-assigned mapper will finish the mapping when the open questions are answered, or will find someone else to adopt the issue. Crystal will monitor "almost done" column to make sure nothing lingers unnecessarily. Once a first pass is complete, these issues move to "awaiting review". _2022-08-03_ <br>
-**III.A.3.e.** Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-08-03_ <br>
+**III.A.3.d.** If one or a few open questions are holding up the first pass, a mapper may move the issue to "almost done" column, adding a note in the issue explaining what needs to be done in order to complete a first pass. The self-assigned mapper will finish the mapping when the open questions are answered, or will find someone else to adopt the issue. Crystal will monitor "almost done" column to make sure nothing lingers unnecessarily. Once a first pass is complete, these issues move to "awaiting review". If a mapper believes the mapping is too complex for a single person to reasonably complete, and that the mapping would benefit from group review, the mapper will also label the issue "meeting discussion needed". _2022-09-21_ <br>
+**III.A.3.e.** Any project participant except for the person who performed the initial mapping may elect to take on the role of "reviewer" on a piece of the mapping. Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-09-21_ <br>
 **III.A.3.f.** Transformers select issues from "ready for transform" and write code for them. Once code is complete, issue is closed and automatically moved to "done". <br>
 **III.A.3.g.** If changes are needed after an issue has been moved to "done", the issue is re-opened and re-assigned, and moved to the appropriate column. Notes should be made in the issue to indicate to mappers that transformation code needs to be adjusted/checked against any changes. <br>
 ## III.B Google Sheets
@@ -104,7 +104,7 @@ _Example:_ <br>
 **III.C.4.** When selecting a field to code in "Ready for Transform": <br>
 **III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). 2022-07-28 <br>
 **III.C.4.b.** Do not commit until the coding is complete. 2022-07-28 <br>
-**III.C.5.** Pending decisions regarding the trasformation workflow <br>
+**III.C.5.** Pending decisions regarding the transformation workflow <br>
 **III.C.5.a.** UNDECIDED: what to do about issue labels when done. 2022-07-28 <br>
 **III.C.5.b.** UNDETERMINED: how to indicate a field is DONE beside moving it on the project board; for example, it's possible we can "close" the issue using a commit message. 2022-07-28 <br>
 **III.C.5.c.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
