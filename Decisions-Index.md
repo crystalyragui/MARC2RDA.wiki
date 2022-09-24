@@ -104,11 +104,11 @@ _Example:_ <br>
 **III.C.4.** When selecting a field to code in "Ready for Transform": <br>
 **III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). 2022-07-28 <br>
 **III.C.4.b.** Do not commit until the coding is complete. 2022-07-28 <br>
-**III.C.5.** Pending decisions regarding the transformation workflow <br>
-**III.C.5.a.** UNDECIDED: what to do about issue labels when done. 2022-07-28 <br>
-**III.C.5.b.** UNDETERMINED: how to indicate a field is DONE beside moving it on the project board; for example, it's possible we can "close" the issue using a commit message. 2022-07-28 <br>
-**III.C.5.c.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
-**III.C.5.d.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 2022-07-28 <br>
+**III.C.5.** To complete a field<br>
+**III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23.
+**III.C.6. Pending decisions regarding the transformation workflow <br>
+**III.C.6.a.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
+**III.C.6.d.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 2022-07-28 <br>
 # IV. Meeting Norms
 **IV.A.** We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
 **IV.B.** Agendas, set by Crystal and edited by anyone, will include time limits for items. Unused time can be rolled over to the next item. _2022-08-03_ <br>
