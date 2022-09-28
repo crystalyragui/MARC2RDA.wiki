@@ -1,23 +1,72 @@
-# September 28, 2022 8:00am - 9:30am Pacific Daylight Time
+# October 5, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: Gordon, Junghae, Zhuo<br>
+Absent: <br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (10 minutes)
+### $6 documentation review, discussion, approval (30 minutes)
+### $7 issue review and discussion (30 minutes)
+### Action items
+# September 28, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Adam, Benjamin, Crystal, Jian, Laura, Melissa, Sita <br>
+Absent: Gordon, Junghae, Sofia, Theo, Zhuo<br>
+Timekeeper: Sita<br>
+Notes: Jian/Benjamin<br>
+### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates
+* Laura created a new issue for MARC21 Appendix J, $7. Will discuss in the next meeting.
 * Crystal Clements --> Crystal Yragui
 * $6 documentation draft needs more work, asynchronous group participation requested: Discuss in-meeting once more when GD returns?
+    * Adam clarified that 880 is always vernacular script and regular field is always the transliteration
 * Melissa Morgan graduated, Zhuo Pan has classes this quarter and will miss meetings. Crystal will catch him up and Theo will continue to meet with him about transform
 ### Sinopia RDA3R Templates (40 minutes)
 * From Benjamin: Melissa and I would like to present an overview of the [sinopia_maps [github.com]](https://urldefense.com/v3/__https:/github.com/uwlib-cams/sinopia_maps/wiki__;!!K-Hz7m0Vt54!lce0Da_UEijgJhAxVEewYXaNteXi8LQDEpBmG7SzXnDc_RXkjy0KdH7lZcJ_SAk-8ykTR63JHzLF$) project and ask whether any MARC2RDA group members have interest in designing, reviewing, and/or testing templates, or whether there are any other ways in which Sinopia template design and MARC2RDA might overlap to mutual benefit. We were thinking we’d present for 15-20 minutes and then—depending on interest—take some time for Q&A/discussion.
+* [Slides](https://github.com/uwlib-cams/MARC2RDA/blob/main/Presentation%20Slides/sinopia_maps_2022-09-28_Slides.pdf)
+* [Recording and transcripts](https://drive.google.com/drive/folders/1BVIbrr-Tf47aA8iJdH7R5zkMGWO2Mhgm?usp=sharing)
+* Notes:
+    * What about a label that reflects the property options available in the PT? This might be a label which differs from those appearing from the current authoring workflow
+        * Adam: PCC has done this with the MGD that lists the relationship properties to use for the label ("author")
+        * Takeaway: We'll never say 'agent', we'll always want to use a property for person, family, ...
+    * Are we using datatype and object properties? 
+        * Yes, please alert if something should be an object or datatype?
+        * Sinopia will allow you to put a literal in a lookup, we've left lookup PTs as canonical
+        * All URI PTs and nested-resource PTs are objects
+        * All literal PTs are datatype
+        * We also discussed doing some post-processing to replace canonical with datatype and/or object PTs
+    * What kind of help would you like?
+        * Issues, pull requests?
+        * Yes, both, any and all at this point.
+        * If people are interested in authoring templates in XML, Benjamin willing to train and provide support for this
+        * How would we help out with adding different formats? 
+            * Could add just a line if everything can be the same, otherwise add another implementation_set
+            * Note that if any one thing needs to be different, need new implementation_set child element
+    * Next step, need to reference PCC Metadata Guidance Documentation
+        * May need to look at different linked resources for a given property template, could be a use case for HTML RTs, providing a list of links
+    * RDA has admin metadata properties! Perhaps ask Gordon for additional information
+    * What about the nested templates? Do they exist?
+        * Yes, these have been loaded (nested resource templates must be loaded prior to referencing resource templates) 
+* Possible questions for the MARC2RDA Group for the future:
+    * sinopia_maps team will want to reflect the data structure coming from the mapping work in RT structure
+    * Any use cases for Sinopia templates related to the MARC21-to-RDA mapping project?
+    * Any capacity or interest among MARC21-to-RDA participants in template design or review??
+        * If yes, more discussion needed on how this can be facilitated. 
+        * If there is interest in template design, willing to author in XML instances? Or, pass along template specs in some way??
+        * If there is interest in template review, need to identify a way to facilitate this (GitHub issues? Markup HTML templates? Other??)
+    * Any thoughts from MARC21-to-RDA participants on the most-needed resource formats?
+        * At present, we have reproduced monograph templates for review and updating
 ### Revisit the 264 mapping (25 minutes)
 * Soft deprecated properties were used in the mapping (see https://www.rdaregistry.info/Aligns/alignSoft2Rec.html); specifically, "parallel" properties associated with the equal sign in $a, $b, $c like rdam:P30091 parallel place of production.
 * Coders went ahead and used the "RecommendedLabel" in place of the "RedundantLabel." The mapping was not changed.
 * Is the code correct in doing this? Should the mapping (i.e. the 264 spreadsheet) be changed? Who will change the mapping?
+* Yes, the code was correct in doing this and the mapping should be changed. Sofia volunteered to do this via email. Crystal will add notes to the issue and assign to Sofia
 ### Action items
 * Crystal will add 880 to Drive spreadsheets
 * Everyone will look at $6 decision/documentation draft and discuss asynchronously
+* Crystal will update 260/264 issues and assign fixes to Sofia
+* Sofia will update soft-deprecated properties to properties recommended in [RDA registry](https://www.rdaregistry.info/Aligns/alignSoft2Rec.html)
 # September 21, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Laura, Sita, Zhuo, Theo<br>
