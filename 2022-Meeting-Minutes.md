@@ -1,17 +1,23 @@
 # September 28, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: <br>
+Absent: Gordon, Junghae, Zhuo<br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates
+* Crystal Clements --> Crystal Yragui
+* $6 documentation draft needs more work, asynchronous group participation requested: Discuss in-meeting once more when GD returns?
+* Melissa Morgan graduated, Zhuo Pan has classes this quarter and will miss meetings. Crystal will catch him up and Theo will continue to meet with him about transform
 ### Sinopia RDA3R Templates (40 minutes)
 * From Benjamin: Melissa and I would like to present an overview of the [sinopia_maps [github.com]](https://urldefense.com/v3/__https:/github.com/uwlib-cams/sinopia_maps/wiki__;!!K-Hz7m0Vt54!lce0Da_UEijgJhAxVEewYXaNteXi8LQDEpBmG7SzXnDc_RXkjy0KdH7lZcJ_SAk-8ykTR63JHzLF$) project and ask whether any MARC2RDA group members have interest in designing, reviewing, and/or testing templates, or whether there are any other ways in which Sinopia template design and MARC2RDA might overlap to mutual benefit. We were thinking we’d present for 15-20 minutes and then—depending on interest—take some time for Q&A/discussion.
-### Revisit the 264 mapping
+### Revisit the 264 mapping (25 minutes)
 * Soft deprecated properties were used in the mapping (see https://www.rdaregistry.info/Aligns/alignSoft2Rec.html); specifically, "parallel" properties associated with the equal sign in $a, $b, $c like rdam:P30091 parallel place of production.
 * Coders went ahead and used the "RecommendedLabel" in place of the "RedundantLabel." The mapping was not changed.
 * Is the code correct in doing this? Should the mapping (i.e. the 264 spreadsheet) be changed? Who will change the mapping?
-
+### Action items
+* Crystal will add 880 to Drive spreadsheets
+* Everyone will look at $6 decision/documentation draft and discuss asynchronously
 # September 21, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Laura, Sita, Zhuo, Theo<br>
