@@ -37,8 +37,8 @@ Notes: Jian/Benjamin<br>
         * All literal PTs are datatype
         * We also discussed doing some post-processing to replace canonical with datatype and/or object PTs
     * What kind of help would you like?
-        * Issues, pull requests?
-        * Yes, both, any and all at this point.
+        * Issues, pull requests? Yes, both, any and all at this point.
+        * ℹ️ [This issue template](https://github.com/uwlib-cams/sinopia_maps/issues/new?assignees=briesenberg07&labels=RT-FEEDBACK&template=resource-template-feedback.md&title=%5BRT+label+or+ID%5D+%5Bproblem+%7C+requested+improvement+%7C+requested+change+%7C+etc.%5D) may be used to report needed changes or problems encountered in UWSINOPIA RDA resource templates, email reports can be sent to [Benjamin Riesenberg](mailto:ries07@uw.edu)
         * If people are interested in authoring templates in XML, Benjamin willing to train and provide support for this
         * How would we help out with adding different formats? 
             * Could add just a line if everything can be the same, otherwise add another implementation_set
