@@ -11,7 +11,7 @@ Notes: Theo<br>,
 * Summary of discussion:
   * If Nomen instances are required, we will mint IRIs for nomens.
   * Multiple strategies for nomen chains, or nomen clusters, were considered (all represented in issue 344).
-  * Agreed that we should mint one Nomen for the primary nomen string and use rdand:hasDerivation or rdand:isEquivalentTo to describe that Nomen with the other nomen strings. That way we mint only one Nomen and create a nomen string chain. In this way we are clustering nomen strings within a Nomen rather than accumuating Nomens around the entity.
+  * Agreed that we should mint one Nomen for the primary nomen string and use rdand:hasDerivation or rdand:isEquivalentTo to describe that Nomen with those additional nomen strings as values. That way we mint only one Nomen and create a nomen string chain. In this way we are clustering nomen strings within a Nomen rather than accumuating Nomens around the entity.
   * Language tags should be used when possible, but transliteration schemes cannot be represented exclusively in a language tag, only extensions to the base tag. See IETF's [BCP47](https://www.rfc-editor.org/rfc/rfc5646.txt) currently expressed in RFC5646. The [IANA Language Tag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) contains the list of available language tags.
   * There will be some loss of data for some $6 data
   * Round-tripping MARC-->RDA-->MARC was not accepted as an abiding concern for this mapping project.   
@@ -20,14 +20,13 @@ Notes: Theo<br>,
 * We can postpone worrying about $7
   * It is not BSR or CSR and therefore will not be part of the current phase of the project.
   * PCC has not implemented; not sure if they ever will.
-
 * However OCLC has implemented $7
 * OCLC Connexion Client/Worldcat was tested for its treatment of 561 0#.
   * It allows entry
   * It exports the field to the local system
   * It does not retain the field in WorldCat: when the record is refreshed, the 561 0# vanishes.
 * Several solutions to mapping the 561 were discussed.
-  * reify (create a metadata work and use RDF reification; see [RDF reification language](https://www.w3.org/TR/rdf-schema/#ch_reificationvocab))
+  * reify (create a metadata work and use RDF reification; see [RDF reification vocabulary](https://www.w3.org/TR/rdf-schema/#ch_reificationvocab))
   * use quads
   * output as a note with boilerplate
   * output as XML comments or processing instructions 
