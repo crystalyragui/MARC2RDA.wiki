@@ -16,7 +16,24 @@ Notes: Theo<br>,
   * There will be some loss of data for some $6 data
   * Round-tripping MARC-->RDA-->MARC was not accepted as an abiding concern for this mapping project.   
 ### $7 issue review and discussion (30 minutes)
+* We have two pertinent issues in the project repo: [#358](https://github.com/uwlib-cams/MARC2RDA/issues/358) and [#380](https://github.com/uwlib-cams/MARC2RDA/issues/380)
+* We can postpone worrying about $7
+  * It is not BSR or CSR and therefore will not be part of the current phase of the project.
+  * PCC has not implemented; not sure if they ever will.
+
+* However OCLC has implemented $7
+* OCLC Connexion Client/Worldcat was tested for its treatment of 561 0#.
+  * It allows entry
+  * It exports the field to the local system
+  * It does not retain the field in WorldCat: when the record is refreshed, the 561 0# vanishes.
+* Several solutions to mapping the 561 were discussed.
+  * reify (create a metadata work and use RDF reification; see [RDF reification language](https://www.w3.org/TR/rdf-schema/#ch_reificationvocab))
+  * use quads
+  * output as a note with boilerplate
+  * output as XML comments or processing instructions 
 ### Action items
+*  Crystal will complete the $6 documentation and post in Github (then delete from Google Drive).
+* Laura should continue work on mapping the MARC 561 field thereby devising a proposal for the $7. The reviewer of 561 can accept or reject the proposal; if accepted, that will serve as our present solution for $7.
 # September 28, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Benjamin, Crystal, Jian, Laura, Melissa, Sita <br>
