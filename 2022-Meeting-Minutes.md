@@ -1,12 +1,20 @@
 # October 5, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
-Notes: <br>
+Present: Adam, Crystal, Gordon, Jian, Laura, Sita, Theo, Sofia<br>
+Timekeeper: Sita<br>
+Notes: Theo<br>, 
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (10 minutes)
+* No announcements/updates
 ### $6 documentation review, discussion, approval (30 minutes)
+* Documentation is in progress; currently in progress on Google Drive with our spreadsheets. Also see [Issue #344](https://github.com/uwlib-cams/MARC2RDA/issues/344) for $6.
+* Summary of discussion:
+  * If nomens result, we will mint IRIs for nomens.
+  * Multiple strategies for nomen chains, or nomen clusters, were considered (all represented in issue 344).
+  * Agreed that we should mint one Nomen for the primary nomen string and use rdand:hasDerivation or rdand:isEquivalentTo to describe that Nomen with the other nomen strings. That way we mint only one Nomen and create a nomen string chain. In this way we are clustering nomen strings within a Nomen rather than accumuating Nomens around the entity.
+  * Language tags should be used when possible, but transliteration schemes cannot be represented exclusively in a language tag, only extensions to the base tag. See IETF's [BCP47](https://www.rfc-editor.org/rfc/rfc5646.txt) currently expressed in RFC5646. The [IANA Language Tag Registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) contains the list of available language tags.
+  * There will be some loss of data for some $6 data
+  * Round-tripping MARC-->RDA-->MARC was not accepted as an abiding concern for this mapping project.   
 ### $7 issue review and discussion (30 minutes)
 ### Action items
 # September 28, 2022 8:00am - 9:30am Pacific Daylight Time
