@@ -24,10 +24,10 @@ Notes: Junghae<br>
 * See [issue #225](https://github.com/uwlib-cams/MARC2RDA/issues/225) for 561
 * 561 first indicator 0 (private): should be removed from display
 * Discussed several methods to deal with 561 0# field.
-* Junghae will provide example records with 561 0# from UW Alma by next week.
 * Will continue to discuss this next week.
 ### Action Items
 * CY, TG, ZP meet/discuss SWIB: what needs to be done prior to presentation?
+* Junghae will provide example records with 561 0# from UW Alma by next week.
 ### Backburner
 # October 5, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
