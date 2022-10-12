@@ -6,12 +6,13 @@ Absent: <br>
 ### Announcements/Updates (10 minutes)
 * "Backburner" section of notes didn't get implemented (apologies) but added to agenda this week
 * Review $8 mapping together starting next week? Portion of meeting?
+### $0/$1 RE:630 (Sofia) (10 minutes)
 ### $6 Lingering Questions (Crystal) (20 minutes)
 * Clarity of documentation?
 * Structure of one Nomen and isEquivalentTo nomen string sufficient? Loss = more specific relationship between strings, since it can't be regularly determined, script and field direction tags?
 * Regular field usually but not always derived from 880? 
 * Do TG and ZP have enough to go on for transformation?
-### Reification in 521 and Beyond (Laura) (50 minutes)
+### Reification in 521 and Beyond (Laura) (40 minutes)
 ### Action Items
 ### Backburner
 # October 5, 2022 8:00am - 9:30am Pacific Daylight Time
