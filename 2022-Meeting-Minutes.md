@@ -8,18 +8,19 @@ Notes: Junghae<br>
 ### Announcements/Updates (10 minutes)
 * "Backburner" section of notes didn't get implemented (apologies) but added to agenda this week
 * Review $8 mapping together starting next week? Portion of meeting?
-  * Decide to review $8 mapping together starting next week.
+  * Will review $8 mapping together starting next week.
 ### $0/$1 RE:630 (Sofia) (10 minutes)
-* If 630 has a subdivision, it's not a work but a concept. Is there a RDA property?
-  * The generic subject entity is for topics. Concept is a real word object.
-  * Use "Has Subject" (rdaw:P10256) and point URI.
-  * Applied to all subject headings with subdivisions.
+* If 630 has a subdivision, what should we do? 
+  * If 630 has a subdivision, it's not a work any more but a concept. Is there a RDA property for this?
+  * The generic subject entity is for topics. Topic is not an RDA entity. When there is no range, it's literal. Concept is a real word object.
+  * :loudspeaker: Use "Has Subject" (rdaw:P10256) and point URI. This is applied to all subject headings with subdivisions.
 ### $6 Lingering Questions (Crystal) (20 minutes)
 * Clarity of documentation?
 * Structure of one Nomen and isEquivalentTo nomen string sufficient? Loss = more specific relationship between strings, since it can't be regularly determined, script and field direction tags?
 * Regular field usually but not always derived from 880? 
 * Do TG and ZP have enough to go on for transformation?
 * For updates, see [this draft](https://docs.google.com/document/d/1uQ3Cxkse840RPjXBPfc6RMeq234A8qm9EpwgogC0cJ4/edit#heading=h.xwkrckx53mgg).
+  * One nomen can't have two scripts.
 ### Reification in 561 and Beyond (Laura) (40 minutes)
 * See [issue #225](https://github.com/uwlib-cams/MARC2RDA/issues/225) for 561
 * 561 first indicator 0 (private): should be removed from display
