@@ -1,18 +1,24 @@
 # October 12, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
+Present: Adam, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo<br>
+Absent: Jian<br>
+Timekeeper: Sita<br>
+Notes: Junghae<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (10 minutes)
 * "Backburner" section of notes didn't get implemented (apologies) but added to agenda this week
 * Review $8 mapping together starting next week? Portion of meeting?
+  * Decide to review $8 mapping together starting next week.
 ### $0/$1 RE:630 (Sofia) (10 minutes)
+* If 630 has a subdivision, it's not a work but a concept. Is there a RDA property?
+  * The generic subject entity is for topics. Concept is a real word object.
+  * Use "Has Subject" (rdaw:P10256) and point URI.
 ### $6 Lingering Questions (Crystal) (20 minutes)
 * Clarity of documentation?
 * Structure of one Nomen and isEquivalentTo nomen string sufficient? Loss = more specific relationship between strings, since it can't be regularly determined, script and field direction tags?
 * Regular field usually but not always derived from 880? 
 * Do TG and ZP have enough to go on for transformation?
-### Reification in 521 and Beyond (Laura) (40 minutes)
+### Reification in 561 and Beyond (Laura) (40 minutes)
 ### Action Items
 * CY, TG, ZP meet/discuss SWIB: what needs to be done prior to presentation?
 ### Backburner
