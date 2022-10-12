@@ -18,6 +18,7 @@ Notes: Junghae<br>
 * Structure of one Nomen and isEquivalentTo nomen string sufficient? Loss = more specific relationship between strings, since it can't be regularly determined, script and field direction tags?
 * Regular field usually but not always derived from 880? 
 * Do TG and ZP have enough to go on for transformation?
+* For updates, see [this draft](https://docs.google.com/document/d/1uQ3Cxkse840RPjXBPfc6RMeq234A8qm9EpwgogC0cJ4/edit#heading=h.xwkrckx53mgg).
 ### Reification in 561 and Beyond (Laura) (40 minutes)
 ### Action Items
 * CY, TG, ZP meet/discuss SWIB: what needs to be done prior to presentation?
@@ -26,7 +27,7 @@ Notes: Junghae<br>
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Laura, Sita, Theo, Sofia<br>
 Timekeeper: Sita<br>
-Notes: Theo<br>, 
+Notes: Theo<br> 
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (10 minutes)
 * No announcements/updates
