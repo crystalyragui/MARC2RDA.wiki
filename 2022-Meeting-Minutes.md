@@ -14,6 +14,7 @@ Absent: <br>
 * Do TG and ZP have enough to go on for transformation?
 ### Reification in 521 and Beyond (Laura) (40 minutes)
 ### Action Items
+* CY, TG, ZP meet/discuss SWIB: what needs to be done prior to presentation?
 ### Backburner
 # October 5, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
