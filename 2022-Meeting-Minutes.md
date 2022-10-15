@@ -1,3 +1,19 @@
+# October 19, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (10 minutes)
+* [enter announcements here]
+### 245 questions from coders
+* see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
+### Access points
+* what do we want beside manifestations
+* [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started 
+
+
 # October 12, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo<br>
