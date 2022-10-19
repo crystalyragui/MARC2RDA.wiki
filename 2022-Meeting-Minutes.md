@@ -8,10 +8,9 @@ Notes: <br>
 ### Review $8 Mapping (30 minutes)
 # October 19, 2022 8:00am - 9:00am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
-Notes: <br>
+Present: adam, crystal, gordon, jian, junghae, laura, sita, sofia, theo <br>
+Timekeeper: Sita<br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
 * Meeting time shortened today; Crystal has a training that starts at 9
@@ -23,13 +22,30 @@ Notes: <br>
 * Proposal:
     * Laura takes this information, maps the 561 how she sees fit, and reviewer or transformer brings it back to the group for more discussion if they disagree later (either asynchronous or synchronous)
     * If Laura decides against reification, the reification model/example discussed in previous weeks should be retained in the reification discussion to be taken up later
+    * :loudspeaker: Solution: proposal is accepted; in addition, Laura plans on retaining the reification for 561
 ### 245 questions from coders (30 minutes)
 * see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
+* meeting discussion included:
+    * 245 $b is too unpredictable to parse; we may be able to keep it together using a manifestation title statement
+    * for parallel elements, resolve as Gordon suggests in issue #115. The equal sign before $b can be used to make $b value the value of  title of manifestation. Other equal signs are not so easy to process.
+    * one idea was to output the entire 245 field as the value of manifestation title and responsibility statement (P30293);  however, we saw in the RDA Toolkit that the value must be an unstructured description (transcribed from the manifestation) but it may not be possible to record anything structured with ISBD punctuation; this may be related to the three transcription rules. Remember the value of P30293 has to be an unstructured transcription. In order to create a value for this element, we may have to get rid of isbd punctuation. We'll have to look more into this. 
+    * noteworthy: the PC-PCC Policy Statement at P30293 states "Do not record this element."
+    * also there are other properties that may be significant here like manifestation publication statement. 
+    * so it appears we can successfully accommodate all 245 subfields except $b.
+    * when LDR/18 is blank, n, or u, process it as we would when LDR/18=c.
+    * Affirmed: $a should always be the value of titleOfManifestation and titleProper.
+    * affirmed: titleOfManifestation is in fact only $a $n $p $s
+    * edited spreadsheet; brought all info for 245 0[0-9] $h into a single row.   
+    * The note "See also TAG 007 , 336, 337 and 338" was recorded to point out redundance in the MARC data. We will simply output redundant RDA data; we won't worry about it.  
+    * Spreadsheet for 245 needs further editing
 ### Access points (15 minutes)
+* :loudspeaker: access points were not discussed at this meeting.
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started 
 ### Action items
+* resume discussions next week: 245, access points.
 ### Backburner
+* { }
 # October 12, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo<br>
@@ -62,6 +78,7 @@ Notes: Junghae<br>
 * CY, TG, ZP meet/discuss SWIB: what needs to be done prior to presentation?
 * Junghae will provide example records with 561 0# from UW Alma by next week.
 ### Backburner
+* { }
 # October 5, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Laura, Sita, Theo, Sofia<br>
