@@ -16,7 +16,7 @@ Notes: <br>
 ### Announcements/Updates (5 minutes)
 * Meeting time shortened today; Crystal has a training that starts at 9
 * Questions from transformation coders have come up. Since we also have an abbreviated meeting, Crystal proposes to postpone $8 mapping review to next week
-* $6 documentation with last week's discussion in mind added to decisions index
+* $6 documentation with last week's discussion in mind added to [decisions index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iih-6). Laura added a question about Unicodization policy. Once we've addressed that, we can consider this issue closed for now.
 ### Reification in 561 and Beyond (5)
 * New information has come to light:
     *"I ran an indication rule in Alma and it turned out there is no record with 561 first indicator 0."--Junghae Lee, October 2022.
