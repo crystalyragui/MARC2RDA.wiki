@@ -25,7 +25,7 @@ Notes: <br>
     * If Laura decides against reification, the reification model/example discussed in previous weeks should be retained in the reification discussion to be taken up later
 ### 245 questions from coders (30 minutes)
 * see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
-### Access points (10 minutes)
+### Access points (15 minutes)
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started 
 ### Action items
