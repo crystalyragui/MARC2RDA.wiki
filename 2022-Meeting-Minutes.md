@@ -1,19 +1,35 @@
-# October 19, 2022 8:00am - 9:30am Pacific Daylight Time
+# October 26, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
 Absent: <br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
-### Announcements/Updates (10 minutes)
-* [enter announcements here]
-### 245 questions from coders
+### Review $8 Mapping (30 minutes)
+# October 19, 2022 8:00am - 9:00am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+* Meeting time shortened today; Crystal has a training that starts at 9
+* Questions from transformation coders have come up. Since we also have an abbreviated meeting, Crystal proposes to postpone $8 mapping review to next week
+* $6 documentation with last week's discussion in mind added to decisions index
+### Reification in 561 and Beyond (5)
+* New information has come to light:
+    *"I ran an indication rule in Alma and it turned out there is no record with 561 first indicator 0."--Junghae Lee, October 2022.
+* Proposal:
+    * Laura takes this information, maps the 561 how she sees fit, and reviewer or transformer brings it back to the group for more discussion if they disagree later (either asynchronous or synchronous)
+    * If Laura decides against reification, the reification model/example discussed in previous weeks should be retained in the reification discussion to be taken up later
+### 245 questions from coders (30 minutes)
 * see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
-### Access points
+### Access points (10 minutes)
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started 
-
-
+### Action items
+### Backburner
 # October 12, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo<br>
