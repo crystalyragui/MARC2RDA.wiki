@@ -59,6 +59,30 @@ _Example:_ <br>
 **II.G.1.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
 ## II.H. $6
 **II.H.1.** We will preserve $6 data, even for entities where authorities exist. _2022-07-20_ <br>
+**II.H.2.** The 880 should be mapped according to the associated field identified in $6. _2022-10-19_ <br>
+**II.H.3.** In practice, the regular field associated with the 880 through $6 may not contained the corresponding romanized form of the 880 or vice versa, especially for 520 or 650/655 fields. This is incorrect MARC, and will not be accounted for in the mapping. Libraries with holdings attached to such records should clean up incorrect fields. <br> _Examples:_<br>
+`https://lccn.loc.gov/2021421243` <br>
+`520 ## |6 880-06 |a Detailed summary in vernacular field only.` <br>
+`880 ## |6 520-06/$1 |a "学者的人间情怀"是陈平原的代表作,论及"学术史""走出'五四'""左图右史""述学文体","演说现场","报刊研究"等重要话题,也都点到为止,好在大都日后在专业著作中有所展开.最重要的是,反映了他当时"压在纸背的心情".`
+<br> <br>
+`OCLC #910728126`<br>
+`650 7藝術社會學. ǂ2 lcstt ǂ0 http://catld.ncl.edu.tw/subject/sh0018327` <br>
+`650 7Art and society. ǂ2 fast ǂ0 (OCoLC)fst00815432` <br>
+`650 7中国书法. ǂ2 local/OSU` <br>
+`650 7Calligraphy, Chinese. ǂ2 fast ǂ0 (OCoLC)fst00844390` <br>
+`651 7中國. ǂ2 lcstt ǂ0 http://catld.ncl.edu.tw/subject/sh0001067` <br>
+`651 7China. ǂ2 fast ǂ0 (OCoLC)fst01206073` <br>
+`655 7歷史. ǂ2 lcstt ǂ0 http://catld.ncl.edu.tw/subject/sh0016956` <br>
+`655 7History. ǂ2 fast ǂ0 (OCoLC)fst01411628` <br>
+### II.H.4. $6 and Minting of new Nomen Entities for literal field values
+**II.H.4.a.** We will mint Nomens where the property range for a regular/880 field maps to either an RDA Entity with a secondary property with a range of Nomen, or when the mapped property's range is simply a Nomen. Where a property lacks a range, we will create literal values only. We will not reify triples with literal values in order to retain equivalence relationships between string values not associated with a Nomen. _2022-10-18_ <br>
+**II.H.4.b.** Where a Nomen is minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
+`[WEMIEntity1] [propertyWRangeNomen1] [Nomen1]` <br>
+`[Nomen1] [hasNomenString](rdand:P80068) ["literal value of regular field"]` <br>
+`[Nomen1] [isEquivalentTo](rdand:P80113) ["literal value of 880"]` _2022-10-18_ <br>
+**II.H.4.c.** Where a Nomen is not minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
+`[WemiEntity1] [propertyWORangeNomen] ["literal value of either field"]` _2022-10-18_ <br>
+**II.H.5.** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped. _2022-10-18_ <br>
 ## II.I. Priorities
 ### II.I.1. Milestones
 **II.I.1.a.** Current milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once we have MVP done]. _2022-07-27_ <br>
