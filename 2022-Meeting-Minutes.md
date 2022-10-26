@@ -1,11 +1,23 @@
 # October 26, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: <br>
+Absent: Sofia<br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5)
+* SWIB presentation group met and figured out what they needed for presentation, set another meeting for two weeks
+### 245 questions from coders (20 minutes)
+* see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
+* What was left from last week? Look at spreadsheet
+### Access points (20 minutes)
+* :loudspeaker: access points were not discussed at this meeting.
+* what do we want beside manifestations
+* [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started  
 ### Review $8 Mapping (30 minutes)
+### Action items
+### Backburner
+* { }
 # October 19, 2022 8:00am - 9:00am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: adam, crystal, gordon, jian, junghae, laura, sita, sofia, theo <br>
