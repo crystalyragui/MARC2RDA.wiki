@@ -13,7 +13,7 @@ Notes: <br>
 ### Access points (20 minutes)
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started  
-### Review $8 Mapping (30 minutes)
+### Review 008 Mapping (30 minutes)
 ### Action items
 ### Backburner
 * { }
