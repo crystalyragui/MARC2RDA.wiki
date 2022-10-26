@@ -1,3 +1,18 @@
+# November 2, 2022 8:00am - 9:30am Pacific Daylight Time
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: Sofia<br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5)
+### Unicode
+* See [Laura's comment in $6](https://github.com/uwlib-cams/MARC2RDA/issues/344#issuecomment-1292514089)
+* Proposal: Add to documentation: This mapping is designed for Unicode UTF8 records
+### Review 008 Mapping (30 minutes)
+### Action items
+### Backburner
+* { }
 # October 26, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
