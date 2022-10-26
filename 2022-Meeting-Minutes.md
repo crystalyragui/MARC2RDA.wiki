@@ -11,7 +11,6 @@ Notes: <br>
 * see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
 * What was left from last week? Look at spreadsheet
 ### Access points (20 minutes)
-* :loudspeaker: access points were not discussed at this meeting.
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started  
 ### Review $8 Mapping (30 minutes)
