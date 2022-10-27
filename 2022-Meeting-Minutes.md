@@ -15,20 +15,30 @@ Notes: <br>
 * { }
 # October 26, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
+Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Theo<br>
 Absent: Sofia<br>
-Timekeeper: <br>
-Notes: <br>
+Timekeeper: Sita<br>
+Notes: Junghae<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5)
 * SWIB presentation group met and figured out what they needed for presentation, set another meeting for two weeks
 ### 245 questions from coders (20 minutes)
 * see [issue #115](https://github.com/uwlib-cams/MARC2RDA/issues/115)
 * What was left from last week? Look at spreadsheet
+* Meeting discussion included:
+  * Continued discussion from last week regarding 245 $b: Has manifestation title and statement of responsibility (P30293) is not compatible. It's an unstructured transcription and cannot be used for ISBD punctuation.
+  * Preserve $a $b $c together for legacy data. 
+  * Decision: Remove P30293 from the 245 mapping spreadsheet. 
 ### Access points (20 minutes)
 * what do we want beside manifestations
 * [new discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/381) started  
+* No rules for access points exist (including from PCC).
+* Preserve context and output something useful. Disambiguates access points for manifestations by qualifying them. 
+* Access point doesn't need to be unique. We only need an access point for manifestation.  
+* Needs structured string and string encoding schemes for access points.
+* More discussion needed.
 ### Review 008 Mapping (30 minutes)
+* Obsolete codes are not mapped for now. We don't need to explain why they are not mapped. 
 ### Action items
 ### Backburner
 * { }
