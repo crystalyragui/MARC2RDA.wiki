@@ -1,5 +1,15 @@
 ## 2022-09-08
 #### Present: Theo, Zhuo
+0. Anything anyone wants to discuss?
+1. Notes not added for previous meeting. We looked over the $5 work.
+2. Possible division of labor:
+    * Placeholders for BSR elements
+    * Fields ready to code on board
+    * run code and produce sample data
+        * Crystal loaded MARC records today in Github
+3. Re-useable code to output labels in identifiers rather than opaque identifiers
+## 2022-09-08
+#### Present: Theo, Zhuo
 1. Theo working on 264.
 2. Parallel 264$a, $b, $c statements are not limited to two. Current code only accounts for entry to the left of the '=' and the entry to the right; however, there may be more than one equal sign. We should tokenize() using the '='.
 3. RDA properties for the parallel statements are soft deprecated (see https://www.rdaregistry.info/Aligns/alignSoft2Rec.html which displays 115 soft-deprecated properties). Current code uses soft-deprecated properties based on a mapping (i.e. the 264 spreadsheet) completed before we were aware (in MARC-to-RDA meetings) that these properties were soft-deprecated. Code will be rewritten using the "RecommendedLabel" rather than the "RedundantLabel." An item will be added to the next Wednesday meeting agenda to open a discussion.
