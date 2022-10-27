@@ -8,6 +8,7 @@
     * run code and produce sample data
         * Crystal loaded MARC records today in Github
 3. Re-useable code to output labels in identifiers rather than opaque identifiers
+4. Anything else?
 ## 2022-09-08
 #### Present: Theo, Zhuo
 1. Theo working on 264.
