@@ -1,14 +1,14 @@
 ## 2022-09-08
-#### Present: Theo, Zhuo
-0. Anything anyone wants to discuss?
-1. Notes not added for previous meeting. We looked over the $5 work.
-2. Possible division of labor:
-    * Placeholders for BSR elements
-    * Fields ready to code on board
-    * run code and produce sample data
+#### Present: Theo
+0. Theo asked Theo if there was anything he wanted to discuss, He replied, "it's all in the agenda."
+1. Notes were not added for previous meeting. What we did: we looked over the $5 work.
+2. Theo pointed out to Theo a possible division of labor; who will do what?
+    * Placeholders for BSR elements (Zhuo?)
+    * Fields ready to code on board (Theo?)
+    * run code and produce sample data (Zhuo?)
         * Crystal loaded MARC records today in Github
-3. Re-useable code to output labels in identifiers rather than opaque identifiers
-4. Anything else?
+3. Re-useable code to output labels in identifiers rather than opaque identifiers (Theo or Zhuo)
+4. Anything else? Theo said no, nothing else. Meeting terminated at 3:10 PM.
 ## 2022-09-08
 #### Present: Theo, Zhuo
 1. Theo working on 264.
