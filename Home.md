@@ -18,6 +18,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
 [RDA Registry RDA to MARC21 Mapping](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)<br>
 [TMQ/RIMMF Mapping](https://github.com/uwlib-cams/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
+[RDA Registry Alignment between soft-deprecated and recommended properties](http://www.rdaregistry.info/Aligns/alignSoft2Rec.html)<br>
 [Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
 [LC-PCC-PS (policy statements)](https://access.rdatoolkit.org/PolicyStatement/Index?externalId=en-US_lc_ps_landing)<br>
