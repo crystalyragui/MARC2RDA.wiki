@@ -6,6 +6,8 @@ Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
+### Adopt proposal: 245 as access point for manifestations? (15 minutes)
+* See [issue](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
 ### Unicode (10 minutes)
 * See [Laura's comment in $6](https://github.com/uwlib-cams/MARC2RDA/issues/344#issuecomment-1292514089)
 * Proposal: Add to documentation: This mapping is designed for Unicode UTF8 records
