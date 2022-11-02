@@ -12,6 +12,7 @@ Notes: <br>
 * See [Laura's comment in $6](https://github.com/uwlib-cams/MARC2RDA/issues/344#issuecomment-1292514089)
 * Proposal: Add to documentation: This mapping is designed for Unicode UTF8 records
 ### Review 008 Mapping (30 minutes)
+* Discussion started on [dates](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
 ### Action items
 ### Backburner
 * { }
