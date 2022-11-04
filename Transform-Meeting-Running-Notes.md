@@ -1,6 +1,8 @@
 ## 2022-11-04
 #### Present: Theo
 0. Anything to add to the agenda?
+    * $3 AND $5 ISSUES. Mint IRI for each $5. When $3 and $5 both appear: is $3, data in $a is mapped to man (note on man) with $3 appended to the end (i.e. applies to); then the item has no description.
+    * ACTION ITEM: ADD TO AGENDA IN WEDNESDAY MEETING
 1. Approaching November 28 (SWIB)
     * Is what we need to do clear? 
         * Main task: code fields on the board (Theo and Zhuo)
