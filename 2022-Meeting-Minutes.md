@@ -23,7 +23,7 @@ Notes: Theo<br>
 * It was noted that MarcEdit has a few ways to convert MARC records to UTF-8. One way includes a plug-in that allows MarcEdit to reach into the save file and perform the conversion. Instructions for this are in the PCC Wikidata Pilot Project documentation
 ### Review 008 Mapping (30 minutes)
 * Discussion started on [dates](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
-* The group discussed 006/06 with special attention on its relation to 006/07 through 006/14
+* The group discussed 008/06 with special attention on its relation to 006/07 through 006/14
 * We can consult with a serials cataloger on this
 * As we are currently working on non-serials, much of these 008 concerns are not something we need to finalize yet
 * OO8/06 = e or i or k or m or n do not necessarily need to be mapped but should be used to interpret date1 i.e. 008/07-120 and date 2 i.e. 008/11-14
