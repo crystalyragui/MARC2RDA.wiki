@@ -8,6 +8,9 @@
         * Write some code to output labels rather than opaque identifiers in RDA output (Theo)
             * what do we want it to look like?
             * proposed: just do it separately and add both transforms to an XProc 1.0 pipeline 
+    * If test data set has aggregates or diachronic works, we'll have to filter them out (or eliminate them from the set)
+        * If there are no aggregates/diachronics, maybe add some to demonstrate how we'll weed them out
+            * we do not have the criteria for weeding out these resources
     * Let's not worry about those BSR placeholders
         * let's not do them all; only the "obvious" ones; do it at-the-last-minute
     * meetings
