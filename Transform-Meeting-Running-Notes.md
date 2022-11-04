@@ -6,7 +6,7 @@
 1. Approaching November 28 (SWIB)
     * Is what we need to do clear? 
         * Main task: code fields on the board (Theo and Zhuo)
-        * Run code and review data; use Crystal's MARC data set (Zhuo)
+        * Run code and review data; use Crystal's MARC data set; JUST DO THIS AS WE CODE FIELD BY FIED; WE CAN RUN TESTS LATER
         * Write some code to output labels rather than opaque identifiers in RDA output (Theo)
             * what do we want it to look like?
             * proposed: just do it separately and add both transforms to an XProc 1.0 pipeline 
