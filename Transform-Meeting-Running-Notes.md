@@ -1,4 +1,20 @@
-## 2022-09-08
+## 2022-11-04
+#### Present: Theo
+0. Anything to add to the agenda?
+1. Approaching November 28 (SWIB)
+    * Is what we need to do clear? 
+        * Main task: code fields on the board (Theo and Zhuo)
+        * Run code and review data; use Crystal's MARC data set (Zhuo)
+        * Write some code to output labels rather than opaque identifiers in RDA output (Theo)
+            * what do we want it to look like?
+            * proposed: just do it separately and add both transforms to an XProc 1.0 pipeline 
+    * Let's not worry about those BSR placeholders
+        * let's not do them all; only the "obvious" ones; do it at-the-last-minute
+    * meetings
+        * Option 1: Just meet on Thursdays; if more discussion is required, either use Teams or email.
+            * Is Zhuo OK to use Teams/marc2rda?
+        * Option 2: schedule more meetings; do some work at meetings
+## 2022-10-27
 #### Present: Theo
 0. Theo asked Theo if there was anything he wanted to discuss, He replied, "it's all in the agenda."
 1. Notes were not added for previous meeting. What we did: we looked over the $5 work.
