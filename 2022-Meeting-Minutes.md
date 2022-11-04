@@ -1,21 +1,48 @@
 # November 2, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
+Present: Adam, Theo, Sita, Crystal, Jian, Junghae, Laura, Gordon (one hour late due to time zone changes) <br>
 Absent: Sofia<br>
-Timekeeper: <br>
-Notes: <br>
+Timekeeper: Sita<br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
+* Laura has moved all into awaiting review except 505
+* complicated mappings may have long explanations that belong in an issue
+    * reference the issue from the spreadsheet
+* We should do a group review of 505
 ### Adopt proposal: 245 as access point for manifestations? (15 minutes)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
+* That proposal seems good; we should adopt but add $b value
+* Entry added to issue #376 in Github explaining the decision and opening it up for further discussion if needed
 ### Unicode (10 minutes)
 * See [Laura's comment in $6](https://github.com/uwlib-cams/MARC2RDA/issues/344#issuecomment-1292514089)
 * Proposal: Add to documentation: This mapping is designed for Unicode UTF8 records
+* Issue 344 proposal accepted. We can add that note
+* Should not be a problem for us, as we work with MARCXML; Theo believes (but is not sure) all MARC-to-MARCXML conversion will output UTF-8 
+* Theo can explore the MARC-8/UTF-8 issues this month and report back to the group
+* It was noted that MarcEdit has a few ways to convert MARC records to UTF-8. One way includes a plug-in that allows MarcEdit to reach into the save file and perform the conversion. Instructions for this are in the PCC Wikidata Pilot Project documentation
 ### Review 008 Mapping (30 minutes)
 * Discussion started on [dates](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
+* The group discussed 006/06 with special attention on its relation to 006/07 through 006/14
+* We can consult with a serials cataloger on this
+* As we are currently working on non-serials, much of these 008 concerns are not something we need to finalize yet
+* OO8/06 = e or i or k or m or n do not necessarily need to be mapped but should be used to interpret date1 i.e. 008/07-120 and date 2 i.e. 008/11-14
+* We don't need timespans for date1 and date 2 as we don't need to say anything about the date; rather, what we need to do is make statement about the nature of the relationship between the entity being described and the date.
+* control fields with a date may be more reliable than a data field with a transcribed date; for example, the transcribed value is often formatted inconsistently 
+* proposed as a useful RDA field for the 008/06-14 mappings: noteOnManifestationStatement
+    * Actually, no, this is a soft-deprecated element
+    * we should use noteOnManifestation
+    * also not useful: publicationStatus, noteOnTimespan, categoryOfTimespan, extensionPlan
+* When the dates in -008 are blank, simply do not map
+* We probably do not need to map 008/06 values at all
+* Not that a detailed date (008/06=e) in date1 and date2 are not possible to accurately interpret in all cases
+* We should open a discussion on Github about this
+    * see [discussion 382](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
 ### Action items
+* Theo continue transform work and simultaneously test MARC-8/UTF-8 encoding issues
 ### Backburner
-* { }
+* Group review of 505 field mappings
+* Discuss further 008/06 through 008/14 using both discussion 382 in Github and some time in next week's meeting
 # October 26, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Crystal, Gordon, Jian, Junghae, Laura, Sita, Theo<br>
