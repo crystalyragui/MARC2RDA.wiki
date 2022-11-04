@@ -23,19 +23,19 @@ Notes: Theo<br>
 * It was noted that MarcEdit has a few ways to convert MARC records to UTF-8. One way includes a plug-in that allows MarcEdit to reach into the save file and perform the conversion. Instructions for this are in the PCC Wikidata Pilot Project documentation
 ### Review 008 Mapping (30 minutes)
 * Discussion started on [dates](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
-* The group discussed 008/06 with special attention on its relation to 006/07 through 006/14
+* The group discussed 008/06 with special attention on its relation to 008/07 through 008/14
 * We can consult with a serials cataloger on this
 * As we are currently working on non-serials, much of these 008 concerns are not something we need to finalize yet
-* OO8/06 = e or i or k or m or n do not necessarily need to be mapped but should be used to interpret date1 i.e. 008/07-120 and date 2 i.e. 008/11-14
+* OO8/06 = e or i or k or m or n do not necessarily need to be mapped but should be used to interpret date1 i.e. 008/07-10 and date 2 i.e. 008/11-14
 * We don't need timespans for date1 and date 2 as we don't need to say anything about the date; rather, what we need to do is make statement about the nature of the relationship between the entity being described and the date.
 * control fields with a date may be more reliable than a data field with a transcribed date; for example, the transcribed value is often formatted inconsistently 
 * proposed as a useful RDA field for the 008/06-14 mappings: noteOnManifestationStatement
     * Actually, no, this is a soft-deprecated element
     * we should use noteOnManifestation
     * also not useful: publicationStatus, noteOnTimespan, categoryOfTimespan, extensionPlan
-* When the dates in -008 are blank, simply do not map
+* When the dates in 008 are blank, simply do not map
 * We probably do not need to map 008/06 values at all
-* Not that a detailed date (008/06=e) in date1 and date2 are not possible to accurately interpret in all cases
+* Note that a detailed date (008/06=e) in date1 and date2 is not possible to accurately interpret in all cases
 * We should open a discussion on Github about this
     * see [discussion 382](https://github.com/uwlib-cams/MARC2RDA/discussions/382)
 ### Action items
