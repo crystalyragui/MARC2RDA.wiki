@@ -9,7 +9,6 @@ Notes: <br>
 ### Discuss treatment of $3 AND $5; specifically, when they appear together.
 * [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
 * Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
-### What do we want to do with $2?
 ### Group review of 505 field mappings
 ### Discuss further 008/06 through 008/14 using both discussion 382 in Github and some time in next week's meeting <br>
 # November 2, 2022 8:00am - 9:30am Pacific Daylight Time
