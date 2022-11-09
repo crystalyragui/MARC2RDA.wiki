@@ -17,8 +17,8 @@ Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
-### Group review of 505 field mappings
-### Discuss further 008/06 through 008/14 using both discussion 382 in Github and some time in next week's meeting <br>
+### Group review of 505 field mappings (35 minutes)
+### Discuss further 008/06 through 008/14 using both discussion 382 in Github (45)
 ### Action items
 ### Backburner
 # November 2, 2022 8:00am - 9:30am Pacific Daylight Time
