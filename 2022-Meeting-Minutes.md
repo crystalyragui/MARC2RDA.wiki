@@ -4,7 +4,7 @@ Present:  <br>
 Absent:  Theo<br>
 Timekeeper: <br>
 Notes: <br>
-### Discuss treatment of $3 AND $5; specifically, when they appear together.
+### Discuss treatment of $3 AND $5; specifically, when they appear together.   Moved to next meeting
 * [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
 * Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
 ### Action Items
