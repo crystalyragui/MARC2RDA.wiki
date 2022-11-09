@@ -1,16 +1,26 @@
+# November 16, 2022 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present:  <br>
+Absent:  Theo<br>
+Timekeeper: <br>
+Notes: <br>
+### Discuss treatment of $3 AND $5; specifically, when they appear together.
+* [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
+* Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
+### Action Items
+### Backburner
 # November 9, 2022 8:00am - 9:30am Pacific STANDARD Time (changes from PDT this week)
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present:  <br>
-Absent:  <br>
+Absent:  Theo<br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
-### Discuss treatment of $3 AND $5; specifically, when they appear together.
-* [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
-* Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
 ### Group review of 505 field mappings
 ### Discuss further 008/06 through 008/14 using both discussion 382 in Github and some time in next week's meeting <br>
+### Action items
+### Backburner
 # November 2, 2022 8:00am - 9:30am Pacific Daylight Time
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Theo, Sita, Crystal, Jian, Junghae, Laura, Gordon (one hour late due to time zone changes) <br>
