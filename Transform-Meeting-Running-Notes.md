@@ -2,6 +2,9 @@
 #### Present: Theo, Zhuo
 0. Anything to add to agenda?
 1. What has Zhuo been working on? Anything of interest while doing that work?
+    * 500, focus on $5; temp solution for $5 | $3
+    * produced code to process every $5 in every MARC records the same way for items
+    * $5 and $3 together will be resolved at next m2R meeting
 2. What has Theo been working on?
     * 336
         * expression information; but when it has a $3, we add note on expression that applies to manifestation!
