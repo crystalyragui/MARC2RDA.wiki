@@ -8,6 +8,7 @@
 2. What has Theo been working on?
     * 336
         * expression information; but when it has a $3, we add note on expression that applies to manifestation!
+            * This should be described as a problem in the ISSUE (not just in the spreadsheet)
         * $2 temporary solution involved <!-- comments -->
     * 245
         * terminal punctuation elimination using replace()
@@ -22,6 +23,7 @@
     * Theo still skipping over $6
     * Summary of what's been coded on m2r-xxx.xsl file using comments
     * Entering notes in spreadsheet for rows coded
+        * THEO SHOULD STOP DOING THIS; instead, every commit should reference the issue#
 ## 2022-11-04
 #### Present: Theo, Zhuo
 0. Anything to add to the agenda?
