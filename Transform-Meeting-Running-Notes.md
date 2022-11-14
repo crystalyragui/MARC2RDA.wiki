@@ -1,5 +1,26 @@
+## 2022-11-14
+#### Present: Theo, Zhuo
+0. Anything to add to agenda?
+1. What has Zhuo been working on? Anything of interest while doing that work?
+2. What has Theo been working on?
+    * 336
+        * expression information; but when it has a $3, we add note on expression that applies to manifestation!
+        * $2 temporary solution involved <!-- comments -->
+    * 245
+        * terminal punctuation elimination using replace()
+        * process a sibling field (in this case the Leader/18) using substring()=  and the appropriate axis, in this case preceding-sibling::
+        * straightforward field to code
+    * 490
+        * used grouping/group-starting-with to handle repeating $a $x $v 
+        * $3 easy to code
+        * output MARC field value including marc subfields as a string
+    * starting 340
+3. General observations (Theo) 
+    * Theo still skipping over $6
+    * Summary of what's been coded on m2r-xxx.xsl file using comments
+    * Entering notes in spreadsheet for rows coded
 ## 2022-11-04
-#### Present: Theo
+#### Present: Theo, Zhuo
 0. Anything to add to the agenda?
     * $3 AND $5 ISSUES. Mint IRI for each $5. When $3 and $5 both appear: is $3, data in $a is mapped to man (note on man) with $3 appended to the end (i.e. applies to); then the item has no description.
     * ACTION ITEM: ADD TO AGENDA IN WEDNESDAY MEETING
