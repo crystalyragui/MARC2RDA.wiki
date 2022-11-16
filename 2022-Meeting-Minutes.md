@@ -1,30 +1,34 @@
 # November 16, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present:  <br>
-Absent:  Theo<br>
+Absent:  <br>
 Timekeeper: <br>
 Notes: <br>
-### Discuss treatment of $3 AND $5; specifically, when they appear together.   
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+### Treatment of $3 AND $5; specifically, when they appear together (20 minutes)   
 * [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
 * Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
-
+### [$2 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/347) (20 minutes)
+### Discuss further 008/06 through 008/14 using both [discussion 382](https://github.com/uwlib-cams/MARC2RDA/discussions/382) and [337](https://github.com/uwlib-cams/MARC2RDA/discussions/337) (40)
+###  
 ### Action Items
 ### Backburner
 # November 9, 2022 8:00am - 9:30am Pacific STANDARD Time (changes from PDT this week)
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:  Laura, Sita, Crystal,  <br>
-Absent:  Theo<br>
+Present: Laura, Sita, Crystal, Adam, Gordon, Junghae, Jian <br>
+Absent: Theo, Zhuo, Sofia <br>
 Timekeeper: Sita<br>
 Notes: Laura <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 Discussion on $3 and $5 occurring together deferred until next week/when Theo is present  
 ### Announcements/Updates (5 minutes)
-Brief discussion of interest in UW projects from an Ex Libris development group which Laura's working group is communicating with.  She cautioned them that BIBFRAME to RDA mapping is 2 years old, not updated with changes to RDA and BIBFRAME, contact Theo if they want more information.
+* Ex Libris development group interested in UW semantic web projects, particularly BF2RDA mapping.  Laura cautioned them that BIBFRAME to RDA mapping is 2 years old, not updated with changes to RDA and BIBFRAME, contact Theo if they want more information.
 ### Group review of 505 field mappings (35 minutes)
-- What is the appropriate entity level for description of an "aggregates" relationship based on a TOC would be.  
+- What is the appropriate entity level for description of an "aggregates" relationship based on a TOC  
 -- Laura thinks the text of the 505 ($a, or $g,$t,$r for Enhanced) should be a note on Expression because all manifestations should have the same contents.  Gordon and Crystal thought Manifestation level.  Did we decide all notes should be Note on Manifestation?  Laura's approach - probably, but case-by-case decision for 5xx.
-- "Aggregates" is an Expression property - is it available at manifestation level?  
-- $r Statement of responsibility field - is like 245 $c.  Gordon didn't think we could do anything with it.  There is a manifestation property "Statement of responsiblity".  Would that be appropriate? - Can't extract WEMI relation to agent - there may be other things besides names in that subfield, and there may be multiple names.  Purpose of mapping $r and $t, enable keyword indexing only in a names or title index. Best we can get from MARC. Some value in that. - but   
+- "Aggregates" is an Expression property - is it available at manifestation level?  No.
+- $r Statement of responsibility field - is like 245 $c.  Gordon didn't think we could do anything with it.  There is a manifestation property "Statement of responsiblity".  Would that be appropriate? - Can't extract WEMI relation to agent - there may be other things besides names in that subfield, and there may be multiple names.  Purpose of mapping $r and $t, enable keyword indexing only in a names or title index. Best we can get from MARC. 
 - If we don't do anything more with $r and $t, possibility to use a sophisticated algorithm/AI down the road to extract titles and names from any TOC note field, but chancy - based on past experience (Laura)  Cost/benefit worth it? Would we risk making inaccurate statements? (Crystal)
 - Gordon - 3R project went beyond traditional part/whole relationships to give semantics. Two distinct relations - Expression (and Manifestation?)  $t title of a work/expression that may be manifested elsewhere than as part of this aggregating work/expression.
 - $g has no semantics - may reflect chapter numbering/location - can't use it outside of the note.
@@ -38,8 +42,7 @@ Need to study these semantics more and see if we can come up with a model that m
 - Crystal - prefer broader date range (e.g. decade) as compared to single uncertain dates.
 - Gordon will provide info about dates in a note on discussion
 - Adam notes that there are URIs in Wikidata for many dates and date ranges (centuries, decades, smaller ranges).  Does this present a possibility?  To what extent for this mapping do we use external data sets?
-
-- SIDE ISSUE  Wikidata place names - disambiguation problem because containing place name/jurisdiction isn't part of the name.  
+-- Wikidata place names - disambiguation problem because containing place name/jurisdiction isn't part of the name.  
 ### Action items
 - Gordon provide more information on dates in the discussion (382)
 - Add 008 dates to agenda next meeting.
