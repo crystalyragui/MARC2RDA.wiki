@@ -11,6 +11,7 @@ Notes: <br>
 * Should we wait for him to finish, look at some output, then schedule another meeting discussion? (Crystal favors)
 * Or, should we put this on the agenda for next week and discuss it before Zhuo is done with his current work?
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+* See [EDTF spec](https://www.loc.gov/standards/datetime/)
 ### Backburner
 ### Action items
 # November 16, 2022 8:00am - 9:30am PST
