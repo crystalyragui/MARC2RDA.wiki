@@ -1,7 +1,22 @@
-# November 16, 2022 8:00am - 9:30am PST
+# November 23, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present:  <br>
 Absent:  <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+### [$5](https://github.com/uwlib-cams/MARC2RDA/discussions/361): May need to revisit the $5 item-minting approach (5 minutes)
+* Zhuo is currently working on the transform with the decision we already made.
+* Should we wait for him to finish, look at some output, then schedule another meeting discussion? (Crystal favors)
+* Or, should we put this on the agenda for next week and discuss it before Zhuo is done with his current work?
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+### Backburner
+### Action items
+# November 16, 2022 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present:  <br>
+Absent:  Junghae, Zhuo<br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
@@ -11,7 +26,6 @@ Notes: <br>
 * Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
 ### [$2 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/347) (20 minutes)
 ### Discuss further 008/06 through 008/14 using both [discussion 382](https://github.com/uwlib-cams/MARC2RDA/discussions/382) and [337](https://github.com/uwlib-cams/MARC2RDA/discussions/337) (40)
-###  
 ### Action Items
 ### Backburner
 # November 9, 2022 8:00am - 9:30am Pacific STANDARD Time (changes from PDT this week)
