@@ -1,7 +1,6 @@
 # November 23, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:  <br>
-Absent:  <br>
+Present: <br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
@@ -16,19 +15,44 @@ Notes: <br>
 ### Action items
 # November 16, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:  <br>
-Absent:  Junghae, Zhuo<br>
-Timekeeper: <br>
-Notes: <br>
+Present: Adam, Theo, Sofia, Sita, Crystal, Laura, Gordon, Jian <br>
+Timekeeper: Sofia<br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
+* SWIB presentation coming up on November 28. Crystal, Zhuo, and Theo will give the presentation.
 ### Treatment of $3 and $5; specifically, when they appear together (20 minutes)   
 * [Discussion 361](https://github.com/uwlib-cams/MARC2RDA/discussions/361) (near the end) contains the most useful discussion of this
 * Transform team believes we mint IRI for each $5 except when $3 and $5 appear in the same field, in which case the value of $a is manifestation information (noteOnManifestation) with $3 appended using boilerplate, but then the item is not described.
+* The following note was considered the most recent recommendation:
+    * rdamd:hasNoteOnMan rdamd:P30162 hasEquipmentOrSystemRequirement "Files for the images of individual pages are encoded in Aldus/Microsoft TIFF Version 6.0 using facsimile- compatible CCITT Group 4 compression" applies to 31-39(1927-1965) at the institution coded NIC.
+* Group agreed the note looked good
+    * Do not mint an IRI for the item; just adding the note on manifestation is sufficient
+* Preferred: if the institution mentioned in $5 was not just a code but a spelled-out name.
+    * Consider: when displaying MARC data, we don't spell-out the name associated with the code, we just display the code.
+* Note: we should take care to not accept this as a solution for evey single $3 + $5. Mappers should take care to make sure the solution works on a field-by-field basis. This also applies to standalone $5 values, as they do not always contain item-level data.
 ### [$2 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/347) (20 minutes)
+* If 340 is the field in question here, note the source of terms is either an RDA vocabulary of an LC vocabulary based on the RDA vocabularies. Thus there are only two valid $2 values.
+* If there are only string values, transform should output a recommendation that the string gets reconciled with an IRI in a one of the two valid vocabularies. We've been using XML comments to stage literal values for reconciliation at a future date.
+* The $2 can only be used to test for LC or RDA using complete codes; using just 'rda' will not produce an adequate test.
+* If there is only a $1, it can be the direct value of the mapped-to RDA property
+* If there is a $0 , tests need to be run to determine if it represents a term from LC or RDA. If the source is an RDA vocabulary, it can be treated as an RWO and become the direct value of the mapped-tp RDA property. If the source is an LC vocabulary, the IRI represents "authority data"; this means it is not an RWO and dereferencing returns a document containing authority data; it is not something useful in the RDA data. However, the IRI in the $0 represents an entry almost certainly in an RDA vocabulary; we can reconcile the authority data to the RDA data, retrieve the RDA IRI and use that IRI as the direct value of the RDA property mapped-to.
+* A complication to string values: when other languages are used. In that case, a language code is appended. $b codes stay constant despite the language. So do IRIs. 
+ * Note: LC terms are quite common due to the abundant use of an OCLC macro in Connexion Client that inserts the LC values for 340.
+* Recommendation: just ignore $2, it's irrelevant
+* Note that the RDA vocabularies are small and reconciliation can be very fast and simple
 ### Discuss further 008/06 through 008/14 using both [discussion 382](https://github.com/uwlib-cams/MARC2RDA/discussions/382) and [337](https://github.com/uwlib-cams/MARC2RDA/discussions/337) (40)
-### Action Items
-### Backburner
+* Group agreed expressing these dates using EDTF would be adequate
+* Timespan IRIs not recommended
+* Reconciling with Wikidata items not recommended
+* Note: open ended end dates can apply, in old RDA, to multipart monographs, serials, or integrating resources; the question was raised whether or not we are mapping for these resources at present. Because the project will be easier to manage oif we do, we are aspiring to map properties that pertain to the above modes of issuance.
+* Note: we should not map obsolete fields. Not everyone has moved on from the obsolete fields. When publishing the mapping we should make it clear that we assume obsolete fields ro nor need to be be processed.
+* At the meeting, the 008 spreadsheet was edited to reflect the recommended mapping. We only accounted-for 008 values for positions 7-14 based on position 6, and made efforts to record the correct EDTF representation. 
+### Action Items: 
+* Theo and Zhuo continue to code
+### Backburner: 
+* return to representation of 008 dates
+* reconsider the decision to mint IRIs for items every time a $5 appears
 # November 9, 2022 8:00am - 9:30am Pacific STANDARD Time (changes from PDT this week)
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Laura, Sita, Crystal, Adam, Gordon, Junghae, Jian <br>
