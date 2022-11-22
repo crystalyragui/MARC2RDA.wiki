@@ -1,3 +1,14 @@
+## 2022-11-22
+#### Present: Theo, Zhuo
+0. Anything from Zhuo?
+    - Can I use any data as examples at the presentation? Yes?
+    - Did we decide on filler, i.e. BSR data? We decided against.
+    - Expression data in test set: not enough?
+        - minimum data for RDA entity title, access point, identifier; should we create that minimum? YES; LET'S ADD IDENTIFIERS FOR WORK AND EXPRESSION; THAT WILL JUST BE THE ALMA ID
+           - DONE AT MEETING
+    - Title problem: a terminal "/" lingers for 245 at P30134
+    
+
 ## 2022-11-14
 #### Present: Theo, Zhuo
 0. Anything to add to agenda?
