@@ -5,10 +5,13 @@ Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
-### [$5](https://github.com/uwlib-cams/MARC2RDA/discussions/361): May need to revisit the $5 item-minting approach (5 minutes)
-* Zhuo is currently working on the transform with the decision we already made.
-* Should we wait for him to finish, look at some output, then schedule another meeting discussion? (Crystal favors)
-* Or, should we put this on the agenda for next week and discuss it before Zhuo is done with his current work?
+* [SWIB presentation](https://swib.org/swib22/programme.html) is this Monday at 7:30am PST
+### [$5](https://github.com/uwlib-cams/MARC2RDA/discussions/361): May need to revisit the $5 item-minting approach (10 minutes)
+* Zhuo has coded the transform based on the decision we already made. Should we look at some output and discuss next week?
+* The problem is: We decided we would mint items for each occurrence of $5, with the understanding that this would potentially create more items than exist in reality.
+* We discovered, in the case of $5 and $3 occurring together, that we would indeed be minting more items than the data really calls for. 
+* If the number of items we create is not going to be accurate (we never thought it would be), should we just avoid minting them? If we do that, we will need to re-work our approach to $5. 
+* For the sake of time management, Crystal proposes that we think about and discuss this issue over the next week, and come back with some thoughts for a discussion during the next meeting.
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
 * See [EDTF spec](https://www.loc.gov/standards/datetime/)
 ### Backburner
@@ -30,7 +33,7 @@ Notes: Theo<br>
     * Do not mint an IRI for the item; just adding the note on manifestation is sufficient
 * Preferred: if the institution mentioned in $5 was not just a code but a spelled-out name.
     * Consider: when displaying MARC data, we don't spell-out the name associated with the code, we just display the code.
-* Note: we should take care to not accept this as a solution for evey single $3 + $5. Mappers should take care to make sure the solution works on a field-by-field basis. This also applies to standalone $5 values, as they do not always contain item-level data.
+* Note: we should take care to not accept this as a solution for every single $3 + $5. Mappers should take care to make sure the solution works on a field-by-field basis. This also applies to standalone $5 values, as they do not always contain item-level data.
 ### [$2 mapping](https://github.com/uwlib-cams/MARC2RDA/issues/347) (20 minutes)
 * If 340 is the field in question here, note the source of terms is either an RDA vocabulary of an LC vocabulary based on the RDA vocabularies. Thus there are only two valid $2 values.
 * If there are only string values, transform should output a recommendation that the string gets reconciled with an IRI in a one of the two valid vocabularies. We've been using XML comments to stage literal values for reconciliation at a future date.
