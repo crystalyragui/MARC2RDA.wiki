@@ -1,8 +1,8 @@
 # November 23, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Timekeeper: <br>
-Notes: <br>
+Present: Crystal, Gordon, Sita, Sofia, Theo <br>
+Timekeeper: Sofia<br>
+Notes: Theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
 * [SWIB presentation](https://swib.org/swib22/programme.html) is this Monday at 7:30am PST
@@ -12,9 +12,22 @@ Notes: <br>
 * We discovered, in the case of $5 and $3 occurring together, that we would indeed be minting more items than the data really calls for. 
 * If the number of items we create is not going to be accurate (we never thought it would be), should we just avoid minting them? If we do that, we will need to re-work our approach to $5. 
 * For the sake of time management, Crystal proposes that we think about and discuss this issue over the next week, and come back with some thoughts for a discussion during the next meeting.
+* :loudspeaker: Group agreed to carry into next week, with the following observations:
+    * "potentially creating more items than exist in reality" is a problem for many entities; we will see the problem recur with aggregates; it is a problem endemic to transforming MARC data; it is a problem in linked data in general
+    * given that the problem is ubiquitous, we can feel certain solutions will abound, especially if money is involved; we even see de-dupe specialists as a significant part of work in linked data environments
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
 * See [EDTF spec](https://www.loc.gov/standards/datetime/)
+* :loudspeaker: Agreed: 
+    * when status="not mapped" it's preferred to have "RDA Registry URL" empty
+    * when the date is unknown, that is not a date; a note (P30137) should be created with a value something like "date of publication unknown"
+    * All notes are unstructured
+    * Recommended pre-processing: before running the transform, remove "u" from 008 (blank is the most sensible value)
+    * copyright date goes into a note
+    * legal information is out of scope for RDA; perhaps it's circulation information
+* :loudspeaker: During the meeting, many edits were made in the 008 spreadsheet for the positions 07-14, all "Date 1" and "Date 2" values were finalized, with almost all mapping info associated with the "Date 1", enabling us to delete almost all "Date 2" from the mapping; see the spreadsheet for detail 
+* :loudspeaker: Recommended: people writing the transformation code add information to spreadsheets if excluded and pertinent to users of the mapping (but should not change any mapping recommendations)
 ### Backburner
+* revisit the $5 item-minting approach
 ### Action items
 # November 16, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
