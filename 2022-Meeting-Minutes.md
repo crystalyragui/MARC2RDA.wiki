@@ -1,3 +1,14 @@
+# November 30, 2022 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: Adam, Gordon <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+### [$5](https://github.com/uwlib-cams/MARC2RDA/discussions/361)(10 minutes)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+* See [EDTF spec](https://www.loc.gov/standards/datetime/)
 # November 23, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Sita, Sofia, Theo <br>
