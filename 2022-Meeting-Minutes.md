@@ -1,15 +1,42 @@
-# November 30, 2022 8:00am - 9:30am PST
+# December 7, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: <br>
-Absent: Adam, Gordon <br>
+Absent: <br>
 Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
+### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(40 minutes)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+* Questions from last week:
+    * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
+    * Is target audience code in 008 a manifestation or expression property, or both? 
+    * When target audience character position is blank, should we default to "general" because of common practice to leave blank, or make no statement? 
+### Action items
+### Backburner  
+# November 30, 2022 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Crystal, Jian, Junghae, Laura, Sita, Sofia<br>
+Absent: Adam, Gordon, Theo, Zhuo <br>
+Timekeeper: Crystal<br>
+Notes: Crystal<br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+* SWIB presentation happened Monday
+* Sofia had completed 260/4 copyright date update to mapping in October. Zhuo/Theo did mapping in September, Crystal will check with them that mapping matches transform
 ### [$5](https://github.com/uwlib-cams/MARC2RDA/discussions/361)(10 minutes)
+* Our previous decision stands regarding minting items. This decision may not be appropriate in every circumstance, and mappers should note when the mapping should not mint an item for a $5 and make note 
 ### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(5)
 * Can someone review discussion so far, make up a summary of "where we are now" for discussion next week when Adam and Gordon are here?
+* Need concise review of where we are in this discussion and what decisions need to be made to facilitate discussion next week. Crystal will ask Laura to do this, and if she is too busy Sofia volunteered to do it and Crystal will send her an email
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+* "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property? Need to check with Gordon to make sure we're understanding RDA properly here.
+* When illustration code values/equivalents are not present in RDA VES, used LOC vocabulary. We probably wouldn't do this in original RDA cataloging, but in an effort not to lose MARC data this seems appropriate.
+* Is target audience code in 008 a manifestation or expression property, or both? Additionally, when this character position is blank, should we default to "general" because of common practice to leave blank, or make no statement?  
+### Action items
+* Check 260/4 copyright transform (CY)
+* Figure out who will summarize 505 for next week (CY)
+* Summarize 505 for next week (LA or SZ)
 # November 23, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Gordon, Sita, Sofia, Theo <br>
