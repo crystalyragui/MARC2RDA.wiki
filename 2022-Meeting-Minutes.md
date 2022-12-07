@@ -6,8 +6,9 @@ Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
-### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(40 minutes)
-### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(50 minutes)
+* [Summary document](https://docs.google.com/document/d/1B0r2vQ2IS_ujO3vghTPvAQ0gg4VqYParsamtFDb7DSk/edit?usp=sharing)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * Questions from last week:
     * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
     * Is target audience code in 008 a manifestation or expression property, or both? 
