@@ -6,6 +6,7 @@ Timekeeper: <br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
+* UW MLIS student Alice Chung to join us in January, helping us with the BSR milestone for her master's capstone project
 ### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(50 minutes)
 * [Summary document](https://docs.google.com/document/d/1B0r2vQ2IS_ujO3vghTPvAQ0gg4VqYParsamtFDb7DSk/edit?usp=sharing)
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
