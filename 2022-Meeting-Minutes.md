@@ -1,22 +1,35 @@
-# December 7, 2022 8:00am - 9:30am PST
+# December 7, 2022 8:00am - 9:30am PST --> _notes not yet complete (tg, 2022-12-07)_
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: <br>
-Timekeeper: <br>
+Present: sita, theo, crystal, laura, junghae, adam, benjamin, gordon, jian<br>
+Timekeeper: sita<br>
 Notes: <br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
 * UW MLIS student Alice Chung to join us in January, helping us with the BSR milestone for her master's capstone project
 ### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184)(50 minutes)
 * [Summary document](https://docs.google.com/document/d/1B0r2vQ2IS_ujO3vghTPvAQ0gg4VqYParsamtFDb7DSk/edit?usp=sharing)
+* conclusion of meeting discussion:
+    * MARC 505 "enhanced": how should we map it?
+        * create RDA entities and use entity-specific properties?
+        * just map it all to a note?
+        * let's think about it for a week and vote at the next meeting, December 14.
+    * we would like to see a visualization of the model where 505-enhanced is mapped to RDA entities
+        * Let's take the time to produce that in detail if we accept that option (rather than the 505-as-note option)
+        * However if the team can provide complicated enhanced-505s, Gordon may have time to create the diagram
+* discussion included
+    
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * Questions from last week:
     * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
     * Is target audience code in 008 a manifestation or expression property, or both? 
     * When target audience character position is blank, should we default to "general" because of common practice to leave blank, or make no statement? 
 ### Action items
-### Backburner  
-# November 30, 2022 8:00am - 9:30am PST
+* Team should contemplate the 505 options in preparation for the next meeting on December 14, where we will take a vote
+* Team should provide Gordon with examples of MARC-505-enhanced that he may diagram
+### Backburner 
+* Next week: vote on what to do about MARC-505-enhanced
+* If available, review a diagram of MARC-505-enhanced example(s) mapped to RDA entities 
+# November 30, 2022, 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Jian, Junghae, Laura, Sita, Sofia<br>
 Absent: Adam, Gordon, Theo, Zhuo <br>
