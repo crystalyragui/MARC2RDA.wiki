@@ -17,7 +17,13 @@ Notes: <br>
         * Let's take the time to produce that in detail if we accept that option (rather than the 505-as-note option)
         * However if the team can provide complicated enhanced-505s, Gordon may have time to create the diagram
 * discussion included
-    
+    *  Summary document: "What is the appropriate entity level for description of an aggregates relationship based on a contents note?" The group preferred manifestation.
+    * 505 $r cannot be reliably mapped to any RDA property; similarly, the entity type cannot be discerned
+    * Purpose of $r and $t: 505 $r and $t are currently useful for identifying specific works/expressions; treating these subfield values as the values of a single manifestation property strips away the utility of this data. Current information systems use various approaches, like "keyword indexing" and "browse indexing", to make $r and $t data useful as some kind of agent and title information, whereas our current mapping makes no effort to recognize the entities implicit in $r and $t.
+    * when modelling for MARC-to-RDA, there are more ways than one to implement the aggregate model. However, there's only one that makes sense: describing the expressions embodied in the aggregate manifestation, but ignoring the aggregating expression. There is not enough information in a MARC record to generate an aggregating expression. As a result, there will be no need to use the shortcut property "aggregates" P20319. An aggregating work is possible but not from the 505 note; overall title values will be useful for the aggregating work. 
+        * complication: all $t do not necessarily represent a single expression; they could represent, for example, chapters.
+        * another possible implementation of the aggregate model (but not a recommended approach for MARC-to-RDA) would be an aggregating expression approach, where we don't describe the aggregated expressions; on the other hand, we would describe the aggregating expression. That description appears to be only an appellation, however, and is useless; the aggregating work description would be more useful. In this case, it makes sense to use the shortcut "has work manifested" P30135.
+        * yet another implementation: a hybrid where there is a full description of all aggregated and aggregating works/expressions. However there doesn't seem to be enough information in a MARC record to discern the entities that would need to be described, as well as a lack of descriptive information even if we could discern those entities.
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * Questions from last week:
     * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
