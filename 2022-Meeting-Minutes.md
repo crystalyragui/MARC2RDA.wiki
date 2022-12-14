@@ -1,15 +1,64 @@
 # December 14, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Absent: Gordon <br>
-Timekeeper: <br>
-Notes: <br>
+Present: Crystal Yragui, Sita Bhagwandin, Sofia Zapounidou, Theodore Gerontakos, Laura Akerman, Adam Schiff, Junghae Lee, Jian Ping Lee, Benjamin Riesenberg<br>
+Absent: Gordon Dunsire<br>
+Timekeeper: Sofia Zapounidou<br>
+Notes: Benjamin Riesenberg<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
 * Availability on the 21st and 28th? If most are unavailable, we can have optional working meetings where we just do mapping review and don't make huge decisions?
-### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184) (20 minutes)
-* Should we map $t and $r to aggregated entities and statements of responsibility related to the larger manifestation, or map the whole field as a note on manifestation? Can revisit either mapping once we tackle aggregates.
-### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (60 minutes)
+### 505 Enhanced Contents Note Mapping
+
+#### Should we map $t and $r to aggregated entities and statements of responsibility related to the larger manifestation, or map the whole field as a note on manifestation? Can revisit either mapping once we tackle aggregates.
+
+- See [505 formatted contents note #184](https://github.com/uwlib-cams/MARC2RDA/issues/184)
+- Should we revisit this decision after more discussion about aggregates?
+- Presentation/slides from [a recent EuRIG meeting](http://www.rda-rsc.org/node/725) may be helpful with regard to aggregates, Laura recommends viewing these materials
+- It is not always the case that we have the contents of an aggregate manifestation in the 505
+- And, even when there *is* a *real* aggregate manifestation, there might not be a 505
+- Thus, I don't think we can do this; I think the safest thing to do is a note on the manifestation 
+- Taking a vote:
+	- Yes: Map 505 to aggregated entities in the manifestation [CHECK]
+	- NO: just map 505 as a note on manifestation 
+- Unanimous NO 
+- Note that Laura has provided language in the issue which might be helpful in explaining the decision not to map the 505
+	- The 505 isn't always an aggregate, even when a MARC record is enhanced!
+	- We don't want to, for example, model expressions for each chapter! Etc.
+
+### 008 Mapping Review
+***See [008 spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)***
+#### 24-27 / Nature of contents / '2' / Offprints
+- This would be a manifestation element, not a work element!?
+- Could be thought of as genre/category (work), but this doesn't seem quite right
+- Yeah, this is not a category of work, it's a category of manifestation 
+- m/P30335 has category of manifestation 
+- Offprint(s) is not in any RDA value vocab 
+- BUT id.loc.gov should have a URI, see MARC Genre Terms - offprint - http://id.loc.gov/vocabulary/marcgt/off
+- Applying this mapping pattern\*\* for (most/all) **24-27 / Nature of contents** mappings 
+	- Calendars
+	- Comics/graphic novels
+	- ...(29 rows in spreadsheet)
+
+
+> \*\* `<> <m/P30335 has category of [work/manifestation]> <[MARC Genre Terms Scheme](http://id.loc.gov/vocabulary/marcgt) value> .` Recording method = identifier. NOTE that some MARC genre terms should be applied as 'category of work' and some as 'category of manifestation' 
+
+- What to do about obsolete values such as `h: Handbooks`?
+	- Leave in mapping? 
+	- No harm in mapping it to the appropriate MARCGT, as code hasn't been repurposed 
+
+- BUT these MARC Genre Term IRIs are resources typed as madsrdf:Authority and skos:Concept 
+	- There is no object property for this
+	- There was discussion about whether the IRI values for these elements should be 'stringified'...
+	- But, the MARC Genre Terms are typed as madsrdf:Authority and skos:Concept
+	- RDA would view the MARCGT IRIs as either/both an authority or rwo (because they are typed as above)...
+	- Is this an incorrect modelling approach by LC? Are they breaking the rules by double-typing in this way?
+	- A skos:Concept is a concept in a concept scheme, which *is a document* (part of a thesaurus), (but  that skos:Concepts are often used as 'real-world' concepts?)
+	- Going into the realm of the theoretical
+		- Much discussion about when a given IRI should be considered to represent a real-world object 
+		- Discussion about what the requirements are to use the identifier recording method, and what it means for an identifier to be dereferenceable - what are the technical requirements to be 'dereferenceable'??
+		- One interpretation: Dereferencing without a redirect as a document means that the identifier does not represent a RWO, if an IRI *redirects* to a document, then it represents a real-world object 
+		- URI FAQs PCC task force...
+	- But really, if we have an identifier (regardless of the technical details of how the IRI dereferences) we should use it as an identifier in our data!?
 ### Action items
 ### Backburner
 # December 7, 2022 8:00am - 9:30am PST
