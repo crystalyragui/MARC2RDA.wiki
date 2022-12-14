@@ -24,6 +24,11 @@ Notes: <br>
         * complication: all $t do not necessarily represent a single expression; they could represent, for example, chapters.
         * another possible implementation of the aggregate model (but not a recommended approach for MARC-to-RDA) would be an aggregating expression approach, where we don't describe the aggregated expressions; on the other hand, we would describe the aggregating expression. That description appears to be only an appellation, however, and is useless; the aggregating work description would be more useful. In this case, it makes sense to use the shortcut "has work manifested" P30135.
         * yet another implementation: a hybrid where there is a full description of all aggregated and aggregating works/expressions. However there doesn't seem to be enough information in a MARC record to discern the entities that would need to be described, as well as a lack of descriptive information even if we could discern those entities.
+    * likely best approach to 505 is to map it to some kind of note; if we try to generate entities from the 505, we'll often create entities where there are none, especially generation of expressions when there is no expression.
+    * good rule: don't base any mapping decisions on the behavior of an information system (like Primo, for example)
+    * Two difficult 505 fields were singled out in the following records:
+        * https://lccn.loc.gov/2019452607
+        * https://lccn.loc.gov/2020445846
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * Questions from last week:
     * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
