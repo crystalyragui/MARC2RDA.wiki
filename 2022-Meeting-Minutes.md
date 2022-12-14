@@ -1,8 +1,20 @@
+# December 14, 2022 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Absent: Gordon <br>
+Timekeeper: <br>
+Notes: <br>
+### Review Agenda & Volunteer for Roles (5 minutes)
+### Announcements/Updates (5 minutes)
+* Availability on the 21st and 28th? If most are unavailable, we can have optional working meetings where we just do mapping review and don't make huge decisions?
+### [505 Enhanced Contents Note Mapping](https://github.com/uwlib-cams/MARC2RDA/issues/184) (20 minutes)
+* Should we map $t and $r to aggregated entities and statements of responsibility related to the larger manifestation, or map the whole field as a note on manifestation? Can revisit either mapping once we tackle aggregates.
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (60 minutes)
 # December 7, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: sita, theo, crystal, laura, junghae, adam, benjamin, gordon, jian<br>
 Timekeeper: sita<br>
-Notes: <br>
+Notes: theo<br>
 ### Review Agenda & Volunteer for Roles (5 minutes)
 ### Announcements/Updates (5 minutes)
 * UW MLIS student Alice Chung to join us in January, helping us with the BSR milestone for her master's capstone project
