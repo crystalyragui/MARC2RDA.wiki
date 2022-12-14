@@ -48,7 +48,7 @@ Notes: <br>
 * Team should contemplate the 505 options in preparation for the next meeting on December 14, where we will take a vote
 * Team should provide Gordon with examples of MARC-505-enhanced that he may diagram
 ### Backburner 
-* Next week: vote on what to do about MARC-505-enhanced
+* Next week: vote on what to do about MARC-505: just output a note or a note plus created entities?
 * If available, review a diagram of MARC-505-enhanced example(s) mapped to RDA entities 
 * Resume reviewing 008 spreadsheet at "Nature of contents"
 # November 30, 2022, 8:00am - 9:30am PST
