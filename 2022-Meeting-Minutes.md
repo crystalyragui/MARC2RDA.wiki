@@ -35,13 +35,22 @@ Notes: <br>
         * :loudspeaker: Yes, can use IRI as value. Use the canonical property though.
         * discussion: the representation of this property was guided by the distinction between attribute elements and relationship elements; the former represent inherent characteristics of an RDA entity and the value is either structured, unstructured, or and identifier; the latter represents a relationship between two RDA entities with a value that is an IRI. However, attribute elements can have values that are IRIs, it's fine, but the property will have to be the canonical property, as there is no object property. Note that the LRM states that the attribute/relationship distinction is blurry; it might have been better to avoid the distinction altogether in RDA. Also note that object and datatype subproperties are conveninces for developers, allowing the elimination of a propcessing step (auto-detecting values that are IRIs or literals). It is not disastrous to forget about datatype/object properties and use canoncical poroperties. 
     * Is target audience code in 008 a manifestation or expression property, or both? 
+        * :loudspeaker: It is both. The trend is to consider it an expression property; it's usually about the content not the carrier. However, in our mapping, we are on shaky ground with intended audience. If we simply output an equivalence match, we will necessarily create some false data. Plus it involves categorizing people, and that is a danger zone.
+        * :loudspeaker: The group favors mapping to expression and hoping for the best.
     * When target audience character position is blank, should we default to "general" because of common practice to leave blank, or make no statement? 
+        * :loudspeaker: The group agrees: make no statement. 
+        * :loudspeaker: For target audience, ignore "Unknown or not specified", "No attempt to code", "Specialized", and "General." All other values can be mapped.
+    * 008 activities and discussion continued at the meeting:
+        * Opened 008 spreadsheet and marked "delete" all intended audience of manifestation rows.
+        * In spreadsheet, marked "not mapped" all the target audience values we want to ignore, as indicated above.
+        * Left off at 008 "Nature of contents" 
 ### Action items
 * Team should contemplate the 505 options in preparation for the next meeting on December 14, where we will take a vote
 * Team should provide Gordon with examples of MARC-505-enhanced that he may diagram
 ### Backburner 
 * Next week: vote on what to do about MARC-505-enhanced
 * If available, review a diagram of MARC-505-enhanced example(s) mapped to RDA entities 
+* Resume reviewing 008 spreadsheet at "Nature of contents"
 # November 30, 2022, 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal, Jian, Junghae, Laura, Sita, Sofia<br>
