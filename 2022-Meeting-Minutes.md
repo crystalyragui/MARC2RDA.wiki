@@ -32,6 +32,8 @@ Notes: <br>
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * Questions from last week:
     * "has language of expression" does not list an object property in the RDA registry. There is also no range. Real-world assumption = can use IRI from LOC vocabulary as value of the property?
+        * :loudspeaker: Yes, can use IRI as value. Use the canonical property though.
+        * discussion: the representation of this property was guided by the distinction between attribute elements and relationship elements; the former represent inherent characteristics of an RDA entity and the value is either structured, unstructured, or and identifier; the latter represents a relationship between two RDA entities with a value that is an IRI. However, attribute elements can have values that are IRIs, it's fine, but the property will have to be the canonical property, as there is no object property. Note that the LRM states that the attribute/relationship distinction is blurry; it might have been better to avoid the distinction altogether in RDA. Also note that object and datatype subproperties are conveninces for developers, allowing the elimination of a propcessing step (auto-detecting values that are IRIs or literals). It is not disastrous to forget about datatype/object properties and use canoncical poroperties. 
     * Is target audience code in 008 a manifestation or expression property, or both? 
     * When target audience character position is blank, should we default to "general" because of common practice to leave blank, or make no statement? 
 ### Action items
