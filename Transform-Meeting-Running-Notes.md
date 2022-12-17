@@ -1,12 +1,14 @@
 ## 2022-11-22
-#### Present: Theo, Zhuo
+#### Present: Theo? Zhuo? Benjamin?
 0. Anything from Zhuo?
-    - Can I use any data as examples at the presentation? Yes?
-    - Did we decide on filler, i.e. BSR data? We decided against.
-    - Expression data in test set: not enough?
-        - minimum data for RDA entity title, access point, identifier; should we create that minimum? YES; LET'S ADD IDENTIFIERS FOR WORK AND EXPRESSION; THAT WILL JUST BE THE ALMA ID
-           - DONE AT MEETING
-    - Title problem: a terminal "/" lingers for 245 at P30134
+1. Small project: record directions for $3 handling. Proposal:
+    - write transformation code for a few $3's
+    - record what we did in Discussion 353
+    - pull it all together and create a $3 decision in the decisions index
+    - timeline: get this done before the end of January
+    - what's good about this: we can encounter a few $3's and record how we processed them based on what's in each spreadsheet and Discussion 353; we can record our field-specific processing of $3 in Discussion 353 so that anything unwise can be discussed by the overall group
+    - what's not so good: the delay in deciding will result in varied approaches in the spreadsheets.
+2. 
     
 
 ## 2022-11-14
