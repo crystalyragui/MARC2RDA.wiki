@@ -2,7 +2,7 @@
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 * This is an optional mapping review meeting. Happy Holidays everyone!
 ### Announcements/Updates
-* IFLA Update Webinar [registration](https://us06web.zoom.us/webinar/register/WN_GlI0yJODTMCAo0sYrbQ5TQ?) open and free.
+* IFLA ISBD Update Webinar [registration](https://us06web.zoom.us/webinar/register/WN_GlI0yJODTMCAo0sYrbQ5TQ?) open and free.
 * No meeting next week
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 # December 14, 2022 8:00am - 9:30am PST
