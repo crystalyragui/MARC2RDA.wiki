@@ -1,10 +1,21 @@
 # December 21, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: Crystal, Sita, Laura, Gordon, Jian, Zhuo
 * This is an optional mapping review meeting. Happy Holidays everyone!
 ### Announcements/Updates
 * IFLA ISBD Update Webinar [registration](https://us06web.zoom.us/webinar/register/WN_GlI0yJODTMCAo0sYrbQ5TQ?) open and free.
 * No meeting next week
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
+* Continued discussion on id.loc vocabularies for 008 and their RWO status/linked data usability, as we can't really move forward with 008 review until we make a decision
+* GD: Concepts are RWO's. Confusing, though, due to lack of definition of RWO by W3C. Term derived from concept that an IRI is a representation rather than a label. What's represented = IRI. The "real world" includes intellectual reality. A RWO is any resource referenced by an IRI.
+    * Authority file is not the same as a thesaurus. SKOS was built initially for thesauri
+    * id.loc vocabulary entities include a mix of entity and data provenance. Their inclusion of blank notes indicates a closed-world assumption, which isn't really what this project is about. How can applications know what to make of things like these, defined as MADS authorities and SKOS concepts?
+    * Unstructured descriptions are really only useful for keyword indexing. Structured descriptions are better where applicable, if we use provenance to point to the source of the terms
+    * Preferred value formats in order of usefulness: IRI, identifier, structured description, unstructured description
+    * Should we use Open Metadata Registry IRI's rather than the id.loc ones here? Since they don't include MADS or blank node stuff? This seems like a nice solution for vocabularies like this, when the vocabularies are created around the MARC standard but don't serve our needs, but not for external-to-MARC vocabularies which are pointed to directly in metadata such as LCNAF, LCSH, etc. Basically, MARC code lists at id.loc when they're not clearly defined and usable and open-worldly
+* Crystal will check with Theo: Can we clone 007 and 008 MARC vocabularies from OMR, update them according to current MARC standard, publish and host as UWL Semantic Web vocabularies?
+### Action Items
+* Crystal will check with Theo on OMR vocabs
 # December 14, 2022 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Crystal Yragui, Sita Bhagwandin, Sofia Zapounidou, Theodore Gerontakos, Laura Akerman, Adam Schiff, Junghae Lee, Jian Ping Lee, Benjamin Riesenberg<br>
