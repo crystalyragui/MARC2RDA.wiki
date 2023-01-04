@@ -7,7 +7,7 @@ Absent: <br>
 * Open Metadata Registry vocabularies and values at UW: discussion in progress
 * Until then, what to record for values? Use OMR URI's?
 
-### [630 mapping questions] (https://docs.google.com/spreadsheets/d/1J9eYXxnsEBiuzG4PcrPNL1Fk5JUQGLBAmAJGp6gtp5Q/edit#gid=806468288)
+### [630 mapping questions](https://docs.google.com/spreadsheets/d/1J9eYXxnsEBiuzG4PcrPNL1Fk5JUQGLBAmAJGp6gtp5Q/edit#gid=806468288)
 * Work-related subfields. Confirm $a $d $n $p $k
 * Expression-related subfields. Confirm $h $l $m $o $r $s
 * Manifestation-related subfields. Confirm $f
