@@ -27,12 +27,20 @@ Absent: Alice, Benjamin, Theo, Zhuo<br>
     * We can't tell the difference between what describes a whole and what describes a part in 008/24-27
     * RDA modeling doesn't fit with legacy practice here, and has been left very vague on purpose
     * there are guidelines for entry for some things that make whole/part context clearer [example](https://www.loc.gov/marc/bibliographic/bd008b.html)
+    * check the [OCLC page](https://www.oclc.org/bibformats/en/fixedfield/cont.html) to determine if value is used to categorize the whole work or some of its contents
+    * If the property "category of work" is not used, the 008 24-27 info will probably be mapped as "note on manifestation"
 ### [630 mapping questions](https://docs.google.com/spreadsheets/d/1J9eYXxnsEBiuzG4PcrPNL1Fk5JUQGLBAmAJGp6gtp5Q/edit#gid=806468288) (40 minutes)
 * Work-related subfields. Confirm $a $d $n $p $k
+    * Confirmed
 * Expression-related subfields. Confirm $h $l $m $o $r $s
+    * Confirmed
 * Manifestation-related subfields. Confirm $f
+    * f can be considered as an Expression-related subfield. If we would like more precise mapping then 040$e must be considered. 
+    * If 040$e=aacr, then 630$f is a Manifestation-related subfield, 
+    * if 040$e=rda, then 630$f is an Expression-related subfield
 * Concept/Topic-related subfields. Confirm $v $x $y $z
 * Not sure of $g, $k (depending on existence of $l??)
+    * $g is not used in PCC. Probably do not map.
 * Use of $4 as condition
 ### 585 Exhibitions note
 * Group reviewed Laura's mapping, and it is ready for transformation.
