@@ -26,7 +26,7 @@
     - The metadata work in Zhuo's example is reification of a statement describing a particular item, enabling him to say something about that statement. The problem, as Theo understood, is that the metadata expression needs to be linked to a metadata manifestation that actually exists. This was all addressed in the github repo in issue 225 for field 561. Theo will start reviewing and see if he can imagine some XSLT ways to resolve the problem.
     - Zhuo will not be working on 561 this week so the metadata work/exp/man problem will not be resolved this week
     - the sinopia templates project also is struggling with an implementation of RDA reification; it may be good to see what's going on there
-    - Theo says this is as new problem we are tackling and that we should write an article of some type describing the problem and our solution.
+    - Theo says this is a new problem we are tackling and that we should write an article of some type describing the problem and our solution.
 
 ## 2022-11-22
 #### Present: Theo? Zhuo? Benjamin?
