@@ -1,7 +1,8 @@
 ## 2023-01-05
-#### Present:
+#### Present: Theo
 0. Anything from Zhuo?
-1. Review current state of m2r.xsl
+    - nothing in particular
+1. Review current state of m2r.xsl -- reviewed and made some minor changes to apply-templates with mode=ite
 2. Theo will "finish" work on 245 next
     - currently seem to be errors in the xsl:when conditions
     - some punctuation still not accocounted-for
@@ -12,6 +13,7 @@
             - if at the XXX field with $6, we can situate in the applicable template
             - if at the 880, we'll likely reference every template that applies, not all of which will be named
             - Theo thinks we need to code at XXX, not 880
+                - Zhuo agrees; we'll go forward with this approach to 880
         - $7 
             - issue 358 is empty ; a little content in issue 380, specifically that OCLC has not yet accounted-for $7 so we can punt; however, now (2022-01-05) OCLC has in fact listed $7
             - TG's proposal: let's continue to punt; when the group makes a decision on $7, we'll do a sweep through all fields with a $7 (ugh!)
