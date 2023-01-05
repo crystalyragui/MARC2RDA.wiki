@@ -2,6 +2,22 @@
 #### Present:
 0. Anything from Zhuo?
 1. Review current state of m2r.xsl
+2. Theo will work on 245 next
+    - currently seem to be errors in the xsl:when conditions
+    - some punctuation still not accocounted-for
+    - Theo will comb through and search for other errors; will create a 245 "dummy.xml"
+    - currently transform claims these are the fields not yet accounted-for:
+        - $3 : no $5 in 245; thus:
+            - code with appropriate boilerplate (as dicumented in discussion 353)
+            - pertinent docs in git repo:  discussion 353; there's nothing in decisions; nothing in the issue 346; am I forgetting another document somewhere in the repo?
+        - $6 : should we process at 880 or at 245 (i.e. XXX)?
+            - if at the XXX field with $6, we can situate in the applicable template
+            - if at the 880, we'll likely reference every template that applies, not all of which will be named
+            - Theo thinks we need to code at XXX, not 880
+        - $7 
+            - issue 358 is empty ; a little content in issue 380, specifically that OCLC has not yet accounted-for $7 so we can punt; however, now (2022-01-05) OCLC has in fact listed $7
+            - TG's proposal: let's continue to punt; when the group makes a decision on $7, we'll do a sweep through all fields with a $7 (ugh!)
+        - $8 (We will not map $8 until a use case is provided. 2022-07-14)
 
 ## 2022-11-22
 #### Present: Theo? Zhuo? Benjamin?
