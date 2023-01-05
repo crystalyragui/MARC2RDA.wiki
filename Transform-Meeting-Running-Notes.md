@@ -2,7 +2,7 @@
 #### Present:
 0. Anything from Zhuo?
 1. Review current state of m2r.xsl
-2. Theo will work on 245 next
+2. Theo will "finish" work on 245 next
     - currently seem to be errors in the xsl:when conditions
     - some punctuation still not accocounted-for
     - Theo will comb through and search for other errors; will create a 245 "dummy.xml"
