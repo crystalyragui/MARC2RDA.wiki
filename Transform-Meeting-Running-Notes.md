@@ -17,8 +17,16 @@
         - $7 
             - issue 358 is empty ; a little content in issue 380, specifically that OCLC has not yet accounted-for $7 so we can punt; however, now (2022-01-05) OCLC has in fact listed $7
             - TG's proposal: let's continue to punt; when the group makes a decision on $7, we'll do a sweep through all fields with a $7 (ugh!)
+            - also note: in most spreadsheets, $7 is not even there; somebody will have to enter in spreadsheets
+            - data provenance will require reification in RDA and will be a difficult solution for us!
+            - Zhuo agrees we should postpone coding the $7
         - $8 (We will not map $8 until a use case is provided. 2022-07-14)
-3. Anything else?
+3. Anything else? 
+    - minimum description of a metadata work: need generated ID and link to exp; exp with exp ID and link to man (the rdf file in the original description set) for which we should mint an IRI. How? This is needed in 561. 
+    - The metadata work in Zhuo's example is reification of a statement describing a particular item, enabling him to say something about that statement. The problem, as Theo understood, is that the metadata expression needs to be linked to a metadata manifestation that actually exists. This was all addressed in the github repo in issue 225 for field 561. Theo will start reviewing and see if he can imagine some XSLT ways to resolve the problem.
+    - Zhuo will not be working on 561 this week so the metadata work/exp/man problem will not be resolved this week
+    - the sinopia templates project also is struggling with an implementation of RDA reification; it may be good to see what's going on there
+    - Theo says this is as new problem we are tackling and that we should write an article of some type describing the problem and our solution.
 
 ## 2022-11-22
 #### Present: Theo? Zhuo? Benjamin?
