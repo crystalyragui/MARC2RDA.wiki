@@ -8,8 +8,11 @@ Absent: <br>
 * Time:
 ### Announcements/Updates
 * Welcome Alice Chung
+### OMR vocabularies
+* UW is in the process of hosting RWO vocabulary for the 008 vocabs in the OMR. Should we also do 007? Would we use such a thing for this mapping?
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 * 008/24-27 bibliographies, discographies, filmographies: note on manifestation "Includes ___"? Or [supplementary content](http://www.rdaregistry.info/Elements/m/#P30455)?
+* URIs for OMR vocabularies for 008 at UW not yet known; waiting on that work to progress before we have IRIs to put in the mapping
 ### Action Items
 ### Backburner
 # January 4, 2023 8:00am - 9:30am PST
