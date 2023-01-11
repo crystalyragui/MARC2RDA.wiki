@@ -6,10 +6,10 @@ Absent: <br>
 ### Review Agenda/Volunteer for Roles
 * Notes: 
 * Time:
-### Announcements/Updates
+### Announcements/Updates (10 minutes)
 * Welcome Alice Chung
 * January 25: Dedicate meeting to discussion of RWO's as suggested [here](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-4604744)
-### OMR vocabularies
+### OMR vocabularies (15 minutes)
 * UW is in the process of hosting RWO vocabulary for the 008 vocabs in the OMR. Should we also do 007? Would we use such a thing for this mapping?
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 * 008/24-27 bibliographies, discographies, filmographies: note on manifestation "Includes ___"? Or [supplementary content](http://www.rdaregistry.info/Elements/m/#P30455)?
