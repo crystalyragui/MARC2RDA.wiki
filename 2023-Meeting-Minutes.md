@@ -7,6 +7,7 @@ Absent: <br>
 * Notes: 
 * Time:
 ### Announcements/Updates
+* Welcome Alice Chung
 * January 25: Dedicate meeting to discussion of RWO's as suggested [here](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-4604744)
 ### OMR vocabularies
 * UW is in the process of hosting RWO vocabulary for the 008 vocabs in the OMR. Should we also do 007? Would we use such a thing for this mapping?
