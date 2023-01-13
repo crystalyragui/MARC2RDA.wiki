@@ -15,8 +15,21 @@ Present: Sita, Jian, Junghae, Alice Chung, Laura, Gordon, Sofia, Crystal, Adam, 
         * Zhuo should get the files from Gordon; available as csv tabular files and as RDFXML. These are the files used in the upload to OMR and may be cleaner (as there was a bug in the OMR that seems to have introduced some noise).
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 * 008/24-27 bibliographies, discographies, filmographies: note on manifestation "Includes ___"? Or [supplementary content](http://www.rdaregistry.info/Elements/m/#P30455)?
+    * 📢 map to rdam:hasNoteOnManifestation for  bibliographies, discographies, filmographies; for all the other values of MARC "natureOfContents", map to the appropriate hasCategoryOf (usually rdaw:hasCategoryOfWork)
+    * values will not be id.loc.gov values but, rather, values hosted by UW Libraries derived from the Open Metadata registry vocabularies for 008 values
 * URIs for OMR vocabularies for 008 at UW not yet known; waiting on that work to progress before we have IRIs to put in the mapping
+* Wide ranging discussion at this meeting included:
+    * some 008 values will see some issues arise when we consider aggregates; for example, patents: there may be both a textual work and illustration work; the patent, in many cases, is the aggregating work. Another example: a filmography may be an aggregating metadata work
+    * the way we're working, our mapping is expanding and interrelations are uncovering as we go along; it will be necessary to revisit many decisions made earlier
+    * we need some way to mark MARC fields that are expected to require different mapping when we consider aggregates
+        * at the time of the meeting, this did not exist
+        * these can be accumulated in a new discussion
+        * 📢 Created Discussion 383 "Areas we need to revisit when we tackle Aggregates" to assist identity management for aggregates
+            * in Discussion 383, simply enter the MARC field number we think needs to be revisited 
+        * "identity of aggregates" is the practice of determining the number of entities required to describe an information resource
 ### Action Items
+    * Tell Zhuo to contact Gordon to obtain the 008 and 007 vocabularies as csv files and as rdfxml files.
+    * values for RDA properties that map to MARC 008 are recommended in our spreadsheets, in the column headed "Transformation Notes." These values are id.loc.gov values; they should be converted to the corresponding value IRIs in the vocabularies hosted at UW Libraries have IRIs assigned.   
 ### Backburner
 # January 4, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
