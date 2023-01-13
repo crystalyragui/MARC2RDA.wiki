@@ -27,6 +27,20 @@ Present: Sita, Jian, Junghae, Alice Chung, Laura, Gordon, Sofia, Crystal, Adam, 
         * 📢 Created Discussion 383 "Areas we need to revisit when we tackle Aggregates" to assist identity management for aggregates
             * in Discussion 383, simply enter the MARC field number we think needs to be revisited 
         * "identity of aggregates" is the practice of determining the number of entities required to describe an information resource
+* What is a skos:Concept? Is it a real world object (RWO)? 
+* Note: it is common for Library of Congress, at id.loc.gov, to double-type terms as both a skos:Concept and a madsrdf:Authority.
+    * Gordon asserts that nobody knows the semantics of madsrdf:Authority. He states a lot of the trouble stems from the typing of madsrdf:Authority individuals as both a Concept and an Authority. 
+* Maybe we should invite Kevin Ford to our January 25 meeting where we'll discuss RWOs.
+* Recalling that we need, in accordance with RDA, an IRI-value for a RWO when using rdaw:P10004 categoryOfWork (and for other properties) and so cannot use id.loc.gov authority IRIs (they're not RWOs): we need to remodel for the 008 field, but we do not need to remodel id.loc.gov terms for subjects: subjects are out of scope for RDA. Genre terms (categories) remain a problem -- remain in scope of RDA -- but subjects are out of scope.
+    * Similarly MARC 655 may be out of scope for RDA
+    * note that this means no "topic" is in scope; however, if the subject is an RDA entity, it gets "the full treatment."
+    * part of the reason for this is the structure of IFLA, where there is a separate branch for subject analysis and for cataloging. 
+    * When we get to subjects, we can just output entire strings, using punctuation instead of anything else for subfields.
+* There's still a lot of confusion around the use of $0 and $1 in MARC
+* Note-taker thought he heard the following: "form and category and genre are not defined in RDA. They are datatype properties only." 
+* Note-taker also thought he heard the following: "we can re-define the vocabularies for 007 and 008 as the workload is reasonable; we cannot remodel vocabularies subject/form/category/genre as the workload is insurmountable."
+* Note it is still possible to mint a local IRI for a RWO and then describe that RWO as having an id.loc.gov authority.
+
 ### Action Items
     * Tell Zhuo to contact Gordon to obtain the 008 and 007 vocabularies as csv files and as rdfxml files.
     * values for RDA properties that map to MARC 008 are recommended in our spreadsheets, in the column headed "Transformation Notes." These values are id.loc.gov values; they should be converted to the corresponding value IRIs in the vocabularies hosted at UW Libraries have IRIs assigned.   
