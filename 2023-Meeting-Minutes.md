@@ -1,5 +1,15 @@
 # January 11, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: 
+* Notes: 
+* Time: 
+### Announcements/Updates (10 minutes)
+* Next week: IRI RWO Discussion
+* Zhuo got csv files for OMR vocabularies from Gordon, might need to get xml from OMR. Tested code and it worked :)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
+### Action items
+# January 11, 2023 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Sita, Jian, Junghae, Alice Chung, Laura, Gordon, Sofia, Crystal, Adam, Theo<br>
 ### Introductions
 ### Review Agenda/Volunteer for Roles
