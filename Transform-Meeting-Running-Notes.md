@@ -1,11 +1,16 @@
+## 2023-01-19
+### Present: 
+0. Anything Zhuo want to discuss?
+1. Theo hasn't progressed beyond last meeting
+
 ## 2023-01-05
-#### Present: Theo
+#### Present: Theo, Zhuo
 0. Anything from Zhuo?
     - nothing in particular
 1. Review current state of m2r.xsl -- reviewed and made some minor changes to apply-templates with mode=ite
 2. Theo will "finish" work on 245 next
     - currently seem to be errors in the xsl:when conditions
-    - some punctuation still not accocounted-for
+    - some punctuation still not accounted-for
     - Theo will comb through and search for other errors; will create a 245 "dummy.xml"
     - currently transform claims these are the fields not yet accounted-for:
         - $3 : no $3 in 245
