@@ -1,7 +1,7 @@
 # January 18, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam, Alice, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo, Zhuo
-* Notes: Theo; **note:** Notes are still incomplete, 2023-01-19 
+* Notes: Theo 
 ### Announcements/Updates (10 minutes)
 * Next week: IRI RWO Discussion
 * Zhuo got csv files for OMR vocabularies from Gordon, might need to get xml from OMR. Tested code and it worked :)
@@ -9,10 +9,20 @@ Present: Adam, Alice, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo, Zhuo
     * Note that the csv row/column/cell structure is modeled to be isomorphic with the RDF model (elements in the spreadsheet should be laid-out so that it accurately maps, bi-directionally, to RDF triples).
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 * 📢  Moving forward, we will group-review the properties used in 008, then someone will go through and re-evaluate/replace values once we've published the UW MARC OMR vocabularies.
-   * Going forward, se do not need to concern ourselves with the values in the mapping spreadsheets, only the properties we're mapping-to in RDA. This is because we know UW-OMR vocabularies will be here soon and those are thr proper values.    
+   * However, going forward, we do not need to concern ourselves with the values in the mapping spreadsheets, only the properties we're mapping-to in RDA. This is because we know UW-OMR vocabularies will be here soon and those are the proper values.    
     * Let's keep (not delete) the current values in the spreadsheet (in the Transformation Notes column) as a possible aid to mapping/aligning the OMR-UW vocabularies to other vocabularies.   
-* 📢  Rather than creating relationships in the published properties themselves, we will publish separate mappings to appropriate vocabularies. 
-* 📢  We will map to UW MARC OMR vocabularies regardless of the presence of appropriate RDA value vocabularies in 007/008 mappings
+* 📢  Rather than creating relationships in the published properties themselves, we will publish separate mappings to appropriate vocabularies.
+    * We're mapping 008 properties to RDA elements. The values of those elements will be taken from the UW-OMR vocabulary. We do not have to use RDA vocabularies for values of RDA elements; we're using a new, non-RDA vocabulary. To create RDA data, we should follow the design pattern for doing this: publish the vocabulary. Be clear about the meaning of each term in the vocabulary; its relation to other vocabularies is not essential for semantic clarity of each term (this sentence added by Theo after the meeting). Mappings and alignments can be created separately, following the RDA design pattern. Gordon affirms, "We should be able to create our maps and chuck it all into the linked data soup and it should sort out." "If we're clear about the semantics then we can be clear about the data itself." 
+    * Create maps/alignments using the RDF data model. That will be easier to implement.
+    * OMR-UW vocabularies should take care to match well-known W3C semantics (Theo, after meeting: that should require only to selection of properties in the mapping: use well-defined properties, well-known of possible).
+    * RDA Registry (RDA design pattern) favors skos: broader and skos:narrower for mapping vocabularies (above, for example, skos:closeMatch).
+    * OMR-UW vocabularies: what do we map to? Appropriate RDA vocabularies.Probably select LCGFT. Possibly appropriate vocabularies at id.loc.gov.
+* 📢  We will assign UW MARC OMR vocabulary terms as values of RDA elements regardless of the presence of appropriate RDA value vocabularies in 007/008 UWMARCOMR-to-RDAVocabularies mappings.
+    * The transform will only output, for 008, the RDA properties with the OMR-UW values. None of the mappings will be part of the transform. That will be a linked data event.
+    * We're creating an RDF vocabulary for values that were intended for use in the MARC 008 context. When using values in the new RDA context, they may be difficult to interpret. The final interpreter will be the data consumer. Our job is to be clear on the meaning of the terms we define. But when using the set of MARC 0008 values in an RDA context, one solution (like "always use carrier type") will likely not work; exceptions will be required. In other words, in the new semantic context, some values cannot be interpreted.
+* Additional conversation included:
+    * We are mostly mapping obsolete properties; those obsolete properties mostly didn't pass out of existence, they're just not used after a certain date. 
+    * How do we publish the mappings? UW publishing scheme? Wikidata? Some people in the group were highly intrigued with the idea of publishing using Wikidata.
 ### Action items
 * Crystal will create a discussion for the IRI's/RWO's topic and link to $0/$1 discussion
 * Crystal will add issues for OMR vocabulary related tasks
