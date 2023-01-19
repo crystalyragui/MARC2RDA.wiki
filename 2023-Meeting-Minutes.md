@@ -5,8 +5,12 @@ Present: Adam, Alice, Crystal, Gordon, Junghae, Laura, Sita, Sofia, Theo, Zhuo
 ### Announcements/Updates (10 minutes)
 * Next week: IRI RWO Discussion
 * Zhuo got csv files for OMR vocabularies from Gordon, might need to get xml from OMR. Tested code and it worked :)
+    * OMR was set-up to maintain using csv. It's easier to read/write the tabular data than to wade through something like XML. 
+    * Note that the csv row/column/cell structure is modeled to be isomorphic with the RDF model (elements in the spreadsheet should be laid-out so that it accurately maps, bi-directionally, to RDF triples).
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
-* 📢  Moving forward, we will group-review the properties used in 008, then someone will go through and re-evaluate/replace values once we've published the UW MARC OMR vocabularies. 
+* 📢  Moving forward, we will group-review the properties used in 008, then someone will go through and re-evaluate/replace values once we've published the UW MARC OMR vocabularies.
+   * Going forward, se do not need to concern ourselves with the values in the mapping spreadsheets, only the properties we're mapping-to in RDA. This is because we know UW-OMR vocabularies will be here soon and those are thr proper values.    
+    * Let's keep (not delete) the current values in the spreadsheet (in the Transformation Notes column) as a possible aid to mapping/aligning the OMR-UW vocabularies to other vocabularies.   
 * 📢  Rather than creating relationships in the published properties themselves, we will publish separate mappings to appropriate vocabularies. 
 * 📢  We will map to UW MARC OMR vocabularies regardless of the presence of appropriate RDA value vocabularies in 007/008 mappings
 ### Action items
