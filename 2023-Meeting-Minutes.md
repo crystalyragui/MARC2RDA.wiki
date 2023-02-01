@@ -1,8 +1,8 @@
 # February 1, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present:
-Notes:
-Time:
+Present: <br>
+Notes: <br>
+Time: <br>
 ### Announcements/Updates (10 minutes)
 * Crystal has another meeting at 9:30
 * Update on OMR vocabularies
