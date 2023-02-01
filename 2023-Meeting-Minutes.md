@@ -1,13 +1,69 @@
 # February 1, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice, [...?] <br>
+Notes: @briesenberg07 <br>
+
 ### Announcements/Updates (10 minutes)
 * Crystal has another meeting at 9:30
 * Update on OMR vocabularies
+   * Zhuo Pan published working conversion files in [a repository](https://github.com/pan-zhuo/OMR)
+   * Benjamin is [asking for feedback](https://github.com/pan-zhuo/OMR/issues/1#issue-1565192691) on maintenance requirements for the vocabularies
+   * [Adam's comment](https://docs.google.com/document/d/127vvBwnYHO2RVpZzWlf-pE418V1BwFRMUqizU_1weFA/edit?disco=AAAApfmJKXQ)
+      * CEC has a response to this, the "official" MARC documentation isn't structured in a way that is useful for LD
+      * Part of the project is taking on 'translating' 'official' MARC documentation to the published vocab
 * Alice's training is underway, has mapped a couple of fields with Crystal already
-### [IRI/RWO Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/384)
+
+### IRI/RWO Discussion
+***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***
+
+- BMR confirms $0 (authority) and $1 (real-world object) usage in MARC21; CEC reminds that humans are fallible and enter the data
+- Can $1 IRIs for BF Works be used elsewhere to identify RDA Expressions? CEC disagrees
+- Interpreting BF / attempting to 'nail' down BF - (paraphrase) "BF is so open to interpretation that LC is now obliged to convene a BF interoperability group"
+	- There is some high-level documentation on BF cataloging at the LC site now...
+	- There, they describe creating a bf:Instance for a new edition 
+	- This seems to map an Expression (the new edition) to RDA Manifestation as opposed to RDA Expression... Yet another conflation/confusion... 
+- Use of word 'edition' harkens back to AACR2 where the word was used ambiguously
+	- We (RSC) tried AACR3 for a couple of years and it wasn't working; if it isn't working, stop trying because it isn't going to work
+	- Steering committee decided to reset and start from scratch with FRBR model
+	- FRBR clearly points out problem with word edition and resolves it 
+	- Edition statement is at the Manifestation level, FRBR explains
+	- 'Other distinguishing characteristic' is used to help identify when the Expression boundary has been crossed
+	- Point is, all of this was well-understood in the library community 25 years ago, but now it's like the last 25 years have never happened (LC still using concepts in AACR2, ignored analysis of AACR3, etc.)
+- skos:Concepts
+	- [Theo]() makes the point that skos:Concept typing does not *necessarily* indicate a RWO, but CEC believes that neither does it rule this out
+	- Gordon disagrees with this discussion, believes that "any instance of any class is a RWO"
+	- CEC: So an authority record is a RWO because an authority record is... a thing that exists
+	- An RDF version of an authority file is a metadata work 
+	- Is the task to identify RWOs which are metadata works from RWOs which are 'the things described'?
+- Theo: I made an oversight and forgot about RDA, RDA has it's own approach that doesn't necessarily correspond to web standards, I need to regroup somewhat--we need to conform with the RDA model -- how do RDA and Web standards differ??
+	- Definitions
+		- RDA's definition of a RWO: "An instance of an entity or a term from a vocabulary encoding scheme that is referenced by an Internationalized Resource Identifier for representation in Resource Description Framework."
+			- We've discussed the difference in RWO-ness between encoding schemes. But here RDA says, if it comes from a VES, it's a RWO!!
+		- So next we ask, well what's a VES?? Per RDA, a VES is just about everything. Is there an IRI? Yes? The resource came from a Vocabulary Encoding Scheme!
+- Gordon: You're asking the wrong questions. 
+	- All we have to do is say, what instance of an entity or controlled value is being recorded in this MARC record? Once we've determined what kind of entity the MARC is talking about, we can map it to RDA. 
+	- Or to put it another way, what kind of entity is being recorded in $0? What kind recorded in $1??
+	- $1 is a RWO. What kind of RWO? A person? A name? A concept? Once we know this we can map to the appropriate entities in RDA?
+	- I [took the two instances of my name](https://github.com/uwlib-cams/MARC2RDA/discussions/384#discussioncomment-4840445). One purports to be a RWO. The other calls itself a 'name', but there seems to be more information...
+	- What entity is being described by the IRI in $0 is the more interesting of the two fields/questions. The answer is, we don't know! Could be an instance of a very loosely-defined class like skos:Concept or madsrdf:RWO. 
+- When we are dealing with a code value in MARC 008, when we run into things in the 3XX field, what do we make of those? 
+	- If using the RDA definition we should be able to link to any entry in any VES, without worrying about how that entry is typed. We don't care! Is this the approach we are taking? 
+	- Problem: Some IRIs are not self-describing as real world objects, but RDA is willing to treat them as real-world objects
+	- Anything that comes back with a 2XX HTTP status code is a 'web document' per web standards, but RDA it seems is saying that even a thing with such an IRI is a RWO; the discussion around a web document and a RWO is long-standing, and we can't ignore it 
+	- The question isn't is it a RWO? The question is what kind of RWO??
+	- There are datasets--descriptions of entities--and value vocabularies--elements used in descriptions of entities (see [comment](https://github.com/uwlib-cams/MARC2RDA/discussions/384#discussioncomment-4841507)); two different *kinds* of VES 
+- Sofia: National Library of Greece is moving away from using $0 and using only $1 
+	- Theo: We have confusion in our profession though, LC for example is putting skos:Concepts in the $0
+	- CEC: Seems to me that identifiers for \[authority records|metadata descriptions\] and RWOs are treated the same way; I don't think us treating SKOS Concepts as RWOs is going to break anything that isn't already horribly broken; there are no perfect examples, this is a mess everywhere 
+- Coding as $0 and $1 is irrelevant to RDA, as whether or not an entity is typed as a skos:Concept or a madsrdf:Authority etc. 
+- Am I correct in thinking that any IRI for an agent (024 $1) could be treated as exact matches? What about matching skos:Concepts?
+	- Be judicious in using skos:exactMatch, closeMatch, etc.
+	- 024 $1 for a person: How would you map it? 
+- OK, what about mapping at scale?? How to tell which \/rwo\/ IRIs are actual vs. fictitious names?
+	- Very important! This is a ***name*** authority file, ***not*** a person authority file!!
+	- EXAMPLE: Entries for J.K. Rowling with gender female, entry for Robert Galbraith with gender male 
+	- See also the \/rwo\/ IRI at LC for Harry Potter 
+
 ### Action items
 * Crystal will add issues for OMR vocabulary related tasks in consultation with Theo, Zhuo and Benjamin
 ### Backburner
