@@ -1,7 +1,18 @@
+## 2023-02-04
+### Present: Theo, Benjamin, Zhuo
+* Zhuo created a MARC 500 template that includes corresponding 880 processing
+* He created a template matching the union (|) of 500 with 880 with $6 that starts-with the string 500.
+* This will process all records with a 500, as well as all records with a 500/880$6-that-starts-with-500 combination.
+* The group noted how this processing with | differs from using AND (in the latter, both conditions would have to exist in any given record for the record to be processed).
+* This will make the 880s easy to process!
+<br>
+--> Next meeting: let's take a brief but detailed look at the function for processing $0 and $1. 
+
 ## 2023-01-19
-### Present: 
-0. Anything Zhuo want to discuss?
+### Present: Theo, Zhuo
+0. Anything Zhuo want to discuss? No
 1. Theo hasn't progressed beyond last meeting
+2. There was some discussion about the OMR-->UW vocabularies project
 
 ## 2023-01-05
 #### Present: Theo, Zhuo
