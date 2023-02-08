@@ -5,15 +5,33 @@ Notes: <br>
 Time: <br>
 ### Announcements/Updates (5 minutes)
 ### IRI/RWO Discussion (45 minutes)
-***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***
+***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***    
+     
+
+*Crystal's agenda:*
 * We have some agreements, and some disagreements about what constitutes a RWO and whether/how it matters
 * RDA's definition of a RWO makes things pretty simple
 * We are still left with: how to treat vaguely-classed entities in our mapping when we come across them. For 007-008, we've taken matters into our own hands. It would not be sustainable to do this for 1xx, 3xx, 6xx, 7xx. Value vocabularies are numerous and enormous. 
 * Proposal: Link directly using IRI as RWO, without minting entities and relating IRI's as authorities. When only $0 or $1 exist, that is the IRI. When both exist, choose the $1 and ignore the $0. Do not attempt to figure out how entities from external vocabularies/datasets class themselves. Use the MARC as context to assume the appropriate RDA entity. 
     * This allows us to avoid re-publishing every entity that has been referred to in MARC bibliographic records that doesn't clearly classify itself in a way that is understandable and consistent with RDA
     * This will leave us with messy values in resulting data, such as fictitious persons being treated as persons, and authority IRI's being treated as RWO's when they do not mean themselves to be treated this way. Are we ok with this? If not, what is the sustainable path to avoid these problems?
+    
+    
+
+*Meeting Notes*
+* 🔩 regarding the proposal (the following will need to be restructured/edited for inclusion in the Decisions Index):
+    * 🎺 Yes, link directly to IRI as RWO, without minting entities and relating IRIs as authorities. 
+        - ☑️ Group voted nearly unanimously for this
+    * 🎺 When only $0 exists
+        - for transform: maintain and expand current approach where we write conditions when an IRI is known to be an IRI for an RDA-RWO (at present we only do that when the base IRI reveals that it is an entry in an RDA vocabulary); when we cannot determine what type of thing the IRI is an instance of, transformation code should output a report. Coders can start writing d=code now to generate $0 reports for the group to review. 
+        - for spreadsheets: undecided, but the group advised against entering a lot of information about $0 in the spreadsheets, preferring the Decisions Index. 
+    * 🎺 When only $1 exists: that is the RWO and can be used in the RDA as the direct value of the appropriate RDA property.
+    * 🎺 When $0 and $1 exist together: output the $1 in the RDA as the direct value of the appropriate RDA property and ignore the $0.
+    * 🎺 When there is no $0 or $1: not discussed, but the note-taker believes it's safe to say we can do nothing.
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
-### Action items
+### 🔜 Action items:
+    * 🕚 Enter decisions made at this meeting in Decisions Index. See "nut and bolt" entries above in Meeting notes for clues about what the decisions were.
+    * 🕚 Start coding $0 reports in transformation code. 
 ### Backburner
 # February 1, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
