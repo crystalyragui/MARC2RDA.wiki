@@ -1,10 +1,10 @@
 # February 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: Adam Schiff, Junghae Lee, Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
+Notes: theo<br>
+Time: benjamin<br>
 ### Announcements/Updates (5 minutes)
-### IRI/RWO Discussion (45 minutes)
+### IRI/RWO Discussion (projected: 45 minutes; actual: 80 minutes -- the full meeting)
 ***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***    
      
 
@@ -28,11 +28,50 @@ Time: <br>
     * 🎺 When only $1 exists: that is the RWO and can be used in the RDA as the direct value of the appropriate RDA property.
     * 🎺 When $0 and $1 exist together: output the $1 in the RDA as the direct value of the appropriate RDA property and ignore the $0.
     * 🎺 When there is no $0 or $1: not discussed, but the note-taker believes it's safe to say we can do nothing.
-### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+    
+    
+
+*Further discussion included the following:*<br>
+   * The problem with fictitious persons and pseudonyms cannot be avoided. We will likely have to accept that.<br> 
+   * It seems like we have a sound proposal where the major area of concern is what to do when we have a $0 without a $1.<br>
+        - what to do with $1 is clear (fictitious entities aside).<br>
+   * Consider: $0 values are for authorized access points (AAP). We do not need to throw it away, we can use it for authorized access points, no?<br> 
+        - The essence of an authority record is the form of a name.<br>
+        - The name relates to the resource as its AAP.<br>
+        - To model this, we would have to mint additional entities.<br>
+        - Note that browse files in library catalogs use external data accessed using $0.<br>
+        - Possibility: we could use an RDA property hasAAP with a value that is a stringified IRI.<br>
+        - Consider: though the essence of a authority record is the name form, what the authority record dataset -- what the IRI dereferences to 
+-- is something whose type we cannot clearly ascertain.<br>
+        - Consider: even of we say $0 is an AAP, we cannot determine exactly what it is an AAP for. It is semantically incoherent.<br>
+   * Consider: $0 is not the same as $1. We can say it is an authority, but we don't know what an authority is, what kind of RWO it is. MADSRDF 
+classes do not help as they lead nowhere. If there is a relationship between $1 and $0, it would be $1 hasDescriptionSet $0.<br>
+   * National Library of Greece project avoids $0 and does not use it. They use agent-rwo IRIs from id.loc.gov in $1, noting that the IRI to the dataset to which that IRI dereferences contains the IRI for the authority record. They do not use IRIs from id.loc.gov for Work or Expression; for this, they prefer VIAF. For concepts they use $1 and IRIs from id.loc.gov. They use 075 Type of Entity for all authorities. They consider pseudonyms instances of Nomen. <br>
+   * An authority file is not a Nomen instance. It describes more than a nomenString. If we say they are the same, semantic collisions will occur.<br>
+   * Current transform appears to strike a balance: $0 is tested for conditions; for example, if the base IRI reveals that it is a entry in an RDA value vocabulary, It is treated as a RWO IRI. For unrecognized IRIs, the transform outputs a message telling humans that there's a $0 in a field in a record that has a value not output. This can be expanded into a report. Possibilities for reports:<br>
+        - alert that a $0 value is not recognized and may benefit from human analysis;<br>
+        - alert that a $0 value is recognized and is not appropriate for RDA for specified reasons;<br>
+        - create a sorted list of all unused $0 values into an HTML document with live anchors that allow each IRI to be dereferenced by "clicking."<br>
+   * Another possible condition for the transform: if the IRI starts with http://id.loc.gov/authorities/names, change it to http://id.loc.gov/rwo/agents. Of course there will be some mistakes, e.g. fictitious persons, or works. This check may be used in specific fields, like 100, 110, etc.
+   * When concepts IRIs are in the MARC but are not associated with an RDA entity, output in the RDA as IRIs using the canonical property. For example, a subject with a $0 or $1: output as value of RDA hasSubject. On the other hand, if the IRI is associated with an RDA entity, use the appropriate RDA property; for example, if the IRI is associated with an RDA Work, make it the value of RDA hasSubjectWork. In this case, there's no need to use the datatype property with the IRI stringified as the value.
+   * There seems to be confusion in our profession about what an IRI for an authority record identifies. On the one hand, there's those who say it identifies a name or label; on the other hand, there are those who say it identifies a dataset to which the IRI dereferences. So which is it?          
+    
+    
+
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (projected: 40 minutes; actual: 0 minutes; it was not discussed)
+    
+    
 ### 🔜 Action items:
     * 🕚 Enter decisions made at this meeting in Decisions Index. See "nut and bolt" entries above in Meeting notes for clues about what the decisions were.
     * 🕚 Start coding $0 reports in transformation code. 
-### Backburner
+    
+    
+### 🅿️ Backburner<br>
+    * Laura wants to discuss reproductions next week. She'll probably launch a discussion.<br>
+    
+    
+    
+    
 # February 1, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
