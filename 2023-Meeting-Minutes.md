@@ -67,7 +67,8 @@ classes do not help as they lead nowhere. If there is a relationship between $1 
     
     
 ### 🅿️ Backburner<br>
-    * Laura wants to discuss reproductions next week. She'll probably launch a discussion.<br>
+    * Laura wants to discuss reproductions next week. She'll probably launch a discussion.
+    
     
     
     
