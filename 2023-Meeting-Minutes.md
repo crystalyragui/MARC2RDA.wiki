@@ -4,7 +4,7 @@ Present <br>
 Notes <br>
 Time <br>
 ### Announcements/Updates (5 minutes)
-### IRI/RWO Discussion Decision Review (25 minutes)
+### IRI/RWO Discussion Decision Review (15 minutes)
 * Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
 * When $1 exists:
     * Value is the RWO and can be used in RDA as the direct value of the appropriate RDA property
@@ -23,7 +23,8 @@ Time <br>
     * Fictitious persons and pseudonyms will be treated as people, which is not aligned with RDA
 * Lingering questions:
     * Are $0's identifiers/IRI's for authorized access points/names/labels? For datasets to which the IRI dereferences? 
-### Reproductions (45 minutes)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (35 minutes)
+### Reproductions (35 minutes)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
 ### Action items
 ### Backburner
