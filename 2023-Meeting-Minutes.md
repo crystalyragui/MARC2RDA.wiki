@@ -1,3 +1,28 @@
+# February 15, 2023 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present <br>
+Notes <br>
+Time <br>
+### Announcements/Updates (5 minutes)
+### IRI/RWO Discussion Decision Review
+* Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
+* When $1 exists:
+    * Value is the RWO and can be used in RDA as the direct value of the appropriate RDA property
+    * We will avoid minting extra entities or relating IRI's as authorities
+    * If $0 exists alongside a $1 in the same field, ignore $0
+* When $0 exists and $1 does not exist:
+    * We will not mint an entity and then assign the $0 as an identifier or IRI for a metadata work about that entity. 
+    * For transform: 
+        * Write conditions for when an IRI is known to be an IRI for an RDA-RWO and flip those to $1. These conditions should be recorded in the Decisions Index, outside of the mapping spreadsheets. Conditions may be RDA-entity-specific and/or MARC-field-specific
+        * When we cannot determine what type of thing the IRI is an instance of, transformation code should output a report. Possibilities for reports:
+            * Alert that a $0 value is not recognized and may benefit from human analysis
+            * Alert that $0 value is recognized and is not appropriate for RDA for specified reasons
+            * Create sorted list of unused $0 values into an HTML document with live anchors that allow each IRI to be dereferenced by "clicking"
+* Issues acknowledged:
+    * IRI's in $1 may or may not conform to RDA standards or be clear instances of well-defined RDF classes which can be mapped to RDA classes
+    * Fictitious persons and pseudonyms will be treated as people, which is not aligned with RDA
+* Lingering questions:
+    * Are $0's identifiers/IRI's for authorized access points/names/labels? For datasets to which the IRI dereferences? 
 # February 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam Schiff, Junghae Lee, Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
