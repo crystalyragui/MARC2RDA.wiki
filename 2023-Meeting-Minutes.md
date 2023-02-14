@@ -4,7 +4,7 @@ Present <br>
 Notes <br>
 Time <br>
 ### Announcements/Updates (5 minutes)
-### IRI/RWO Discussion Decision Review
+### IRI/RWO Discussion Decision Review (25 minutes)
 * Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
 * When $1 exists:
     * Value is the RWO and can be used in RDA as the direct value of the appropriate RDA property
@@ -23,6 +23,10 @@ Time <br>
     * Fictitious persons and pseudonyms will be treated as people, which is not aligned with RDA
 * Lingering questions:
     * Are $0's identifiers/IRI's for authorized access points/names/labels? For datasets to which the IRI dereferences? 
+### Reproductions (45 minutes)
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
+### Action items
+### Backburner
 # February 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam Schiff, Junghae Lee, Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
