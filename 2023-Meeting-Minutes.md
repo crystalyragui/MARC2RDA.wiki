@@ -4,6 +4,7 @@ Present <br>
 Notes <br>
 Time <br>
 ### Announcements/Updates (5 minutes)
+ALA CORE MARC Transitions Interest Group presentation via Zoom March 8, 1p.m. Eastern  https://connect.ala.org/core/discussion/core-ig-week-marc-format-transition-ig-session-on-mar-8-2023-theres-a-lot-still-happening-in-marc-some-updates-on-marc-formats-1#bmbc97b23d-1333-435d-9ca0-f87742559e3e
 ### IRI/RWO Discussion Decision Review (15 minutes)
 * Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
 * When $1 exists:
