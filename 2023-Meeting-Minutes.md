@@ -13,7 +13,7 @@ Time <br>
 * When $0 exists and $1 does not exist:
     * We will not mint an entity and then assign the $0 as an identifier or IRI for a metadata work about that entity. 
     * For transform: 
-        * Write conditions for when an IRI is known to be an IRI for an RDA-RWO and flip those to $1. These conditions should be recorded in the Decisions Index, outside of the mapping spreadsheets. Conditions may be RDA-entity-specific and/or MARC-field-specific
+        * Write conditions for when an IRI is known to be an IRI for an RDA Entity and flip those to $1. These conditions should be recorded in the Decisions Index, outside of the mapping spreadsheets. Conditions may be RDA-entity-specific and/or MARC-field-specific
         * When we cannot determine what type of thing the IRI is an instance of, transformation code should output a report. Possibilities for reports:
             * Alert that a $0 value is not recognized and may benefit from human analysis
             * Alert that $0 value is recognized and is not appropriate for RDA for specified reasons
