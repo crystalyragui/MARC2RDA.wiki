@@ -7,7 +7,7 @@ Time <br>
 ### IRI/RWO Discussion Decision Review (15 minutes)
 * Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
 * When $1 exists:
-    * Value is the RWO and can be used in RDA as the direct value of the appropriate RDA property
+    * Value can be used in RDA as the direct value of the appropriate RDA property
     * We will avoid minting extra entities or relating IRI's as authorities
     * If $0 exists alongside a $1 in the same field, ignore $0
 * When $0 exists and $1 does not exist:
