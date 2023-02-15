@@ -1,13 +1,14 @@
 # February 15, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
-Present <br>
-Notes <br>
-Time <br>
+Present: Adam Schiff, Junghae Lee, Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
+Notes: Theo <br>
+Time: Benjamin <br>
 ### Announcements/Updates (5 minutes)
-ALA CORE MARC Transitions Interest Group presentation via Zoom March 8, 1p.m. Eastern  To register the session,  the direct link: https://ala-events.zoom.us/meeting/register/tJEuc-mupj8uEtFYlChf3vOZdUqoCTiY0WET .  Presenters
-- Thurstan Young, British Library about MARC/RDA Working Group
-- Ben Abrahamse, MIT, Co-Chair about PCC Task Group on MARC Simplification for BIBFRAME Conversion 
-- Jackie Shieh, Smithsonian, Co-Chair and Steve McDonald, Tufts, Co-Chair about PCC SCA Task Group on Enhancing Metadata and Practices in MARC Bibliographic Records
+* ALA CORE MARC Transitions Interest Group presentation via Zoom March 8, 1p.m. Eastern  To register the session,  the direct link: https://ala-events.zoom.us/meeting/register/tJEuc-mupj8uEtFYlChf3vOZdUqoCTiY0WET .  Presenters
+    - Thurstan Young, British Library about MARC/RDA Working Group
+    - Ben Abrahamse, MIT, Co-Chair about PCC Task Group on MARC Simplification for BIBFRAME Conversion 
+    - Jackie Shieh, Smithsonian, Co-Chair and Steve McDonald, Tufts, Co-Chair about PCC SCA Task Group on Enhancing Metadata and Practices in MARC Bibliographic Records
+* Benjamin and Zhuo will present at PCC Sinopia Cataloging Affinity Group meeting on May 25, 10:00 AM Pacific time. They will describe RDA/RDF resource templates.
 ### IRI/RWO Discussion Decision Review (15 minutes)
 * Before Crystal records decisions in index, let's make sure we have a common understanding of what we decided last week:
 * When $1 exists:
@@ -26,7 +27,16 @@ ALA CORE MARC Transitions Interest Group presentation via Zoom March 8, 1p.m. Ea
     * IRI's in $1 may or may not conform to RDA standards or be clear instances of well-defined RDF classes which can be mapped to RDA classes
     * Fictitious persons and pseudonyms will be treated as people, which is not aligned with RDA
 * Lingering questions:
-    * Are $0's identifiers/IRI's for authorized access points/names/labels? For datasets to which the IRI dereferences? 
+    * Are $0's identifiers/IRI's for authorized access points/names/labels? For datasets to which the IRI dereferences? <br>
+* 🔷 Meeting Notes 🔷 <br>
+:shipit: Eliminate the term "real world objects" from the Decisions index; it is not useful in an RDA context.<br>
+:shipit: The instructions in the agenda above, regarding $0 and $1, look accurate to the group.<br>
+:shipit: The group should review the corresponding entries in the decisions index when they're ready.<br>
+ - 📍 Note regarding the issue on Fictitious persons and pseudonyms:<br>
+    -    🎇 Though a pseudonym is most properly a variant name in a Nomen instance, whatever label has been produced to describe the agent must have been produced by a person about whom we know nothing; RDA says that label is just a way of designating that person and can be output as RDA as such. Relating the fictitious person, supernatural being, pseudonym, etc. will have to be done later; that is, it's something that will need to be cleaned-up in post-processing. But it's OK to output from the MARC data.<br>
+- 📍 Note regarding the lingering question, what "is" the IRI in MARC $0?<br>
+    -    🎇 We don't need to answer this. LC Netdev, and Kevin Ford, can be asked. Benjamin knows him, he can invite to one of our future meetings; however, Benjamin would like questions we'll ask Kevin before Benjamin invites kevin.<br>
+        -        ❇️ Crystal will create a Github discussion for compiling questions. Everyine in the group should contribute. We can finalize the questions somehow then send the meeting invite to Kevin.<br>
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (35 minutes)
 ### Reproductions (35 minutes)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
