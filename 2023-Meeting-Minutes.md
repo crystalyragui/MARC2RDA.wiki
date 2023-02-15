@@ -31,6 +31,7 @@ ALA CORE MARC Transitions Interest Group presentation via Zoom March 8, 1p.m. Ea
 ### Reproductions (35 minutes)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
 ### Action items
+* Review questions for Reproductions and add thoughts/information to discussion 385.  Laura will continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.
 ### Backburner
 # February 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
@@ -40,7 +41,6 @@ Time: benjamin<br>
 ### Announcements/Updates (5 minutes)
 ### IRI/RWO Discussion (projected: 45 minutes; actual: 80 minutes -- the full meeting)
 ***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***    
-     
 
 *Crystal's agenda:*
 * We have some agreements, and some disagreements about what constitutes a RWO and whether/how it matters
