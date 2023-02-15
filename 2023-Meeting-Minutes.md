@@ -31,17 +31,54 @@ Time: Benjamin <br>
 * 🔷 Meeting Notes 🔷 <br>
 :shipit: Eliminate the term "real world objects" from the Decisions index; it is not useful in an RDA context.<br>
 :shipit: The instructions in the agenda above, regarding $0 and $1, look accurate to the group.<br>
+:shipit: Crystal will record these decisions in the decision index.<br>
 :shipit: The group should review the corresponding entries in the decisions index when they're ready.<br>
  - 📍 Note regarding the issue on Fictitious persons and pseudonyms:<br>
     -    🎇 Though a pseudonym is most properly a variant name in a Nomen instance, whatever label has been produced to describe the agent must have been produced by a person about whom we know nothing; RDA says that label is just a way of designating that person and can be output as RDA as such. Relating the fictitious person, supernatural being, pseudonym, etc. will have to be done later; that is, it's something that will need to be cleaned-up in post-processing. But it's OK to output from the MARC data.<br>
 - 📍 Note regarding the lingering question, what "is" the IRI in MARC $0?<br>
     -    🎇 We don't need to answer this. LC Netdev, and Kevin Ford, can be asked. Benjamin knows him, he can invite to one of our future meetings; however, Benjamin would like questions we'll ask Kevin before Benjamin invites kevin.<br>
-        -        ❇️ Crystal will create a Github discussion for compiling questions. Everyine in the group should contribute. We can finalize the questions somehow then send the meeting invite to Kevin.<br>
+        -        ❇️ Crystal will create a Github discussion for compiling questions. Everyone in the group should contribute. We can finalize the questions somehow then send the meeting invite to Kevin.<br>
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (35 minutes)
-### Reproductions (35 minutes)
-* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
+* 🔷 Meeting Notes 🔷 <br>
+📍 Work was done in the 008 spreadsheet for 008/29-34. Discussion included the following:<br>
+    - 💬 In general: duplicate triple will be output. Eliminating them is an essential part of post-processing.<br>
+    - 💬 008/29. A conference publication is always a conference publication no matter how it's actually published. It is a work level descriptor.<br>
+    - 💬 008/31. Information about the "index" will appear elsewhere in the MARC record. Syrely it will result in redundant output data; we won't worry about such redundancies, however.<br>
+    - 💬 008 in general, especially 008/33. The values "unknown" and "No attempt to code" present a small challenge to the mapping. Should we map those values?<br>
+        - Group agrees, no, we should not map those.<br>
+        - In the 008 spreadsheet, there are 53 "unknown" values.<br>
+        - It's not known, of nothing was done: why would we output to RDA what we do not know or what we have not done?<br>
+        - Not including means round-tripping MARC-to-RDA will not be possible. That's ok, we say.<br>
+        - It was proposed that, in the case we had IRIs in the OMR/UW 008 vocabularies, maybe we should use them. However, those IRIs do not exist.<br>
+        - It was proposed these values represent not so much a description of the resource as a description of a workflow and does not need to be output.<br>
+    - 💬 008/33. We must remember to use the OMR/UW vocabularies IRIs!<br>
+    - 💬 008/33. Obsolete "Comic strips" is now represented in 008/24-27 NatureOfContents, value 6 "Comics/graphic novels."<br>
+    - 💬 008/34. Should we assert the value "autobiography" implies that the person is the subject? That would require an additional triple beyond the one with hasCategoryOfWork as the predicate.<br>
+        - Group thinks No, we should not.<br>
+        - Too difficult to ascertain the person about whom the autobiography is about based on data in other fields.<br>
+        - It is likely it will appear in the 6XX anyway.<br>
+    
+    
+
+### Reproductions (35 minutes)<br>
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)<br>
+* 🔷 Meeting Notes 🔷 <br>
+📍The problem of reproductions was introduced. Discussion included the following:<br>
+    - 💬 In discussion 385, a number of questions are asked. It would be good if the group could contribute and review answers.<br>
+    - 💬 It is difficult to discern what we are describing when a MARC record contains any reproduction information.<br>
+    - 💬 Reprints are not reproductions. They are different manifestations of the same expression.<br>
+    - 💬 First printing, second printing, etc., are not reprints.<br>
+    - 💬 Strong clue that there is a reproduction: the presence of a MARC 533.<br>
+    - 💬 If anyone in the group knows of any properties are used to describe reproductions, please drop them in the dicussion.<br>
+    - 💬 Uncertain: what entities we're going to establish and any relations between them (in regards to reproductions). Probably that relation could often be found in one of the 7XX Linked Entry Fields.<br>
+    - 💬 We may produce errors if we assume everyone follows PCC policy. For example, PCC policy for the 264 field is to not to describe reproductions in that field -- but not everyone follows that policy.<br>
+    - 💬 Probably 533 will become a condition in the mapping.<br>
+    - 💬 Do we want to mint IRIs for reproductions? That is, 2 manifestations for the one MARC record. Would there be enough info about the reproduction to mee RDA requirements? And what are the implications that there is not any holdings information for these manifestations?<br>
+    - 💬 Group should discuss this this week asynchronously in Discussion 385.<br>
+    
+
 ### Action items
-* Review questions for Reproductions and add thoughts/information to discussion 385.  Laura will continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.
+* 👷 Review questions for Reproductions and add thoughts/information to discussion 385.  Laura will continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.
 ### Backburner
 # February 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
@@ -51,7 +88,6 @@ Time: benjamin<br>
 ### Announcements/Updates (5 minutes)
 ### IRI/RWO Discussion (projected: 45 minutes; actual: 80 minutes -- the full meeting)
 ***See [discussions/384](https://github.com/uwlib-cams/MARC2RDA/discussions/384)***    
-
 *Crystal's agenda:*
 * We have some agreements, and some disagreements about what constitutes a RWO and whether/how it matters
 * RDA's definition of a RWO makes things pretty simple
