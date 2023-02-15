@@ -80,7 +80,7 @@ Time: Benjamin <br>
 ### Action items<br>
 * 👷 Crystal: record $0/$1 decisions in decisions index.<br>
 * 👷 Group: after Crystal makes the above decision index entry, review and edit the entry.<br>
-* 👷 Transform team: start writing reports on unused $0 fields<br>.
+* 👷 Transform team: start writing reports on unused $0 fields.<br>
 * 👷 Review questions for Reproductions and add thoughts/information to discussion 385. Remember to add to discussion 385 any RDA properties used  to describe reproductions.<br>
 * 👷 Laura: continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.<br>
     
