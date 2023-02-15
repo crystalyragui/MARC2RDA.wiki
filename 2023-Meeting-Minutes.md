@@ -77,10 +77,19 @@ Time: Benjamin <br>
     - 💬 Group should discuss this this week asynchronously in Discussion 385.<br>
     
 
-### Action items
-* 👷 Review questions for Reproductions and add thoughts/information to discussion 385.  Laura will continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.
+### Action items<br>
+* 👷 Crystal: record $0/$1 decisions in decisions index.<br>
+* 👷 Group: after Crystal makes the above decision index entry, review and edit the entry.<br>
+* 👷 Transform team: start writing reports on unused $0 fields<br>.
+* 👷 Review questions for Reproductions and add thoughts/information to discussion 385. Remember to add to discussion 385 any RDA properties used  to describe reproductions.<br>
+* 👷 Laura: continue with mapping/mockups and we will revisit at next meeting 2 weeks from now if agenda permits.<br>
+    
+
 ### Backburner
-# February 8, 2023 8:00am - 9:30am PST
+* 🔥 No meeting next week. Next meeting is scheduled for March 1!<br>
+    
+    
+# February 8, 2023 8:00am - 9:30am PST*
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
 Present: Adam Schiff, Junghae Lee, Gordon Dunsire, Crystal Yragui, Theodore Gerontakos, Sofia Zapounidou, Sita Bhagwandin, Laura Akerman, Jian Ping Lee, Benjamin Riesenberg, Alice Chung<br>
 Notes: theo<br>
