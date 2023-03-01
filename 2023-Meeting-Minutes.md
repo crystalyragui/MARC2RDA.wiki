@@ -4,12 +4,13 @@ Present: <br>
 Notes: <br>
 Time: <br>
 ### Agenda review (5 minutes)
-### Announcements/Updates (5 minutes)
+### Announcements/Updates (10 minutes)
+* Welcome new collaborator, Ebe Kartus
 * Crystal is behind, will record $0/$1 decisions from 2 weeks ago today
-### Questions for LC (40 minutes)
-* See [discussion 388](https://github.com/uwlib-cams/MARC2RDA/discussions/388)
 ### Reproductions (40 minutes)
 * See [discussion 385](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
+### Questions for LC (35 minutes)
+* See [discussion 388](https://github.com/uwlib-cams/MARC2RDA/discussions/388)
 ### Action items
 ### Backburner
 # February 22, 2023 NO MEETING
