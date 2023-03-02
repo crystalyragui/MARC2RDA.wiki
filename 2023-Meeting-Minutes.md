@@ -1,8 +1,19 @@
-# March 1, 2023 8:00am - 9:30am PST
-## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+# March 8, 2023 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens-new-zealand-wellington/8am)
 Present: <br>
 Notes: <br>
 Time: <br>
+### Agenda review (5 minutes)
+### Announcements/Updates (10 minutes)
+* Crystal revised the [$0/$1 section of the Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic-01) to reflect choices we made last month, which replaced earlier decisions we made about triple structures in March 2022. Please review changes and give feedback if applicable
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
+### Action items
+### Backburner
+# March 1, 2023 8:00am - 9:30am PST
+## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens/8am)
+Present: <br>
+Notes: Sofia<br>
+Time: Junghae<br>
 ### Agenda review (5 minutes)
 ### Announcements/Updates (10 minutes)
 * Welcome new collaborator, Ebe Kartus
