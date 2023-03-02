@@ -18,7 +18,7 @@
     * When are there academic requirements, big projects, etc.?
     * When is last day of work? Around June 9
     * When are the best days/weeks to focus on this.
-        * 
+        * Start around March 13
     
 #### To do:
 * **Produce some code for group to review before Zhuo leaves**
@@ -30,35 +30,52 @@
     * date to have code ready for review: <br>
     * Related to-do:
         * Inform Crystal; make it an agenda item for main meeting <br>
+    * Put on agenda -- Theo should do it.
 * Code fields as they are ready to code
     * we can start coding anything "Awaiting Review" and later
     * lots of stuff can be coded now!
     * MARC 585 is "Ready for Transform"
-* Refine the function for $0 and $1
+* Refine the function for $0 and $1 -- Theo should do this -- 
 * Finish OMR vocabs
-    * Is coding done, OMR-->RDF-XML?
+    * Is coding done, OMR-->RDF-XML? YES, IT IS.
     * Hire student to review current RDF-XML assertions inherited from OMR.
-    * Resolve IRI problem
-    * Establish UWL uidelines for UWLSWD vocabularies, esp cpncept schemes
+    * Resolve IRI problem -- no. it's resolved!
+        * Use DOIs for this project
+            * ZP will figure data-cite metadata, do a sample, etc.
+        * consider separately whether we use W3C identifiers or something else
+    * Establish UWL Guidelines for UWLSWD vocabularies, esp concept schemes
     * Make sure RDF-XML accords with UWL guidelines
-    * Resolve on how to publish'
+    * Resolve on how to publish
+        * Get the names of the vocabularies correct
+        * versioning: use releases -- how?
+        * does it accord with W3C BPs for publishing data on the web? --Theo was working on that
     * Publish
     * Insert associated values in spreadsheets
     * Code the 008; also the 006, 007, if ready
 * Theo: finalize 245 (see 2023-01-05 meeting notes)
-* Code to output human-readable IRIs instead of opaque <br>
+* Code to output human-readable IRIs instead of opaque -- Theo will work on this, hopefully before the 20th<br>
     
 #### Possibly done
 * MARC 500 template processing with 880 (resolves $6, right?)
+    * this work is ongoing; every field may have a different solution
+    * ZP ran into 561 issues; supposed to mint IRI for item; pprivate data issues, etc.
     * $6 is on board as "ready for transform"
     * MARC 880 is on board as "ready for transform"
 * Have we decided on $3 and $5
     * $5 is on board as "ready for transform"
+    * these are in RFT because ZP put them there; they can stay
 * Theo check 336, 490, and the field SZ worked on
 
 #### Continue discussion regarding:
 * Metadata WEMIs. Particularly a topic for MARC 561
+    * ZP will code the 561; he can transform a corpus with that field; present to group; we'll need to create fake private 561s; 
+        * much of it is coded except for 880 and privacy complications
+        * this has included metadata works for private assertions
 * Devise methods for weeding-out aggregates
+    * there's a discussion 354 where it's embedded in a larger discussion
+    * we should make a new issue specifically to help us code
+* Change meeting time for next quarter; not Thursday afternoon
+* Theo will produce a to-do list before the 13th
 
 
 
