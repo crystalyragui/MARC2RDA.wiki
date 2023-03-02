@@ -1,3 +1,67 @@
+## 2023-03-02
+### Present:
+    
+* Proposal: we should plan now to prioritize the transform.
+    * Let's set dates for work and make sure we comply.
+    * How much time?
+
+* Theo timeline.
+    * When are the best days/weeks to focus on this?
+        * March 20 - May 10: write code and prep dataset for review
+        * May 10-24: Lay low...
+        * May 24-June 9: edit code to correct errors, oversights, etc.
+
+* _Note: Theo just asked today (Thurs., Mar. 2) is we can think about post-completion OPT (may change Zhuo's timeline)_
+Zhuo timeline:
+* UW Spring quarter ends June 9
+* When are there academic requirements, big projects, etc.?
+* When is last day of work?
+* When are the best days/weeks to focus on this.
+    * 
+    
+#### To do:
+* **Produce some code for group to review before Zhuo leaves**
+    * Good day to present data: May 10
+    * Good meeting day to complete review at meeting: May 24
+        * gives them two weeks to review
+* Looking at everything above, let's set dates and goals:
+    * coding blitz:
+    * date to have code ready for review: <br>
+    * Related to-do:
+        * Inform Crystal; make it an agenda item for main meeting <br>
+* Code fields as they are ready to code
+    * we can start coding anything "Awaiting Review" and later
+    * lots of stuff can be coded now!
+    * MARC 585 is "Ready for Transform"
+* Refine the function for $0 and $1
+* Finish OMR vocabs
+    * Is coding done, OMR-->RDF-XML?
+    * Hire student to review current RDF-XML assertions inherited from OMR.
+    * Resolve IRI problem
+    * Establish UWL uidelines for UWLSWD vocabularies, esp cpncept schemes
+    * Make sure RDF-XML accords with UWL guidelines
+    * Resolve on how to publish'
+    * Publish
+    * Insert associated values in spreadsheets
+    * Code the 008; also the 006, 007, if ready
+* Theo: finalize 245 (see 2023-01-05 meeting notes)
+* Code to output human-readable IRIs instead of opaque <br>
+    
+#### Possibly done
+* MARC 500 template processing with 880 (resolves $6, right?)
+    * $6 is on board as "ready for transform"
+    * MARC 880 is on board as "ready for transform"
+* Have we decided on $3 and $5
+    * $5 is on board as "ready for transform"
+* Theo check 336, 490, and the field SZ worked on
+
+#### Continue discussion regarding:
+* Metadata WEMIs. Particularly a topic for MARC 561
+* Devise methods for weeding-out aggregates
+
+
+
+
 ## 2023-02-04
 ### Present: Theo, Benjamin, Zhuo
 * Zhuo created a MARC 500 template that includes corresponding 880 processing
