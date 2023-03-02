@@ -7,16 +7,16 @@
 
 * Theo timeline.
     * When are the best days/weeks to focus on this?
-        * March 20 - May 10: write code and prep dataset for review
-        * May 10-24: Lay low...
-        * May 24-June 9: edit code to correct errors, oversights, etc.
+        * March 20 - April 14: write code and prep dataset for review
+        * April 19-May 3: Lay low...
+        * May 3-June 9: edit code to correct errors, oversights, etc.
 
 * _Note: Theo just asked today (Thurs., Mar. 2) is we can think about post-completion OPT (may change Zhuo's timeline)_
     * ZP can work for multiple employers during OPT
 * Zhuo timeline:
     * UW Spring quarter ends June 9
     * When are there academic requirements, big projects, etc.?
-    * When is last day of work?
+    * When is last day of work? Around June 9
     * When are the best days/weeks to focus on this.
         * 
     
@@ -26,7 +26,7 @@
     * Good meeting day to complete review at meeting: May 24
         * gives them two weeks to review
 * Looking at everything above, let's set dates and goals:
-    * coding blitz:
+    * coding blitz: not sure; maybe Zhuo start on the 13th; Maybe between quarters do extra time; Theo start on the 20th and will do at least 3 weeks.
     * date to have code ready for review: <br>
     * Related to-do:
         * Inform Crystal; make it an agenda item for main meeting <br>
