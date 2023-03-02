@@ -41,7 +41,7 @@ General questions, announcements, and discussion that doesn't center around an i
 -Gordon Dunsire [GordonDunsire](https://github.com/GordonDunsire), Metadata Consultant, LRM/RDA/RDF<br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant, MARC21<br>
 -Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Project Supervisor<br>
--Ebe Kartus, Mapping Contributor<br>
+-Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor<br>
 -Jian Lee [JianPLee](https://github.com/JianPLee), Mapping Contributor<br>
 -Junghae Lee [junghaelee](https://github.com/junghaelee), Mapping Contributor<br>
 -Zhuo Pan [pan-zhuo](https://github.com/pan-zhuo), Mapping Contributor<br>
