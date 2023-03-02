@@ -32,17 +32,21 @@
 ## II.B. 500 Notes
 **II.B.1.** We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
 ## II.C. $0/$1
-### II.C.1. Triple structure for $0/$1 mapping in situations where the object of a triple statement is an RDA Entity
-_For information on rationale and other ideas we considered, see [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328). For more specific decision documentation see [this comment](https://github.com/uwlib-cams/MARC2RDA/discussions/328#discussioncomment-2471776) in the discussion._ <br>
-**II.C.1.a.** When $a and either $0 or $1 (but not both) exist in the same MARC field, we will create two triples with the same subject and predicate, and the values of $a and $0/$1 as direct values. _2022-03-30_ <br>
-_Example:_ <br>
-`[Entity] [predicate] [$a value].`<br>
-`[Entity] [predicate] [$0 or $1 value].`<br>
-**II.C.1.b.** When $a, $0, and $1 all exist, we will create the group of triples below. [predicate] will be the mapping predicate, as used in the above example. [predicate1] will be one of the RDA properties that links a RWO and an appellation for a RWO, as appropriate for the RDA Entity class, such as "has authorized access point for Person". [predicate2] will be one of the RDA properties that links a RWO to a metadata work describing the object, as appropriate for the RDA Entity class, such as "is Person described by metadata Work". _2022-03-30_ <br>
-_Example:_ <br>
-`[Entity] [predicate] [$1 value].` <br>
-`[$1 value] [predicate1] [$a value].` <br>
-`[$1 value] [predicate2] [$0 value].`<br>
+### II.C.1. Transform structure for $0/$1
+_For information on rationale and other ideas we considered, see [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/384) and [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#irirwo-discussion-decision-review-15-minutes)_ <br>
+**II.C.1.a.** When $1 exists:
+* Value can be used in RDA as the direct value of the appropriate RDA property
+* We will avoid minting extra entities or relating IRI's as authorities
+* If $0 exists alongside a $1 in the same field, ignore $0 <br>
+
+**II.C.1.b.** When $0 exists and $1 does not exist:
+* We will not mint an entity and then assign the $0 as an identifier or IRI for a metadata work about that entity.
+* For transform:
+    * Write conditions for when an IRI is known to be an IRI for an RDA Entity and flip those to $1. These conditions should be recorded in the Decisions Index, outside of the mapping spreadsheets. Conditions may be RDA-entity-specific and/or MARC-field-specific
+    * When we cannot determine what type of thing the IRI is an instance of, transformation code should output a report. Possibilities for reports:
+        * Alert that a $0 value is not recognized and may benefit from human analysis
+        * Alert that $0 value is recognized and is not appropriate for RDA for specified reasons
+        * Create sorted list of unused $0 values into an HTML document with live anchors that allow each IRI to be dereferenced by clicking _2023-03-01_ <br>
 ## II.D. Properties and IRIs from Outside the RDA Registry
 ### II.D.1. IRIs
 **II.D.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used. _2022-04-06_ <br>
