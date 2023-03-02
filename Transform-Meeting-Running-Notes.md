@@ -1,5 +1,5 @@
 ## 2023-03-02
-### Present:
+### Present: TG, ZP
     
 * Proposal: we should plan now to prioritize the transform.
     * Let's set dates for work and make sure we comply.
@@ -12,12 +12,13 @@
         * May 24-June 9: edit code to correct errors, oversights, etc.
 
 * _Note: Theo just asked today (Thurs., Mar. 2) is we can think about post-completion OPT (may change Zhuo's timeline)_
-Zhuo timeline:
-* UW Spring quarter ends June 9
-* When are there academic requirements, big projects, etc.?
-* When is last day of work?
-* When are the best days/weeks to focus on this.
-    * 
+    * ZP can work for multiple employers during OPT
+* Zhuo timeline:
+    * UW Spring quarter ends June 9
+    * When are there academic requirements, big projects, etc.?
+    * When is last day of work?
+    * When are the best days/weeks to focus on this.
+        * 
     
 #### To do:
 * **Produce some code for group to review before Zhuo leaves**
