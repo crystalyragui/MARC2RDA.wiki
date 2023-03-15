@@ -7,10 +7,10 @@ Time: <br>
 ### Announcements/Updates (10 minutes)
 * Crystal revised the [$0/$1 section of the Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic-01) to reflect choices we made last month, which replaced earlier decisions we made about triple structures in March 2022. Please review changes and give feedback if applicable
 * Theo announced that transformations waits for reviewed. Crystal suggested that team may review mappings awaiting for review
-** April 14th, dataset review & review period starts
-** May 3rd, new dataset will be published
-** key issue: how can we pick out aggregates? What are the conditions that can be used to identify aggregates?
-** this issue will be discussed in a future meeting of the team
+    * April 14th, dataset review & review period starts
+    * May 3rd, new dataset will be published
+    * key issue: how can we pick out aggregates? What are the conditions that can be used to identify aggregates?
+    * this issue will be discussed in a future meeting of the team
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)
 ### Action items
 ### Backburner
