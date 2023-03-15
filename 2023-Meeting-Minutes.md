@@ -5,8 +5,14 @@ Notes: <br>
 Time: <br>
 ### Agenda review (5 minutes)
 ### Announcements/Updates (10 minutes)
-### [Reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (45 minutes)
-* Was Gordon not going to be here? If not, let's just review Laura's recent additions to the discussion so we can think about it for next week?
+### 630 mapping (20 minutes)
+* order of subfields during transformation
+* $0 & $1 -- do I note anything in the mapping or is it covered by the decision already taken?
+### 650 mapping (20 minutes)
+* mapping of indicators
+* mapping of subfields -- subdivisions
+### [Reproductions discussion:introduction of ideas](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (15 minutes)
+* Review Laura's recent additions to the discussion so we can think about it for next week
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 ### Action items
 ### Backburner
