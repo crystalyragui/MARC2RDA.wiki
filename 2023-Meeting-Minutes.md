@@ -1,20 +1,36 @@
 # March 15, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230315T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: Adam, Alice, Crystal, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
+Notes: Crystal<br>
+Time: Junghae<br>
 ### Agenda review (5 minutes)
-### Announcements/Updates (10 minutes)
+### [Reproductions discussion:introduction of ideas](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (15 minutes)
+* Review Laura's recent additions to the discussion so we can think about it for next week
+* Adam points out [MGD for reproductions and photocopies](https://www.loc.gov/aba/rda/mgd/mg-reproductionsPhotocopies.pdf), Laura will look at and incorporate
+* PCC provider-neutral policy for reproductions
+* If we incorporate some kind of reproductions pipeline for the transformation based on 533 notes, we may want to compile a .readme file including this and other user considerations to go along with the transform code ($5 items for example)...we should have an area in the index for transform in the meantime 
+* Crystal says: It would be good if we could reliably extract original and reproduction manifestations in an accurate and useful way. Concerned about our ability to do this. If it turns out we can't, it is an option to output a single manifestation in these mixed-manifestation records, and allow the data to be flawed until someone comes along to fix it by hand. Concerns about incomplete descriptions impairing access, and inaccurate mappings due to inconsistent practices
+* Laura points out that describing two manifestations as a single manifestation goes against RDA
+* For next week: We will add examples to the discussion and think about the questions Laura asks for a longer discussion next week
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
+* Confirmed Value IRI selection strategy: We will use RDA value IRI's first where they exist. Where they do not exist, we will use OMR vocabularies. Currently IRI's are being supplied from [here](http://www.marc21rdf.info). UW is hiring another student to work on hosting these vocabularies (updated versions) at UW
+* Question for next week: continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions
 ### 630 mapping (20 minutes)
 * order of subfields during transformation
+    * Subfields will remain in the same order that they appear in the MARC, so access points remain in the same order. TG says this is no problem for transform. Sofia will reflect in the 630 mapping sheet
 * $0 & $1 -- do I note anything in the mapping or is it covered by the decision already taken?
+    * Only note divergence from decisions in the mapping. Ok to link to decisions index in the notes column. 
 ### 650 mapping (20 minutes)
 * mapping of indicators
 * mapping of subfields -- subdivisions
-### [Reproductions discussion:introduction of ideas](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (15 minutes)
-* Review Laura's recent additions to the discussion so we can think about it for next week
-### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
+* We will output literals and use second indicators to determine datatypes. Datatypes can be used in post-processing to retrieve IRI's for many subjects. Similar to approach to identifiers like ISBN. Adam shared scheme lists for subjects and genres included in $2. Theo and Sofia will work on documentation
+* It would be cool to have something similar to Sinopia's QA. Something that robust. 
+* French diacritics got messed up in transformation. Sofia will fix.
 ### Action items
+* Everyone will add examples of reproductions to the discussion and think about/prepare for the meeting discussion next week
+* 630: Sofia will reflect decision on order of subfields throughout the sheet
+* Theo and Sofia will work on documentation of subject string datatype workflow(is it a workflow? process? gah.)
+* Sofia will repair the French diacritics in the 650 sheet
 ### Backburner
 # March 8, 2023 8:00am - 9:30am PST
 ## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens-new-zealand-wellington/8am)
