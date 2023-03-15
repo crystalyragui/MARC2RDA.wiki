@@ -6,6 +6,7 @@ Time: <br>
 ### Agenda review (5 minutes)
 ### Announcements/Updates (10 minutes)
 ### [Reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (45 minutes)
+* Was Gordon not going to be here? If not, let's just review Laura's recent additions to the discussion so we can think about it for next week?
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 ### Action items
 ### Backburner
