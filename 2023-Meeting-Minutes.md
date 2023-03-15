@@ -1,5 +1,5 @@
 # March 15, 2023 8:00am - 9:30am PDT
-## [See time zone conversion](https://savvytime.com/converter/wa-seattle-to-ga-atlanta-united-kingdom-edinburgh-netherlands-the-hague-greece-athens-new-zealand-wellington/8am)
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230315T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
 Notes: <br>
 Time: <br>
