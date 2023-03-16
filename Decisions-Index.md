@@ -116,7 +116,7 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.J.1.4** Example:<br>
 ## II.K. $2 and X30/650/etc. indicator 2<br>
 **II.K.1** Condition: source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
-**II.K.1.1** Identifiers schemes seem to offer a different problem than source vocabularies for subjects. Specifically, identifiers values seem mostly associated with MARC fields/subfields, i.e. they are values for MARC "properties." This would mean that sources of identifiers would be determined by the MARC field/subfield rather than the code entered specifically in $2.
+**II.K.1.1** Identifiers schemes seem to offer a different problem than source vocabularies for subjects. Specifically, identifiers values seem mostly associated with MARC fields/subfields, i.e. they are values for MARC "properties." This would mean that sources of identifiers would be determined by the MARC field/subfield rather than the code entered specifically in $2.<br>
 **II.K.2** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
 **II.K.2.1.** "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."<br>
 **II.K.2.2.** "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."<br>
