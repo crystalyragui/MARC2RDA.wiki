@@ -108,6 +108,36 @@ _For information on rationale and other ideas we considered, see [this discussio
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) <br>
+##II.K. $2
+### II.J.1. Condition: source of term is entered in $2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
+**II.J.1.2** Use the IRI for the source in id.loc.gov/vocabulary/identifiers, "Standard Identifiers Schemes."<br>
+**II.J.1.3** If not available in id.loc.gov/vocabulary/identifiers, publish an IRI/dataset for that datatype.<br>
+**II.J.1.3.1** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
+**II.J.1.4** Example:<br>
+## II.K. $2<br>
+**II.K.1** Condition: source of term is entered in $2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
+**II.K.2** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
+**II.K.2.1.** "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."<br>
+**II.K.2.2.** "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."<br>
+**II.K.2.3.** That is, to retain the source in $2, append a datatype IRI.<br>
+**II.K.2.3.** For $2 indicators, we can follow the LC MARC-to-BIBFRAME conversion specifications at "Subject Thesaurus indicator spec":<br>
+         0 - LCSH. http://id.loc.gov/authorities/subjects<br>
+         1 - LCSH for children's. http://id.loc.gov/authorities/childrensSubjects<br>
+         2 - MeSH. http://id.loc.gov/vocabulary/subjectSchemes/mesh<br>
+         3 - NAL. http://id.loc.gov/vocabulary/subjectSchemes/nal<br>
+         4 - Source not specified. Ignore<br>
+         5 - Candiana. http://id.loc.gov/vocabulary/subjectSchemes/cash<br>
+         6 - RVM.	http://id.loc.gov/vocabulary/subjectSchemes/rvm<br>
+         7 -Source in $2.  convert code to URI from http://id.loc.gov/vocabulary/subjectSchemes; if necessary convert to lower-case letters <br>
+**II.K.3.** Other vocabularies at id.loc.gov may have useful IRIs, like id.loc.gov/vocabulary/identifiers, "Standard Identifiers Schemes."<br>
+**II.K.4.** If not available in id.loc.gov, publish an IRI/dataset for that datatype.<br>
+**II.K.4.1.** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
+**II.K.5.** Example:<br>
+650 _7 $a subject headings. $2 aat<br>
+<rdf:Description rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work"><br>
+    <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat">subject headings</rdawd:P10256> <!-- has subject  --><br>
+</rdf:Description><br>
+
 
 # III. Workflow
 ## III.A GitHub
