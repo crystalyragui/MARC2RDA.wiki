@@ -141,7 +141,7 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.K.6.** Example:<br>
 650 _7 $a subject headings. $2 aat<br>
 <rdf:Description rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work"><br>
-    <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat">subject headings</rdawd:P10256> <!-- has subject  --><br>
+    <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat"> subject headings</rdawd:P10256> <!-- has subject  --><br>
 </rdf:Description><br>
 
 # III. Workflow
