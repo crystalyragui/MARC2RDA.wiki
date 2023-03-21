@@ -1,3 +1,21 @@
+# March 22, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230322T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda review (5 minutes)
+### Announcements (10 minutes)
+* Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-and-x30650etc-indicator-2), which we should all check out and provide feedback on. Theo want to give a brief overview?
+### [Reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (45 minutes)
+* Update from Laura (10 minutes)
+* Discussion (25 minutes)
+* Decision: To pursue multiple manifestations from one MARC record (original and reproduction, generally), or not? (10 minutes)
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
+* continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions
+### Action items
+* Group will review $2 documentation in decisions index
+### Backburner
+* Upcoming agenda items: [382](https://github.com/uwlib-cams/MARC2RDA/issues/171), [544](https://github.com/uwlib-cams/MARC2RDA/issues/217)
 # March 15, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230315T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Adam, Alice, Crystal, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
