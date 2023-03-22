@@ -115,13 +115,15 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.J.1.3.1** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
 **II.J.1.4** Example:<br>
 ## II.K. $2 and X30/650/etc. indicator 2<br>
-**II.K.1** Condition: source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
-**II.K.1.1** Identifiers schemes seem to offer a different problem than source vocabularies for subjects. Specifically, identifiers values seem mostly associated with MARC fields/subfields, i.e. they are values for MARC "properties." This would mean that sources of identifiers would be determined by the MARC field/subfield rather than the code entered specifically in $2.<br>
-**II.K.2** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
+**II.K.1.** Condition: source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
+**II.K.1.1.** Notes on Identifiers<br>
+**II.K.1.1.1.** RDA is equipped to represent identifiers using an appropriate "has identifier" property with the value entified as a Nomen instance. <br>
+**II.K.1.1.2.** In addition, identifiers values are usually associated with MARC fields/subfields, i.e. they are values for MARC "properties." Sources of identifiers in this case are determined by the MARC field/subfield rather than the code entered specifically in $2.<br>
+**II.K.2** Solution (for subjects): Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
 **II.K.2.1.** "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."<br>
 **II.K.2.2.** "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."<br>
-**II.K.2.3.** That is, to retain the source in either $2 or X30/650/etc., append a datatype IRI.<br>
-**II.K.3** For X30/650 indicators not equal to 7, we can follow the LC MARC-to-BIBFRAME conversion specifications at "Subject Thesaurus indicator spec":<br>
+**II.K.2.3.** That is, to retain the source in either $2 (explcitly associated with an IRI) or X30/650/etc., append a datatype IRI.<br>
+**II.K.3** For X30/650 indicators not equal to 7, we can use the IRIs in LC MARC-to-BIBFRAME conversion specifications, "Subject Thesaurus indicator spec", using the IRIs as datatype IRIs:<br>
          0 - LCSH. http://id.loc.gov/authorities/subjects<br>
          1 - LCSH for children's. http://id.loc.gov/authorities/childrensSubjects<br>
          2 - MeSH. http://id.loc.gov/vocabulary/subjectSchemes/mesh<br>
@@ -131,19 +133,18 @@ _For information on rationale and other ideas we considered, see [this discussio
          6 - RVM.	http://id.loc.gov/vocabulary/subjectSchemes/rvm<br>
          7 -Source in $2.  convert code to URI from http://id.loc.gov/vocabulary/subjectSchemes; if necessary convert to lower-case letters <br>
 **II.K.4.** When indicator 2 is 7, the source code will be in $2.<br>
-**II.K.4.1** Each field with this ind2/$2 instrument will have to be analyzed to determine if the code can be appended to a base IRI.<br>
-**II.K.4.1.1** If it can be meaningfully appended (i.e. a dereferenceable IRI is the result) then that should be recorded in the spreadsheet.<br>
-**II.K.4.1.2** If it cannot be meaningfully appended to a base IRI, then a decision is needed. For example, we could say, in this case either create a note, publish a subproperty, or reify the statement. <br>
-**II.K.4.1.3** This analysis has not been done. Proposed: analyze each field as part of the field mapping using the spreadsheet. Make proper notes to signify how to handle the $2.<br>
+**II.K.4.1** Each field with this ind2/$2 instrument will have to be analyzed to determine if the $2 value can be associated ith an IRI.<br>
+**II.K.4.1.1.** A typical scenario: the code in $2 can be reliably appended to a base IRI.<br>
+**II.K.4.1.2** If it can be meaningfully appended (i.e. a dereferenceable IRI is the result) then that should be recorded in the spreadsheet.<br>
+**II.K.4.1.2** If the value of $2 cannot be associated with an IRI, then a decision is needed. For example, we could say, in this case either create a note, publish a subproperty, reify the statement, create a Nomen instance. <br>
+**II.K.4.1.2.1.** This analysis has not been done. Proposed: analyze each field as part of the field mapping using the spreadsheet. Make proper notes to signify how to handle the $2.<br>
 **II.K.5.** If the custom datatype is listed in a Library of Congress vocabulary (Standard Identifier Schemes, Subject Schemes), use that. <br>
-**II.K.5.** If not available in id.loc.gov, discuss (at a meeting) publishing an IRI/dataset for that datatype.<br>
+**II.K.6.** If not available in id.loc.gov, discuss (at a meeting) publishing an IRI/dataset for that datatype.<br>
 **II.K.5.1.** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
 **II.K.6.** Example:<br>
 650 _7 $a subject headings. $2 aat<br>
 <rdf:Description rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work"><br>
     <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat"> subject headings</rdawd:P10256> <!-- has subject  --><br>
-</rdf:Description><br>
-
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
