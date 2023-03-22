@@ -16,6 +16,7 @@ Time: <br>
 * Group will review $2 documentation in decisions index
 ### Backburner
 * Upcoming agenda items: [382](https://github.com/uwlib-cams/MARC2RDA/issues/171), [544](https://github.com/uwlib-cams/MARC2RDA/issues/217)
+* SB questions on 336/337/338 review
 # March 15, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230315T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Adam, Alice, Crystal, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
