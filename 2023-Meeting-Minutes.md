@@ -17,14 +17,16 @@ Time: <br>
 * Meeting Notes
     * 📢 ANSWER: No, just a single manifestation with a note concerning the reproduction.
         * This is a solution for the "first pass" of the mapping and transform.
+        * Preface the note with some boilerplate.
         * Laura does not need to use her time anymore to figure this all out.
-    * [The remaining notes below are highlghts of issues discussed during the meeting
+    * The note on reproduction is not only appropriate due to low metadata quality and fuzzy semantics in the MARC, but also because the source data, the MARC data, itself puts the information in a note.
+    * [The remaining notes below are highlights of issues discussed during the meeting
     * Can we safely assume that a 533 field always describes the reproduction of an original described in all the other fields of a record?
     * Laura's update relied heavily on the [LC-PCC Metadata Guidance Document on Reproduction-Photocopies](https://www.loc.gov/aba/rda/mgd/mg-reproductionsPhotocopies.pdf).
     * The LC-PCC Metadata Guidance Document is clear that we can expect the 245 is the title of the original, and, likewise, 260, 250, 490 etc. all describe the original.
     * In the LOC MARC mapping to BIBFRAME, a MARC record with a 533 produces 2 instances, one for the reproduction, one for the original, and relates them appropriately.
     * There are no longer part reproductions in RDA.
-    * PCC policy says a photocopy can be a reproduction.
+    * PCC policy says a photocopy can be a reproduction. However, photocopies are out of scope for RDA.
     * If we were to mint an IRI for a manifestation-reproduction, we would use the 533 field subfield-by-subfield, and selected fields about the original that should almost certainly apply to the reproduction, like MARC 245, title.
     * If there's not sufficient information in the 533, then do not create a manifestation for the reproduction.
         * A note may be desirable in this case.
@@ -37,7 +39,8 @@ Time: <br>
     * Others may choose to fork the transform, add a 533-processing utility, and reprocess all the same MARC data differently.
     * Still, it's disturbing to think that the actual holding is only described in a note in a description set for the original-not-held.
     * Maybe our first pass can be published and we can crowdsource it. People in general could make the corrections needed.
-    * 
+    * Proposed: rather than think of good vs. bad RDA, consider preferring true assertions over false.
+        * If taking that approach and using RDA: RDA is quite precise; if the semantics of a class or property are fuzzy, either move down the hierarchy or create a note. 
 
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions
