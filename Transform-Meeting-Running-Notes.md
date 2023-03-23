@@ -2,7 +2,15 @@
 ### Present:
 No agenda.<br>
 Meeting Notes:<br>
-    * v 
+    * Zhuo working on:
+        * some changes to where things are:
+            * folders for test (test input and test output)
+            * new "lookup" folder (for $5, $2)
+        * RDA vocabularies
+            * We should map to IRIs, not literals
+            * IRIs are usually values of canonical properties, not object properties
+            * A lot of 33X fields don't even have object properties
+            * We need some way to indicater that people doing transform edited the spreadsheets (we'll clearly be making corrections> 
 
 
 ## 2023-03-02
