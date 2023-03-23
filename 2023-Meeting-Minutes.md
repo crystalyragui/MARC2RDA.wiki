@@ -5,7 +5,7 @@ Notes: <br>
 Time: <br>
 ### Agenda review (5 minutes)
 ### Announcements (10 minutes)
-* Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-and-x30650etc-indicator-2), which we should all check out and provide feedback on. Theo want to give a brief overview?
+* Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-in-3XX-and-in-X30/65X-with-indicator-2), which we should all check out and provide feedback on. Theo want to give a brief overview?
 ### [Reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (45 minutes)
 * Update from Laura (10 minutes)
 * Discussion (25 minutes)
