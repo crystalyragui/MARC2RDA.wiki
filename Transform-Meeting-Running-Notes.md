@@ -11,7 +11,11 @@ Meeting Notes:<br>
             * IRIs are usually values of canonical properties, not object properties<br>
             * A lot of 33X fields don't even have object properties<br>
             * We need some way to indicater that people doing transform edited the spreadsheets (we'll clearly be making corrections)<br>
-
+            * Maybe something in Decision Index about how we transform RDA Vocabularies<br>
+        * 380 field; new function for handling concept in $0/$1<br>
+        * Noted: 340 field and its current function for $0/$1 uses object properties.<br>
+        * We have to account for $0 and #1 IRIs that represent RDA entities, as they will be treated differently.<br>
+            * Mostly this will be agents in MARC data; however, as we anticipate more and more RDA entity IRIs in MARC, we should broaden our effort here.<br>
 
 ## 2023-03-02
 ### Present: TG, ZP
