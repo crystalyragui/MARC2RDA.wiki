@@ -1,5 +1,10 @@
+## 2023-03-30
+Agenda:
+    * 
+
 ## 2023-03-23
-### Present:
+### Present: Zhuo, Theo
+### Urgent: change meeting time for our meeting; ZP has 2:30-5:30 class and meets w BR 1-2 Friday.
 No agenda.<br>
 Meeting Notes:<br>
    * Zhuo working on:<br>
@@ -16,6 +21,7 @@ Meeting Notes:<br>
        * Noted: 340 field and its current function for $0/$1 uses object properties.<br>
        * We have to account for $0 and #1 IRIs that represent RDA entities, as they will be treated differently.<br>
            * Mostly this will be agents in MARC data; however, as we anticipate more and more RDA entity IRIs in MARC, we should broaden our effort here.<br>
+        * Custodial history/private metadata broke due to 880. Still working on it.
 
 ## 2023-03-02
 ### Present: TG, ZP
