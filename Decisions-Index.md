@@ -108,43 +108,45 @@ _For information on rationale and other ideas we considered, see [this discussio
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) <br>
-##II.K. $2
-### II.J.1. Condition: source of term is entered in $2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
-**II.J.1.2** Use the IRI for the source in id.loc.gov/vocabulary/identifiers, "Standard Identifiers Schemes."<br>
-**II.J.1.3** If not available in id.loc.gov/vocabulary/identifiers, publish an IRI/dataset for that datatype.<br>
-**II.J.1.3.1** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
-**II.J.1.4** Example:<br>
-## II.K. $2 and X30/650/etc. indicator 2<br>
+## II.K. $2: in 3XX and in X30/65X with indicator 2<br>
 **II.K.1.** Condition: source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
-**II.K.1.1.** Notes on Identifiers<br>
-**II.K.1.1.1.** RDA is equipped to represent identifiers using an appropriate "has identifier" property with the value entified as a Nomen instance. <br>
-**II.K.1.1.2.** In addition, identifiers values are usually associated with MARC fields/subfields, i.e. they are values for MARC "properties." Sources of identifiers in this case are determined by the MARC field/subfield rather than the code entered specifically in $2.<br>
-**II.K.2** Solution (for subjects): Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
-**II.K.2.1.** "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."<br>
-**II.K.2.2.** "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."<br>
-**II.K.2.3.** That is, to retain the source in either $2 (explcitly associated with an IRI) or X30/650/etc., append a datatype IRI.<br>
-**II.K.3** For X30/650 indicators not equal to 7, we can use the IRIs in LC MARC-to-BIBFRAME conversion specifications, "Subject Thesaurus indicator spec", using the IRIs as datatype IRIs:<br>
-         0 - LCSH. http://id.loc.gov/authorities/subjects<br>
-         1 - LCSH for children's. http://id.loc.gov/authorities/childrensSubjects<br>
-         2 - MeSH. http://id.loc.gov/vocabulary/subjectSchemes/mesh<br>
-         3 - NAL. http://id.loc.gov/vocabulary/subjectSchemes/nal<br>
-         4 - Source not specified. Ignore<br>
-         5 - Candiana. http://id.loc.gov/vocabulary/subjectSchemes/cash<br>
-         6 - RVM.	http://id.loc.gov/vocabulary/subjectSchemes/rvm<br>
-         7 -Source in $2.  convert code to URI from http://id.loc.gov/vocabulary/subjectSchemes; if necessary convert to lower-case letters <br>
-**II.K.4.** When indicator 2 is 7, the source code will be in $2.<br>
-**II.K.4.1** Each field with this ind2/$2 instrument will have to be analyzed to determine if the $2 value can be associated ith an IRI.<br>
-**II.K.4.1.1.** A typical scenario: the code in $2 can be reliably appended to a base IRI.<br>
-**II.K.4.1.2** If it can be meaningfully appended (i.e. a dereferenceable IRI is the result) then that should be recorded in the spreadsheet.<br>
-**II.K.4.1.2** If the value of $2 cannot be associated with an IRI, then a decision is needed. For example, we could say, in this case either create a note, publish a subproperty, reify the statement, create a Nomen instance. <br>
-**II.K.4.1.2.1.** This analysis has not been done. Proposed: analyze each field as part of the field mapping using the spreadsheet. Make proper notes to signify how to handle the $2.<br>
-**II.K.5.** If the custom datatype is listed in a Library of Congress vocabulary (Standard Identifier Schemes, Subject Schemes), use that. <br>
-**II.K.6.** If not available in id.loc.gov, discuss (at a meeting) publishing an IRI/dataset for that datatype.<br>
-**II.K.5.1.** The workflow for publishing datasets about datatypes does not exist at present at UW Libraries; it will have to be developed.<br>
+**II.K.2** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.2.1.** "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.2.2.** "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.2.3.** That is, if there is no $1 or $0, retain the source in either $2 (explcitly associated with an IRI) or X30/65X indicator 2 by appending a datatype IRI.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.2.4.** NOTE on this solution for 3XX fields: generally we expect 3XX literal values to be easily matched ("reconciled") in the source vocabulary and associated IRIs extracted and inserted in the RDA data. We are not reconciling with external vocabularies at this time, however. That will be done in a second transformation phase and added to the transformation pipeline. At that stage, these datatype IRIs can be used to identify the source vocabulary, thus preventing the necessity of returning to the MARC data for $2 values.<br> 
+**II.K.3** For X30/650 indicator 1 not equal to 7, we can use the following IRIs as datatype IRIs:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;0 - LCSH.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://id.loc.gov/vocabulary/subjectSchemes/lcsh<br>
+&nbsp;&nbsp;&nbsp;&nbsp;1 - LCSH for children's. &nbsp;https://id.loc.gov/vocabulary/subjectSchemes/cyac<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2 - MeSH. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/mesh<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3 - NAL. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/nal<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4 - Source not specified. Ignore<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5 - Canadian SH. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/cash<br>
+&nbsp;&nbsp;&nbsp;&nbsp;6 - RVM.	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/rvm<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[7 -Source in $2.  &nbsp;&nbsp;convert code to URI from http://id.loc.gov/vocabulary/subjectSchemes; if necessary convert to lower-case letters]<br>
+**II.K.4.** When indicator 2 is 7, the source code will be in $2; for 3XX fields, the source code will be in $2 regardless of indicator values. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.4.1.** If we expect the source vocabulary to have an IRI somewhere (for example, a "Source Vocaulary" at id.loc.gov, or an RDA vocaulary at the RDA Registry), enter that information in the spreadsheet in the "Transformation Notes" column.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**II.K.4.1.1.** The transform will have to perform look-ups for the source IRIs. This should be easier than searching all the specific source vocabularies for specific string values, which will be done later in the transformation pipeline.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.4.2** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced. <br>
+**II.K.5.** Notes on Identifiers<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.5.1.** The solution above will not apply to identifiers.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.5.2.** RDA is equipped to represent identifiers using an appropriate "has identifier" property with the value entified as a Nomen instance. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;**II.K.5.3.** In addition, identifier values are usually associated with MARC fields/subfields, i.e. they are values for MARC "properties." Sources of identifiers in this case are determined by the MARC field/subfield rather than the code entered specifically in $2.<br>
 **II.K.6.** Example:<br>
-650 _7 $a subject headings. $2 aat<br>
-<rdf:Description rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work"><br>
-    <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat"> subject headings</rdawd:P10256> <!-- has subject  --><br>
+_Original data MARC field 650:_<br>
+&nbsp;&nbsp;&nbsp;&nbsp;650 _7 $a subject headings. $2 aat<br>
+_...transforms to the following RDA/XML:_<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<rdf:Description<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work"><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat"> _(rdawd:hasSubject)_<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subject headings<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</rdawd:P10256><br>
+&nbsp;&nbsp;&nbsp;&nbsp;</rdf:Description><br>
+ 
+
+
+
+
 # III. Workflow
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
