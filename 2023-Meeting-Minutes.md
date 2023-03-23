@@ -5,11 +5,40 @@ Notes: <br>
 Time: <br>
 ### Agenda review (5 minutes)
 ### Announcements (10 minutes)
-* Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-in-3XX-and-in-X30-65X-with-indicator-2), which we should all check out and provide feedback on. Theo want to give a brief overview?
+* Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-in-3XX-and-in-X30-65X-with-indicator-2), section II.K., which we should all check out and provide feedback on. Theo want to give a brief overview?
+    * Meeting Notes
+        * Some decisions still need to be made.
+        * At meeting time, the entry in the Decisions Index is not complete. Suggestions would be helpful.
+        * We should expand the decision to include fields like 340, 385, 386, if possible.
 ### [Reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385) (45 minutes)
 * Update from Laura (10 minutes)
 * Discussion (25 minutes)
-* Decision: To pursue multiple manifestations from one MARC record (original and reproduction, generally), or not? (10 minutes)
+* Question: Should we pursue multiple manifestations from one MARC record (original and reproduction, generally), or not? (10 minutes)
+* Meeting Notes
+    * 📢 ANSWER: No, just a single manifestation with a note concerning the reproduction.
+        * This is a solution for the "first pass" of the mapping and transform.
+        * Laura does not need to use her time anymore to figure this all out.
+    * [The remaining notes below are highlghts of issues discussed during the meeting
+    * Can we safely assume that a 533 field always describes the reproduction of an original described in all the other fields of a record?
+    * Laura's update relied heavily on the [LC-PCC Metadata Guidance Document on Reproduction-Photocopies](https://www.loc.gov/aba/rda/mgd/mg-reproductionsPhotocopies.pdf).
+    * The LC-PCC Metadata Guidance Document is clear that we can expect the 245 is the title of the original, and, likewise, 260, 250, 490 etc. all describe the original.
+    * In the LOC MARC mapping to BIBFRAME, a MARC record with a 533 produces 2 instances, one for the reproduction, one for the original, and relates them appropriately.
+    * There are no longer part reproductions in RDA.
+    * PCC policy says a photocopy can be a reproduction.
+    * If we were to mint an IRI for a manifestation-reproduction, we would use the 533 field subfield-by-subfield, and selected fields about the original that should almost certainly apply to the reproduction, like MARC 245, title.
+    * If there's not sufficient information in the 533, then do not create a manifestation for the reproduction.
+        * A note may be desirable in this case.
+    * Possibility: just describe the reproduction-manifestation using the MARC data.
+        * This may result in false data, using, for example, dates that apply to the original and not the reproduction.
+    * Proposal: Don't try to differentiate what MARC data applies to the original vs. the reproduction unless a 77X field is present.
+    * Of course we could mint an IRI for the reproduction. Say the MARC record described manifestation A. Manifestation B is described in the 533 field of that record. In many cases, we'll know very little about manifestation B. This will necessarily get messy. One thing we know, we will start to make false assertions.
+    * When we have low quality data going in, as a rule we need to rely on notes.
+    * Remember, we are planning to include the full text of the MARC record in the output, so it will be possible to explore the 533 fields based on a particular RDA note.
+    * Others may choose to fork the transform, add a 533-processing utility, and reprocess all the same MARC data differently.
+    * Still, it's disturbing to think that the actual holding is only described in a note in a description set for the original-not-held.
+    * Maybe our first pass can be published and we can crowdsource it. People in general could make the corrections needed.
+    * 
+
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
 * continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions
 ### Action items
