@@ -43,12 +43,24 @@ Time: <br>
         * If taking that approach and using RDA: RDA is quite precise; if the semantics of a class or property are fuzzy, either move down the hierarchy or create a note. 
 
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (30 minutes)
-* continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions
+* agenda item: continuing resources "form of original item" is about the manifestation a reproduction is based on. How does the WEM lock affect the mapping here? Can we do better than "note on manifestation" here? For that matter, how should reproductions be modeled differently for diachronic works? Is it a work to work relationship in this case? We're interested in hearing Gordon's and Ebe's opinions<br>
+* Meeting Notes:
+    * reproduciton events include:
+        * issue of serial by standing alone.
+        * static resource reproduced as continuing. Like War and Peace in 52 parts over time.
+        * Serial work reproduced as a static work.
+    * lots of different reproduction possibilities. Diachronic works especially challenging.
+        * for example, if a diachronic work has a different form through carrier type, then it's a different serial.
+    * There's often too much we don't know. Does serial A have the same issues as serial B. How can we know? Do they even have the same work and title? Again, how do we know?
+    * So do we map to note on manifestation or to note on work? We're descibing the manifestation in this case so it needs to be note on manifestation.
+    * Probably best we can do here is to say in a note that we have a reproduction.
+    * THere was a wide-reanging discussion on W-E-M lock, especially for diachronic works.
 ### Action items
 * Group will review $2 documentation in decisions index
 ### Backburner
 * Upcoming agenda items: [382](https://github.com/uwlib-cams/MARC2RDA/issues/171), [544](https://github.com/uwlib-cams/MARC2RDA/issues/217)
 * SB questions on 336/337/338 review
+* continue next week with discussion and mapping review of 008 starting with 008/22 "Form of Original Item" for continuing resources.
 # March 15, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230315T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Adam, Alice, Crystal, Junghae, Laura, Sita, Sofia, Theo, Zhuo<br>
