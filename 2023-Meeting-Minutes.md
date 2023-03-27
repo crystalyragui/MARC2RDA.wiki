@@ -1,8 +1,8 @@
 # March 22, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230322T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: Junghae, Theo, Crystal, Sita, Gordon, Ebe, Zhuo, Adam, Laura<br>
+Notes: Theo<br>
+Time: Junghae<br>
 ### Agenda review (5 minutes)
 ### Announcements (10 minutes)
 * Theo drafted [documentation on $2](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik-2-in-3XX-and-in-X30-65X-with-indicator-2), section II.K., which we should all check out and provide feedback on. Theo want to give a brief overview?
