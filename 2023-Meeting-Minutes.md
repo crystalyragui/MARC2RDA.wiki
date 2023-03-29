@@ -1,9 +1,10 @@
 # March 28, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230328T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
-Notes: <br>
-Time: <br>
+Notes: Sofia <br>
+Time: Sofia <br>
 ### Agenda review (5 minutes)
+* re 533 decision from last time - Crystal will add to Decisions list 
 ### Announcements (5 minutes)
 ### SB questions on 336/337/338 mapping review (25 minutes)
 ### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (15 minutes)
