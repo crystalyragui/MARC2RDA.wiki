@@ -1,3 +1,17 @@
+# March 28, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230328T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda review (5 minutes)
+### Announcements (5 minutes)
+### SB questions on 336/337/338 mapping review (25 minutes)
+### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (15 minutes)
+* Possible to use norms rules from Primo to create these notes rather than dealing with mapping them, since they're going into a note for sure anyway? 
+* Very complex subfield ordering makes spreadsheets a nightmare, [Crystal & Alice's half-first-pass](https://docs.google.com/spreadsheets/d/1PE1UNwxxxcNdV4wTZqUNYYvbtTrPt4XOpSS5A8UT_x4/edit#gid=1240273995) already needs to be re-done 
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+### Backburner
+### Action items
 # March 22, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230322T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Junghae, Theo, Crystal, Sita, Gordon, Ebe, Zhuo, Adam, Laura<br>
