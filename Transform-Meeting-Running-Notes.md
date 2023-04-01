@@ -47,12 +47,12 @@ Meeting Notes:<br>
     
 #### To do:
 * **Produce some code for group to review before Zhuo leaves**
-    * Good day to present data: May 10
-    * Good meeting day to complete review at meeting: May 24
+    * Good day to present data at a meeting: April 14
+    * Good meeting day to complete review at meeting: April 19 and 26 and May 3
         * gives them two weeks to review
 * Looking at everything above, let's set dates and goals:
     * coding blitz: not sure; maybe Zhuo start on the 13th; Maybe between quarters do extra time; Theo start on the 20th and will do at least 3 weeks.
-    * date to have code ready for review: <br>
+    * date to have code ready for review: April 14<br>
     * Related to-do:
         * Inform Crystal; make it an agenda item for main meeting <br>
     * Put on agenda -- Theo should do it.
