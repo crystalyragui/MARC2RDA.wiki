@@ -3,7 +3,8 @@ Present: <br>
     
 Agenda:<br>
    * No specific agenda. Just an open discussion. Discussion included:<br>
-       * v
+       * Comments will remain informal. Enter as needed. 
+       * On the other hand, template names should be structured using common formats. For example: F264-x1-a_b_c means 
 
 ## 2023-03-23
 ### Present: Zhuo, Theo
