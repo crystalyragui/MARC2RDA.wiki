@@ -1,6 +1,6 @@
 ## 2023-04-04
 Agenda:<br>
-    * No specific agenda. Just an open discussion. Discussion included:
+    * No specific agenda. Just an open discussion. Discussion included:<br>
         * g
 
 ## 2023-03-23
