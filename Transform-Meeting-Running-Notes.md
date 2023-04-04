@@ -3,7 +3,7 @@ Present: <br>
     
 Agenda:<br>
    * No specific agenda. Just an open discussion. Discussion included:<br>
-       * 
+       * v
 
 ## 2023-03-23
 ### Present: Zhuo, Theo
