@@ -4,7 +4,7 @@ Present: <br>
 Agenda:<br>
    * No specific agenda. Just an open discussion. Discussion included:<br>
        * Comments will remain informal. Enter as needed. 
-       * On the other hand, template names should be structured using common formats. For example: F264-x1-a_b_c means 
+       * On the other hand, template names should be structured using common formats. For example: F264-x1-a_b_c means field 264 with any indicator 1 and indicator 2 = 1 will have subfields a b and c processed individually in the template. 
 
 ## 2023-03-23
 ### Present: Zhuo, Theo
