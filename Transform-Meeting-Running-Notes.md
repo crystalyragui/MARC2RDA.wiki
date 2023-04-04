@@ -7,6 +7,11 @@ Agenda:<br>
        * On the other hand, template names should be structured using common formats. For example: F264-x1-a_b_c means field 264 with any indicator 1 and indicator 2 = 1 will have subfields a b and c processed individually in the template. 
    * ZP doing 502 field. LC vs OCLC documentation regarding ending period. 
    * 880 with 502: what happens with identifier? Are there any identifiers in 880? Or does that go in primary field only? What if there's a non-Latin identifier? What do we do with that?
+   * ZP planning on doing another 5XX: 585.
+   * Theo: review 264, 260, 245, 490, 336, 340. Get them corrected if needed. Do not seek perfection.
+   * Theo wants a function for checking ISBD punctuation.
+   * ZP wants fcn to look up $5
+   
 
 ## 2023-03-23
 ### Present: Zhuo, Theo
