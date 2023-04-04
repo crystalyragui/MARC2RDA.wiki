@@ -1,7 +1,7 @@
 ## 2023-04-04
 Agenda:<br>
-    * No specific agenda. Just an open discussion. Discussion included:<br>
-        * g
+   * No specific agenda. Just an open discussion. Discussion included:<br>
+       * g
 
 ## 2023-03-23
 ### Present: Zhuo, Theo
