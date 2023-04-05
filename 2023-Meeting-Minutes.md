@@ -22,7 +22,6 @@ Time: Ebe Kartus
 	- Indication of instruments which music is intended to be performed by - this is a useful thing to index, meets user needs; so there is a use case to *just* say which instrument is associated with expression (LCMPT, an IFLA vocabulary)
 	- Indication of how many instruments are intended to perform the music; here is difficulty, how to associate number of instruments to instruments? Create 'linking class', create 'compound statement'?
 	- Complete medium of performance as parsed by the Alma mapping (or many other mappings) which is the entire contents of the field 
-	- Further note: 
 - CY: Summarizing the group's decision here:
 	- We want to create many triples with same property; values are each instrument included in A, B, D, or P
 	- Also create triple with same property where value is unstructured and includes everything
