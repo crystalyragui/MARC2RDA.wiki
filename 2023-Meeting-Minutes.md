@@ -1,17 +1,72 @@
 # April 5, 2023 8:00am - 9:30am PDT
+
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230405T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
-### Agenda Review (5 minutes)
-### Announcements (5 minutes)
+
+Present: Crystal Yragui, Adam Schiff, Theo Gerontakos, Alice Chung, Ebe Kartus, Jian Ping Lee, Junghae Lee, Zhuo Pan, Gordon Dunsire, Sita Bhagwandin, Laura Akerman  
+Notes: Benjamin Riesenberg  
+Time: Ebe Kartus  
+
 ### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (30 minutes)
-* Response from Damian I
-* Single triples for each instrument? Where would the values come from?
-* Whole statement as an uncontrolled string value?
-### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (45 minutes)
-### Backburner
-### Action items
+#### Review [response from Damian I](https://github.com/uwlib-cams/MARC2RDA/issues/171#issuecomment-1496390129)
+*Notes in agenda:*  
+> - Single triples for each instrument? Where would the values come from?
+> - Whole statement as an uncontrolled string value?
+
+#### Discussion:
+- Options for mapping this field:
+	- One unstructured note for the field?
+	- One unstructured note and triples for each instrument?
+- For triples we could use an LC term list
+- AS: There won't be URIs in MARC because URIs in MARC instructs not to add multiple URIs to 382 field as *order is important in the field*
+- GD: Three layers of information:
+	- Indication of instruments which music is intended to be performed by - this is a useful thing to index, meets user needs; so there is a use case to *just* say which instrument is associated with expression (LCMPT, an IFLA vocabulary)
+	- Indication of how many instruments are intended to perform the music; here is difficulty, how to associate number of instruments to instruments? Create 'linking class', create 'compound statement'?
+	- Complete medium of performance as parsed by the Alma mapping (or many other mappings) which is the entire contents of the field 
+	- Further note: 
+- CY: Summarizing the group's decision here:
+	- We want to create many triples with same property; values are each instrument included in A, B, D, or P
+	- Also create triple with same property where value is unstructured and includes everything
+- Primo Norm Rules group has come up with display rules which I will use
+	- This work also includes facet rules, separate from display rules
+	- (Not clear to note-taker how Primo display and/or facet rules affect mapping)
+
+### 008 mapping review (45 minutes)   
+*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)*
+*See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
+
+- Why is there an IRI for [regular print reproduction](http://marc21rdf.info/terms/commonfor%23r) in the [MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html) vocabulary??
+- for all **has carrier type > regular print reproduction** in 008 mapping, change to **(category of manifestation? note on manifestation?) > regular print reproduction**?
+	- Let's use **has category of manifestation**, for resulting triple:
+
+```
+<rdaM> <http://rdaregistry.info/Elements/m/P30335> <http://marc21rdf.info/terms/commonfor%23r> .
+```
+	
+- Then do we still need **has note on manifestation**?
+	- Wouldn't this be totally repetitive?
+	- We shall remove triples:
+
+```
+<rdaM> <http://rdaregistry.info/Elements/m/P30137> "Regular print reproduction"@en .
+```
+
+- Discussion on mapping 008 > [continuing resource] > position 23 (form of item) > 'q' (direct electronic)
+	- Use property P30002 - has media type
+	- Use value <http://marc21rdf.info/terms/commonfor%23q> ('direct electronic')
+- Note that during this meeting we were looking at OO8 for continuing resources, need to implement these decisions for books (and maybe other formats?)
+- 008 > [continuing resource] > position 24 (nature of entire work) > 
+	- See [Show detail for MARC21-008: Nature of entire work of continuing resource](http://metadataregistry.org/concept/list/vocabulary_id/234.html)
+- Interesting case for 008 > [continuing resource] > position 24 > 'n':
+	- Pre-1979 was 'Legal cases and case notes' - this is not OBSOLETE, 'n' has been *repurposed* for 'Surveys of literature in a subject area'!! (this is in the Content Designator History [in the MARC format](https://www.loc.gov/marc/bibliographic/bd008s.html))
+	- Something similar has been done for [books 008](https://www.loc.gov/marc/bibliographic/bd008b.html), but it doesn't appear that the code was repurposed for something else (?)
+
+> 008/24-27 - Nature of contents  
+> Prior to 1979, handbooks were identified by code h; code f is currently used. Prior to 1987, discographies were identified by code b.
+
+- Nature of entire work vs. nature of contents:
+	- Nature of entire work looks at resource as a whole, a value for nature of contents may indicate only a portion of contents
+	- We use **category of work** (P10004) for both, are we losing granularity?
+
 # March 28, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230328T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
