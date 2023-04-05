@@ -3,9 +3,15 @@
 Present: <br>
 Notes: <br>
 Time: <br>
-### Agenda Review
-### Announcements
-### 
+### Agenda Review (5 minutes)
+### Announcements (5 minutes)
+### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (30 minutes)
+* Response from Damian I
+* Single triples for each instrument? Where would the values come from?
+* Whole statement as an uncontrolled string value?
+### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (45 minutes)
+### Backburner
+### Action items
 # March 28, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230328T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
