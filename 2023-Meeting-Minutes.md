@@ -24,13 +24,29 @@ Time: Sofia <br>
 * SB. Initial proposal was not to map $3 subfield
 * AS, LA, SZ. The use of 336-337-338 depends on the cataloguing policy. Multiple 300s and repeated 336-337-338 impede an automatic mapping regarding the proper combinations, since $3 is not structured, and 300$e either.
 * GD. Mapping can be complicated and we either select an analytical structure minting multiple manifestations or we use a note. 
-* CY. Related discussions are [353](https://github.com/uwlib-cams/MARC2RDA/discussions/353) and [354](https://github.com/uwlib-cams/MARC2RDA/discussions/354)   
+* CY. Related discussions are [#353](https://github.com/uwlib-cams/MARC2RDA/discussions/353) and [#354](https://github.com/uwlib-cams/MARC2RDA/discussions/354)
+* AS. Proposed to use the 'applies to' solution (described in [#353](https://github.com/uwlib-cams/MARC2RDA/discussions/353)) to create a structure note. 
+* SB. The same solution can be applied to all three fields (336-337-338)
+* SZ, GD. The note should be at the Manifestation level
+* SB. The note should be at the Expression level
+* CY. Continue discussion asychronously on [issue about 336](https://github.com/uwlib-cams/MARC2RDA/issues/146)
 ### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (15 minutes)
 * Possible to use norms rules from Primo to create these notes rather than dealing with mapping them, since they're going into a note for sure anyway? 
 * Very complex subfield ordering makes spreadsheets a nightmare, [Crystal & Alice's half-first-pass](https://docs.google.com/spreadsheets/d/1PE1UNwxxxcNdV4wTZqUNYYvbtTrPt4XOpSS5A8UT_x4/edit#gid=1240273995) already needs to be re-done 
+* GD. Described the background of this field. Initial idea was to create 2 different elements: 'medium of performance' just to list the instruments ($a $b $d $e in separate mappings, and 'medium of performance statement' all information of 382 in one statement. Another approach would be to use a structured note.
+* AS. 'Note on medium of performance' for each subfield ($a $b $e $n) and another 'Note on medium of performance' with everything
+* GD. This element is a soft-deprecated one. Based on the 382 indicator, information is either at the Work level (1st indicator values: 2 and 3), or the Expression level (1st indicator values: 0 and 1)
+* GD. Proposes to use one "medium of performance" for each instrument in 382, and one note at the Expression level with all 382 info. 
+* GD. Proposed to contact Damian Iseminger
+ 
+* GD. Proposed to communicate with Damian Iseminger. 
+
 ### [008 mapping review](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708) (40 minutes)
+* continued with mapping
+* 008 continuing resources. Interesting cmment by GD: Generally speaking, relationships are about relationships between works. Even though, relationships between manifestations are not excluded, work relationships are more useful.  
 ### Backburner
 ### Action items
+* CY will send an email to Damian Iseminger about the 382. She can use GD's name in her email. 
 # March 22, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230322T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Junghae, Theo, Crystal, Sita, Gordon, Ebe, Zhuo, Adam, Laura<br>
