@@ -12,6 +12,7 @@ Agenda:<br>
    * Theo: review 264, 260, 245, 490, 336, 340. Get them corrected if needed. Do not seek perfection.
    * Theo wants a function for checking ISBD punctuation.
    * ZP wants fcn to look up $5
+   * Question for next time: are we going to perform lookups (mostly for "schemes") by matching a locally stored file or go over http.
    
 
 ## 2023-03-23
