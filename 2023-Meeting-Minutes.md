@@ -21,6 +21,10 @@ Time: Sofia <br>
 * re 533 decision from last time - Crystal will add to Decisions list 
 ### Announcements (5 minutes)
 ### SB questions on 336/337/338 mapping review (25 minutes)
+* SB. Initial proposal was not to map $3 subfield
+* AS, LA, SZ. The use of 336-337-338 depends on the cataloguing policy. Multiple 300s and repeated 336-337-338 impede an automatic mapping regarding the proper combinations, since $3 is not structured, and 300$e either.
+* GD. Mapping can be complicated and we either select an analytical structure minting multiple manifestations or we use a note. 
+* CY. Related discussions are [353](https://github.com/uwlib-cams/MARC2RDA/discussions/353) and [354](https://github.com/uwlib-cams/MARC2RDA/discussions/354)   
 ### [382](https://github.com/uwlib-cams/MARC2RDA/issues/171) (15 minutes)
 * Possible to use norms rules from Primo to create these notes rather than dealing with mapping them, since they're going into a note for sure anyway? 
 * Very complex subfield ordering makes spreadsheets a nightmare, [Crystal & Alice's half-first-pass](https://docs.google.com/spreadsheets/d/1PE1UNwxxxcNdV4wTZqUNYYvbtTrPt4XOpSS5A8UT_x4/edit#gid=1240273995) already needs to be re-done 
