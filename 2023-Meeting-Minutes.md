@@ -22,7 +22,7 @@ Time: Sofia <br>
 ### Announcements (5 minutes)
 ### SB questions on 336/337/338 mapping review (25 minutes)
 * SB. Initial proposal was not to map $3 subfield
-* AS, LA, SZ. The use of 336-337-338 depends on the cataloguing policy. Multiple 300s and repeated 336-337-338 impede an automatic mapping regarding the proper combinations, since $3 is not structured, and 300$e either.
+* AS, LA, SZ. The use of 336-337-338 depends on the cataloguing policy. Multiple 300s and repeated 336-337-338 impede an automatic mapping regarding the proper combinations, since $3 is not structured, and 300$e neither.
 * GD. Mapping can be complicated and we either select an analytical structure minting multiple manifestations or we use a note. 
 * CY. Related discussions are [#353](https://github.com/uwlib-cams/MARC2RDA/discussions/353) and [#354](https://github.com/uwlib-cams/MARC2RDA/discussions/354)
 * AS. Proposed to use the 'applies to' solution (described in [#353](https://github.com/uwlib-cams/MARC2RDA/discussions/353)) to create a structure note. 
