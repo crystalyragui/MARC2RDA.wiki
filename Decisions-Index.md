@@ -142,7 +142,8 @@ _...transforms to the following RDA/XML:_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subject headings<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</rdawd:P10256><br>
 &nbsp;&nbsp;&nbsp;&nbsp;</rdf:Description><br>
- 
+## II.L Reproductions and 533
+**II.L.1.** 533 fields will not prompt the minting of two separate manifestations (one for the original and one for the reproduction). Instead, this mapping and transform will mint a single manifestation. The project team realizes that in RDA, separate manifestations ought to be described in cases where one manifestation is reproduced as another. However, differentiating which MARC fields are "about" which of these manifestations is difficult due to inconsistent practices across cataloging communities over time. The group may revisit this at a later date, and welcomes contributions from the community in the form of transformation code that can reliably extract manifestation data for original and reproduction manifestations from a single MARC record. _2023-03-29_ <br>
 
 
 
