@@ -7,7 +7,7 @@ Time: <br>
 ### Announcements (5 minutes)
 * 382 moved to awaiting review
 ### 008 mapping review
-*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)*
+*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
 ### Action items
 ### Backburner
