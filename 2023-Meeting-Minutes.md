@@ -1,11 +1,12 @@
 # April 12, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230412T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
-Notes: <br>
-Time: <br>
+Notes: Jian<br>
+Time: Benjamin<br>
 ### Review agenda (5 minutes)
 ### Announcements (5 minutes)
 * 382 moved to awaiting review
+### MARC Identifiers - 088 (Laura) (20 minutes)
 ### 008 mapping review
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
