@@ -11,6 +11,8 @@ Time: Benjamin<br>
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
 ### Action items
+* Laura and Zhuo will work on an approach to identifiers, particularly ones that may or may not need to be differentiated from one another such as 088
+* Adam will email Linda and Steve @UW about "Original alphabet or script of title"
 ### Backburner
 # April 5, 2023 8:00am - 9:30am PDT
 
