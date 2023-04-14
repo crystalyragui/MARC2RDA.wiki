@@ -5,7 +5,7 @@ Theo finally got started "blitzing"<br>
     - Almost finished 245; still need to account for "=" and double-check to make sure all possible punctuation is accounted-for<br>
     - started on outputting labels near opaque identifiers for properties; put it aside and never returned to it.<br>
 How about Zhuo?
-    - 
+    - identifiers revisited. Specifically ISBNs. Put qualifiers before number previously. Wants to attemot to mint nomens
 
 
 ## 2023-04-04
