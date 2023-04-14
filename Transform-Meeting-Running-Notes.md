@@ -1,5 +1,15 @@
-## 2023-04-04
+## 2023-04-14
 Present: <br>
+Theo finally got started "blitzing"<br>
+    - Finished 264 (RDA "statements" were not processed in field order; $3 only accounted-for in "statements"; $6 accounted-for; repeating subfields and parallel statements should not be resolved).<br>
+    - Almost finished 245; still need to account for "=" and double-check to make sure all possible punctuation is accounted-for<br>
+    - started on outputting labels near opaque identifiers for properties; put it aside and never returned to it.<br>
+How about Zhuo?
+    - 
+
+
+## 2023-04-04
+Present: TG ZP<br>
     
 Agenda:<br>
    * No specific agenda. Just an open discussion. Discussion included:<br>
