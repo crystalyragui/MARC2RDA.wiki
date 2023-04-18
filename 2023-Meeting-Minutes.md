@@ -1,15 +1,52 @@
+# April 18, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230418T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Review agenda (5 minutes)
+### Announcements (5 minutes)
+### 008 mapping review
+*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
+*See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
+### Action Items
+### Backburner
 # April 12, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230412T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
+Present: Crystal Yragui, Adam Schiff, Alice Chung, Ebe Kartus, Jian Ping Lee, Junghae Lee, Zhuo Pan, Gordon Dunsire, Sita Bhagwandin, Laura Akerman<br>
 Notes: Jian<br>
 Time: Benjamin<br>
 ### Review agenda (5 minutes)
 ### Announcements (5 minutes)
 * 382 moved to awaiting review
 ### MARC Identifiers - 088 (Laura) (20 minutes)
+* See [the issue](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/issues/99__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU0womOUtA$) and [mapping doc for 088](https://docs.google.com/spreadsheets/d/1SUZ8rZ5ioP5FJRhT07zwfFQme6NssBdRrvQL5xt5I-I/edit?usp=sharing)
+* The fact that the Transformation notes include '(report number)' appended at beginning out output value seems to be an issue
+* See [identifier for manifestation](https://urldefense.com/v3/__https:/access.rdatoolkit.org/en-US_ala-95f6a60f-3d2b-32d8-9486-cf810708d4ba__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU2mJkr8hw$) element guidance
+* What about using 'manifestation identifier statement' element? This element is soft deprecated, so should not use it.
+* Identifier is Nomen, per ZP: If no specific scheme then use 'category of nomen', id.loc has 'status of nomen'
+* Sounds like Nomen IRIs may be minted for identifiers…But existing mapping under discussion doesn't reflect this
+* GD: Don't output canceled/invalid identifiers because worry about making false statement; avoid adding to strings unless it is a part of identifier itself…
+    * ISSN includes prefix 'ISSN' as part of identifier
 ### 008 mapping review
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
+* Crystal suggested to have one person to review the list again after the group review
+#### Continue with Row 495: government publication → has category of manifestation
+    * We'd be using [detail for MARC21-008: Government publication](https://urldefense.com/v3/__http:/metadataregistry.org/concept/list/vocabulary_id/217.html__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU0ptSti3w$)
+    * If IRI has label 'multilocal', is this meaningful without some prefix like 'government publication'? Or is the IRIs presence in a scheme for govpubs enough??
+* :loudspeaker: Decision: mapping government publication to “has category of manifestation” is fine.
+    * Government publication–other should be mapped to has category of manifestation as well
+* What about “unknown”? If is useless information we should not map it as we have decided
+* Why mapping government publication to “has category of manifestation”, but conference publication to “has category of work”?
+    * Government publication has no intellectual contribution, it just the publisher
+    * Conference publication is a work because the proceedings of the conference is an intellectual creation
+    * Government publication sometimes can be a manifestation, sometimes a work?
+    * It depends how you use government publication. It could be a publication created by a government agency or like in the U.S. and UK there are government publication offices that publish/print works.
+    * It is sensible to map government publication to category of manifestation because It is a publisher activity.
+    * Conference publication is an aggregation, a collection of papers. If the individual paper is published separately then it is not a conference publication.
+* Zhuo, shouldn’t we map government publication to has category of work because of WEM lock? not make expression level for continuing resources?
+#### 008/33: original alphabet or script of title:
+* Should consult with serials catalogers to find out how this is used and what it means.
 ### Action items
 * Laura and Zhuo will work on an approach to identifiers, particularly ones that may or may not need to be differentiated from one another such as 088
 * Adam will email Linda and Steve @UW about "Original alphabet or script of title"
