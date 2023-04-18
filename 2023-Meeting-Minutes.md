@@ -32,7 +32,7 @@ Time: Benjamin<br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
 * Crystal suggested to have one person to review the list again after the group review
 #### Continue with Row 495: government publication → has category of manifestation
-    * We'd be using [detail for MARC21-008: Government publication](http:/metadataregistry.org/concept/list/vocabulary_id/217.html)
+    * We'd be using [detail for MARC21-008: Government publication](http://metadataregistry.org/concept/list/vocabulary_id/217.html)
     * If IRI has label 'multilocal', is this meaningful without some prefix like 'government publication'? Or is the IRIs presence in a scheme for govpubs enough??
 * :loudspeaker: Decision: mapping government publication to “has category of manifestation” is fine.
     * Government publication–other should be mapped to has category of manifestation as well
