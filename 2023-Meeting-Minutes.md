@@ -19,9 +19,9 @@ Time: Benjamin<br>
 ### Announcements (5 minutes)
 * 382 moved to awaiting review
 ### MARC Identifiers - 088 (Laura) (20 minutes)
-* See [the issue](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/issues/99__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU0womOUtA$) and [mapping doc for 088](https://docs.google.com/spreadsheets/d/1SUZ8rZ5ioP5FJRhT07zwfFQme6NssBdRrvQL5xt5I-I/edit?usp=sharing)
+* See [the issue](https:/github.com/uwlib-cams/MARC2RDA/issues/99) and [mapping doc for 088](https://docs.google.com/spreadsheets/d/1SUZ8rZ5ioP5FJRhT07zwfFQme6NssBdRrvQL5xt5I-I/edit?usp=sharing)
 * The fact that the Transformation notes include '(report number)' appended at beginning out output value seems to be an issue
-* See [identifier for manifestation](https://urldefense.com/v3/__https:/access.rdatoolkit.org/en-US_ala-95f6a60f-3d2b-32d8-9486-cf810708d4ba__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU2mJkr8hw$) element guidance
+* See [identifier for manifestation](https:/access.rdatoolkit.org/en-US_ala-95f6a60f-3d2b-32d8-9486-cf810708d4ba) element guidance
 * What about using 'manifestation identifier statement' element? This element is soft deprecated, so should not use it.
 * Identifier is Nomen, per ZP: If no specific scheme then use 'category of nomen', id.loc has 'status of nomen'
 * Sounds like Nomen IRIs may be minted for identifiers…But existing mapping under discussion doesn't reflect this
@@ -32,7 +32,7 @@ Time: Benjamin<br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
 * Crystal suggested to have one person to review the list again after the group review
 #### Continue with Row 495: government publication → has category of manifestation
-    * We'd be using [detail for MARC21-008: Government publication](https://urldefense.com/v3/__http:/metadataregistry.org/concept/list/vocabulary_id/217.html__;!!K-Hz7m0Vt54!hQMX0TQNfIkIus8ccyGm7L-_QYYCKQZojd1p-YDBCqzEFAUEDsQ461uK5IAO1YwBk2JkuU0ptSti3w$)
+    * We'd be using [detail for MARC21-008: Government publication](http:/metadataregistry.org/concept/list/vocabulary_id/217.html)
     * If IRI has label 'multilocal', is this meaningful without some prefix like 'government publication'? Or is the IRIs presence in a scheme for govpubs enough??
 * :loudspeaker: Decision: mapping government publication to “has category of manifestation” is fine.
     * Government publication–other should be mapped to has category of manifestation as well
