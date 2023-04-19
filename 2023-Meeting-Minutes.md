@@ -5,9 +5,9 @@ Notes: <br>
 Time: <br>
 ### Review agenda (5 minutes)
 ### Announcements (5 minutes)
-
+* Proposal: Monday, April 24, transform team will have a small RDA/RDF dataset. Hopefully our group can review, either before the Wednesday, April 26 meeting, or during that meeting. As transform work is starting to get into gear, we'd like to catch any glaring errors now. There's mostly manifestation data. But we think looking at some sample data could be illuminating perhaps. Yes?<br>
 ### 008 mapping review
-* Proposal: Monday, April 24, transform team will have a small RDA/RDF dataset. Hopefully our group can review, either before the Wednesday, April 26 meeting, or during that meeting. As transform work is starting to get into gear, we'd like to catch any glaring errors now. There's mostly manifestation data. But we think looking at some sample data could be illuminating perhaps. Yes?
+
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 *See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
 * Adam (or Crystal if Adam absent) report back on Linda & Steve's responses about "Original alphabet or script of title"
