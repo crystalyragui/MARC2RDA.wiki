@@ -1,18 +1,56 @@
 # April 18, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230418T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: zhuo theo crystal junghae laura sita gordon jian sofia alice ebe<br>
+Notes: Theo<br>
+Time: laura<br>
 ### Review agenda (5 minutes)
 ### Announcements (5 minutes)
 * Proposal: Monday, April 24, transform team will have a small RDA/RDF dataset. Hopefully our group can review, either before the Wednesday, April 26 meeting, or during that meeting. As transform work is starting to get into gear, we'd like to catch any glaring errors now. There's mostly manifestation data. But we think looking at some sample data could be illuminating perhaps. Yes?<br>
 ### 381 Questions (Sita) (30 minutes)
+* In the MARC 381 Bibliographic (it's also the same field in the MARC Authority data specification), how do we distinguish Work info from Expression info?<br>
+* Field seems most useful for establishing authority headings and access points.<br>
+* 381 values are components of data spread-out in various places. The necessary data for understanding 381 is often found elsewhere. For example, "Authorized" means nothing on its own; same with "Songs."<br>
+* 381 is useful for various SES's used to construct headings. Given the variety of approaches of the different national agencies, 381 data can be used accordingly.<br>    
+* 381 can also be viewed as a precursor to the representative expression property.<br>
+* We'll leave it unmapped to RDA and at some point create info in Decisions Index<br>
+* We will continue ths doscussion next week when Adam returns.<br>
+
 ### 008 mapping review (rest of meeting)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
-*See [Vocabulary: Show detail for MARC21-008: Form of item](http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
-* Adam (or Crystal if Adam absent) report back on Linda & Steve's responses about "Original alphabet or script of title"
+*See [Vocabulary: Show detail for MARC21-008: Form of item] <br>(http://metadataregistry.org/concept/list/vocabulary_id/210.html)*  
+* 008/33 (Continuing Resources). Adam (or Crystal if Adam absent) report back on Linda & Steve's responses about "Original alphabet or script of title" <br>
+    * the bottom line: Note on Manifestation will work best. <br>
+    * Steve did note that on first glance it looks like Expression information; however, deeper investigation revealed it is just a Manifestation note. <br>
+* 008/34 (Continuing Resources). This is data provenance data. <br>
+    * Might be useful in determining whether or not a resource is an integrating resource.<br>
+    * RDA RDA2MARC mapping maps to hasExtensionPlan. <br>
+    * We will not map it. <br>
+* 008/24 (maps). OBSOLETE in MARC. <br>
+    * Though obsolete in MARC, it is an element in official RDA <br>
+    * MARC now represents this data in 342 $g. <br>
+    * Note that this is not geographic information. <br>
+    * This should be an unstructured value.  <br>
+    * RSC incorrectly mapped to hasProjection; should be primeMeridian. <br>
+* 008/25 (maps).
+    * work information.<br>
+    * Category of work may be a good mapping.<br>
+    * Were we to use hasContentType, we are required to use an RDA vocabulary.<br>
+    * Associate the vaslues with LC Genre/Form terms.<br>
+* New Issue created in Github, "Errors: Notify RSC," Issue 389. <br>
 ### Action Items
+* Feedback to RSC:<br>
+    * 008/34 "entry convention" should not be mapped to extension plan. <br>
+    * 008/24 OBSOLETE "Prime meridian" mapping in registry is to hasProjection, should be primeMeridian. <br>
+    * [This](https://access.rdatoolkit.org/en-US_ala-c3e1fff8-0a79-35c6-bee1-39b6b4c9ed35/li_ljy_5rm_zfb) entry in RDA needs a meaningful space. <br>
 ### Backburner
+* Left off in the mddle of 008/25 maps, spreadsheet row 642.<br>
+* Next week:<br>
+    * identifiers<br>
+    * data review<br>
+    * MARC 381<br>
+    * We probably will not have time for 008 next week.<br>
+    
+    
 # April 12, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230412T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Crystal Yragui, Adam Schiff, Alice Chung, Ebe Kartus, Jian Ping Lee, Junghae Lee, Zhuo Pan, Gordon Dunsire, Sita Bhagwandin, Laura Akerman<br>
