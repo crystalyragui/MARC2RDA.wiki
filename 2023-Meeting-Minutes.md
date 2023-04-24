@@ -1,7 +1,7 @@
 # April 18, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230418T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: zhuo theo crystal junghae laura sita gordon jian sofia alice ebe<br>
-Notes: Theo<br>
+Notes: theo<br>
 Time: laura<br>
 ### Review agenda (5 minutes)
 ### Announcements (5 minutes)
