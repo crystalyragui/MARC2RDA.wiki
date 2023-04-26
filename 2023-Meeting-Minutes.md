@@ -1,3 +1,13 @@
+# April 26, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230426T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda Review
+### Announcements
+### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
+### Action items
+### Backburner
 # April 18, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230418T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: zhuo theo crystal junghae laura sita gordon jian sofia alice ebe<br>
