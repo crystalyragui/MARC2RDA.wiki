@@ -40,8 +40,8 @@ Time: Junghae Lee<br>
 - **Needed decisions:**
 	1. *Adopt one strategy for all identifiers? Or approach on case-by-case basis?*
 	2. *Decide which of the options put forth work as well-formed RDA/RDF, work for our group, etc.*
-- Reason *not* to go with literal with qualifiers (\#1 above): Puts an extra burden on programmers, who have to parse the qualifier portion out of the string 
-- It sounds like we are leaning towards \#4(b) above: Mint nomens
+- Reason *not* to go with literal with qualifiers (\#i above): Puts an extra burden on programmers, who have to parse the qualifier portion out of the string 
+- It sounds like we are leaning towards \#iv(b) above: Mint nomens
 - I want us to be clear about what the functionality is intended to be! In RDA linked data scenario, *identifiers do not have a linking role*
 	- As such, the only way I can see this data being used is in indexes; system could match input number against retrieved information 
 	- The utility of the rest of these (other than ISBN) is questionable; the utility of minting Nomens has to justify the cost for doing so
