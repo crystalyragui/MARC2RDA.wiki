@@ -1,15 +1,116 @@
 # May 3, 2023 8:00am - 9:30am PDT
+
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230503T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: Deborah Fritz, Gordon Dunsire, Crystal Yragui, Junghae Lee, Laura Akerman, Sita Bhagwandin, Jian Ping Lee, Alice Chung, Zhuo Pan, Ebe Kartus, Sofia Zapounidou, Benjamin Riesenberg, Theo Gerontakos<br>
+Notes: Benjamin Riesenberg<br>
+Time: Junghae Lee<br>
+
 ### Agenda Review (5 minutes)
+
 ### Announcements (5 minutes)
 * Reminder: No meeting May 17th
 * Kevin Ford at LOC responded to our [Questions for LC Net Dev](https://github.com/uwlib-cams/MARC2RDA/discussions/388)
+* UW folks will be discussing **Data Provenance and Administrative Information in Library Linked Data: Reviewing RDA in RDF, BIBFRAME, and Wikidata** [10.1080/01639374.2023.2178048](https://doi.org/10.1080/01639374.2023.2178048)
+
 ### Creating identifiers (40 minutes)
-* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375#discussioncomment-5781715)
+***See [discussion \#375](https://github.com/uwlib-cams/MARC2RDA/discussions/375#discussioncomment-5781715)***  
+
+- Sorted into two categories:
+	- Identifiers where all needed information could be captured using literal with datatype
+	- Identifiers where literal + datatype could not capture all needed identifier (and identifier-related) information
+- Zhuo provided an example: creating a Nomen resource to record ISBN
+
+```
+# For identifiers (NOT subjects!), are we overlooking the 'built-in' reification in RDA, i.e. Nomens?
+<ex:Man> rdamo:P30004[has identifier for manifestation] <ex:Nomen> .
+<ex:Nomen> rdand:P80068[has nomen string] "0123467446" .
+<ex:Nomen> rdan:P80069[has scheme of nomen] <http://id.loc.gov/vocabulary/identifiers/isbn> .
+<ex:Nomen> rdan:P80078[has category of nomen] <http://id.loc.gov/vocabulary/mstatus/cancinv> .
+<ex:Nomen> rdand:P80071[has note on nomen] "Random House ; paperback" .
+```
+
+- **Four options**
+	1. Literal with qualifiers appended
+	2. (Create and) use custom datatypes for identifier sources to provide identifier schemes
+	3. Extend RDA when identifier element is not specific enough - for example extend 'has identifier for manifestation' to 'has ISBN'
+	4. Use reification:
+		a. Statement reification
+		b. As in example, use a Nomen to record provenance for the identifier
+- "I had ignored the string/literal with qualifiers, I didn't like it"
+- **Needed decisions:**
+	1. *Adopt one strategy for all identifiers? Or approach on case-by-case basis?*
+	2. *Decide which of the options put forth work as well-formed RDA/RDF, work for our group, etc.*
+- Reason *not* to go with literal with qualifiers (\#1 above): Puts an extra burden on programmers, who have to parse the qualifier portion out of the string 
+- It sounds like we are leaning towards \#4(b) above: Mint nomens
+- I want us to be clear about what the functionality is intended to be! In RDA linked data scenario, *identifiers do not have a linking role*
+	- As such, the only way I can see this data being used is in indexes; system could match input number against retrieved information 
+	- The utility of the rest of these (other than ISBN) is questionable; the utility of minting Nomens has to justify the cost for doing so
+	- (Note-taker summary: The identifiers we are discussing today should just be treated as strings, RDA model leans toward treating them 'just' as strings, do we really need to go to the trouble of making them things (not strings)?)
+- We're used to having 'fields' which allow for easily differentiating between, for example, an ISBN, a GPO Report Number, an OCLC number, ...
+- I think such identifiers are important and need to be displayed to users
+- I vote for not throwing away data 
+- Right, lots of metadata management use cases for such identifiers too (merging records, acquisition, etc.)
+- I'm just wondering, how much would we really have to say about identifier Nomens besides scheme/source? If that's the only thing we need to say about them, *it would be much easier* to just use a literal with a (custom) datatype
+	- Examples: Subfield $q information, information which indicates duplicate identifiers, etc. - this sort of information is useful in cataloging/metadata management 
+	- OK, that seems like a pretty good example of useful information *about* identifiers 
+- Perhaps approach identifiers on a case-by-case basis, identifiers which we need to say more about might be treated differently?
+	- Outputting identifiers in different data shapes (case-by-case approach) adds burden to data users; they must write different queries for different identifiers 
+	- Hmmm... but do we want the most uniform data possible or the best RDA/RDF possible 
+- Only two choices in my opinion, and *anything in between is going to be a mess*:
+	1. Treat identifier as a string - cheap, matches the benefit
+	2. Treat it as a thing (Nomen) - you'd need to be consistent with this 
+- Let's look at a more complicated identifier field like [MARC 028](https://www.loc.gov/marc/bibliographic/bd028.html)
+	- OK, a custom data type could correspond to first indicator (type of number)
+	- ...
+- How much of this data have we recorded purely for acquisition purposes?
+	- Is acquisition data in scope for descriptive metadata discussion (that is RDA/RDF discussions)
+	- If RDA/RDF output from legacy data is different from the way identifiers will be recorded when creating new RDA/RDF, will this be a problem?
+- As a user, do I want to know what kind of identifier it is? 
+	- As a user I'm not interested in that, I just want to search for whatever identifier I have 
+- I can see a purpose in differentiating the type of identifier when two identical strings exist
+- Clarifying the pitch for \#1 just above - 'just strings, not things'
+	- Yes, this is talking about pitching *all* identifiers into more broad 'has identifier' elements, just outputting the $a as a value, that's it!
+	- This will result in multiple hits for a given identifier--but this is what already happens, this is not a big deal
+	- Minting these Nomen IRIs is going to be a nightmare, imposing a burden on post-processing of the data 
+
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (40 minutes)
+***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)*** for some comments on the output samples  
+
+- Last time we looked at:
+	- 33X values are from LC vocab duplicating RDA vocab, but with some differences and additions
+	- So we could just include the RDA IRI (if available, if a LC value with no RDA equivalent is value use LC IRI)... 
+	- Also discussed subfield $2, which was a sticking point - sometimes the $a value was pulled from the RDA VES but the $2 had LC VES as source...
+	- (Also just a little confusing that '$2 rdamedia' actually means that an LC VES was the source!)
+- Right, we said last week that we want to use values from RDA vocabularies wherever possible 
+- We also discussed publishing mappings between LC and RDA VESs, but... 
+	- What if the two vocabs diverge in future?
+	- Isn't it just more simple to output the input (if a value from an LC VES was input, output the value from the LC VES)!?
+	- Yeah, but as implied above, even catalogers and cataloging departments may not be clear on the fact that '$2 rdamedia' for example values are *actually coming from an **LC** VES!*
+- I think we do this:
+	- Produce map from RDA values to LC values - this doesn't require us to contact LC
+	- Trivial for three vocabularies discussed to produce an alignment and a mapping
+	- (This would also allow for output of RDA VES values in data)
+- *A specific proposal for string matching from MARC21 to RDA*
+	- USe a lookup table (this form the basis of a mapping which could be published for by the RSC technical working group)
+	- For example look up 'unmediated' and
+		- If this matches to an RDA VES value for content or carrier type, output IRI from RDA VES 
+		- If no match is found, then an alternative mapping is invoked
+		- For example 'other' is *not* a carrier type 
+		- So then this value is output as 'note on manifestation'
+- Library of Greece has created such alignments and will share those with group for use
+- (A little on [alignments](https://www.rdaregistry.info/Aligns/) vs. [map(ping)s](https://www.rdaregistry.info/Maps/), as published in the RDA Registry)
+
+- New topic: Bibliography != bibliographic references
+- Footnotes, citations on the one hand... vs. bibliographies on the other hand! (But, is this just academic quibbling?)
+
+> Bibliographical references are, themselves, not distinct expressions, so the RDA element used for this example is incorrect. This is not the same situation as an index, which derives its content from another expression (that is indexed). There is sufficient ambiguity in the M21 manual to warrant mapping to rdamd:P30137 (has note on manifestation); M21 mixes "bibliography" (a separate work/expression with "bibliographic references" (an integral part of a scholarly work/expression), and is happy to use 500 for some cases.
+
+- This was about output to [rdamd:P30455](http://rdaregistry.info/Elements/m/P30455) (has supplementary content), and whether such output should rather be output to [rdamd:P30137](http://rdaregistry.info/Elements/m/P30137) (has note on manifestation)
+- But, decision is that output to 'has supplementary content' is OK
+
+- Pick up discussion next time on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
+
+
 ### Action items
 ### Backburner 
 # April 26, 2023 8:00am - 9:30am PDT
