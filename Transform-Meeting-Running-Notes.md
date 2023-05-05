@@ -1,7 +1,24 @@
 ## 2023-05-05
 Present: <br>
+First: Thank you, Zhuo, for the last minute work on the transform. Adding the MARC data was very helpful. Adding dataset 2 for review was super helpful: showed some stuff dataset 1 did not.
 So far, here are some things to attend-to after RDA data review; note data review is still ongoing:<br>
-* level 1
+1. Remove MARC100-->fake:rdawP10065  (Theo)<br>
+2. Alter MARC 020-->rdamd:P30004 for ISBNs  (Zhuo) <br>
+3. Alter ((MARC 245-->rdamd:P30134) + (MARC 245-->rdamd:P30156)) so that both do not output  (Theo)
+4. MARC subfields shuold never appear in RDA values; includes: <br>
+    * MARC 264-->rdamd:P30111  (Theo)
+5. Alter MARC 337-->rdam:P3002 so that both $a and $b (the code) do not output. Consider not outputting the meaningless-in-RDA code at all.  (Theo)<br>
+However, consider this full process; although we said we would not reconcile yet with vocabularies:<br>
+    * If $a and $b exist, suppress $b, output $a as IRI (from RDA Vocab).
+    * If $a or $b only:
+        * Match code or string with string in original vocabulary, somehow extract-and-insert IRI from RDA vocab.
+        * Create mapping between RDA and M21 vocabulary.
+        * Send mapping to RSC TWG and ask them to publish.
+6. Alter MARC 504-->rdamd:P30455 to MARC 504-->rdamd:30137  (Zhuo).
+7. MARC 245 ok output for man but not for wor: work does not output the full complexity a/n/p/s etc. Investigate and repair.  (Theo).
+8. Additional mapping MARC 502-->rdawd:P10209.
+    * already have MARC 502-->rdawd:P10077 and -->rdawd:P10006.
+9. 
 
 ## 2023-04-14
 Present: TG ZP<br>
