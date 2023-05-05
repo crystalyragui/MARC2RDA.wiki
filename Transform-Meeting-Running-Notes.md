@@ -21,13 +21,21 @@ However, consider this full process; although we said we would not reconcile yet
 9. Do not output ISBD square brackets (is this for specified fields only or always?):
     * MARC F264  (Theo)
 10. Repair MARC 245-->rdamd:P30105 sor relating to title proper; there's other inaccuracy there too, see http://fakeIRI2.edu/1302865607man and #390.
-11. Unknown placeOfPublication, dateOfPublication, NameOfPublisherAndDistributionManufactureAndProduction: although PCC-PS favor square brackets, eliminate square brackets, and use as value of noteOnManifetsation. Values look like this: <rdamd:P30088>[Place of publication not identified].
+11. (The and all going forward): Unknown placeOfPublication, dateOfPublication, NameOfPublisherAndDistributionManufactureAndProduction: although PCC-PS favor square brackets, eliminate square brackets, and use as value of noteOnManifetsation. Values look like this: <rdamd:P30088>[Place of publication not identified].
+    * Option 2, presented in GD's comments to dataset 2, comment 9: only output the "statement" with sq brackets intact; do not map to P30088, P30176, etc.
+    * TG: just do what's easiest.
+    * However when sq brackets surround a value believed to be correct, output to appropriate field and strip sq brackets.
 12. Repair MARC 245 _4 $c c2014 --> rdam:P30280 to -->rdam:P30007 and strip all symbols
     * The copyright symbol, the phonogram symbol, the string "(c)", the string "(p)", the string "copyright", the string "phonogram copyright", the letter "c", or the letter "p" should be stripped from the value
 13. change MARC 382$v-->rdaed:P20215 so that it does not use square brackets but, rather, parentheses.  (Zhuo)
 14. MARC 264 has distinct square bracket requirements for RDA output:
-    * retain square brackets in "statement" elements like rdamd:P30108
-    * eliminate sq brackets in Place and Timespan elements like rdamd:P30085.
+    * retain square brackets in "statement" elements like rdamd:P30108  (Theo; should be ok as-is)
+    * eliminate sq brackets in Place and Timespan elements like rdamd:P30085  (Theo; needs attention).
+15. Add MARC 490-->rdamd:P30106 hasSeriesStatement to output standard "statement"  (Theo)
+    * remove the contents of subfields l (LC call number), y (invalid ISSN), and z (cancelled ISSN) 
+    * [treat $3, $7 as per general decision ...]. 
+    * Retain the punctuation; remove the subfield encoding.
+16. Repair NARC 245 $a with / and . in title (not before sor): those are getting stripped; see http://fakeIRI2.edu/904019193wor. Make sure it's ok for WEMI for output titles.
 
 ## 2023-04-14
 Present: TG ZP<br>
