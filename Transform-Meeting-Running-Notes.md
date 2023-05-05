@@ -36,6 +36,10 @@ However, consider this full process; although we said we would not reconcile yet
     * [treat $3, $7 as per general decision ...]. 
     * Retain the punctuation; remove the subfield encoding.
 16. Repair NARC 245 $a with / and . in title (not before sor): those are getting stripped; see http://fakeIRI2.edu/904019193wor. Make sure it's ok for WEMI for output titles.
+17. Where else will we find data review information:
+    * Meeting Notes (not checked)
+    * anywhere else?
+18. What about setting up Nomens? Will Zhuo be working on that?
 
 ## 2023-04-14
 Present: TG ZP<br>
