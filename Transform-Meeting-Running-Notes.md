@@ -5,7 +5,7 @@ So far, here are some things to attend-to after RDA data review; note data revie
 1. Remove MARC100-->fake:rdawP10065  (Theo)<br>
 2. Alter MARC 020-->rdamd:P30004 for ISBNs  (Zhuo) <br>
 3. Alter ((MARC 245-->rdamd:P30134) + (MARC 245-->rdamd:P30156)) so that both do not output  (Theo)
-4. MARC subfields shuold never appear in RDA values; includes: <br>
+4. MARC subfields should never appear in RDA values; includes: <br>
     * MARC 264-->rdamd:P30111  (Theo)
 5. Alter MARC 337-->rdam:P3002 so that both $a and $b (the code) do not output. Consider not outputting the meaningless-in-RDA code at all.  (Theo)<br>
 However, consider this full process; although we said we would not reconcile yet with vocabularies:<br>
@@ -18,7 +18,16 @@ However, consider this full process; although we said we would not reconcile yet
 7. MARC 245 ok output for man but not for wor: work does not output the full complexity a/n/p/s etc. Investigate and repair.  (Theo).
 8. Additional mapping MARC 502-->rdawd:P10209.
     * already have MARC 502-->rdawd:P10077 and -->rdawd:P10006.
-9. 
+9. Do not output ISBD square brackets (is this for specified fields only or always?):
+    * MARC F264  (Theo)
+10. Repair MARC 245-->rdamd:P30105 sor relating to title proper; there's other inaccuracy there too, see http://fakeIRI2.edu/1302865607man and #390.
+11. Unknown placeOfPublication, dateOfPublication, NameOfPublisherAndDistributionManufactureAndProduction: although PCC-PS favor square brackets, eliminate square brackets, and use as value of noteOnManifetsation. Values look like this: <rdamd:P30088>[Place of publication not identified].
+12. Repair MARC 245 _4 $c c2014 --> rdam:P30280 to -->rdam:P30007 and strip all symbols
+    * The copyright symbol, the phonogram symbol, the string "(c)", the string "(p)", the string "copyright", the string "phonogram copyright", the letter "c", or the letter "p" should be stripped from the value
+13. change MARC 382$v-->rdaed:P20215 so that it does not use square brackets but, rather, parentheses.  (Zhuo)
+14. MARC 264 has distinct square bracket requirements for RDA output:
+    * retain square brackets in "statement" elements like rdamd:P30108
+    * eliminate sq brackets in Place and Timespan elements like rdamd:P30085.
 
 ## 2023-04-14
 Present: TG ZP<br>
