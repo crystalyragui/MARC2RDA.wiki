@@ -4,6 +4,7 @@ First: Thank you, Zhuo, for the last minute work on the transform. Adding the MA
 So far, here are some things to attend-to after RDA data review; note data review is still ongoing:<br>
 1. Remove MARC100-->fake:rdawP10065  (Theo)<br>
 2. Alter MARC 020-->rdamd:P30004 for ISBNs  (Zhuo) <br>
+    * POSTPONE THIS TRANSFORM EDIT UNTIL A DECISION IS MADE
     * sounds like Nomens are favored; see 18 below
     * no hyphens needed in ISBN
     * option is just the alphanumeric ISBN string
@@ -16,22 +17,22 @@ However, consider this full process; although we said we would not reconcile yet
     * If $a and $b exist, suppress $b, output $a as IRI (from RDA Vocab).
     * If $a or $b only:
         * Match code or string with string in original vocabulary, somehow extract-and-insert IRI from RDA vocab.
-        * Create mapping between RDA and M21 vocabulary.
+        * Create mapping between RDA and ID.LOC.GOV vocabulary.
         * Send mapping to RSC TWG and ask them to publish.
-6. Alter MARC 504-->rdamd:P30455 to MARC 504-->rdamd:30137  (Zhuo).
+6. DO NOT Alter from MARC 504-->rdamd:P30455 to MARC 504-->rdamd:30137 ; the 30455 property was deemed fine. (Zhuo).
 7. MARC 245 ok output for man but not for wor: work does not output the full complexity a/n/p/s etc. Investigate and repair.  (Theo).
 8. Additional mapping MARC 502-->rdawd:P10209.
     * already have MARC 502-->rdawd:P10077 and -->rdawd:P10006.
 9. Do not output ISBD square brackets (is this for specified fields only or always?):
     * MARC F264  (Theo)
 10. Repair MARC 245-->rdamd:P30105 sor relating to title proper; there's other inaccuracy there too, see http://fakeIRI2.edu/1302865607man and #390.
-11. (The and all going forward): Unknown placeOfPublication, dateOfPublication, NameOfPublisherAndDistributionManufactureAndProduction: although PCC-PS favor square brackets, eliminate square brackets, and use as value of noteOnManifetsation. Values look like this: <rdamd:P30088>[Place of publication not identified].
+11. (Theo and all going forward): Unknown placeOfPublication, dateOfPublication, NameOfPublisherAndDistributionManufactureAndProduction: although PCC-PS favor square brackets, eliminate square brackets, and use as value of noteOnManifetsation. Values look like this: <rdamd:P30088>[Place of publication not identified].
     * Option 2, presented in GD's comments to dataset 2, comment 9: only output the "statement" with sq brackets intact; do not map to P30088, P30176, etc.
     * TG: just do what's easiest.
     * However when sq brackets surround a value believed to be correct, output to appropriate field and strip sq brackets.
 12. Repair MARC 245 _4 $c c2014 --> rdam:P30280 to -->rdam:P30007 and strip all symbols
     * The copyright symbol, the phonogram symbol, the string "(c)", the string "(p)", the string "copyright", the string "phonogram copyright", the letter "c", or the letter "p" should be stripped from the value
-13. change MARC 382$v-->rdaed:P20215 so that it does not use square brackets but, rather, parentheses.  (Zhuo)
+13. DO NOT change MARC 382$v-->rdaed:P20215 so that it does not use square brackets but, rather, parentheses. Gordon made the suggestion as he felt sq brackets carried to much meaning; Zhuo got this as an MLA recommendation. It's what's expected by the community that consumes this data.  (Zhuo)
 14. MARC 264 has distinct square bracket requirements for RDA output:
     * retain square brackets in "statement" elements like rdamd:P30108  (Theo; should be ok as-is)
     * eliminate sq brackets in Place and Timespan elements like rdamd:P30085  (Theo; needs attention).
@@ -52,7 +53,8 @@ However, consider this full process; although we said we would not reconcile yet
     * send to RSC TWG for RDA publication.
     * Is that all that needs to be done for this? 
 20. MARC data in input: send entire marc record as one long text string to man. We can also output MARC to RDA-RDFXML, but this is probably best just for data review, eliminated for final output.
-        * Alternative: plain output, plain outout with labels, plain output with labels and MARC individual fields (as it is now).
+        * Alternative: plain output, plain output with labels, plain output with labels and MARC individual fields (as it is now).
+
 
 ## 2023-04-14
 Present: TG ZP<br>
