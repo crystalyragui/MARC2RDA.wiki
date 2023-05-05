@@ -1,5 +1,10 @@
-## 2023-04-14
+## 2023-05-05
 Present: <br>
+So far, here are some things to attend-to after RDA data review; note data review is still ongoing:<br>
+* level 1
+
+## 2023-04-14
+Present: TG ZP<br>
 Theo finally got started "blitzing"<br>
     - Finished 264 (RDA "statements" were not processed in field order; $3 only accounted-for in "statements"; $6 accounted-for; repeating subfields and parallel statements should not be resolved).<br>
     - Almost finished 245; still need to account for "=" and double-check to make sure all possible punctuation is accounted-for<br>
