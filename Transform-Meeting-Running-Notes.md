@@ -10,6 +10,7 @@ So far, here are some things to attend-to after RDA data review; note data revie
 3. Alter ((MARC 245-->rdamd:P30134) + (MARC 245-->rdamd:P30156)) so that both do not output  (Theo)
 4. MARC subfields should never appear in RDA values; includes: <br>
     * MARC 264-->rdamd:P30111  (Theo)
+    * If value is non-isbd, semi colon is best between subfield values.
 5. Alter MARC 337-->rdam:P3002 so that both $a and $b (the code) do not output. Consider not outputting the meaningless-in-RDA code at all.  (Theo)<br>
 However, consider this full process; although we said we would not reconcile yet with vocabularies:<br>
     * If $a and $b exist, suppress $b, output $a as IRI (from RDA Vocab).
