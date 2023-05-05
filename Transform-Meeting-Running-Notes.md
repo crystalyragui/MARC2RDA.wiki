@@ -4,6 +4,9 @@ First: Thank you, Zhuo, for the last minute work on the transform. Adding the MA
 So far, here are some things to attend-to after RDA data review; note data review is still ongoing:<br>
 1. Remove MARC100-->fake:rdawP10065  (Theo)<br>
 2. Alter MARC 020-->rdamd:P30004 for ISBNs  (Zhuo) <br>
+    * sounds like Nomens are favored; see 18 below
+    * no hyphens needed in ISBN
+    * option is just the alphanumeric ISBN string
 3. Alter ((MARC 245-->rdamd:P30134) + (MARC 245-->rdamd:P30156)) so that both do not output  (Theo)
 4. MARC subfields should never appear in RDA values; includes: <br>
     * MARC 264-->rdamd:P30111  (Theo)
@@ -40,6 +43,15 @@ However, consider this full process; although we said we would not reconcile yet
     * Meeting Notes (not checked)
     * anywhere else?
 18. What about setting up Nomens? Will Zhuo be working on that?
+19. MARC 336 337 338
+    * Use RDA vocabulary values; IRIs is practical
+    * do not output code, string and IRI; just one is enough.
+    * Create mapping RDA-->LC vocab in id.loc.gov for selected vocabularies
+        * NLG has some of these done already; SZ will send to GD and GD will format
+    * send to RSC TWG for RDA publication.
+    * Is that all that needs to be done for this? 
+20. MARC data in input: send entire marc record as one long text string to man. We can also output MARC to RDA-RDFXML, but this is probably best just for data review, eliminated for final output.
+        * Alternative: plain output, plain outout with labels, plain output with labels and MARC individual fields (as it is now).
 
 ## 2023-04-14
 Present: TG ZP<br>
