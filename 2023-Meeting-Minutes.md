@@ -5,14 +5,20 @@ Notes: <br>
 Time: <br>
 ### Agenda Review (5 minutes)
 ### Announcements (5 minutes)
+* Reminder: No meeting next week
 ### MARC/OMR→UW Libraries Vocabularies (for MARC 006/007/008 values) (5 minutes)
 * In our spreadsheets, all MARC 006/007/008 values are represented by at least one row. When the row, at column A, is marked either “delete” or “not mapped,” David is deleting from the UWL vocabulary. At the same time, some of those values appear in the OMR vocabularies. Is that OK? Do we want ALL the OMR values present in the UWL Vocab? We feel it is safe to assume, however, that we do not want MARC values (like “other”) when they do not even appear in the OMR vocabulary.<br>
 * Most 008/22 “target audience” rows are marked delete. That’s correct, right? We don’t need those values in the UW Libraries Vocanbulary? Unfortunately Theo cannot remember.
-
+### Identifiers
+***See [discussion \#375](https://github.com/uwlib-cams/MARC2RDA/discussions/375#discussioncomment-5781715)*** 
+* Strings or things? Strings would have datatypes to identify the type of identifier, we could say other stuff about Nomens.
+* Uniformity across all identifiers?
+* Are we ready to make a decision? Do we want to wait for Adam to return from vacation?
+### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (40 minutes)
+***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
+Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
 ### Action items
 ### Backburner 
-
-
 
 # May 3, 2023 8:00am - 9:30am PDT
 
