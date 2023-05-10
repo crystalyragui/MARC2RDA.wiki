@@ -16,7 +16,7 @@ Time: <br>
 * Are we ready to make a decision? Do we want to wait for Adam to return from vacation?
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
-Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
+* Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
 ### Action items
 ### Backburner 
 
