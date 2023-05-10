@@ -1,11 +1,18 @@
 # May 10, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230503T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: crystal, theo, sita, gordon, jian, laura, deborah, alice, sofia, zhuo<br>
+Notes: theo<br>
+Time: jian<br>
 ### Agenda Review (5 minutes)
 ### Announcements (5 minutes)
 * Reminder: No meeting next week
+* LD4 conference CFP open until June 2. 
+    * Idea for m2r: our project's issues.
+* EURIG 2023 meeting was held in Athens. Noted: lack of systems for cataloging using RDA-RDF. 
+    * Sofia mentioned UW experiments with Sinopia (Sinopia RDA profiles)
+    * They want more information. 
+        * Can UW project provide text with more information?
+        * Crystal already informed Benjamin; we expect Benjamin will write the text
 ### MARC/OMR→UW Libraries Vocabularies (for MARC 006/007/008 values) (5 minutes)
 * In our spreadsheets, all MARC 006/007/008 values are represented by at least one row. When the row, at column A, is marked either “delete” or “not mapped,” David is deleting from the UWL vocabulary. At the same time, some of those values appear in the OMR vocabularies. Is that OK? Do we want ALL the OMR values present in the UWL Vocab? We feel it is safe to assume, however, that we do not want MARC values (like “other”) when they do not even appear in the OMR vocabulary.<br>
 * Most 008/22 “target audience” rows are marked delete. That’s correct, right? We don’t need those values in the UW Libraries Vocanbulary? Unfortunately Theo cannot remember.
