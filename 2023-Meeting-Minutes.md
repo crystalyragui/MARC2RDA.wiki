@@ -47,15 +47,35 @@ Time: jian<br>
         * Yes, we're saying that would be a common reading of the element description.
         * Then you've gone mad.
     * Admittedly, Nomens are weird and do odd things to your head. They have to be thought about.
-    * _[Notes not yet completely recorded; to be continued]_ 
+* Case was made favoring identifier strings over nomens. Proliferation of nomens is not something we want.
+* It was noted that the custom datatype solution is not part of RDA -- it is a local solution when using RDA. However, at present,, we see it as one of two ways to describe the type of identifier we're entering; the other way is use of nomens.
+* Time ran out. This discussion can continue at the next meeting.
+    * At the next meeting, it would be helpful to have sample data where there's both identifiers as nomens and identifiers as strings.
+    
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
 * Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
+#### Meeting discussion included:
+* For basic element/value pairs, strip square brackets; for RDA "statements" leave the brackets in.
+* Note that RDA does not use square brackets but notes.
+* MARC field 264 was considered. It is not required in OCLC. The PCC BSR does not require it either, although it is core for rare materials. So instead of 264, something like a combination of 710, 741, 006 would be OK.
+* RIMMF's MARC-to-RDA sought to leverage the semantics of MATRC punctuation found out, though this can be done, MARC data is unreliable, and they preferred to use titles and "statements" on the manifestation and try to put them in the right elements -- and even that would often be wrong.
+    * The RIMFF work is hard-coded and not document as "human readable" documents.
+* Complexities of the 245 field, especially the punctuation, was discussed.
+* The equals sign is a good indication that ISBD punctuation is in play, no matter what is in LDR/18.
+* rdamd:P30088 = [Place of publication not identified]
+    * This is best in a note, not as a value of P30008; however, it stil needs to be changed in RDA.
+        * LC/PCC policy is to avoid "place not identified."
+* It was remarked-upon that we keep creating notes without identifying the type of note.
 ### Action items
+* Theo and Zhuo can pull together some sample data for the May 24 meeting (the next meeting) showing identifiers as both nomens and strings.
+* Laura will make a list of specific identifiers that have special complexity and should be tested. That list will go into discussion 375; those preparing the sample data described directly above should look at discussion 375 and make sure at least some of those are represented in the new sample dataset.
+* Propose that RDA no longer prefer unknown place as rdamd:P30088 = [Place of publication not identified] but, rather, record as a note. (Who?)
 ### Backburner 
+* The next meeting! May 17 meeting is cancelled. Next meeting is May 24.
+* Start May 24 meeting at issue 390 number 11.
 
 # May 3, 2023 8:00am - 9:30am PDT
-
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230503T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: Deborah Fritz, Gordon Dunsire, Crystal Yragui, Junghae Lee, Laura Akerman, Sita Bhagwandin, Jian Ping Lee, Alice Chung, Zhuo Pan, Ebe Kartus, Sofia Zapounidou, Benjamin Riesenberg, Theo Gerontakos<br>
 Notes: Benjamin Riesenberg<br>
