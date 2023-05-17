@@ -15,7 +15,7 @@ Time: jian<br>
         * Crystal already informed Benjamin; we expect Benjamin will write the text
 ### MARC/OMR→UW Libraries Vocabularies (for MARC 006/007/008 values) (5 minutes)
 * In our spreadsheets, all MARC 006/007/008 values are represented by at least one row. When the row, at column A, is marked either “delete” or “not mapped,” David is deleting from the UWL vocabulary. At the same time, some of those values appear in the OMR vocabularies. Is that OK? Do we want ALL the OMR values present in the UWL Vocab? We feel it is safe to assume, however, that we do not want MARC values (like “other”) when they do not even appear in the OMR vocabulary.<br>
-* Most 008/22 “target audience” rows are marked delete. That’s correct, right? We don’t need those values in the UW Libraries Vocanbulary? Unfortunately Theo cannot remember.
+* Most 008/22 “target audience” rows are marked delete. That’s correct, right? We don’t need those values in the UW Libraries Vocabulary? Unfortunately Theo cannot remember.
 * 📢 MEETING NOTES: Everything with a MARC code should be assigned an IRI in the UW Vocabularies.
     * Do not worry about the spreadsheets when preparing those vocabularies for publication. 
 ### Identifiers (30 minutes)
@@ -36,6 +36,18 @@ Time: jian<br>
     * if we do it for one, let's do it for all.
 * Significant implication: if we nomenize identifiers, we're entering identifier authority control -- probably 10 or 15 years ahead of time.
     * What's the role of the identifier string? It's there to identify a thing. But we don't know what thing these MARC identifiers are identifying. Sometimes it's the manifestation, sometimes not. 
+* The RDA Toolkit is confusing on recording identifiers. Most properties that take an identifier as a value are described, in the Element Reference, as having a range = Nomen.
+    * It was suggested that if we read the section on "Recording," we will see that we can record as a Nomen.
+    * But a Nomen is a Nomen -- an RDA entity -- and string is not, it is a string. How can we record anything as a nomen and not as an RDA entity?
+    * The range, in the case Nomen, is the range of the object property only; no canonical property has a range.
+    * But anybody who looks at the Element Reference would say, look, that's the canonical property and here it says it has a range and that that range is an RDA entity. How would anyone know that it's actually the range of a subproperty of the one currently being described. Then, in the recording section, which is supposed to clear-up this issue, it reads something like the following: "Record this element as a value of Nomen: [nomen string](https://access.rdatoolkit.org/Content/Index?externalId=en-US_ala-9bea6d11-d96f-3b6c-9775-43148da2a583) or as an instance of a [Nomen](https://access.rdatoolkit.org/Content/Index?externalId=en-US_ala-4a7048a4-335d-338c-8ac1-8f373075dd2c). But there's no such thing as a "nomen" outside the context of the RDA/LRM family of data models. How can we be talking about a string and not an RDA entity? If it's a Nomen, it's an RDA entity, right?
+    * In an attempt to clarify, we were reminded that we're directing this toward linked data only, it is Implementation Scenario A of RDA. The Toolkit accommodates several implementation scenarios, so we have to filter it to accommodate only Implementation A.
+    * It was suggested that this is a training issue and that people need to be trained to use the Toolkit.
+    * Another attempt to clarify: look at P10436, "has author person." The range in the Element Reference is Person. So you're thinking that the only possible value is an IRI? The instructions do not say it needs to be an entity.
+        * Yes, we're saying that would be a common reading of the element description.
+        * Then you've gone mad.
+    * Admittedly, Nomens are weird and do odd things to your head. They have to be thought about.
+    * _[Notes not yet completely recorded; to be continued]_ 
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
 * Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
