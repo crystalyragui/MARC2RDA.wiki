@@ -23,6 +23,19 @@ Time: jian<br>
 * Strings or things? Strings would have datatypes to identify the type of identifier, we could say other stuff about Nomens.
 * Uniformity across all identifiers?
 * Are we ready to make a decision? Do we want to wait for Adam to return from vacation?
+### Meeting discussion included:
+* Argument for not taking a uniform approach: if lack of uniformity creates a mess, it is a mess made possible by the data model. If, upon reflection, we decide that we can expect this mess -- that it's not something unlikely to occur -- then why not create the mess? Especially in our project, which is experimental in nature. If the mess if not only possible but encouraged by the data model, shouldn't we demonstrate that it may create undesirable results? On the other hand, taking the identifiers on a case-by-case basis may actually produce higher quality RDA, and we would certainly want to demonstrate that.
+* If we strive for uniformity but only use custom data types, another mess would be created: additional subfields with information about the identifiers would have to go into the value string, into a note, or simple get eliminated. Minting Nomens for identifiers handles that problem. So it is possibly that a hybrid approach, with custom datatypes and Nomens, could work well.
+* What do we expect for identifiers in native RDA? If we expect an alpha-numeric string, then our conversion of legacy data, with all identifiers the value of nomenString, will look quite different. Do we want to create that difference? 
+    * Except we're not sure what to expect in native RDA for identifiers. RDA application profiles can choose either option for any identifier.
+* MARC field 013, "Patent Control Information," was considered for some time as a particularly complex field with identifiers. The relationship to any entity being described is difficult to determine. We'll need a Nomen or at least a note.
+    * Well, if the item being described is a patent, just describe it as a patent. A lot of the subfields in 013 have unnecessary data, like country.
+* We are engaged in a project using RDA Implementation Scenario A, "Linked open data." We know only things can be linked using IRIs. An identifier is a form of string. Using the identifier to link is out of scope for RDA. 
+    * The identifier is not linking data; they're better viewed as display data -- they're just numbers. Maybe the identifier will be used in a search and hit some description sets. That's the use of identifiers in Implementation Scenario A. There's no need to pay too much attention to it. If we do opt to pay too much attention to it, or, otherwise stated, if we want provenance information for identifiers:
+    * let's nomenize;
+    * if we do it for one, let's do it for all.
+* Significant implication: if we nomenize identifiers, we're entering identifier authority control -- probably 10 or 15 years ahead of time.
+    * What's the role of the identifier string? It's there to identify a thing. But we don't know what thing these MARC identifiers are identifying. Sometimes it's the manifestation, sometimes not. 
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
 * Pick up discussion on \#7 from [Gordon's comment on test output dataset \#1](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1523257509)
