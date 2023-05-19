@@ -8,6 +8,9 @@ present: <br>
     * [where's the code? How did you set up the nomen?]
     * [Theo is thinking: this is good enough for Wednesday]
 2. Anything Zhuo wants to talk about?
+3. Obviously Theo has some highly detailed stuff for MARC 245
+4. What's all that activity in the repo? What's the board look like?
+
 
 ## 2023-05-05
 Present: TG ZP <br>
