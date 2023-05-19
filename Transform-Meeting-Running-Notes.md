@@ -1,5 +1,14 @@
+## 2023-05-19
+present: <br>
+1. Zhuo's sample ISBN data
+    * as literal
+    * as literal with prefix
+    * as nomen
+    * [how about as typed literal?
+2. Anything Zhuo wants to talk about?
+
 ## 2023-05-05
-Present: <br>
+Present: TG ZP <br>
 First: Thank you, Zhuo, for the last minute work on the transform. Adding the MARC data was very helpful. Adding dataset 2 for review was super helpful: showed some stuff dataset 1 did not.
 So far, here are some things to attend-to after RDA data review; note data review is still ongoing:<br>
 1. Remove MARC100-->fake:rdawP10065  (Theo)<br>
