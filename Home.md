@@ -37,7 +37,6 @@ General questions, announcements, and discussion that doesn't center around an i
 # Project Roster
 -Laura Akerman, [lake44me](https://github.com/lake44me), Mapping Contributor<br>
 -Sita Bhagwandin [SitaKB](https://github.com/SitaKB), Mapping Contributor<br>
--Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor<br>
 -Gordon Dunsire [GordonDunsire](https://github.com/GordonDunsire), Metadata Consultant, LRM/RDA/RDF<br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant, MARC21<br>
 -Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Project Supervisor<br>
@@ -51,6 +50,7 @@ General questions, announcements, and discussion that doesn't center around an i
 -Sofia Zapounidou [szapoun](https://github.com/szapoun), Mapping Contributor<br>
 ## Past Contributors
 -Melissa Morgan [mcm104](https://github.com/mcm104), Metadata Consultant, Mapping Contributor<br>
+-Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor<br>
 # Outreach
 * LD4 2022 Conference Presentation 
     * [Recording](https://www.youtube.com/watch?v=O5C_q8LYnCA)
