@@ -6,6 +6,7 @@ present: <br>
     * as nomen
     * [how about as typed literal?]
     * [where's the code? How did you set up the nomen?]
+    * [Theo is thinking: this is good enough for Wednesday]
 2. Anything Zhuo wants to talk about?
 
 ## 2023-05-05
