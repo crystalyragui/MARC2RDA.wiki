@@ -1,3 +1,19 @@
+# May 24, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230524T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda Review (5 minutes)
+### Announcements (5 minutes)
+* Capstone wrap-up
+### [LD4 Conference CFP](https://github.com/uwlib-cams/MARC2RDA/issues/393) (10 minutes)
+### Sample data with identifiers as nomens and strings (20 minutes) (Theo & Zhuo)
+* Still holding off on identifiers decision until Adam returns from vacation (next week) and has a chance to participate
+### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
+***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
+* Crystal thinks we left off [here](https://github.com/uwlib-cams/MARC2RDA/issues/390#:~:text=rdamd%3AP300111400%20%5B2021%20or%202022%5D%3C/rdamd%3AP30011%3E)?
+### Action items
+### Backburner
 # May 10, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230503T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: crystal, theo, sita, gordon, jian, laura, deborah, alice, sofia, zhuo<br>
