@@ -7,7 +7,7 @@ Time: <br>
 ### Announcements (5 minutes)
 * Capstone wrap-up
 ### [LD4 Conference CFP](https://github.com/uwlib-cams/MARC2RDA/issues/393) (10 minutes)
-### Sample data with identifiers as nomens and strings (20 minutes) (Theo & Zhuo)
+### [Sample data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) with identifiers as nomens and strings (20 minutes) (Theo & Zhuo)
 * Still holding off on identifiers decision until Adam returns from vacation (next week) and has a chance to participate
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
