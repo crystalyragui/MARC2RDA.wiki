@@ -15,18 +15,32 @@ Time: <br>
 ### Backburner
 # May 24, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230524T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: sita, theo, crystal, benjamin, laura, ebe, jian, alice, junghae, zhuo<br>
+Notes: theo<br>
+Time: benjamin<br>
 ### Agenda Review (5 minutes)
 ### Announcements (5 minutes)
 * Capstone wrap-up
+    * Alice's capstone is now complete
+* Benjamin and Zhuo presenting on Sinopia Resource Templates for RDA at the next LD4 Sinopia Cataloging Affinity Group Meeting on May 25
 ### [LD4 Conference CFP](https://github.com/uwlib-cams/MARC2RDA/issues/393) (10 minutes)
+* 505 field?
+* How about we decide individually if we want to make proposals then make them
+    * if we decide to propose, let others know to avoid overlap
 ### [Sample data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) with identifiers as nomens and strings (20 minutes) (Theo & Zhuo)
-* Still holding off on identifiers decision until Adam returns from vacation (next week) and has a chance to participate
+* Still holding off on identifiers decision until Adam returns from vacation (next week) and has a chance to participate; also Gordon will likely return next week.
+* Meeting discussion included:
+    * Sinopia RDA templates use nomens for identifiers
+    * Could we use provenance metadata for identifiers?
+        * Provenance metadata was not showcased in the samples
+            * Suggested: this could be done on the statement level using RDF reification.
+        * Samples showcased standalone identifiers as strings, identifiers-as-strings with prefixes and suffixes variously appended, and identifiers as nomens.
+    * The importance of additional information beyond just the alpha-numeric identifier string was re-emphasized.
+    * We're still undecided on whether to express all identifiers using Nomen or to express some with Nomen and some otherwise.
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
 * Crystal thinks we left off [here](https://github.com/uwlib-cams/MARC2RDA/issues/390#:~:text=rdamd%3AP300111400%20%5B2021%20or%202022%5D%3C/rdamd%3AP30011%3E)?
+
 ### Action items
 ### Backburner
 # May 10, 2023 8:00am - 9:30am PDT
