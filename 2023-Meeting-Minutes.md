@@ -1,3 +1,18 @@
+# May 31, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda Review (5 minutes)
+### Announcements (5 minutes)
+* LD4 proposals due in 2 days
+* Next week: Meeting ends at 9 due to schedule conflict
+### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (40 minutes)
+### Transform dataset 2 review (40 minutes)
+* [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
+* [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+### Action items
+### Backburner
 # May 24, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230524T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
