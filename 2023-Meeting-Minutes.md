@@ -43,7 +43,7 @@ Time: benjamin<br>
 * That's comment number 12 regarding bracketed information appended to dates.
     * Noted: bracketed information is appended to dates for various reasons, including different calendars (the main topic of this issue), copyright dates, chronograms.
         * It's not possible to say which case is in play, so perhaps the only note we can create is something to the effect, "date information supplied by cataloger."
-            * Example: "1400 [2021 or 2022]" might become <rdamd:P30011>1400</rdamd:P30011> + <rdamd:P30137>Date information supplied by cataloger: "2021 or 2022."</rdamd:P30137>
+            * Example: "1400 [2021 or 2022]" might become rdamd:P30011=1400 + rdamd:P30137=Date information supplied by cataloger: "2021 or 2022."
     * Group inspected the Toolkit's instructions for P30011. 
         * PCC favors transcription for this element. Should that change what we do?
         * PCC favors use of square brackets. It was noted ISBD is in the process of eliminating square brackets.
