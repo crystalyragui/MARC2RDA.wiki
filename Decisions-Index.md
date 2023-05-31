@@ -15,16 +15,11 @@
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
 **I.B.2.** Draft versioning will rely on Google Sheets, with frequent semi-automated pushes to GitHub by Theo. _2022-06-22_ <br>
-## I.C. LRM/RDA/RDF Data Structure
-**I.C.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
-**I.C.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
-### I.C.3. Datatype/Object Properties
-**I.C.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
-**I.C.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
-### I.C.4. Aggregates
-**I.C.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
-### I.C.5. Items
-**I.C.5.a.** User advisory: This mapping and transform mints a new item for each field with $5, even when they occur with the same values within the same MARC record. This avoids conflating distinct items within the same collections, but runs the risk of duplicating entities for the same items. Users may want to consolidate these item IRIs or further link to item information. _2022-08-24_ <br>
+## I.C. Transformation Disclaimers for Users
+### I.C.1. [rdam:P30103](http://rdaregistry.info/Elements/m/P30103) "has exemplar of manifestation"
+**I.C.1.a.** This mapping and transform mints a distinct rda:Item for each field indicating item-specific data, such as $5, even when they occur with the same values within the same MARC record. This avoids conflating distinct items within the same collections, but runs the risk of minting redundant rda:Item entities and IRIs when only a single item exists. Manual reconciliation after conversion at the institution level is recommended. _2023-05-31_ <br>
+### I.C.2. [rdam:P30134](http://rdaregistry.info/Elements/m/P30134) "title of manifestation"
+**I.C.2.a.** Inconsistent application of punctuation and MARC subfielding rules create messy data here. The transformation has been written to accommodate a majority of cases. Manual review is suggested where manifestation titles include ISBD punctuation such as " = " or " ; ". _2023-05-31_ <br>
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
@@ -102,7 +97,6 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.J.1.e.** Publish somewhere for re-use (Wikidata?) <br>
 ### II.J.2. When $5 indicates that a statement applies to an item entity
 **II.J.2.a.** Mint one item entity/IRI for each occurrence of $5 _2022-08-24_ <br>
-**II.J.2.a.i.** Statement to add to mapping documentation upon release: "This mapping generates a distinct rda:Item IRI for each field indicating item-specific data, such as $5. This may result in redundant rda:Item IRIs when only a single item exists. Data in MARC is not sufficient to identify specific items or relate item data from different parts of a record with specific generated IRIs. Manual reconciliation after conversion at the institution level is recommended.
 **II.J.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5 _2022-08-24_ <br>
 **II.J.2.c.** Illustration of model:
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
@@ -144,9 +138,14 @@ _...transforms to the following RDA/XML:_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;</rdf:Description><br>
 ## II.L Reproductions and 533
 **II.L.1.** 533 fields will not prompt the minting of two separate manifestations (one for the original and one for the reproduction). Instead, this mapping and transform will mint a single manifestation. The project team realizes that in RDA, separate manifestations ought to be described in cases where one manifestation is reproduced as another. However, differentiating which MARC fields are "about" which of these manifestations is difficult due to inconsistent practices across cataloging communities over time. The group may revisit this at a later date, and welcomes contributions from the community in the form of transformation code that can reliably extract manifestation data for original and reproduction manifestations from a single MARC record. _2023-03-29_ <br>
-
-
-
+## II.L. LRM/RDA/RDF Data Structure
+**II.L.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
+**II.L.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
+### II.L.3. Datatype/Object Properties
+**II.L.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
+**II.L.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
+### II.L.4. Aggregates
+**II.L.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
 
 # III. Workflow
 ## III.A GitHub
