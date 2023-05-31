@@ -40,9 +40,23 @@ Time: benjamin<br>
 ### [Transform sample](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) review (45 minutes)
 ***See [issue 390](https://github.com/uwlib-cams/MARC2RDA/issues/390)***
 * Crystal thinks we left off [here](https://github.com/uwlib-cams/MARC2RDA/issues/390#:~:text=rdamd%3AP300111400%20%5B2021%20or%202022%5D%3C/rdamd%3AP30011%3E)?
-
+* That's comment number 12 regarding bracketed information appended to dates.
+    * Noted: bracketed information is appended to dates for various reasons, including different calendars (the main topic of this issue), copyright dates, chronograms.
+        * It's not possible to say which case is in play, so perhaps the only note we can create is something to the effect, "date information supplied by cataloger."
+            * Example: "1400 [2021 or 2022]" might become <rdamd:P30011>1400</rdamd:P30011> + <rdamd:P30137>Date information supplied by cataloger: "2021 or 2022."</rdamd:P30137>
+    * Group inspected the Toolkit's instructions for P30011. 
+        * PCC favors transcription for this element. Should that change what we do?
+        * PCC favors use of square brackets. It was noted ISBD is in the process of eliminating square brackets.
+        * Perhaps we could enter the 264 $c as a structured value (structured by USBD) when it features square brackets?
+    * Considered: the 264 $c is not a date we need to depend on; dates in the fixed fields are likely more dependable.
+    * Noted: Some 264 $c values are bizarre, like for Special Collections materials.
+* No decision made; let's revisit when Gordon and Adam return.
 ### Action items
+* Optional LD4 presentation proposals.
+* Continue thinking about identifiers.
+* Prepare for more data review at the May 31 meeting.
 ### Backburner
+* Decisions on identifiers and dates!
 # May 10, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230503T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: crystal, theo, sita, gordon, jian, laura, deborah, alice, sofia, zhuo<br>
