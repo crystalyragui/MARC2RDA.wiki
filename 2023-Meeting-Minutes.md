@@ -1,3 +1,6 @@
+# June 7, 2023 8:00am - 9:00am PDT
+### Announcements
+* See shiny new ["Transformation Disclaimers for Users" section](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#ic-transformation-disclaimers-for-users), where user advisories are organized by RDA element. 
 # May 31, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
