@@ -1,6 +1,6 @@
 ## 2023-06-02
 present: <br>
-1. Theo has two things0:
+1. Theo has two things:
     * make better use of Github issues going forward
         * need label for this?
         * best way to record needs that arose after data review(s)
