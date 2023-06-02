@@ -16,8 +16,13 @@ present: <br>
     * what do we do now: access points in GLAM. 
 5. Zhuo last day one week from today
     * Anything he wants to do this week?
+        * will wrap up things not finished but started, esp mappings; some Sinopia, esp guidance; transform: everything rft is possible, but nothing outside that.
     * Anything over the break, June 10-July 31?
-    * May not return? 
+        * plan to do casual professional development
+        * would participate in Wed meetings
+        * could help with some transform
+        * sinopia: test creating data; is any questions, happy to participate or even create data; would also like to attend meetings 
+    * May not return? Maybe return.
 
 
 ## 2023-05-19
