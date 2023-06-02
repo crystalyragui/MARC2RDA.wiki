@@ -8,8 +8,12 @@ present: <br>
     * Review our section of the decisions index and update as needed.
 2. Anything Zhuo wants to address?
 3. Lexical aliases
+    * Can output RDF/XML with labels and with lexical aliases
 4. Anything new with identifiers-withLabels.rdf? Anything further to say about identifiers?
     * oXygen has an embedded rdfxml schema (relaxNG compact syntax)
+    * BF identifiers create a bnode.
+    * nomens for name (authority) control; record qualifiers, name info; but the intention is to use nomen-things aligned with things with names; identifiers are for identification. 
+    * what do we do now: access points in GLAM. 
 5. Zhuo last day one week from today
     * Anything he wants to do this week?
     * Anything over the break, June 10-July 31?
