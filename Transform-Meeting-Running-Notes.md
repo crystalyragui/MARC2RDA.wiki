@@ -1,5 +1,23 @@
-## 2023-05-19
+## 2023-06-02
 present: <br>
+1. Theo has two things0:
+    * make better use of Github issues going forward
+        * need label for this?
+        * best way to record needs that arose after data review(s)
+        * Should go into decision index
+    * Review our section of the decisions index and update as needed.
+2. Anything Zhuo wants to address?
+3. Lexical aliases
+4. Anything new with identifiers-withLabels.rdf? Anything further to say about identifiers?
+    * oXygen has an embedded rdfxml schema (relaxNG compact syntax)
+5. Zhuo last day one week from today
+    * Anything he wants to do this week?
+    * Anything over the break, June 10-July 31?
+    * May not return? 
+
+
+## 2023-05-19
+present: TG ZP<br>
 1. Zhuo's sample ISBN data
     * as literal
     * as literal with prefix
