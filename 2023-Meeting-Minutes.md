@@ -1,6 +1,16 @@
 # June 7, 2023 8:00am - 9:00am PDT
-### Announcements
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230707T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
+Present: <br>
+Notes: <br>
+Time: <br>
+### Agenda Review (5 minutes)
+### Announcements (10 minutes)
 * See shiny new ["Transformation Disclaimers for Users" section](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#ic-transformation-disclaimers-for-users), where user advisories are organized by RDA element. 
+* Laura proposed a presentation on 505/$5 discussion for LD4 conference
+* Theo proposed a presentation for LD4 conference
+### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (45 minutes)
+### Action items
+### Backburner
 # May 31, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: <br>
