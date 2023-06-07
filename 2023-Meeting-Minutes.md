@@ -33,13 +33,24 @@ Time: br<br>
     * Considered: ISBNs may not dereference; may be valid IRIs but not valid DOIs (i.e. may not be registered)
     * Data for identifiers in MARC is of low quality; results will vary
         * example: invalid ISBNs
-Clearly multiple approaches are still possible; we will continue the discussion
-Remember our main identifiers are the IRIs we mint; the others in the MARC data are secondary at best
+* Clearly multiple approaches are still possible; we will continue the discussion
+* Remember our main identifiers are the IRIs we mint; the others in the MARC data are secondary at best
 ### Transform dataset 2 review (40 minutes)
 * [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
 * [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+* Looked only at comment number one
+    * MARC may be correct
+    * the problem is with the unpredictable use of the equal sign; transform probably correct; continue to use as-is but look at some examples.
+        * legacy data often poor quality
+    * in this case, partial titles may not be so bad
+    * careful for manifestation properties that require transcriptions: we may not be able to map to those
+* Rely on "warning" statements in our documentation
 ### Action items
-* Establish Deborak Fritz in Github site
+* Establish Deborah Fritz in Github site
+* produce more 245 output especially to demonstrate music resources and the handling of equal signs in the MARC
+* To be continued
+    * discussion on identifiers
+    * RDA output data review
 ### Backburner
 # May 24, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230524T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
