@@ -1,17 +1,77 @@
 # June 7, 2023 8:00am - 9:00am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230707T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
-Present: <br>
-Notes: <br>
-Time: <br>
+
+Present: Junghae Lee, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Crystal Yragui, Deborah Fritz, Sofia Zapounidou, Laura Akerman, Jian Ping Lee, Zhuo Pan, Adam Schiff joined late <br>
+Notes: Benjamin Riesenberg<br>
+Time: Crystal Yragui<br>
 ### Agenda Review (5 minutes)
+
 ### Announcements (10 minutes)
 * See shiny new ["Transformation Disclaimers for Users" section](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#ic-transformation-disclaimers-for-users), where user advisories are organized by RDA element. 
+	* Crystal put some information which had been scattered all in one place
+	* This is organized by RDA/RDF property
+	* We had already had similar disclaimers in different spots
+
 * Laura proposed a presentation on 505/$5 discussion for LD4 conference
+	* Picked two issues the group has worked through and made decisions about
+	* For example, when we decided to extrapolate data to create relationships which don't really exist in MARC (enhanced 505, subfield 5 decisions to create item-level data based on apparent item-level info in a note field, etc.)
+	* Crystal will provide a little info during the presentation about the project process, and will be available for Q&A
+	* If others would like to be available for Q&A this is welcome and would be helpful!
+
 * Theo proposed a presentation for LD4 conference
-### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (45 minutes)
+* Benjamin proposed a lightning talk for LD4
+
+### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (45 minutes)  
+**RELATED**   
+> - [Discussion 375](https://github.com/uwlib-cams/MARC2RDA/discussions/375) - Creating identifiers
+> - transformationCode/outputDataForReview/[identifiers-withLabels.rdf](https://github.com/uwlib-cams/MARC2RDA/blob/261cd37354da68dfad12a2218f05dbba23d95a35/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf)
+> - [Meeting notes on identifiers](https://docs.google.com/document/d/1bzlfEu3pv2iE_4ZB4k5J38QG6VhKA2q1jNLJD8BLH2A/edit?usp=sharing)
+
+
+* Is there a way to associate a Nomen resource + nomen string, with 'the IRI version of the identifier'? (For example, an ISBN IRI)
+	* Why would we need to do that? If an ISBN IRI may be used as a value, wouldn't all needed information (for example, the identifier string itself) be available from dereferencing the IRI?
+	* OK but this string might need to be indexed for searching with user input
+* I'd remove all hyphens and spacing, strip off 'ISBN,' etc., and just end up with a 10- or 13-digit number (data entry); then set up searching to strip off hyphens, etc. in the same way
+	* OK so then don't we need instructions for data-entry?
+	* ISBNs are already normalized (punctuation stripped) in MARC--that's how the data is already 
+* *We are leaning towards option 'Mint nomens with nomen strings and don't use 'outside IRIs'...*
+* Reinforcing past discussion: We don't know what an ISBN URN *refers to*. Nomen is a relationship between an RDA Entity and an appellation, do we know that the ISBN IRI references?
+* Will what we are suggesting for legacy data be different than what we might do when creating new RDA/RDF data?
+	* We looked at 'has fingerprint' element ([m/30296](http://rdaregistry.info/Elements/m/P30296))
+	* To this comment, the expectation would be that identifiers would be placed under authority control, meaning that Nomens would be created with nomen strings 
+	* Also, remember, the *only* reason to mint Nomen entities is to say something *more* than what the Nomen string is! Such as, for example, which scheme it comes from 
+* Reflecting on our idea to use custom datatypes (as an option to avoid minting all the Nomens) -- this would be a somewhat nonstandard approach and perhaps should be avoided
+* If Sinopia templates mint Nomens and this will be future practice, and if our transform can mint Nomens, I think the scale is tipping towards doing this 
+	* Note also that we can use LC IRIs to provide a scheme of Nomen 
+	* We halso have a method to indicate Status: Invalid
+* **DECISION** Consistently mint Nomens for nomen strings
+	* Do not use outside IRIs (although these could be mapped later), or link to these from the Nomens that we create *at this time*
+	* Provide a scheme for the Nomen ('in scheme' + LC vocab IRI)
+	* Add a status for invalid identifers (use n/P80168 'status of identification'...)
+
+### More discussion
+- How is everyone doing on selecting tags and performing mapping?
+	- I'm in 600s; I think that once I finish 630 I can start mapping other 6xxs and will have some idea of how to proceed
+	- I'm working on 7xxs, so over 10,000 (did I hear this right?) rows of the spreadsheet
+	- [Zoom cuts out...]
+- Question about tag 381 - see [381 Questions](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#381-questions-sita-30-minutes) from 04/18
+	- "I think you'll be hard-pressed to find bibliographic records with this field," but that's right - no way to tell whether field applies to Work or Expression
+	- I don't see the value of mapping (\* 2)
+	- If we uncover a pile of records where this is used we could 'go for the lowest common denominator' by mapping to expression? 
+	- Might've been good when implementing this field to add an indicator to indicate whether it is Work or Expression information 
+	- Could these be notes on access points?
+	- They aren't notes, they are characteristics of W or E which don't fit into other fields for W or E - 'other distinguishing characteristic'
+	- Propose leaving this unmapped to RDA at this time 
+	- Does this need to be in the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)? Yes. I think we need a list of things we aren't mapping and a reason. ("We can't determine what entity the value applies to; we don't believe that this tag is used widely in bib records")
+	- In Official RDA, this has been replaced by the concept of Representative Expression (Representative Expression 'takes Expression-level data up to the Work level for access and identification'), even though it isn't quite the same function
+
 ### Action items
+- Record our decision on Identifiers from today 
+- Start a section in the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) for tags which are not mapped
+
 ### Backburner
-* Next week: [Work group nomens](https://github.com/uwlib-cams/MARC2RDA/discussions/428)
+- Start a discussion on Nomens for work groups? See [discussion 428](https://github.com/uwlib-cams/MARC2RDA/discussions/428) - Nomens for work groups - let's pick this up next time
+- Next week review more transformation data
 # May 31, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: gd tg br as cy jpl jl ebe la sb <br>
