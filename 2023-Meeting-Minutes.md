@@ -44,7 +44,8 @@ Time: Crystal Yragui<br>
 * If Sinopia templates mint Nomens and this will be future practice, and if our transform can mint Nomens, I think the scale is tipping towards doing this 
 	* Note also that we can use LC IRIs to provide a scheme of Nomen 
 	* We halso have a method to indicate Status: Invalid
-* **DECISION** Consistently mint Nomens for nomen strings
+#### DECISION 🎉 
+* Consistently mint Nomens for nomen strings
 	* Do not use outside IRIs (although these could be mapped later), or link to these from the Nomens that we create *at this time*
 	* Provide a scheme for the Nomen ('in scheme' + LC vocab IRI)
 	* Add a status for invalid identifers (use n/P80168 'status of identification'...)
