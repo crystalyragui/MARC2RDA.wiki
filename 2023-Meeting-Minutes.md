@@ -13,18 +13,33 @@ Time: <br>
 ### Backburner
 # May 31, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
-Present: <br>
-Notes: <br>
-Time: <br>
+Present: gd tg br as cy jpl jl ebe la sb <br>
+Notes: tg<br>
+Time: br<br>
 ### Agenda Review (5 minutes)
 ### Announcements (5 minutes)
-* LD4 proposals due in 2 days
+* LD4 proposals due in 2 days (props expected by br tg la)
+    * cy may participate in LA presentation
 * Next week: Meeting ends at 9 due to schedule conflict
+* SWIB propsal accepted (Adam/Crystal)
+* Deborah Fritz will join group
+
 ### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (40 minutes)
+* Group reviewed 
+    * samples provided by Zhuo
+    * ISBN and ISSN complexities
+    * ISBN URN and DOI systems
+    * Karen Coyle's ["ISBN as URI"](http://kcoyle.blogspot.com/2012/07/isbn-as-uri.html)
+    * Considered: ISBNs may not dereference; may be valid IRIs but not valid DOIs (i.e. may not be registered)
+    * Data for identifiers in MARC is of low quality; results will vary
+        * example: invalid ISBNs
+Clearly multiple approaches are still possible; we will continue the discussion
+Remember our main identifiers are the IRIs we mint; the others in the MARC data are secondary at best
 ### Transform dataset 2 review (40 minutes)
 * [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
 * [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
 ### Action items
+* Establish Deborak Fritz in Github site
 ### Backburner
 # May 24, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230524T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
