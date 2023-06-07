@@ -11,6 +11,7 @@ Time: <br>
 ### [Identifiers: Strings or Things?](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/identifiers-withLabels.rdf) (45 minutes)
 ### Action items
 ### Backburner
+* Next week: [Work group nomens](https://github.com/uwlib-cams/MARC2RDA/discussions/428)
 # May 31, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230531T150000&p1=234&p2=25&p3=304&p4=26&p5=264)
 Present: gd tg br as cy jpl jl ebe la sb <br>
