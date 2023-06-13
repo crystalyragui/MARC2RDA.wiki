@@ -1,12 +1,25 @@
+# June 14, 2023 8:00am - 9:00am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230613T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
+Present: <br>
+Time: <br>
+Notes: <br>
+### Agenda Review/Time keeper/Note taker (5 minutes)
+### Announcements (10 minutes)
+### RIMMF 6 Demo (35 minutes)
+### Transform dataset 2 review (40 minutes)
+* [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
+* [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+### Action items
+### Backburner
+* [Discussion 428](https://github.com/uwlib-cams/MARC2RDA/discussions/428) - Nomens for work groups - Add to agenda when Gordon returns
 # June 7, 2023 8:00am - 9:00am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230707T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
-
-Present: Junghae Lee, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Crystal Yragui, Deborah Fritz, Sofia Zapounidou, Laura Akerman, Jian Ping Lee, Zhuo Pan, Adam Schiff joined late <br>
+Present: Junghae Lee, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Crystal Yragui, Deborah Fritz, Sofia Zapounidou, Laura Akerman, Jian Ping Lee, Zhuo Pan, Adam Schiff <br>
 Notes: Benjamin Riesenberg<br>
 Time: Crystal Yragui<br>
 ### Agenda Review (5 minutes)
-
 ### Announcements (10 minutes)
+### 
 * See shiny new ["Transformation Disclaimers for Users" section](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#ic-transformation-disclaimers-for-users), where user advisories are organized by RDA element. 
 	* Crystal put some information which had been scattered all in one place
 	* This is organized by RDA/RDF property
