@@ -5,6 +5,7 @@ Time: <br>
 Notes: <br>
 ### Agenda Review/Time keeper/Note taker (5 minutes)
 ### Announcements (10 minutes)
+* Registration is open for the [2023 LD4 Conference](https://sites.google.com/stanford.edu/2023-ld4-conference/)
 ### RIMMF 6 Demo (35 minutes)
 ### Transform dataset 2 review (40 minutes)
 * [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
