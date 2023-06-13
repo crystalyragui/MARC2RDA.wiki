@@ -2,8 +2,7 @@
 ## I.A. Spreadsheet
 **I.A.1.** "Delete" status: Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2022-03-23_ <br>
 **I.A.2.** Add transformation notes whenever possible. _2022-03-23_ <br>
-**I.A.3.** If we decide to exclude a MARC field/subfield, recording "not mapped", we ought to provide a reason. In "Notes--Uncategorized" column. _2022-03-23_ <br>
-**I.A.4.** Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issues should be located and tracked in GitHub. _2022-05-18_ <br>
+**I.A.3.** Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issues should be located and tracked in GitHub. _2022-05-18_ <br>
 ### I.A.4. Syntax
 #### I.A.4.a. Condition Layering
 **I.A.4.a.i.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter. _2022-02-23_  <br>
@@ -12,20 +11,46 @@
 **I.A.4.b.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string. _2022-02-23_ <br>
 **I.A.4.c.** Updated [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells. _2022-04-06_ <br>
 **I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ <br>
+
 ## I.B. Versioning
 **I.B.1.** We will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time. _2022-02-16_ <br>
 **I.B.2.** Draft versioning will rely on Google Sheets, with frequent semi-automated pushes to GitHub by Theo. _2022-06-22_ <br>
+
 ## I.C. Transformation Disclaimers for Users
 ### I.C.1. [rdam:P30103](http://rdaregistry.info/Elements/m/P30103) "has exemplar of manifestation"
 **I.C.1.a.** This mapping and transform mints a distinct rda:Item for each field indicating item-specific data, such as $5, even when they occur with the same values within the same MARC record. This avoids conflating distinct items within the same collections, but runs the risk of minting redundant rda:Item entities and IRIs when only a single item exists. Manual reconciliation after conversion at the institution level is recommended. _2023-05-31_ <br>
 ### I.C.2. [rdam:P30134](http://rdaregistry.info/Elements/m/P30134) "title of manifestation"
 **I.C.2.a.** Inconsistent application of punctuation and MARC subfielding rules create messy data here. The transformation has been written to accommodate a majority of cases. Manual review is suggested where manifestation titles include ISBD punctuation such as " = " or " ; ". _2023-05-31_ <br>
+
+
+## I.D. MARC21 Fields & Subfields Not Mapped 
+### I.D.1. When we decide to exclude a MARC field or subfield and mark it "not mapped", we ought to provide a reason. This section provides a list of unmapped fields/subfields and justification where not self-explanatory. _2023-06-13_ <br>
+### I.D.3. $8 "Field link and sequence number"
+**I.D.3.a.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
+### I.D.4. 008 "Fixed Length Data Elements" Character Positions
+**I.D.4.a.** 008/05 "Date entered on file" _2023-06-13_ <br>
+**I.D.4.b.** 008/38 "Modified record" _2023-06-13_ <br>
+**I.D.4.c.** 008/39 "Cataloging source" _2023-06-13_ <br>
+**I.D.4.d.** 008/32 BOOKS "Main entry in body of entry" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.e.** 008/18 COMPUTER FILES "Frequency" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.f.** 008/19 COMPUTER FILES "Regularity" [OBSOLETE] _2023-06-13_ <br>
+
+### I.E. Values Not Mapped
+**I.E.1.** "Unknown" - not useful. _2023-06-13_ <br>
+**I.E.2.** "Other" - not useful. _2023-06-13_ <br>
+**I.E.3.** "Obsolete", unless unique and believed to be useful _2023-06-13_ <br>
+**I.E.4.** "Not applicable" _2023-06-13_ <br>
+**I.E.5.** "No attempt to code" _2023-06-13_ <br>
+**I.E.6.** "Not *" _2023-06-13_ <br>
+
 # II. Mappings
 ## II.A. Redundancy
 **II.A.1.** Write as few conditions as possible. <br>
 **II.A.2.** Map the redundant data, push any duplicate triple issues downstream. _2022-01-26_ <br>
+
 ## II.B. 500 Notes
 **II.B.1.** We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
+
 ## II.C. $0/$1
 ### II.C.1. Transform structure for $0/$1
 _For information on rationale and other ideas we considered, see [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/384) and [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#irirwo-discussion-decision-review-15-minutes)_ <br>
@@ -42,6 +67,7 @@ _For information on rationale and other ideas we considered, see [this discussio
         * Alert that a $0 value is not recognized and may benefit from human analysis
         * Alert that $0 value is recognized and is not appropriate for RDA for specified reasons
         * Create sorted list of unused $0 values into an HTML document with live anchors that allow each IRI to be dereferenced by clicking _2023-03-01_ <br>
+
 ## II.D. Properties and IRIs from Outside the RDA Registry
 ### II.D.1. IRIs
 **II.D.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used. _2022-04-06_ <br>
@@ -50,16 +76,17 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.D.1.b.ii.** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/) <br>
 ### II.D.2. Properties
 **II.D.2.a.** Assigning properties from outside the RDA Registry is out of scope at this time. Assign the next-most-specific appropriate RDA property and record "loss" in the Status column. We will compile these later and send to RSC for advice. _2022-04-06_ <br>
+
 ## II.E. Control Fields
 **II.E.1.** Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
+
 ## II.F. Obsolete Fields/Subfields/Character Positions
 **II.F.1.** We will need to check on whether obsolete fields/subfields/character positions are being used in source data ourselves. Since they are obsolete, we will not prioritize this work right now, and will put off mapping obsolete fields/subfields/character positions until at least the end of the PCC RDA BSR/CSR milestones. _2022-06-01_ <br>
-## II.G. $8
-**II.G.1.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
-## II.H. $6
-**II.H.1.** We will preserve $6 data, even for entities where authorities exist. _2022-07-20_ <br>
-**II.H.2.** The 880 should be mapped according to the associated field identified in $6. _2022-10-19_ <br>
-**II.H.3.** In practice, the regular field associated with the 880 through $6 may not contained the corresponding romanized form of the 880 or vice versa, especially for 520 or 650/655 fields. This is incorrect MARC, and will not be accounted for in the mapping. Libraries with holdings attached to such records should clean up incorrect fields. <br> _Examples:_<br>
+
+## II.G. $6
+**II.G.1.** We will preserve $6 data, even for entities where authorities exist. _2022-07-20_ <br>
+**II.G.2.** The 880 should be mapped according to the associated field identified in $6. _2022-10-19_ <br>
+**II.G.3.** In practice, the regular field associated with the 880 through $6 may not contained the corresponding romanized form of the 880 or vice versa, especially for 520 or 650/655 fields. This is incorrect MARC, and will not be accounted for in the mapping. Libraries with holdings attached to such records should clean up incorrect fields. <br> _Examples:_<br>
 `https://lccn.loc.gov/2021421243` <br>
 `520 ## |6 880-06 |a Detailed summary in vernacular field only.` <br>
 `880 ## |6 520-06/$1 |a "学者的人间情怀"是陈平原的代表作,论及"学术史""走出'五四'""左图右史""述学文体","演说现场","报刊研究"等重要话题,也都点到为止,好在大都日后在专业著作中有所展开.最重要的是,反映了他当时"压在纸背的心情".`
@@ -73,21 +100,23 @@ _For information on rationale and other ideas we considered, see [this discussio
 `651 7China. ǂ2 fast ǂ0 (OCoLC)fst01206073` <br>
 `655 7歷史. ǂ2 lcstt ǂ0 http://catld.ncl.edu.tw/subject/sh0016956` <br>
 `655 7History. ǂ2 fast ǂ0 (OCoLC)fst01411628` <br>
-### II.H.4. $6 and Minting of new Nomen Entities for literal field values
-**II.H.4.a.** We will mint Nomens where the property range for a regular/880 field maps to either an RDA Entity with a secondary property with a range of Nomen, or when the mapped property's range is simply a Nomen. Where a property lacks a range, we will create literal values only. We will not reify triples with literal values in order to retain equivalence relationships between string values not associated with a Nomen. _2022-10-18_ <br>
-**II.H.4.b.** Where a Nomen is minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
+### II.G.4. $6 and Minting of new Nomen Entities for literal field values
+**II.G.4.a.** We will mint Nomens where the property range for a regular/880 field maps to either an RDA Entity with a secondary property with a range of Nomen, or when the mapped property's range is simply a Nomen. Where a property lacks a range, we will create literal values only. We will not reify triples with literal values in order to retain equivalence relationships between string values not associated with a Nomen. _2022-10-18_ <br>
+**II.G.4.b.** Where a Nomen is minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
 `[WEMIEntity1] [propertyWRangeNomen1] [Nomen1]` <br>
 `[Nomen1] [hasNomenString](rdand:P80068) ["literal value of regular field"]` <br>
 `[Nomen1] [isEquivalentTo](rdand:P80113) ["literal value of 880"]` _2022-10-18_ <br>
-**II.H.4.c.** Where a Nomen is not minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
+**II.G.4.c.** Where a Nomen is not minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
 `[WemiEntity1] [propertyWORangeNomen] ["literal value of either field"]` _2022-10-18_ <br>
-**II.H.5.** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped. _2022-10-18_ <br>
+**II.G.5.** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped. _2022-10-18_ <br>
+
 ## II.I. Priorities
 ### II.I.1. Milestones
 **II.I.1.a.** Current milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once we have MVP done]. _2022-07-27_ <br>
 ### II.I.2. Entity Types and Structures
 **II.I.2.a.** We will focus initial mapping of MVP and BSR Milestones on singleton Work-Expression entities (non-aggregates), with aggregates and serials integrated in layers afterward. _2022-07-27_ <br>
 **II.I.2.b.** We will create a set of conditions to identify and exclude aggregates, serials, collections etc., adding them back and treating them appropriately in stages. _2022-07-27_ <br>
+
 ## II.J. $5
 ### II.J.1. Preliminary processing for cultural heritage organizations and their collections _2022-08-24_
 **II.J.1.a.** Take information from id.loc's Code List for Cultural Heritage Organizations <br>
@@ -102,6 +131,7 @@ _For information on rationale and other ideas we considered, see [this discussio
 > ![image](https://user-images.githubusercontent.com/43214565/185227542-b251525a-d8d3-4241-85fb-44fa18101b70.png) <br>
 >
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) <br>
+
 ## II.K. $2: in 3XX and in X30/65X with indicator 2<br>
 **II.K.1.** Condition: source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data. <br>
 **II.K.2** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":<br>
@@ -136,18 +166,25 @@ _...transforms to the following RDA/XML:_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;subject headings<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</rdawd:P10256><br>
 &nbsp;&nbsp;&nbsp;&nbsp;</rdf:Description><br>
+
 ## II.L Reproductions and 533
 **II.L.1.** 533 fields will not prompt the minting of two separate manifestations (one for the original and one for the reproduction). Instead, this mapping and transform will mint a single manifestation. The project team realizes that in RDA, separate manifestations ought to be described in cases where one manifestation is reproduced as another. However, differentiating which MARC fields are "about" which of these manifestations is difficult due to inconsistent practices across cataloging communities over time. The group may revisit this at a later date, and welcomes contributions from the community in the form of transformation code that can reliably extract manifestation data for original and reproduction manifestations from a single MARC record. _2023-03-29_ <br>
-## II.L. LRM/RDA/RDF Data Structure
-**II.L.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
-**II.L.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
-### II.L.3. Datatype/Object Properties
-**II.L.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
-**II.L.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
-### II.L.4. Aggregates
-**II.L.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
+
+
+## II.M. LRM/RDA/RDF Data Structure
+**II.M.1.** Intermediate blank nodes and resources are never implied in this mapping. The assumption is that values are direct values for the RDA properties given. If otherwise, a transformation note is required. <br>
+
+**II.M.2** When an IRI is given as a value, the mapping will not also include a corresponding label. Labels should be retrieved via IRI by implementers, and unless an IRI is not present, are out of scope for this mapping. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/338) for more detail. _2022-04-20_ <br>
+
+### II.M.3. Datatype/Object Properties
+**II.M.3.a.** Where IRI values are expected, object properties should be used. In other cases, datatype properties should be used. _2022-06-22_ <br>
+**II.M.3.b.** Within spreadsheets, recording method column may be used to determine property type. _2022-06-22_ <br>
+
+### II.M.4. Aggregates
+**II.M.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
 
 # III. Workflow
+
 ## III.A GitHub
 **III.A.1.** Theo will use semi-automated script to push changes directly to Master branch. We're not utilizing pull requests. _2022-7-27_ <br>
 **III.A.2.** When we close an issue, if it isn't self-explanatory, we will include a note and link to related decisions recorded in the decisions index at the time of issue-closing. _2022-06-08_ <br>
@@ -159,8 +196,10 @@ _...transforms to the following RDA/XML:_<br>
 **III.A.3.e.** Any project participant except for the person who performed the initial mapping may elect to take on the role of "reviewer" on a piece of the mapping. Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-09-21_ <br>
 **III.A.3.f.** Transformers select issues from "ready for transform" and write code for them. Once code is complete, issue is closed and automatically moved to "done". <br>
 **III.A.3.g.** If changes are needed after an issue has been moved to "done", the issue is re-opened and re-assigned, and moved to the appropriate column. Notes should be made in the issue to indicate to mappers that transformation code needs to be adjusted/checked against any changes. <br>
+
 ## III.B Google Sheets
-**III.B.1** Mapping contributors will edit the draft mappings in Google Sheets. _2022-05-18_ <br>
+**III.B.1** Mapping contributors will edit the draft mappings in [Google Sheets](https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA). _2022-05-18_ <br>
+
 ## III.C Transformation
 **III.C.1.** Select fields to code, field by field. Select field using the main project board. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform"; follow the procedure below in (III.C.4). 2022-07-28. <br>
 **III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform." 2022-07-28 <br>
@@ -175,6 +214,8 @@ _...transforms to the following RDA/XML:_<br>
 **III.C.6.** Pending decisions regarding the transformation workflow <br>
 **III.C.6.a.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
 **III.C.6.b.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 2022-07-28 <br>
+
+
 # IV. Meeting Norms
 **IV.A.** We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
 **IV.B.** Agendas, set by Crystal and edited by anyone, will include time limits for items. Unused time can be rolled over to the next item. _2022-08-03_ <br>
