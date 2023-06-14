@@ -50,6 +50,15 @@
 **I.D.4.t.** 008/21 VISUAL MATERIALS "In LC Collection" [OBSOLETE] _2023-06-13_ <br>
 **I.D.4.u.** 008/23-27 VISUAL MATERIALS "Accompanying matter" [OBSOLETE] _2023-06-13_ <br>
 
+### I.D.5. 245 subfields
+**I.D.5.a.** $d "Designation of section (SE)" [OBSOLETE] _2023-06-13_ <br>
+**I.D.5.b.** $e "Name of part/section (SE)" [OBSOLETE] _2023-06-13_ <br>
+
+### I.D.6. 871 "Variant corporate name" [OBSOLETE] 
+**I.D.6.a.** Could not find sufficient MARC documentation _2023-06-13_ <br>
+
+### I.D.7. 870 "Variant personal name" [OBSOLETE]
+**I.D.7.a.** Could not find sufficient MARC documentation _2023-06-13_ <br>
 
 ### I.E. Values Not Mapped
 **I.E.1.** Values not considered useful:
