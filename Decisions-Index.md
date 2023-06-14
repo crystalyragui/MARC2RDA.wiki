@@ -60,6 +60,9 @@
 ### I.D.7. 870 "Variant personal name" [OBSOLETE]
 **I.D.7.a.** Could not find sufficient MARC documentation _2023-06-13_ <br>
 
+### I.D.8. 381 "Other distinguishing characteristics of work or expression"
+**I.D.8.a.** No way to determine whether this applies to the work or expression entity. Field not widely used. _2023-06-06_ <br>
+
 ### I.E. Values Not Mapped
 **I.E.1.** Values not considered useful:
     * "Unknown" <br>
