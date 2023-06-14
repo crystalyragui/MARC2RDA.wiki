@@ -24,7 +24,7 @@
 
 
 ## I.D. MARC21 Fields & Subfields Not Mapped 
-### I.D.1. When we decide to exclude a MARC field or subfield and mark it "not mapped", we ought to provide a reason. This section provides a list of unmapped fields/subfields and justification where not self-explanatory. _2023-06-13_ <br>
+### I.D.1. When we decide to exclude a MARC field or subfield and mark it "not mapped", we ought to provide a reason. This section provides a list of unmapped fields/subfields and justification where not self-explanatory. Undefined or redefined subfields and character positions are excluded. _2023-06-13_ <br>
 ### I.D.3. $8 "Field link and sequence number"
 **I.D.3.a.** We will not map $8 until a use case is provided. _2022-07-14_ <br>
 ### I.D.4. 008 "Fixed Length Data Elements" Character Positions
@@ -34,14 +34,33 @@
 **I.D.4.d.** 008/32 BOOKS "Main entry in body of entry" [OBSOLETE] _2023-06-13_ <br>
 **I.D.4.e.** 008/18 COMPUTER FILES "Frequency" [OBSOLETE] _2023-06-13_ <br>
 **I.D.4.f.** 008/19 COMPUTER FILES "Regularity" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.g.** 008/27 COMPUTER FILES "Type of machine" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.h.** 008/20 CONTINUING RESOURCES "ISSN center" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.i.** 008/30 CONTINUING RESOURCES "Title page availability" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.j.** 008/31 CONTINUING RESOURCES "Index availability" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.k.** 008/32 CONTINUING RESOURCES "Cumulative index availability" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.l.** 008/34 CONTINUING RESOURCES "Entry convention" _2023-06-13_ <br>
+**I.D.4.m.** 008/26-27 MAPS "Publisher code" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.n.** 008/32 MAPS "Citation indicator" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.o.** 008/30 MIXED MATERIALS "Case file indicator" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.p.** 008/32 MIXED MATERIALS "Processing status code" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.q.** 008/33 MIXED MATERIALS "Collection status code" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.r.** 008/34 MIXED MATERIALS "Level of collection control code" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.s.** 008/32 MUSIC|VISUAL MATERIALS "Main entry in body of entry" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.t.** 008/21 VISUAL MATERIALS "In LC Collection" [OBSOLETE] _2023-06-13_ <br>
+**I.D.4.u.** 008/23-27 VISUAL MATERIALS "Accompanying matter" [OBSOLETE] _2023-06-13_ <br>
+
 
 ### I.E. Values Not Mapped
-**I.E.1.** "Unknown" - not useful. _2023-06-13_ <br>
-**I.E.2.** "Other" - not useful. _2023-06-13_ <br>
-**I.E.3.** "Obsolete", unless unique and believed to be useful _2023-06-13_ <br>
-**I.E.4.** "Not applicable" _2023-06-13_ <br>
-**I.E.5.** "No attempt to code" _2023-06-13_ <br>
-**I.E.6.** "Not *" _2023-06-13_ <br>
+**I.E.1.** Values not considered useful:
+    * "Unknown" <br>
+    * "Other" <br>
+    * "Not applicable" <br>
+    * "Not specified" <br>
+    * "No attempt to code" <br>
+    * "Not [*]" <br>
+    * "None of the following" _2023-06-13_ <br>
+**I.E.2.** Obsolete values, unless unique (code not redefined, for instance) and believed to be useful _2023-06-13_ <br>
 
 # II. Mappings
 ## II.A. Redundancy
