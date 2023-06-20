@@ -31,17 +31,17 @@ Not recording until mappings are reviewed. Currently up to date for issues that 
 * Sofia is about to become a member of the IFLA Bibliographic Conceptual Models Review Group (BCM RG). Term starts August 2023 and runs through 2027. Recall that the IFLA BCM RG maintains, among other things, the LRM.
 
 ### Broader/Narrower Term Question (10 minutes)
-For X00 fields with indicator 1 = 3, "family name," there are complexities in mapping to RDA.<br>
-RDA elements include 
+* For X00 fields with indicator 1 = 3, "family name," there are complexities in mapping to RDA.<br>
+* RDA elements include <br>
     * rdaa:P50157 "isSubjectCollectiveAgentOf"
         * [narrower term] rdaa:P50250 isSubjectFamilyOf, 
             * [even narrower term] rdaa:P50370 isFamilyDesribedBy<br>
-We should map to the narrowest term possible.<br>
-More complexity occurs when the is a $e "relator term" or a $4 "relationship."<br>
-Most X00 subject headings are just $a and $d; but when the value is a family name, we often see several more subfields with values. Requires more conditions to be accounted for in the spreadsheets. <br>
-The indicator value is central to a successful mapping. <br>
-$4 with a value will be important. Probably on't be an IRI. <br>
-Conversation provided with Sita with enough information to move forward with the mapping and can talk to Sofia if further issues arise.
+* We should map to the narrowest term possible.<br>
+* More complexity occurs when the is a $e "relator term" or a $4 "relationship."<br>
+* Most X00 subject headings are just $a and $d; but when the value is a family name, we often see several more subfields with values. Requires more conditions to be accounted for in the spreadsheets. <br>
+* The indicator value is central to a successful mapping. <br>
+* $4 with a value will be important. Probably won't be an IRI. <br>
+* Conversation provided Sita with enough information to move forward with the mapping and can talk to Sofia if further issues arise.
 
 
 ### Theo Question (5 minutes)
@@ -54,14 +54,14 @@ Answer: yes. However, if we want to lessen the work, we could just include the v
 * easy to hide non-RDA properties in table view
 * live links link to properties in the Toolkit
 * can view elements hierarchies easily
-* the data is not in RIMFF as a triplestore
+* the data is now in RIMMF as a triplestore
     * something to note: as a result, we cannot delete any triples, only deprecate, but it is easy to show/hide deprecated statements.
 * RIMFF makes it easy to add RDA provenance data; it may become even easier when they allow that to be done using a mouse-over
 * mouse-over option for nomens is also in-the-works
-* smething to consider for our project: why not clean the data before transforming; this helps to reduce the amount of complex conditions that need to be written in order to accommodate dirty data.
+* something to consider for our project: why not clean the data before transforming; this helps to reduce the amount of complex conditions that need to be written in order to accommodate dirty data.
     * if we don't, it should be witten-up as an implementation issue.
-* So how is RIMFF minting IRIs for metadata works? It is creating an IRI based on the description set and assigning an IRI to each statment. It then gets stored as a quad.
-* Hey didn't development stop on RIMFF? No! TMQ may be gone, but RIMFF is still being developed.
+* So how is RIMMF minting IRIs for metadata works? It is creating an IRI based on the description set and assigning an IRI to each statement. It then gets stored as a quad.
+* Hey didn't development stop on RIMMF? No! TMQ may be gone, but RIMFF is still being developed.
 
 ### Transform dataset 2 review (30 minutes)
 * [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
@@ -75,12 +75,12 @@ Answer: yes. However, if we want to lessen the work, we could just include the v
         * P30007 is also correct (with stripped symbols); it was incorrectly deprecated and is correctly used here
         * let's verify with Gordon when he returns.
         * strip the symbols except in "statements"
-            * we would not know which is which if they become values of the same property and the symbols are stripped? Provenance statement? a schemeOf property?
+            * we would not know which is which if they become values of the same property and the symbols are stripped? Use provenance statements? a schemeOf property?
                 * copyright and phonogram values are in fact values of the same property, rdam:P30007
                 * sometimes both are used in the description, like when phonogram date is for the sound and copyright date is for the text.
         * Is the proper value of rdamo:P30007 a timespan entity?
         * MARC 264 values may be considered as sources of dates for statements only; dates in 008 are more reliable
-        * also consider: sometimes in legacy data dates appear in the 260 $c, where typr of date is not distinguished.
+        * also consider: sometimes in legacy data dates appear in the 260 $c, where type of date is not distinguished.
         * PCC policy: do not record the element rdam:P30280 manifestationCopyrightStatement
             * this suggests PCC does not envision MARC 264 values being entered as values of this property.
         * there can be multiple copyright statements, but in legacy MARC data there can be only one 264 copyright data in 264. When there are multiple, only the latest gets entered in the 264.
