@@ -24,11 +24,11 @@ Notes: theo<br>
     * Obsolete fields included because we sometimes do map them. Redefined fields and undefined fields not included. 
 Not recording until mappings are reviewed. Currently up to date for issues that have gotten through the "review in progress" step in the workflow (to best of Crystal's ability)
 
-    * Laura: Ex Libris Linked Data Working Group has questions about RDA/RDF. They were fishing for anything our project could offer. Laura told them we have nothing to deliver at present. We won't assign a liaison to communicate wit them. They can pose questions as they arise, maybe through Laura, and the group can address the questions. Laura could also remind them that our work is open, and we have a communication section in the wiki if they wish to contact us. However, we decided long ago we wouldn't assist for-profit efforts, esp if they want our work to re-sell.
+* Laura: Ex Libris Linked Data Working Group has questions about RDA/RDF. They were fishing for anything our project could offer. Laura told them we have nothing to deliver at present. We won't assign a liaison to communicate wit them. They can pose questions as they arise, maybe through Laura, and the group can address the questions. Laura could also remind them that our work is open, and we have a communication section in the wiki if they wish to contact us. However, we decided long ago we wouldn't assist for-profit efforts, esp if they want our work to re-sell.
 
-    * The European RDA Inteest Group, EURIG, met May 4-5 in Athens. The session recordings are now available at [http://www.rda-rsc.org/node/739](http://www.rda-rsc.org/node/739).
+* The European RDA Inteest Group, EURIG, met May 4-5 in Athens. The session recordings are now available at [http://www.rda-rsc.org/node/739](http://www.rda-rsc.org/node/739).
 
-    * Sofia is about to become a member of the IFLA Bibliographic Conceptual Models Review Group (BCM RG). Term starts August 2023 and runs through 2027. Recall that the IFLA BCM RG maintains, among other things, the LRM.
+* Sofia is about to become a member of the IFLA Bibliographic Conceptual Models Review Group (BCM RG). Term starts August 2023 and runs through 2027. Recall that the IFLA BCM RG maintains, among other things, the LRM.
 
 ### Broader/Narrower Term Question (10 minutes)
 For X00 fields with indicator 1 = 3, "family name," there are complexities in mapping to RDA.<br>
