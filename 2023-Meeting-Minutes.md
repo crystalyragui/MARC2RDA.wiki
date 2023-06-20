@@ -1,21 +1,107 @@
-# June 14, 2023 8:00am - 9:30am PDT
+# June 21, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230614T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
 Present: <br>
 Time: <br>
 Notes: <br>
 ### Agenda Review/Time keeper/Note taker (5 minutes)
 ### Announcements (10 minutes)
+### Action items
+### Backburner
+
+
+# June 14, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230614T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
+Present: crystal, benjamin, theo, jian, sofia, zhuo, cypress, deborah, sita, laura, adam, junghae, ebe<br>
+Time: sofia<br>
+Notes: theo<br>
+### Agenda Review/Time keeper/Note taker (5 minutes)
+### Announcements (10 minutes)
+
 * Registration is open for the [2023 LD4 Conference](https://sites.google.com/stanford.edu/2023-ld4-conference/)
+
 * [New section in decisions index for "not mapped"](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#id-marc21-fields--subfields-not-mapped)
-    * Obsolete fields included because we sometimes do map them. Redefined fields and undefined fields not included. Not recording until mappings are reviewed. Currently up to date for issues that have gotten through the "review in progress" step in the workflow (to best of Crystal's ability)
+
+    * Obsolete fields included because we sometimes do map them. Redefined fields and undefined fields not included. 
+Not recording until mappings are reviewed. Currently up to date for issues that have gotten through the "review in progress" step in the workflow (to best of Crystal's ability)
+
+    * Laura: Ex Libris Linked Data Working Group has questions about RDA/RDF. They were fishing for anything our project could offer. Laura told them we have nothing to deliver at present. We won't assign a liaison to communicate wit them. They can pose questions as they arise, maybe through Laura, and the group can address the questions. Laura could also remind them that our work is open, and we have a communication section in the wiki if they wish to contact us. However, we decided long ago we wouldn't assist for-profit efforts, esp if they want our work to re-sell.
+
+    * The European RDA Inteest Group, EURIG, met May 4-5 in Athens. The session recordings are now available at [http://www.rda-rsc.org/node/739](http://www.rda-rsc.org/node/739).
+
+    * Sofia is about to become a member of the IFLA Bibliographic Conceptual Models Review Group (BCM RG). Term starts August 2023 and runs through 2027. Recall that the IFLA BCM RG maintains, among other things, the LRM.
+
 ### Broader/Narrower Term Question (10 minutes)
+For X00 fields with indicator 1 = 3, "family name," there are complexities in mapping to RDA.<br>
+RDA elements include 
+    * rdaa:P50157 "isSubjectCollectiveAgentOf"
+        * [narrower term] rdaa:P50250 isSubjectFamilyOf, 
+            * [even narrower term] rdaa:P50370 isFamilyDesribedBy<br>
+We should map to the narrowest term possible.<br>
+More complexity occurs when the is a $e "relator term" or a $4 "relationship."<br>
+Most X00 subject headings are just $a and $d; but when the value is a family name, we often see several more subfields with values. Requires more conditions to be accounted for in the spreadsheets. <br>
+The indicator value is central to a successful mapping. <br>
+$4 with a value will be important. Probably on't be an IRI. <br>
+Conversation provided with Sita with enough information to move forward with the mapping and can talk to Sofia if further issues arise.
+
+
 ### Theo Question (5 minutes)
+The MARC 006/007/008 value vocabularies expressed as RDF are still in progress. These were derived from the OMR. Most obsolete terms are not present in the derived RDF data; do we want to add them?
+Answer: yes. However, if we want to lessen the work, we could just include the values we're referencing in our spreadsheets, column AA, "Transformation Notes." Another issue: some obsolete values will have been completely removed from OCLC data, but it would be difficult to find out what those are; if we could, and we plan to convert only OCLC data, we could exclude those from the 008 vocabularies (if we want to lessen the work).
+
 ### RIMMF 6 Demo (30 minutes)
+* Imported NTriple version of our dataset 1 and dataset 2; we looked at dataset 2.
+* They're also importing identifiers dataset, but there's a glitch somewhere, maybe related to nomens.
+* easy to hide non-RDA properties in table view
+* live links link to properties in the Toolkit
+* can view elements hierarchies easily
+* the data is not in RIMFF as a triplestore
+    * something to note: as a result, we cannot delete any triples, only deprecate, but it is easy to show/hide deprecated statements.
+* RIMFF makes it easy to add RDA provenance data; it may become even easier when they allow that to be done using a mouse-over
+* mouse-over option for nomens is also in-the-works
+* smething to consider for our project: why not clean the data before transforming; this helps to reduce the amount of complex conditions that need to be written in order to accommodate dirty data.
+    * if we don't, it should be witten-up as an implementation issue.
+* So how is RIMFF minting IRIs for metadata works? It is creating an IRI based on the description set and assigning an IRI to each statment. It then gets stored as a quad.
+* Hey didn't development stop on RIMFF? No! TMQ may be gone, but RIMFF is still being developed.
+
 ### Transform dataset 2 review (30 minutes)
 * [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
 * [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+* Discussion included:
+    * review item 2:
+        * we've already solved this: strip bracket in date field but not in statements.
+        * noted: our solution implies that original RDA/RDF cataloging will expect to include both statements and dates, which seems a little odd.
+    * review item 3:
+        * P30280 hasManifestationCopyrightStatement seems correct here, but it should be a full statement.
+        * P30007 is also correct (with stripped symbols); it was incorrectly deprecated and is correctly used here
+        * let's verify with Gordon when he returns.
+        * strip the symbols except in "statements"
+            * we would not know which is which if they become values of the same property and the symbols are stripped? Provenance statement? a schemeOf property?
+                * copyright and phonogram values are in fact values of the same property, rdam:P30007
+                * sometimes both are used in the description, like when phonogram date is for the sound and copyright date is for the text.
+        * Is the proper value of rdamo:P30007 a timespan entity?
+        * MARC 264 values may be considered as sources of dates for statements only; dates in 008 are more reliable
+        * also consider: sometimes in legacy data dates appear in the 260 $c, where typr of date is not distinguished.
+        * PCC policy: do not record the element rdam:P30280 manifestationCopyrightStatement
+            * this suggests PCC does not envision MARC 264 values being entered as values of this property.
+        * there can be multiple copyright statements, but in legacy MARC data there can be only one 264 copyright data in 264. When there are multiple, only the latest gets entered in the 264.
+        * RDA options here include 
+            * manifestation statement
+                * manifestation copyright statement
+                * manifestation publication statement
+                    * probably cannot use this property as we do not know what is the chief source of information.
+            * copyright date
+        * proposed: MARC 264 with ind2=4: map $c to hasCopyrightDate (P30007) with symbol stripped; preserve the symbol elsewhere
+            * a proper timespan will not allow a symbol to be part of the date
+            * possibly could preserve the symbol in a value for rdamd:P30007
+        * let's make a decision on this next week
+
+
 ### Action items
+No specific action items suggested
+
 ### Backburner
+* Continue discussion on the data review next week, starting with review item #3 regarding copyright dates
+
 * [Discussion 428](https://github.com/uwlib-cams/MARC2RDA/discussions/428) - Nomens for work groups - Add to agenda when Gordon returns
 # June 7, 2023 8:00am - 9:00am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230707T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
