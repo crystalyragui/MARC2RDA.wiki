@@ -1,3 +1,23 @@
+# June 28, 2023 8:00am - 9:30am PDT
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
+**Present:** <br>
+**Time:** <br>
+**Notes:** <br>
+### Agenda review/Time keeper/Note taker (5 minutes)
+### Announcements 
+* Laura's LD4 Conference proposal was accepted, stay tuned for date/time/zoom link
+### Record meetings?
+* Would meeting recordings be useful?
+* Share internally or publicly?
+* Last week's meeting is in the Google Drive. If we start recording every meeting, we might start running up against storage limits for Google Drive. Ideas for free places to store? Is compression possible? YouTube?
+### Dataset 2 Review 
+*[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
+*[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)*   
+* Start with Gordon's comment number 4
+### 008 review
+### Backburner
+### Action items
+
 # June 21, 2023 8:00am - 9:30am PDT
 ## [Recording](https://drive.google.com/drive/folders/1j5eDDFhdjEmSL8ZlLj4wgEGgKurzTiBu?usp=drive_link)
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
