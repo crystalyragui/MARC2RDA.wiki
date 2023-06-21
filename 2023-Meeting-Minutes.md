@@ -1,16 +1,83 @@
 # June 21, 2023 8:00am - 9:30am PDT
-## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
-Present: <br>
-Time: <br>
-Notes: <br>
+## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
+**Present:** Benjamin Riesenberg, Sita Bhagwandin, Crystal Yragui, Gordon Dunsire, Deborah Fritz, Jian Ping Lee, Junghae Lee, Theo Gerontakos, Zhuo Pan<br>
+**Time:** Jian Ping Lee<br>
+**Notes:** Benjamin Riesenberg<br>
+
+### Question about notes from last week
+*See [Broader/Narrower Term Question](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#broadernarrower-term-question-10-minutes)*  
+- 'We should map to the narrowest term possible' - as narrow as can be used, while still accurate
+- Looking at subject person > description of person (narrower)
+- We decided not to choose 'description of person', although the difference between the two is somewhat unclear
+- Intended to differentiate between biographies on the one hand, and a work that gives a physical description of person on the other... then this leads into a metadata description of a person, which is structured (maybe the definitions need clarification)
+- "Personally I don't go anywhere near subjects, because they are on the edge of scope for RDA"
+- "In a bibliographic context most of the time the 600 is going to be more biographical"
+- Distinction still feels fuzzy - would we use both of these properties in an application profile? How would catalogers know which to use?
+    - We should make all elements available that could be used and the cataloger has to judge
+    - Right, but the distinction which was made here between the elements doesn't appear to be in the Toolkit...
+    - There's a need for feedback via the Feedback forms or the PCC? Would be useful to notify RSC that some clarification is needed for subject relationships, or ask RDA to provide clarification that subjects are on edge of RDA and that communities need to provide their own policy statements
+- Would the 'description of' element be used for something like a photograph of a person? Because there isn't anything for a depiction
+    - There is in the PCC extension which is being published, there is a MARC relator code for 'depicted' which could be used in subfield $e with a personal name, PCC basically took that and created an extension so we could have a URI as well (although the extension is for places, and doesn't necessarily apply to persons)
+
 ### Agenda Review/Time keeper/Note taker (5 minutes)
-### Announcements (10 minutes)
+
 ### Dataset 2 Review (40 minutes)
-* [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
-* [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+*[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
+*[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)*   
+- Following on Gordon's review comment number 3:
+    - 'has copyright date' is no longer soft-deprecated
+    - (Looking at options in Toolkit for 'copyright date')
+    - We've already agreed that *we can't map anything to a manifestation statement* because we don't have the originals in front of us...
+    - We can record it as an unstructured value for 'has copyright date'??
+        - But then systems librarians say 'why can't you treat a date as a date!!??'
+        - We already have date-as-date coming from the MARC fixed field data
+    - So ideally we would map 008 (further info here re: position, etc.) as copyright date, **and** you'd supply that as a structured\* date, and you are also talking about taking the 264 as an *unstructured* description providing a date...is that the question?
+        - \*That is, a date which might be datatyped EDTF, etc.
+    - If you are confident that the 008 field will supply what you need for copyright, I'm fine with this proposal, then you could say that it's a conditional transform (if 'copyright date' already has a value from the 008, put it into a note on manifestation, etc.)
+    - Another need is to differentiate between copyright and phonogram copyright
+    - There are also situations where the 008 will not hold the copyright date because another date must be prioritized (for example earliest and latest for multipart monographs, where copyright will not be in the 008)
+    - Why not record both a structured and unstructured value? ...
+        - "We're trying to output linked data here [...] it isn't linked data unless we are treating a date as a date" (paraphrased)
+        - It would be very strange to output the same piece of data in two forms - terribly confusing; "a date is a date!"
+    - "We seem to be dumping a lot into note on manifestation"
+        - We have to! MARC21 is not RDA and we aren't magicians! MARC21 doesn't even recognize the same entities!
+        - Note on manifestation might be a big blob of data, but it'd be accompanied by structured data
+        - Mapping to note on manifestation might be something like: `copyright date: [...]`
+    - The vast majority of incoming values would be C2017 or &#x00A9;2017
+- **PROPOSAL**
+    - Map 264 #4 $c to has copyright date
+    - Remove anything that isn't a number
+    - *Also* map to note on manifestation with boilerplate `copyright: [...]`, and include *everything* from field
+- OK well how do you deal with an example 264 like the one we heard earlier with multiple copyright dates etc.??
+    - We could process all 264 #4 $c and then remove duplicate triples?
+- **Clarfication**
+    - If subfield $c is repeated, repeat the output to 'copyright date'
+    - But output *only one* 'note on manifestaion' including all $c values, don't output multiple notes
+    - Also note that this discussion applies to 264, not 260
+
 ### [Nomens for Work Groups](https://github.com/uwlib-cams/MARC2RDA/discussions/428) (35 minutes)
-### Action items
-### Backburner
+- Gordon's intro
+    - "Work groups are 'local application things'"
+    - This is practically irrelevant to the transform work
+    - Problem goes back to FRBR, where works were clearly identified for the first time, this led to the question of works being totally abstract entities, and questions about relationships between works which are clearly derivations of one another
+    - Desire to model the intellectual content of the library's collection - idea formed that there might be 'a work of works' ('superwork', 'complex work')
+    - Wouldn't it be nice to present a commonality and present that to users?
+    - OK, so what is a 'superwork'?? Take Romeo and Juliet... 'two starcrossed lovers', in Western culture this has taken root in the form of Shakespeare's work (although he just stole it from elsewhere)
+    - OK Romeo and Juliet, starting with Shakespeare's play; in the hundreds of years since we have adaptations which are 'the same thing' but have nothing to do with the original work... separate works and separate creators... (Shakespeare didn't create Westside Story...) *a desire to somehow bring these together* is the basis of this discussion
+    - We can create a set of linked metadata description sets which show such transformations through the ages (see [Barbara Tillet's and Ronald J. Murray's presentation](https://www.researchgate.net/publication/371158756_From_Moby-Dick_To_Mashups_Thinking_About_Bibliographic_Networks) on the concept of Moby Dick and how it has been transformed) with specific relationships
+    - The 'superwork' is a form of shorthand for this...
+    - Using an extension of the appellation, we can create a mechanism to index multiple works with the same retrieval string
+    - A work group is not a work in the same waht that any individual member of a set is not the set and the set is not a member of itself
+    - The idea: *assign the same appellation to all the works that you have to cluster*
+    - If you implement Nomens for this you are sort of defeating the shorthand, because you'd have to do just as much work to do this as to parse all the other relationships which more accurately depict the relations between works
+    - Now, the appellations need to be controlled, thus the recommendation to use some kind of SKOS value vocabulary to control the strings
+- OK, so this isn't in the MARC data, just good to understand
+- Perhaps more utility for serials? 
+- The [ISSN International Centre](https://www.issn.org/) has arrived at a similar approach - introducing 'cluster ISSN' which is identical to identifier for work group
+    - They asked if it was compatible with RDA and we said yes
+- Another possible use: How to circumvent the need to create separate aggregating works when these are substantially the same!
+    - Well you don't need to circumvent anything, just use an appellation for work group
+
 
 # June 14, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230614T150000&p1=234&p2=25&p3=304&p4=26&p5=264) <br>
