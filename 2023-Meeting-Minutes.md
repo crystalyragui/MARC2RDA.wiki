@@ -5,6 +5,10 @@ Time: <br>
 Notes: <br>
 ### Agenda Review/Time keeper/Note taker (5 minutes)
 ### Announcements (10 minutes)
+### Dataset 2 Review
+* [Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)
+* [Gordon review comment](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)
+### [Nomens for Work Groups](https://github.com/uwlib-cams/MARC2RDA/discussions/428)
 ### Action items
 ### Backburner
 
