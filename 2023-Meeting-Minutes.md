@@ -1,4 +1,5 @@
 # June 21, 2023 8:00am - 9:30am PDT
+## [Recording](https://drive.google.com/drive/folders/1j5eDDFhdjEmSL8ZlLj4wgEGgKurzTiBu?usp=drive_link)
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
 **Present:** Benjamin Riesenberg, Sita Bhagwandin, Crystal Yragui, Gordon Dunsire, Deborah Fritz, Jian Ping Lee, Junghae Lee, Theo Gerontakos, Zhuo Pan<br>
 **Time:** Jian Ping Lee<br>
