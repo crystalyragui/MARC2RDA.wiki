@@ -47,7 +47,7 @@
 - **PROPOSAL**
     - Map 264 #4 $c to has copyright date
     - Remove anything that isn't a number
-    - *Also* map to note on manifestation with boilerplate `copyright: [...]`, and include *everything* from field
+    - *Also* map to note on manifestation with boilerplate `copyright date: [...]`, and include *everything* from field
 - OK well how do you deal with an example 264 like the one we heard earlier with multiple copyright dates etc.??
     - We could process all 264 #4 $c and then remove duplicate triples?
 - **Clarfication**
