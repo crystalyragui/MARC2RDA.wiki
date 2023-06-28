@@ -4,17 +4,17 @@
 **Time:** <br>
 **Notes:** <br>
 ### Agenda review/Time keeper/Note taker (5 minutes)
-### Announcements 
+### Announcements (5 minutes)
 * Laura's LD4 Conference proposal was accepted, stay tuned for date/time/zoom link
-### Record meetings?
+### Record meetings? (5 minutes)
 * Would meeting recordings be useful?
 * Share internally or publicly?
 * Last week's meeting is in the Google Drive. If we start recording every meeting, we might start running up against storage limits for Google Drive. Ideas for free places to store? Is compression possible? YouTube?
-### Dataset 2 Review 
+### Dataset 2 Review (40 minutes)
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)*   
 * Start with Gordon's comment number 4
-### 008 mapping review
+### 008 mapping review (35 minutes)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 ### Backburner
 ### Action items
