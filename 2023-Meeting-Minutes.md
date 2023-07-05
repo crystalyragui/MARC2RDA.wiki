@@ -14,24 +14,66 @@
 ### Action items
 # June 28, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:** <br>
+**Present:** crystal theo sofia deborah sita benjamin zhuo jian gordon ebe <br>
+**Time:** benjamin <br>
+**Notes:** theo <br>
 ### Agenda review/Time keeper/Note taker (5 minutes)
 ### Announcements (5 minutes)
-* Laura's LD4 Conference proposal was accepted, stay tuned for date/time/zoom link
+* All LD4 Conference proposals from m2r people were accepted, stay tuned for date/time/zoom link
+    * Laura and Crystal “[Linked Data Challenges from the MARC21 to LRM/RDA/RDF Mapping Project: 505 + $5](https://2023ld4conferenceonlinkedda.sched.com/#)” Wed July 12 2:30 EDT
+    * Benjamin [Sinopia “Resource Templates Implementing Official RDA](https://2023ld4conferenceonlinkedda.sched.com/event/1OPUI/sinopia-resource-templates-implementing-official-rda)” Mon July 10 2:10 EDT
+    * Theo “[Another inquiry into linked data IRIs](https://2023ld4conferenceonlinkedda.sched.com/event/1OPWE/another-inquiry-into-linked-data-iris)” Fri July 14 1;:30 EDT
+* Zhuo Pan got a job offer from Duke University. He accepted. Expects to continue work with RDA somehow. (The position is a metadata position.)
 ### Record meetings? (5 minutes)
-* Would meeting recordings be useful?
-* Share internally or publicly?
-* Last week's meeting is in the Google Drive. If we start recording every meeting, we might start running up against storage limits for Google Drive. Ideas for free places to store? Is compression possible? YouTube?
+* Would meeting recordings be useful? Somehow, yes.
+* Share internally or publicly? Internally.
+* Last week's meeting is in the Google Drive. If we start recording every meeting, we might start running up against storage limits for Google Drive. Ideas for free places to store? Is compression possible? YouTube? We will save for finite period then delete; should not run into storage issues therefore. Not You Tube, it’s too public.<br>
+📢 Record internally. Retain for 2-3 months. Junghae will manage the recordings. Crystal will set up the drive in Google Drive. If some recordings are considered especially interesting, we can save and make public.
 ### Dataset 2 Review (40 minutes)
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)*   
 * Start with Gordon's comment number 4
+* Meeting Notes:
+    * Reviewed the decision on number 3, MARC 264; it was correct. Strip all that’s not a number for the value of copyright date and everything else can go as is in a note on manifestation.
+    * comment 4, MARC 382:
+        * LC uses parentheses as Gordon suggests. But it looks like they place total performers in square brackets.
+        * There was some agreement that square brackets do not apply here.
+        * Consider however: the data was output as it appears in dataset 2 because there is a [MLA/MOUG Display Preferences document](https://musicoclcusers.org/wp-content/uploads/WCD_Medium_Report_201504291.pdf) that prefers square brackets around $v.
+        * Let’s continue the discussion asynchronously. The appropriate discussion is Github discussion 171. Of special concern: MARC 382 and aggregates and representative expressions.<br>
+📢 We (Crystal) will discuss with Cate Gerhart and suspend the decision until next time.
+    * Comment 5, MARC 264. Comment is correct, in accordance with previous agreements.
+    * Comment 6, MARC 490. Wide ranging discussion included:
+        * A series statement (rdam:P30106) should be constructed using the MARC 490. $y and $z can be excluded from this series statement. 
+        * When there are parallel series statements, we don’t know what the relation is between them. They could be two entirely different series. They could be part of the same bilingual series. We just cannot say.
+        * In RDA, we would describe each series accurately; we would transcribe from the manifestation in a manifestation statement.
+        * Without the manifestation in hand, we’re not able to distinguish all the RDA entities, whether we’re dealing with an aggregation, and what exactly the nature of the diachronic work is. The best we can do is create a manifestation series statement that uses the MARC 490 values.
+        * Recall all “parallel” properties in RDA are soft-deprecated.
+            * What if we just use soft-deprecated properties anyway?
+                * RDA Technical Working Group has released their survey regarding use of soft-deprecated elements. 
+                * RDA going forward appears to render the way the manifestation describes itself without determining the title proper, what titles are parallel, etc. For one thing, that is not an international approach. 
+* At this point, time ran out for data review discussion. We’ll resume at 6 next time.
 ### 008 mapping review (35 minutes)
-*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
+* See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
+    * Meeting Notes:
+    * 008 mapping discussion starts at spreadsheet row 642
+    * Maps
+    * MARC 008/25 Type of Cartographic Material
+    * Maybe the series vs. serial fixed field would be more reliable for the RDA assertion?
+    * A map series is a set of maps covering a large areas; it is split into separate maps (like the ordinance series in the UK). A map serial, on the other hand, is a diachronic work like population maps issued once per year. A map series can be issued all at once; a map serial cannot, it is diachronic.
+    * Map series (MARC value c) is the value of category of work.
+    * Map serial. This is a manifestation issued as a multiple unit. So this is a value of rdam:modeOfIssuance. Also inherited from the RDA mapping was MARC 008/25=c = rdae:hasContentType. There's tremendous complexity with this. We'd have to create an expression and because it is a serial work it would have to be a representative expression. So this was marked "deleted" in the spreadsheet.
+    * Next: MARC 008/25=d "Globe."
+    * [NOTES STOP HERE TEMPORARILY. --tg, 2023-07-04]
 ### Backburner
+* A decision on how to transform MARC 382 values as RDA values. Crystal will discuss with Cate Gerhart.
+* Continue data review at comment 6 next time which was discussed at length at this meeting.
+* Continue 008 mapping at row 651 next time.
 ### Action items
+* Crystal will talk to Cate about mapping MARC 382.
+
+
+
+
 
 # June 21, 2023 8:00am - 9:30am PDT
 ## [Recording](https://drive.google.com/drive/folders/1j5eDDFhdjEmSL8ZlLj4wgEGgKurzTiBu?usp=drive_link)
