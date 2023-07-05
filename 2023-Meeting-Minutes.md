@@ -1,17 +1,67 @@
 # July 5, 2023 8:00am - 9:30am PDT
-## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:** <br>
-### Agenda review/Time keeper/Note taker (5 minutes)
-### Announcements (5 minutes)
-### Dataset 2 Review (40 minutes)
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** Crystal Yragui, Laura Akerman, Theo Gerontakos, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Deborah Fritz, Adam Schiff, Junghae Lee, Sofia Zapounidou<br>
+**Time:** Ebe Kartus<br>
+**Notes:** Benjamin Riesenberg<br>
+
+## Announcements (5 minutes)
+- UW preparing to apply for a grant, might require some group discussion in future; grant would potentially extend project through 2026
+	- Are we close to any milestone(s) with mapping?
+	- No, but we are laying a lot of groundwork with our discussions, there is reason to think that the mapping work may speed up later
+
+
+## Dataset 2 Review (40 minutes)
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)*   
-### 008 mapping review (35 minutes)
+- Waiting for feedback from a music cataloger on the 382
+- Left off last time on the 490 - see comment number 6 for this
+- The "standard 'statement' transform" (per comment) is missing the ' ; ' before TR 30
+- What about the rule that indicates that is something is meant to be read twice that it is included twice? (From guidelines on normalized transcription)
+	- I don't think that applies to numbering
+	- But, doesn't this apply to any manifestation statement?
+- Do we need separate mappings for 490 with first indicator 0 versus 1?
+- When we mapped this before, I think we decided that the individual elements didn't add any value which wasn't already in the series statement
+- Problem when you have 'two repeats of the field' - how to pair or associate the right subfields? (Not clear to note-taker, due to lack of MARC knowledge, which 490 subfields are being referred to in this discussion, or even if we are talking about associating a 490 value with a value from another field [880?] entirely...)
+- Facilitator points out that we already have mappings for the 490
+- If the ISSN is not a subelement within the series statement, then there is a good argument for throwing it away
+	- It would be an identifier for the series work 
+	- In the context of the element series statement I would treat the ISSN as other title information
+- Include 490 $x in mapping, or not??
+- In 'manifestation series statement' the ISSN is included, but ISSN is not included in 'series statement'
+- "If we can find a way to include an ISSN that's included in the 490, that's probably a good thing"
+- Let's look at more transformations of 490s
+- OK how would we handle this?
+	- Take all the text, remove the subfields, so input / yield:
+
+```
+490	1#$aLund studies in geography,$x1400-1144 ;$v101$aSer. B, Human geography,$x0076-1478 ;$v48
+```
+```
+Lund studies in geography, 1400-1144 ; 101 Ser. B, Human geography, 0076-1478 ; 48
+```
+
+- Note that a period is missing in the MARC after 'v101'
+- To summarize, follow Gordon's recommendation in comments > number 6
+	- Note that we are only using $a, $x, and $v 
+- For next time we will pick back up at [comments on sample dataset 2](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871) > number 7
+
+## 008 mapping review (35 minutes)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
-### Backburner
-### Action items
+- See mapping details in [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=drive_link)\*
+- 'Map bound as part of another work' - is this an aggregate?
+	- Bound-withs are collections, not aggregates 
+- Found an inconsistency with mapping of 'unknown if item is government publication' between books, computer files, etc. vs. visual materials - this was corrected
+- Reminder - according to [decisions index II.D.1](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iid1-iris) we prefer values from RDA Registry over those from other sources.
+- If something has large print, should we assume that it is a volume? No 
+	- Upshot: Map to font size, but not to carrier type 
+- Same with braille, get rid of mapping to carrier type 
+
+\**Limited access*
+## Backburner
+
+## Action items
+- Next time, continue with comments on test dataset 2 and with 008 review
+
 # June 28, 2023 8:00am - 9:30am PDT
 ## [See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)<br>
 **Present:** crystal theo sofia deborah sita benjamin zhuo jian gordon ebe <br>
