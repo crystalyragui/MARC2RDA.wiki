@@ -105,6 +105,9 @@ Lund studies in geography, 1400-1144 ; 101 Ser. B, Human geography, 0076-1478 ; 
 ### 008 mapping review (35 minutes)
 * See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
     * Meeting Notes:
+    * A question came up: In the mapping spreadsheets, what is the difference between "not mapped" and "delete"?
+        * "Not mapped" means the specific MARC field will not be mapped in this project for various reasons. It will remain part of the mapping and will be published. All the MARC fields should be accounted-for in the mapping, even if the decision was not to map.
+        * "Delete" means that the mapping we started-out with is incorrect. These were all reversed mappings taken from the RDA Registry. These incorrect mapping can be deleted and not included in the published version. However, it is good to have a record of all the mappings we started out with so we will keep these in the spreadsheet "version zero" and mark them "delete."
     * 008 mapping discussion starts at spreadsheet row 642
     * Maps
     * MARC 008/25 Type of Cartographic Material
@@ -113,7 +116,15 @@ Lund studies in geography, 1400-1144 ; 101 Ser. B, Human geography, 0076-1478 ; 
     * Map series (MARC value c) is the value of category of work.
     * Map serial. This is a manifestation issued as a multiple unit. So this is a value of rdam:modeOfIssuance. Also inherited from the RDA mapping was MARC 008/25=c = rdae:hasContentType. There's tremendous complexity with this. We'd have to create an expression and because it is a serial work it would have to be a representative expression. So this was marked "deleted" in the spreadsheet.
     * Next: MARC 008/25=d "Globe."
-    * [NOTES STOP HERE TEMPORARILY. --tg, 2023-07-04]
+    * rdacarx:1015 "globe" is not the correct value. That's a carrier extent and those are under review and are likely to get changed. It was noted that these values are often useful at the manifestation level. They'll likely still be available somehow, somewhere. Originally they were haphazardly assembled into a vocabulary as concepts related to extent; this was done about 3 years before the 3R Project. That project, limiting its scope, opted to push extent issues to post-3R. Discussions will include things like, is it an album or an LP? In other words, issues around which it's difficult to get agreement. In the end, it may be left as a job for local vocabularies that can be found in the community resources and maintained by specific communities.
+    * Better to use a carrier type value, rdact:1059 "object" as value of rdam:P30001
+    * Also maps to rdaw:P10004 "has category of work" and that category is a globe. This is important for users to know, no?
+    * WEM lock on globes makes sense but has not been formally discussed. If a work is a globe, it has one expression. Thus "globe" is most appropriately a work attribute.
+    * Next: MARC 008/25=e "Atlas."
+    * Atlas is not a value of content type or carrier type.
+    * An atlas can be considered an aggregation of maps with a WE lock. 
+    * An atlas can be considered a volume, just as a globe is an object -- these are carrier types with extents. These are types differentiated by their content, requiring deep thought on why and how content influences determination of carrier. 
+        * In this context it was noted that carrier extent unit mixes values for Work Expression and Manifestation and are strange beasts and are appropriately being reconsidered.
 ### Backburner
 * A decision on how to transform MARC 382 values as RDA values. Crystal will discuss with Cate Gerhart.
 * Continue data review at comment 6 next time which was discussed at length at this meeting.
