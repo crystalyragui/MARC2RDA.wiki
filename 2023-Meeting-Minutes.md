@@ -39,7 +39,7 @@
         * LC uses parentheses as Gordon suggests. But it looks like they place total performers in square brackets.
         * There was some agreement that square brackets do not apply here.
         * Consider however: the data was output as it appears in dataset 2 because there is a [MLA/MOUG Display Preferences document](https://musicoclcusers.org/wp-content/uploads/WCD_Medium_Report_201504291.pdf) that prefers square brackets around $v.
-        * Let’s continue the discussion asynchronously. The appropriate discussion is Github discussion 171. Of special concern: MARC 382 and aggregates and representative expressions.<br>
+        * Let’s continue the discussion asynchronously. The appropriate issue is Github issue 171. Of special concern: MARC 382 and aggregates and representative expressions.<br>
 📢 We (Crystal) will discuss with Cate Gerhart and suspend the decision until next time.
     * Comment 5, MARC 264. Comment is correct, in accordance with previous agreements.
     * Comment 6, MARC 490. Wide ranging discussion included:
