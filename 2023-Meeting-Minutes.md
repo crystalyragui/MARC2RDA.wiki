@@ -1,3 +1,19 @@
+# July 12, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Time:** <br>
+**Notes:** <br>
+## Announcements 
+* Laura is presenting on our project for the LD4 conference a couple of hours after our meeting. [Link](https://2023ld4conferenceonlinkedda.sched.com/event/1OPVb)
+## Grant groundwork 
+* Theo and Crystal are planning to apply for a grant. Part of that includes expanding documentation. Please get your bios in to Crystal when you have a chance!
+* Brainstorm: What do our hopes and dreams look like? If we could have funding for anything, what would it be?
+## Dataset 2 Review 
+*[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
+*[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)* 
+** [comments on sample dataset 2](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871) > number 7
+## Action items
+## Backburner
 # July 5, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Crystal Yragui, Laura Akerman, Theo Gerontakos, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Deborah Fritz, Adam Schiff, Junghae Lee, Sofia Zapounidou<br>
