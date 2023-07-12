@@ -8,6 +8,8 @@
 ## Grant groundwork 
 * Theo and Crystal are planning to apply for a grant. Part of that includes expanding documentation. Please get your bios in to Crystal when you have a chance!
 * Brainstorm: What do our hopes and dreams look like? If we could have funding for anything, what would it be?
+## RDA Toolkit Paywall
+* What would it take to make the RDA Toolkit an open resource? Is there interest in this group in trying? Is this a position we all share, or not so much?
 ## Dataset 2 Review 
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)* 
