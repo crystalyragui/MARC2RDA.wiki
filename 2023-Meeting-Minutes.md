@@ -3,14 +3,14 @@
 **Present:** <br>
 **Time:** <br>
 **Notes:** <br>
-## Announcements 
+## Announcements (5 minutes)
 * Laura is presenting on our project for the LD4 conference a couple of hours after our meeting. [Link](https://2023ld4conferenceonlinkedda.sched.com/event/1OPVb)
-## Grant groundwork 
+## Grant groundwork (20 minutes)
 * Theo and Crystal are planning to apply for a grant. Part of that includes expanding documentation. Please get your bios in to Crystal when you have a chance!
 * Brainstorm: What do our hopes and dreams look like? If we could have funding for anything, what would it be?
-## RDA Toolkit Paywall
+## RDA Toolkit Paywall (15 minutes)
 * What would it take to make the RDA Toolkit an open resource? Is there interest in this group in trying? Is this a position we all share, or not so much?
-## Dataset 2 Review 
+## Dataset 2 Review
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)* 
 ** [comments on sample dataset 2](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871) > number 7
