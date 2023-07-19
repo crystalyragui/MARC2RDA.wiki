@@ -24,7 +24,6 @@
 * Would the group be willing to put together a public-facing panel on aggregates?
 ## 008 mapping review
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
-- See mapping details in [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=drive_link)\*
 ## Action items
 ## Backburner
 # July 12, 2023 8:00am - 9:30am PDT
