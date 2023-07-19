@@ -19,6 +19,7 @@
 ## Announcements
 * If you haven't already, please get your bio to Crystal soon.
 * Any further ideas/discussion on goals for a potential grant?
+* Are weekly meetings still working for us? The 90 minute length? If so, Crystal can extend meetings through the fall.
 ## Aggregates
 * Review discussion so far, set some goals for August discussions
 * Would the group be willing to put together a public-facing panel on aggregates?
