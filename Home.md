@@ -46,7 +46,9 @@ Her interest is RDA implemented as linked data. She participates in different pr
 -Gordon Dunsire [GordonDunsire](https://github.com/GordonDunsire), Metadata Consultant, LRM/RDA/RDF<br>
 _Gordon Dunsire is an independent consultant who lives in Edinburgh, Scotland. He was formerly Head of the Centre for Digital Library Research at the University of Strathclyde. He has been a member of various IFLA review groups and sections concerned with cataloguing and metadata standards, and is a recipient of an IFLA Medal for his work with linked open data. He is a former Chair of the RDA Steering Committee and the RSC Technical Working Group. He is co-author of "Bibliographic information organization in the semantic web"._ 
 <br><br>
--Deborah Fritz [tmqdeborah](https://github.com/tmqdeborah), Mapping Consultant, Aggregates/RDA/MARC21<br><br>
+-Deborah Fritz [tmqdeborah](https://github.com/tmqdeborah), Mapping Consultant, Aggregates/RDA/MARC21<br>
+_Deborah Fritz is a semi-retired cataloging trainer who lives in Florida. She was formerly the president of TMQ Inc., a small company that provided training and software for catalogers. She is the co-author of "MARC21 for everyone", author of "Cataloging with AACR2 & MARC21", and co-developer of MARC Report, MARC Review, and MARC Global (quality control and global editing tools for MARC records), and RIMMF (a tool for creating and editing data compliant with RDA) all of which are now available free of charge. She was the former Chair of the RSC Aggregates Working Group and is currently a member of the RSC Technical Working Group._
+<br><br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant, MARC21<br><br>
 -Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Conversion Contributor, Project Supervisor<br><br>
 -Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor<br><br>
