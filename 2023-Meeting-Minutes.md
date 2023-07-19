@@ -29,22 +29,102 @@
 ## Backburner
 # July 12, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:** <br>
+**Present:** benjamin theo crystal gordon deborah sits jian adam junghae ebe <br>
+**Time:** benjamin<br>
+**Notes:** theo<br>
 ## Announcements (5 minutes)
 * Laura is presenting on our project for the LD4 conference a couple of hours after our meeting. [Link](https://2023ld4conferenceonlinkedda.sched.com/event/1OPVb)
 ## Grant groundwork (20 minutes)
 * Theo and Crystal are planning to apply for a grant. Part of that includes expanding documentation. Please get your bios in to Crystal when you have a chance!
-* Brainstorm: What do our hopes and dreams look like? If we could have funding for anything, what would it be?
+* Brainstorm: What do our hopes and dreams look like? If we could have funding for anything, what would it be?<br>
+### Meeting Notes:<br>
+* Hire full time workers!
+* expand documentation
+    * good practices for creating metadata, especially RDA data; share with others
+    * how to create more linked-data-friendly MARC; especially MARC destined to become RDA
+        * this benefits catalogers still cataloging in MARC21: they can use our guidelines and BPs
+* Hire someone to be in charge of documentation
+* Help with conversion code
+    * make it more "intelligent"; for example, reduce quantity of notes.
+* Create something about data cleanup, pre-processing, data scrubbing. How to prepare data for the transform. 
+[Documents and tools.]
+* Use this opportunity to clarify the aim of this project.
+    * transformation of MARC to RDA? Retro spective conversion of legacy MARC to RDA?
+    * Possibility: run entire LC backfile (5,000,000 records? into 400,000,000 RF statements?) of legacy MARC through transform and post (preferably to Wikidata) as a one-off process.
+        * dump into Wikidata, once it's done it's done
+            * Would ut be RDA/RDF in Wikidata?
+            * Wikibase has a differrent data model
+                * Would we map RDA to Wikibase?
+                * Would we establish properties for all RDA properties in Wikidata?
+            * Getting the data into Wikidata seems complicated
+            * Once in Wikidata, data can be exported from Wikidata as RDA/RDF; it is not stored as RDA/RDF
+            * our Wikibase instance might be of assistance here?
+        * Others can edit as appropriate
+        * We're still in a MARC21 environment; this represents a practical way forward
+    * Possibility: two prong approach:
+        * convert all LC records
+        * contribute to a total [hybrid] cataloging environment: how to use MARC21 effectively
+    * An aspiration: wherever we store, it shold be public; other libraries should be able to create/read/update (maybe not delete?); it would be useful if it were a living RDA data store
+* Problems
+    * Current tools may not be powerful enough to process Big Data (i.e. 5 million records)
+    * We have not yet determined what data we'll convert
+    * We do not yet know where to store/publish the output of the conversion
+        * Sinopia was also considered
+* Crystal started a discussion about the grant hoping to discuss grant planning, that's [discussion 431](https://github.com/uwlib-cams/MARC2RDA/discussions/431).
 ## RDA Toolkit Paywall (15 minutes)
-* What would it take to make the RDA Toolkit an open resource? Is there interest in this group in trying? Is this a position we all share, or not so much?
+* What would it take to make the RDA Toolkit an open resource? Is there interest in this group in trying? Is this a position we all share, or not so much? <br>
+### Meeting Notes<br>
+* Toolkit will never be free
+    * Although before 3R ALA made good money on the Toolkit, presently they strive to not lose money, perhaps making a small amount.
+        * ALA would prefer ceasing the Toolkit rather than cover the full expense, which is enormous
+    * The Toolkit is already available on a sliding scale
+    * Consider the cost of running the Toolkit: international meetings need to be supported -- they are expensive; production cost is high; Toolkit requires an expensive CMS license; other commercial licenses must be purchased, like translation software; cost may be around 1 million per year.
+    * Additional problem: there are 3 different copyright holders from three different countries. This presents a formidable legal process.
+    * ALA staff themselves favor this as an open resource but, alas, it cannot be.
+    * Do note that the RDA Registry is open, and it is even re-usable for commercial use. The Registry accounts for about 60% of the Toolkit contents.
+    * We have some work trying to determine exactly what constitutes a copyright violation in RDA use and reproduction. RSC will likely be discussing this in Octiber, in conjunction with questions raised by creators of a German cataloging Wiki.
+        * There is no RDA copyright police. The main thing that is prohibited is wholesale reproduction of RDA. That has happened on at least one occassion. There is great leniency, however; just re-wording the text sidesteps copyright violation.
+    * In some ways, opening RDA Toolkit could have undesireable results. Instances of RDA will get developed in site-specific instances, local changes will be introduced, and the RDA living standard will no longer be synched. 
 ## Dataset 2 Review
 *[Dataset](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/dataset-2-withLabels.rdf)*   
 *[Gordon's review comments](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871)* 
-** [comments on sample dataset 2](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871) > number 7
+** [comments on sample dataset 2](https://github.com/uwlib-cams/MARC2RDA/issues/390#issuecomment-1531419871) > number 7<br>
+### comment 7<br>
+* It's just a rotten bit of data.
+* Could be fixed
+* However $5 cannot be fixed every time there's an oddity<br>
+### comment 8<br>
+* Possible solution: 245 $a has only ISBD terminal punctuation, so all other punctuation can remain. $b is more complicated but that's not the issue here.
+* We could use some clarification on how to use the 245 for W, E and M.
+    * We know it must be title of M
+    * We know the W title is derived from the M, so wouldn't we also use the 245 for title (not preferred) of work?
+    * Problem: If M embodies more than one W or E, we don't know what the 245 title is a title of.
+        * Possible work-around: in description of M, use the property "has work manifested."
+    * It's useful for the E to have a title also; that's derived from the W; 245 can be used for that as well. In addition, RDA also offers an option to derive the title of E from the title of M.
+        * The M title is always an E title, it just may not be the E you're describing
+    * We did make a decision to not use the 245 for title of W as we cannot determine without doubt the W the title pertains to. 
+    * We do know we should add all titles of M; that property is endlessly repeatable.
+    * Some inferencing rule may be possible, using "title of manifestation" as source of the W and E titles.
+    * Aggregations cause problems in titles, both in matching the works aggregated as well as determining the title of the aggregating work.
+        * Right; however other optons include: 1 W, 1 M, 2 Es...
+    * We know: a M is being described. The rest is uncertain.
+    * Note: instances of M that embody only one work are in the minority.
+    * Can't we record the title of M then use the same s the title of some work, we know it is some work, mint an IRI, give it that title, and establish a relation between the W and M.
+    * Yes, title of M is the title of some work. If only one W embodies, it is that W's title. If it is an aggregation, then it is the title of the aggregating W.
+    * Works must have an appellation of W:
+        * title of W
+        * access point for W
+        * identifier for W
 ## Action items
-## Backburner
+* We need to schedule our long-awaited discussion on aggregates
+    * We're getting bogged down at times because we have not cleared this up.
+    * At that session, Deborah could give a presentation
+    * This meeting will be rough and not suitable for publis consumption (i.e. do not record)
+    * NOTE: PCC's SCT has a 2 modules on aggregates.
+        * [What is IFLA/LRM: Module 10: Introduction to aggregates](https://www.loc.gov/catworkshop/RDA2020/What-Is-IFLA-LRM/Module%2010%20Intro%20to%20Aggregates.pptm) available at [https://www.loc.gov/catworkshop/RDA2020/index.html](https://www.loc.gov/catworkshop/RDA2020/index.html)
+        * [What is IFLA/LRM: Module 11: Modelling Aggregates](https://www.loc.gov/catworkshop/RDA2020/What-Is-IFLA-LRM/Module%2011%20Modelling%20Aggregates.pptx) available at [https://www.loc.gov/catworkshop/RDA2020/index.html](https://www.loc.gov/catworkshop/RDA2020/index.html)
+## Backburner<br>
+Next time finish comment 8 and 9 to complete the data review!<br>
 # July 5, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Crystal Yragui, Laura Akerman, Theo Gerontakos, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Deborah Fritz, Adam Schiff, Junghae Lee, Sofia Zapounidou<br>
