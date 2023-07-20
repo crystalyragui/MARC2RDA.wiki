@@ -13,21 +13,96 @@
 ## Aggregates Discussion
 # July 19, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
+**Present:** Theo Sita Benjamin Gordon Crystal Junghae Adam Deborah Laura Jian Ebe Zhuo<br>
+**Time:** Ebe<br>
 **Notes:** <br>
 ## Announcements
 * If you haven't already, please get your bio to Crystal soon.
-* Any further ideas/discussion on goals for a potential grant?
+* Any further ideas/discussion on goals for a potential grant?<br>
+    * meeting notes<br>
+        * Any thoughts? Enter into [Github Discussion 431](https://github.com/uwlib-cams/MARC2RDA/discussions/431)
+        * We hope to consolidate thoughts after the next meeting; if you have any ideas, please record them in the next week.
+        * Theo is hoping to "get to the next level" of the grant process sometime next week
 * Are weekly meetings still working for us? The 90 minute length? If so, Crystal can extend meetings through the fall.
+    * meeting notes:
+        * No objections to once/week 90-minute meetings
+        * Crystal will therefore schedule more once/week 90-minute meetings
 ## Aggregates
 * Review discussion so far, set some goals for August discussions
 * Would the group be willing to put together a public-facing panel on aggregates?
+* meeting notes:
+    * DF may not be able to attend Aug 16 and 23; maybe move the aggregate discussion to Agu 2 and 9?
+        * DF will know her availability next week.
+    * Our discussion is [Github Discussion 354](https://github.com/uwlib-cams/MARC2RDA/discussions/354). Major topics include:
+        * IRIs, especially for Works and Expressions
+        * WE lock
+        * IRI pollution: dupes, empty entities, etc.
+        * Aggregating Works and Expressions
+        * Types of aggregates: collection, augmentation, parallel
+        * Identifying aggregates in MARC data
+        * We had a lively meeting discussion about aggregates on 2022-06-01
+        * Aggregates and the MARC 505 field
+    * Regarding our August discussion:
+        * DF: 
+            1. explain what aggregates are, their peculiarities; get us all on the same page;
+            2. then focus on how we can pull aggregates out of a MARC record
+        * GD:
+            1. compliment what DF has to say as described above;
+            2. current situation and future;
+            3. triage past practice; lack of post AACR2R discussion on aggregates up to the 3R Project;
+            4. limitations of aggregates and the discontent with aggregates in our community
+    * regarding a panel:
+        * maybe something we host, maybe at a conference?
+        * should focus on aggregates, not the transformation of "aggregates" in MARC
+        * there have been other panels/presentations/discussion about aggregates; they often get bogged-down in details
+            * We should steer the discussion to avoid such minutiae
+            * People are applying old AACR2-based thinking
+        * Panel could support moving toward current and future practice that works better with RDA aggregates
+            * One possible focus: how we can describe aggregates in MARC
+        * If it would help, let's create a discussion or issue to discuss this forum; anyone can launch that.
+* resources that may be useful to review going into our aggregates discussion:
+    * [RDA in Europe 2022: Afternoon session: Aggregates](http://www.rda-rsc.org/node/725)
+    * [What is IFLA/LRM: Module 10: Introduction to aggregates](https://www.loc.gov/catworkshop/RDA2020/What-Is-IFLA-LRM/Module%2010%20Intro%20to%20Aggregates.pptm) available at [https://www.loc.gov/catworkshop/RDA2020/index.html](https://www.loc.gov/catworkshop/RDA2020/index.html)
+    * [What is IFLA/LRM: Module 11: Modelling Aggregates](https://www.loc.gov/catworkshop/RDA2020/What-Is-IFLA-LRM/Module%2011%20Modelling%20Aggregates.pptx) available at [https://www.loc.gov/catworkshop/RDA2020/index.html](https://www.loc.gov/catworkshop/RDA2020/index.html)
 ## Dataset 2 Review wrap-up
+### comment 8
+* If we have more to say about 245, lets add it to [issue 115](https://github.com/uwlib-cams/MARC2RDA/issues?q=115)<br>
+### comment 9
+* "No Place" can be difficult to detect
+* we can catch the english string "not identified" but that will not catch everything
+* Are we sure we cannot identify a place with no specific locus? 
+    * Maybe "Planet Earth" but that's not terribly useful
+* However we detect, it should go in a statement
+    * project documentation should identify this as a known problem: sometimes "no place" will be recorded as a place using rdam:P30088
+
+* Other values that could be used to detect: old ISBD "s.l." and old pre-AACR "n.p."
+* A list a values that signal "no place"could be compiled
+    * maybe use in postprocessing
+        * is postprocessing the best idea? What about pre-processing the MARC; i.e. perform data clean-up on the MARC
+* So we can create a few conditions and output something imperfect with a disclaimer.
+* But the value of the field cannot be in a manifestation publication statement: that is reserved for transcribed values only.
+    * use publication statement
+        * But publication statement is based on the place of publication and may not be appropriate
+        * Actually publication statement is best seen as a legacy element. P30088 is not, and we apply different standards
+### comment 10
+* weird MARC but transform performed well here.
+### SPRING 2023 DATA REVIEW IS NOW COMPLETE!
 ## 008 mapping review
-*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
+*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)*
+* meeting notes:
+    * completed 008/29 (see spreadsheet)
+    * 008/30 is undefined
+    * 008/31: no OMR vocabulary for index. 
+        * Landed on P30137 has supplementary content as appropriate RDA property with an IRI value from id.loc.gov
+    * 008/32: no need to map these very old positions
+    * 008/33-34 special format characteristics
+        * After some effort determined Photocopy, blue line print OBSOLETE = ["blueline process"](http://rdaregistry.info/termList/RDAproductionMethod/1001)
+    * left off at 008/33-34 = c, Row 704
 ## Action items
+* Continue preparation of Aggregate sessions
+* Continue drafting and discussing grant proposal
 ## Backburner
+Deep issues on the 245 field; they can be enetered in [issue 115](https://github.com/uwlib-cams/MARC2RDA/issues?q=115)
 # July 12, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** benjamin theo crystal gordon deborah sits jian adam junghae ebe <br>
