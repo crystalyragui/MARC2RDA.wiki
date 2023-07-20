@@ -50,7 +50,9 @@ _Gordon Dunsire is an independent consultant who lives in Edinburgh, Scotland. H
 _Deborah Fritz is a semi-retired cataloging trainer who lives in Florida. She was formerly the president of TMQ Inc., a small company that provided training and software for catalogers. She is the co-author of "MARC21 for everyone", author of "Cataloging with AACR2 & MARC21", and co-developer of MARC Report, MARC Review, and MARC Global (quality control and global editing tools for MARC records), and RIMMF (a tool for creating and editing data compliant with RDA) all of which are now available free of charge. She was the former Chair of the RSC Aggregates Working Group and is currently a member of the RSC Technical Working Group._
 <br><br>
 -Cate Gerhart [CatalogerCate](https://github.com/CatalogerCate), Mapping Consultant, MARC21<br><br>
--Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Conversion Contributor, Project Supervisor<br><br>
+-Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Conversion Contributor, Project Supervisor<br>
+_Theo Gerontakos has been a Metadata Librarian since 2001 and is currently the Head of the Metadata and Cataloging Initiatives Unit at the University of Washington (UW) Libraries in Seattle, Washington, USA. He led the UW cohort contribution to the LD4P2 project from 2018-2020. He was the Chair of the UW Metadata Implementation Group from 2004-2021 and has been leading a Linked Data Team since 2013. He led several UW study groups from 2010-2019 on XSLT, XQuery, and SPARQL. He is a former Chair of the ALCTS/LITA Linked Library Data Interest group (2012-2014). He is currently working with various groups in the Program for Cooperative Cataloging (PCC): the URIs-in-MARC URIs Guidance Subgroup (2023); the Task Group on BIBFRAME-to-MARC Conversion; and is the Chair of the Linked Data Advisory Committee._
+<br><br>
 -Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor<br><br>
 -Jian Lee [JianPLee](https://github.com/JianPLee), Mapping Contributor<br><br>
 -Junghae Lee [junghaelee](https://github.com/junghaelee), Mapping Contributor<br>
@@ -66,6 +68,7 @@ _Crystal Yragui (she/her/hers) is a Science Cataloger at the University of Washi
 _Dr. Sofia Zapounidou is a metadata specialist at the National Library of Greece. She holds a bachelor from the Department of Archives, Library Science and Museology of the Ionian University, and a master’s degree in Information Systems from the University of Macedonia. Her PhD, awarded in 2020 from the Ionian University, focuses on the semantic interoperability between bibliographic conceptual models. She is an elected member of the IFLA Cataloguing Section (2021-2025), and of the Bibliographic Conceptual Models Review Group (2023-2027). She collaborates with different research groups in Greece and abroad with main focus on the preparation, representation and conversion of bibliographic data into linked data._
 ## Past contributors
 -Melissa Morgan [mcm104](https://github.com/mcm104), Mapping Contributor, Metadata Consultant<br>
+_Melissa Morgan (she/her) is the Cataloging & Metadata Specialist at Pacific Lutheran University. She holds an MLIS from the University of Washington (2022), and was formerly a Linked Data Specialist and Library Technician at the University of Washington Libraries from 2019 to 2022. During her time at UW, she participated in several linked data projects, including LD4P2, an RDA-to-BIBFRAME mapping, and the creation of RDA/RDF metadata application profiles. Her current work at PLU primarily involves cataloging in MARC and metadata clean-up._ <br><br>
 -Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor<br>
 
 # Outreach
