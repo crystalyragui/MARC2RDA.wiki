@@ -53,7 +53,9 @@ _Deborah Fritz is a semi-retired cataloging trainer who lives in Florida. She wa
 -Theo Gerontakos [gerontakos](https://github.com/gerontakos), Mapping Contributor, Conversion Contributor, Project Supervisor<br>
 _Theo Gerontakos has been a Metadata Librarian since 2001 and is currently the Head of the Metadata and Cataloging Initiatives Unit at the University of Washington (UW) Libraries in Seattle, Washington, USA. He led the UW cohort contribution to the LD4P2 project from 2018-2020. He was the Chair of the UW Metadata Implementation Group from 2004-2021 and has been leading a Linked Data Team since 2013. He led several UW study groups from 2010-2019 on XSLT, XQuery, and SPARQL. He is a former Chair of the ALCTS/LITA Linked Library Data Interest group (2012-2014). He is currently working with various groups in the Program for Cooperative Cataloging (PCC): the URIs-in-MARC URIs Guidance Subgroup (2023); the Task Group on BIBFRAME-to-MARC Conversion; and is the Chair of the Linked Data Advisory Committee._
 <br><br>
--Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor<br><br>
+-Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor<br>
+_Ebe Kartus is currently the Team Leader, Serials Cataloguing Team at the National Library of New Zealand which she joined at the beginning of 2023. Previously she has worked in a number of different Library environments in Australia. She is a past Chair of ACOC and current member of ORDAC. She is a past member of the RSC as the ORDAC representative and the Wider Community Engagement Officer._
+<br><br>
 -Jian Lee [JianPLee](https://github.com/JianPLee), Mapping Contributor<br><br>
 -Junghae Lee [junghaelee](https://github.com/junghaelee), Mapping Contributor<br>
 _Junghae Lee is an Electronic Resources Metadata Librarian at the University of Washington Libraries. She completed a C.A.S. in Library and Information Science from the University of Illinois, Urbana-Champaign and holds an M.L.S. in Library and Information Science from Indiana University, Bloomington. Her current research interests include metadata quality, cataloging and discovery, and linked data implementation._ <br><br>
@@ -70,8 +72,3 @@ _Dr. Sofia Zapounidou is a metadata specialist at the National Library of Greece
 -Melissa Morgan [mcm104](https://github.com/mcm104), Mapping Contributor, Metadata Consultant<br>
 _Melissa Morgan (she/her) is the Cataloging & Metadata Specialist at Pacific Lutheran University. She holds an MLIS from the University of Washington (2022), and was formerly a Linked Data Specialist and Library Technician at the University of Washington Libraries from 2019 to 2022. During her time at UW, she participated in several linked data projects, including LD4P2, an RDA-to-BIBFRAME mapping, and the creation of RDA/RDF metadata application profiles. Her current work at PLU primarily involves cataloging in MARC and metadata clean-up._ <br><br>
 -Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor<br>
-
-# Outreach
-* LD4 2022 Conference Presentation 
-    * [Recording](https://www.youtube.com/watch?v=O5C_q8LYnCA)
-    * [Slides](https://github.com/uwlib-cams/MARC2RDA/blob/main/Presentation%20Slides/LD4%20Conference%20Presentation%202022.07.pdf)
