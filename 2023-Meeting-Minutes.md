@@ -11,6 +11,18 @@
 **Time:** <br>
 **Notes:** <br>
 ## Aggregates Discussion
+# July 26, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Time:** <br>
+**Notes:** <br>
+## Announcements
+* If you haven't already, please get your bio to Crystal soon.
+* If you have more thoughts on the grant, please add them to [discussion 431](https://github.com/uwlib-cams/MARC2RDA/discussions/431) today
+## 008 mapping review (35 minutes)
+*See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
+## Action items
+## Backburner
 # July 19, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Theo Sita Benjamin Gordon Crystal Junghae Adam Deborah Laura Jian Ebe Zhuo<br>
@@ -102,7 +114,7 @@
 * Continue preparation of Aggregate sessions
 * Continue drafting and discussing grant proposal
 ## Backburner
-Deep issues on the 245 field; they can be enetered in [issue 115](https://github.com/uwlib-cams/MARC2RDA/issues?q=115)
+Deep issues on the 245 field; they can be entered in [issue 115](https://github.com/uwlib-cams/MARC2RDA/issues?q=115)
 # July 12, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** benjamin theo crystal gordon deborah sits jian adam junghae ebe <br>
