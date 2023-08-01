@@ -17,7 +17,7 @@
 **Time:** <br>
 **Notes:** <br>
 ## Announcements
-## Aggregates Discussion
+## Aggregates Discussion (80 mins)
 * Aggregates presentation by Deborah (30 mins)
 * Aggregates presentation by Gordon (20 mins)
 * Aggregates discussion (30 mins)
