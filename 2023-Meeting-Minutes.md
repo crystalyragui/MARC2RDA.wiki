@@ -23,12 +23,22 @@
 * Aggregates discussion (30 mins)
 # July 26, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
+**Present:** Adam, Crystal, Theo, Deborah, Gordon, Sofia, Sita, <br>
 **Time:** <br>
-**Notes:** <br>
+**Notes:** Sofia <br>
 ## Announcements
 * If you haven't already, please get your bio to Crystal soon.
 * If you have more thoughts on the grant, please add them to [discussion 431](https://github.com/uwlib-cams/MARC2RDA/discussions/431) today
+## Aggregates (20 minutes)
+* How can we identify aggregate manifestations in legacy records?
+* TG. How do we recognise? What are the elements we need to safely identify an aggregate manifestation?
+* DF. Important point. Adopt and use the aggregate report terminology which is different than the one we are used to. Many terms have been used about aggregates, and we must use common terminology. 
+** Regarding identification of aggregates
+*** identify static vs integrating publication plan  -- How do we identify? Which elements are the essential ones?
+*** single unit or multiple units?
+** possible workflow
+###
+ 
 ## 008 mapping review (35 minutes)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
 ## Action items
