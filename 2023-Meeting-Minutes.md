@@ -23,7 +23,7 @@
 * Aggregates discussion (30 mins)
 # July 26, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** Adam, Crystal, Theo, Deborah, Gordon, Sofia, Sita, <br>
+**Present:** Adam, Crystal, Theo, Deborah, Gordon, Laura, Sita, Sofia <br>
 **Time:** <br>
 **Notes:** Sofia <br>
 ## Announcements
@@ -34,11 +34,20 @@
 * TG. How do we recognise? What are the elements we need to safely identify an aggregate manifestation?
 * DF. Important point. Adopt and use the aggregate report terminology which is different than the one we are used to. Many terms have been used about aggregates, and we must use common terminology.<br>
     * Regarding identification of aggregates<br>
-    * identify static vs integrating publication plan  -- How do we identify? Which elements are the essential ones?<br>
-        *single unit or multiple units?
-<br>
-        *possible workflow<br>
-*gg
+    * identify static vs integrating publication plan<br>
+    * How do we identify? Which elements are the essential ones?<br>
+    * single unit or multiple units?<br>
+    * possible workflow. Identify in MARC21 records that **seem **to describe:<br>
+        * successive integrating works, aka serials<br>
+        * integrating aggregating works<br>
+        * static aggregatting works<br>
+    * If these works are identified in this order, then a search in the records must be done to identify which elements can be selected as characteristic ones for each case. 
+
+* GD. Do not delve into successive aggregating works. Focus on static aggregating works. Identify how many expressions are in a record. That is what we are doing so far. 
+* AS. Most staticw works are going to be aggregates
+* DF. Yes, granularity decisions come in. Which aggregated works/expressions to describe. What to choose. Look for patterns
+
+Discussion will continue next week
  
 ## 008 mapping review (35 minutes)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
