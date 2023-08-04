@@ -32,12 +32,13 @@
 ## Aggregates (20 minutes)
 * How can we identify aggregate manifestations in legacy records?
 * TG. How do we recognise? What are the elements we need to safely identify an aggregate manifestation?
-* DF. Important point. Adopt and use the aggregate report terminology which is different than the one we are used to. Many terms have been used about aggregates, and we must use common terminology. 
-**Regarding identification of aggregates
-***identify static vs integrating publication plan  -- How do we identify? Which elements are the essential ones?
-***single unit or multiple units?
-**possible workflow
-###gg
+* DF. Important point. Adopt and use the aggregate report terminology which is different than the one we are used to. Many terms have been used about aggregates, and we must use common terminology.<br>
+    * Regarding identification of aggregates<br>
+    * identify static vs integrating publication plan  -- How do we identify? Which elements are the essential ones?<br>
+        *single unit or multiple units?
+<br>
+        *possible workflow<br>
+*gg
  
 ## 008 mapping review (35 minutes)
 *See [spreadsheet 008](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708)* <br>
