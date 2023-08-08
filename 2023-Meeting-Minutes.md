@@ -11,16 +11,51 @@
 **Time:** <br>
 **Notes:** <br>
 ## Aggregates Discussion
-# August 2, 2023 8:00am - 9:30am PDT
+# August 9, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
+**Present:**
 **Time:** <br>
 **Notes:** <br>
 ## Announcements
 ## Aggregates Discussion (80 mins)
-* Aggregates presentation by Deborah (30 mins)
-* Aggregates presentation by Gordon (20 mins): [Aggregate shortcuts in RDA](http://www.gordondunsire.com/pubs/pres/M212RDAAggregates.pptx)
-* Aggregates discussion (30 mins)
+# August 2, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** Crystal, Deborah, Junghae, Adam, Benjamin, Laura, Sita, Gordon, Jian, Sofia, Theo, Zhuo, Ebe<br>
+**Time:** Crystal <br>
+**Notes:** Crystal<br>
+## Aggregates Discussion (80 mins)
+### Aggregates presentation by Deborah (30 mins)
+* Presentation explains types of aggregates broadly, skipping a lot of detail for the sake of time
+* [Slides](https://docs.google.com/presentation/d/178yNNSwSYSI1KiLmKZr2-AgZG84F6-Bt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) : slides should be kept internal for now, as they are not ready to be shared outside this group.
+* Aggregate manifestations: At least 3 (but sometimes just two) expressions and their works. Cataloger has a choice of which expressions and works will be described. Only the aggregating expression? Just some or all of the aggregated expressions? All expressions?
+    * Sometimes just 2: Edge case: serial/series w/aggregating plan where single instances happen to only have one. Still counts as aggregate, along with aggregating expression/work.
+* Past terminology: comprehensive/analytical/hierarchical description
+* Categories of aggregate manifestations: 
+    * Augmentation aggregate
+    * Collection aggregate
+    * Parallel aggregate
+* Special elements for aggregates which could help us identify: contributor agent to aggregate, supplementary content, illustrative content, accessibility content, aggregator agent, transformation of, authorized access point for work group. Contents notes go in note on manifestation, if $r or " / ". Representative expression elements of an aggregating work. Subject headings if they apply only to aggregating works
+* Describing aggregating works: 
+    * Special guidance for description.
+    * WE-lock. Aggregating work and expression, can be embodied in more than one manifestation. Representative expression elements allow us to describe an expression in the work description set. Don't have to include/describe aggregating expressions for this reason. 
+    * Manifestation: work manifested rather than expression.
+    * Special guidance on titles of aggregates. Collective titles.
+### Aggregates presentation by Gordon (20 mins): [Aggregate shortcuts in RDA](http://www.gordondunsire.com/pubs/pres/M212RDAAggregates.pptx)
+* Aggregate model
+* LRM shortcut cuts embodies between aggregate manifestation and aggregated expressions. Aggregating expression aggregates aggregated expressions. Not so useful for transform.
+* RDA primary shortcut. Aggregate manifestation --> aggregating work. Extremely useful for transform. Cuts out aggregating expression entirely. 
+* Contents shortcuts/contributor shortcuts are useful
+* Combining 3/4 sets of shortcuts simplifies things a lot. Very useful especially when we haven't described aggregated expressions.
+### Aggregates discussion (30 mins)
+* According to new RDA, libraries must decide how to handle each type of aggregate. Library can decide case by case how much they will describe. Deborah made a slide on deciding which expressions and works to describe based on category of manifestation.
+* If the aggregated content has a title and responsible person, could we still use the shortcut leaving out the work/expression or would that be unsafe? And just leave the title in the aggregating manifestation description in a note or something?
+* Access points for "expressions" in original language set up to look like works. LC practice is not in compliance with RDA. Potential explanation for strange modeling choices in BIBFRAME, leaving out expressions? Creates collocation issues
+* LC decisions about aggregates won't be compatible with RDA
+* 100 fields are often for aggregated works and expressions, not aggregating. How to map these, especially when $e is not present? What relator ought to be used for an aggregator? "editor of compilation"?
+* Using 245 + 1XX is not a good way to make access points for aggregates.
+* Best way forward is to reserve 1XX for aggregates only, or, better, get rid of the concept of a main entry
+* UNIMARC/INTER-MARC: entity-based MARC. BNF acting as liaison. Problems with aggregates modeling. Lots of initiatives going on for entity-based cataloging
+
 # July 26, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230621T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Adam, Crystal, Theo, Deborah, Gordon, Laura, Sita, Sofia <br>
