@@ -5,16 +5,61 @@
 **Time:** <br>
 **Notes:** <br>
 # August 16, 2023 8:00am - 9:30am PDT
+
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:** <br>
+**Present:** Benjamin Riesenberg, Crystal Yragui, Adam Schiff, Laura Akerman, Ebe Kartus, Gordon Dunsire, Jian Lee, Junghae Lee, Sita Bhagwandin, Sofia Zapounidou, Theo Gerontakos  
+**Time:** Ebe Kartus   
+**Notes:** Benjamin Riesenberg   
+
 ## Announcements
-* Deborah out of meetings until November 13, but said she would respond to emails. 
+- Upcoming [IFLA WLIC](https://2023.ifla.org/) - Sofia and Sita will be in attendance
+- Upcoming [SWIB 23](https://swib.org/swib23/) - Crystal and Adam will attendance
+- Discussion on RSC RDA-to-MARC mappings for 700, 710, 711 ...
+- Deborah out of meetings until November 13, but said she would respond to emails. 
+
 ## Aggregates wrap-up
-* Do we have enough to go on to continue mapping?
-* Plan to start putting together documentation/requirements for transform in November?
+> * Do we have enough to go on to continue mapping?
+
+- I think I can keep mapping and as questions come up we can answer them, but any problems that prevent work right now? (No comments, so, okay, we'll keep mapping)
+
+> * Plan to start putting together documentation/requirements for transform in November?
+
+- Let the aggregates discussion 'rest' for now...that is, don't attempt to define specific requirements for the transform with regard to aggregates until Deborah is back in November
+- I think we may not have tackled the issue that the descriptions for aggregating and non-aggregating works are quite different
+	- For example, the mapping of 245 for agg. vs. non-agg., like looking for [`700 12`](https://www.loc.gov/marc/bibliographic/bd700.html) for example to indicate aggregate
+- OK, but we want to flag aggregates vs. non-aggregates for transform purposes--that is, I believe the plan is to separate into sets of aggregates and non-aggregates and process those sets
+	- So we need markers for aggregates , like for example `7xx #2`, `7xx $t`, ...
+	- I'd like to avoid duplicating spreadsheets for agg. vs. non-agg! How to do this?? Or do we just need separate spreadsheets 
+- We do have [issue \#383](https://github.com/uwlib-cams/MARC2RDA/issues/383), wherein we have submitted some possible 'aggregate markers'
+- How would the transform team like to proceed?
+	- What about a column for 'possible marker of aggregate': yes/no, for specific fields/subfields?
+- I'm just thinking about an `if` statement that would apply to an entire record, something along the lines of:  
+```
+if condition A or condition B or condition C:
+	process using mapping-aggregate 
+else:
+	process using mapping-non-aggregate-mapping
+```
+- OK, but I'm not sure what we would actually do for the 'else' here...
+- So perhaps all we can do now is *look for markers of aggregates*??
+
 ## 008 mapping review
+***See spreadsheet '008', we started at Maps > 33-34/Special format characteristics > k/Calendar***
+
+- Is a calendar a form of work ('category of work')? 
+- What about a puzzle?? 
+	- What is the content of a jigsaw of a map? What is the carrier??
+	- "If you assemble the jigsaw puzzle, you end up with a sheet, that's the carrier type"\*
+	- If you assemble it, you also end up with a map ... (I believe the point here was that 'map' = content, not carrier)
+	- \* *The speaker later stated that the carrier type of puzzle should actually be 'object'...*
+- Much discussion of aggregates 
+	- "A carrier that contains two or more distinct expressions"
+	- OK what's an expression? Well an expression has content type, so usually different content types = different expressions, thus different (distinct) works
+- **Maps > 33-34/Special format characteristics > n/Game**
+	- "I agree that in some cases a game is a separate work, but from this legacy data we can't tell"
+- We realized that we've put off finding the OMR (soon to be UWLSWD) vocabulary value for [MARC form of item | RDA/RDF has carrier type] ***microfilm*** - Theo will add this to spreadsheets
+
+
 # August 9, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:**
