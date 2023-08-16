@@ -60,14 +60,175 @@ else:
 - We realized that we've put off finding the OMR (soon to be UWLSWD) vocabulary value for [MARC form of item | RDA/RDF has carrier type] ***microfilm*** - Theo will add this to spreadsheets
 
 
+
+
+
+## Aggregates Discussion
 # August 9, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:**
-**Time:** <br>
-**Notes:** <br>
+**Present:adam theo deborah jian junghae sita crystal zhuo benjamin laura ebe gordon sofia
+**Time:** Theo<br>
+**Notes:** not applicable today<br>
 ## Announcements
 * Crystal out of town August 30 and September 13: no meetings those days
-## Aggregates Discussion (80 mins)
+* Deborah will take a leave from this project and return in November.
+    * will watch recordings, follow issues, and meeting notes.
+    * will be available via email.
+
+## Aggregates discussion included:
+* Deborah added to last week's slides
+    * additional slides have a green background and start at slide 20
+* Questions from last week on slide 27
+* Question 1 "If the aggregated content has a title, and a responsible person, could we still use the shortcut leaving out the Work / Expression or would it be unwise?"
+    * slide 21 addresses some of this.
+    * Catalogers have to choose what to describe and how
+        * example of "how": could describe aggregating and aggregated separately.
+    * Slide 21 points out the aggregate markers in existing MARC
+        * 700 ind2=2 states what goes with what
+        * Slide 21 coice: just aggregate Manifestation triples
+        * However, if there's no 700, there are fewer choices on what to do with the MARC
+    * How about MARC 505 ind2=0 (enhanced). Is that usable to establish the relationships? Maybe useful for the transform?
+        * It's unstructured. Not authorized access points. Maybe use it for an unstructured title?
+        * Certainly useful for a note.
+        * Current systems overload the title index with 505 data
+* When do we absolutely need to know that an information resource is an aggregate?
+    * slide 22 raises this questions well.
+    * Metadata quality benefits from distinguishing the aggregating works.
+    * However can we not create adequate RDA with MARC if we can determine if it best describes an aggregating work?
+        * Analytical entries allow us to describe the aggregated works
+    * There is, however, much more information in a MARC record; for example, the leader (LDR/06 Type of record, Expression information) and 008 (008/35-37, Expression information) may allow us to descrbe the Expression beyong the 700.
+* Question 2+3: "Your clue to contributor to aggregate was the role of the person, right?  Editor?" + "Can we use the following relator term for aggregator? Editor of compilation [edc]."
+    * What did the editor do? Edit the collection or the text?
+    * Patterns can be discerned in the MARC data.
+        * Deborah has experience with this: parsed 5M LC resords and distinguished records the were aggregates.
+            * went a step further: looked for editors
+                * when there's an editor, there's usually a collection aggregate.
+            * However, not all editors of collection editd a collection
+            * When there's an editor and a 505, it's likely a collection
+            * When performing an editor search, 143,000 records that did in fact have an editor were not retrieved.
+            * possible method: create spreadsheet from the MARC; assess the markers and eliminate resources not marked as aggregates; among the remaining, try to determine what if collection vs. parallel vs. augmenting.
+                * Alternative: quick and dirty transformation described in slide 29.
+* Possible markers of aggregates
+    * parallel titles, MARC 245 field? 
+        * Not dependable (reason has to do something with the fact that parallel titles can be only one language)
+        * How about 245 with an equal sign and two $a?
+            * Also not dependable;  Hebrew novels, for example, feature characters speaking English and Hebrew, two title pages (English and Hebrew), all in one work, meaning two $a in 245 with an equal sign -- but not an aggregate. Parallel titles are common in Hebrew literature where there's an English title at the end of the book.
+    * multiple language codes in MARC 041 field?
+        * Not dependable; some single works can be written in multiple languages, like War and Peace
+* Is it useful to identify aggregating works without any relationship to the aggregated works?
+    * Maybe it could be enhanced later. For example, retrieve all aggregates and filter to display only those without relationships to aggregated W/E: maybe add info to those as it becomes available? But if we don't mark them, they'll just get lost and never better-described.
+        * In other words, distinguish them for administrative purposes.
+*  Probably best to start with facts and work outward
+    * End users do not need to know anything about aggregates and other features of the data model
+    * MARC data is not aware of aggregates
+    * If there is evidence in a MARC record that an aggregate is being described, there must be an aggregating work. This is the one thing we can be sure of.
+        * Key information for the aggregating work is in the MARC 245 field.
+        * Beyond this, it will be very difficult to determine aggregated expressions
+            * Gordon thinks maybe 95% of aggregations will not have sufficient information for this
+            * Deborah is investigating this
+    * In MARC we usually cannot determine what works or expressions are aggregated.
+    * To go beyond the aggregating work, we need solid evidence that a specific expression has been aggregated.
+* Recommendation: try not to extrapolate from the past into the future; what we will do in RDA is different fro what RDA we will get out of the MARC data of the past.
+* Quick and dirty transform method may be the most elegant.
+    * In short, that just determines the aggregate manifestation, describes the aggregating work, done. But Deborah thinks we can do better. Especially with augmentation aggregates.
+        * Slide 23 shows an example of doing better, where we describe the aggregated W/E and not the aggregating work for an augmentation aggregate.
+* Can MARC be transformed in stages?
+    * Maybe. Like this (bouncing off slide 23):
+        * First describe the aggregating work Emma.
+        * Process further, machine can likely determine it is an augmentation aggregate
+        * Generate aggregated work for Emma
+        * Expression will be more difficult; MARC 7XX provides the best markers.
+        * Maybe go deeper later and determine which aggregating works are parallel aggregates.
+        * We should not forget about MARC indicators' role in analyzing aggregates.
+        * The result will be conditional processing of sets of MARC records.
+    * Here's a sequence:
+        * Is this an aggregate?
+        * If yes, what is the aggregating work?
+            * Although it doesn't need to be described, we can be sure it was described in the MARC data, and we should use that data
+        * Break down into 3 categories
+            * Augmentation; if simple and detectable, then generate aggregated work for augmented work
+            * Collections; how do you isolate the expressions?
+            * Parallels
+        * Proceed with conditional processing of specific MARC tags
+* Consider this: maybe we can deal with 7XX fields completely outside the treatment of aggregates
+* We know:
+    * end users don't care about agregates as aggregates
+    * catalogers do, as they assign different relationships based on aggregating/aggregated, like, for example, between the agent and the resource. In the aggregating work (slide 23) Jane Austen is only a contributor to the aggregate.
+        * The WEM structure will allow local systems to process them differently (collocation, etc.) 
+            * So? A name index is faster than processing the WEM structure.
+            * The origins of FRBR: it's about consistency and its role in supporting user needs.
+* It's probably worth further processing to determine the aggregates
+    * extract what consistency exists in the legacy data
+    * knit legacy data as much as possible. 
+    * There will always be requirement for human review. Let's make review smaller; better if machines can do more. Probably worth it in second pass.
+* Deborah has a list of questions; we'll approach those later; they are mostly about further splitting of the MARC data.
+* Slide 22
+    * static aggregating work (know from 504 field)
+    * 6 editions, all separate aggregating works (due to WE lock).
+    * cannot record edition in aggregating work description except as a note
+    * No representative expression element for designation of version
+    * Not uncommon: aggregating work with same title but different edition
+    * There is "has designation of version" (rdae:P20572) for describing expressions.
+    * Should we try to get that representative element added?
+        * Was likely considered at same time as designation of version
+        * Might be worth raising it, Gordon thinks
+        * Might have something to do with versions of the bible (reason the version property was added at all)
+* Old FRBR approach: pre-FRBR thought edition must be expression level (different editions mean different content). FRBR points out majority of edition do not substantially change content; changes manifestation statements. So FRBR says it's man level data; however, if content changes substantially, it must be recorded at expression level (as other distinguishing characteristics of the expression).
+    * So there's ambiguity about what edition means.
+    * However edition for aggregation almost certainly means changes at the expression level
+        * Any change at expression level also requires a new work (WE lock)
+    * So checking on with the technical group at RDA is worthwhile, Gordon believes.
+* Deborah question: If all aggregate manifestation is linked to aggregating work, then there will be many titles that are exactly the same with no distinguishing charateristics. So should we map all aggregating work AAPs as AAPs for groups?
+    * Gordon: no, no group involved here.
+    * Need a clear distinction in SES syntaxes for AAPs
+        * SES for manifestation vs SES for work
+        * Manifestation
+            * primary AP is title then various creation details
+        * Work
+            * primary AP is creator of work followed by title
+    * Many aggregating works will not have an aggregator and so no name
+        * Yes, no aggregator, no creator. primary AP becomes the title.
+    * How about date in AP? Will that help?
+        * That's difficult; it transports manifestation data up to work level -- and there's no method for that.
+        * But isn't date of aggregate manifestation often assumed to be the date of the work?
+            * Gordon: I would prefer to distinguish using edition rather than date of publication. THat is, distinguish the aggregating works by inserting the edition in the AAP.
+                * Deborah: However, remember, it cannot be part of the expression description, as there is no appropriate element
+                * Here we get caught in something not relevant to our dicussion: the French problem with aggregates.
+* Picture books. Different author, different illustrator: it's an aggregate. But what is same person did both?
+* Graphic novels also: should we be thinking about them now too?
+* It's not modeled yet. It's being discussed. But neither RDA nor LRM comes close to resolving this.
+    * Writer of text gains supremecy in Anglo model; AAP for work features the writer, not the illustrator
+    * graphic novels turn that upside down, where illustrator is more important. 
+    * There is no complete approach to this (generation of AAPs) in any cataloging standard. 
+    * "Combination works." Like songs; music/lyrics. This is not resolved.
+* Deborah: but for mapping: find, say, "ill." in 300$b, or maybe a code in the 008; better to treat as aggregates; for example, the text may appear elsewhere with different pictures. Comic books and graphic novels are examples in the amalgamation terminology, which is in RDA, where they're so merged they can't be sepatrated.
+* Gordon notes: AAP discussion largely irrelevant. What identifies an aggregating work in linked open data is the IRI. So what's meaningful here is the generation of IRIs for aggregating works, not AAPs. AAPs are not required; stringified IRIs fulfill the conformance issue for RDA.
+    * That is, mint IRI then assert that this IRI has the same IRI stringified as an identifier. That fulfills the requirement.
+    * But of course an empty IRI is useless...
+* Deborah asked about Sofia's work on authority mapping. Are we going to mint every aggregating work and, when possible, aggregated expression, or is there any way to get NACO file transformed and in a triple store? If so, then matching processes can be used to retrieve values. Strings would be retrieved but care would need to be taken to get the full string from the authority data. 
+* Laura asks, about slide 22, why even treat that resource as an aggregate? Why not ignore its aggregating nature?
+    * It's a collection that has been augmented; it cannot be treated as a single work except as aggregating work.
+    * MARC record seems tolack info for us to determine that, no?
+    * Editor in $z + 504, then there's sufficient info. Even without the editor, using the augmented and describing static aggregating work, you have done what's correct for this record.
+    * But for our transform, why not just treat it as a static single work?
+        * Then you're describing an expression
+        * The static work here is the aggregating work
+        * If we apply the quick and dirty method:
+            * we mint an iri for the aggregating work
+            * we give title proper
+            * then the expression that embodies the work
+            * then the manifestation
+            * We don't have to say anything about "aggregation."
+            * The one thing we have to say is about static vs diachronic.
+                * We're not going down the rabbit hole of diachronic works just yet
+        * For aggregating works: there one or more expressions attached and each expression must have a work. Knowing that, just use the work shortcut.
+    * Deborah adds, it is important to know it is an aggregating vs. a single work because if it's an aggregating work, then expression elements (language, content type, etc) will be transformed as representative expression elements; if it is a single work, then they will be transformed as expression elements. That's the biggest distinction between the two approaches.
+* Crystal notes: we will take a break from aggregates until November.
+
+
+
+
+
 # August 2, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Crystal, Deborah, Junghae, Adam, Benjamin, Laura, Sita, Gordon, Jian, Sofia, Theo, Zhuo, Ebe<br>
