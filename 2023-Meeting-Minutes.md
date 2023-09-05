@@ -7,7 +7,7 @@
 ## Announcements
 * No meeting next week: Crystal & Adam will be presenting at [SWIB]((https://swib.org/swib23/)) in Berlin
 * Missing space we noticed in the Toolkit and reported to RSC has been fixed, will appear in next Toolkit release. See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/389)
-* Sita and Sofia attended [IFLA WLIC](https://2023.ifla.org/), and Sofia kindly shared her notes with us
+* Sita and Sofia attended [IFLA WLIC](https://2023.ifla.org/), and Sofia kindly shared her [notes](https://docs.google.com/document/d/13MtdK5OeyKRbFUwZIkx9ODSgdtue7czE/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true) with us
 ## 008 mapping review
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 ## Action items 
