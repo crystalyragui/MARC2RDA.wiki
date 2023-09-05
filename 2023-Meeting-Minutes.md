@@ -14,13 +14,32 @@
 # August 30 : NO MEETING
 # August 23, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
+**Present:** sita theo jian junghae crystal benjamin adam laura
+ <br>
+**Time:** not assigned<br>
 **Notes:** <br>
 ## Announcements
 * No meeting next week, no meeting September 13
+* There's a new map in the RDA Registry, [Map from RDA properties to MARC 21 Bibliographic encodings](https://www.rdaregistry.info/Maps/mapRDA2M21B.html). 
+
+## Inquiry into mapping MARC X00 fields
+* Combination of fields in their MARC order should be retained: 
+    * 100 $a $b $c $d $g $q $u 
+* No separate mapping for the three possible values of indicator 1 (entry element: forename, surname, family name).
+    * in linked data environments, usually will not differentiate inverted names vs. names in direct order
+* However, ind1=3 will signal special treatment.
+    * Do we use the class collective agent or family agent? (That is,the entity described in the X00 is an instance of what RDA class?) 
+        * Family agent is what we would use. We should not need the class collective agent, as it is over-broad.
+* In doing this, aren't we eliminating the possibility of "round-tripping," that is, MARC-to-RDA then RDA-back-to-MARC, without loss?
+    * Our task is to map MARC-to-RDA and not worry about round-tripping.
+
 ## 008 mapping review
+* Decisions recorded in (and discussion reflected in) [008 spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit#gid=1517787708).
+* Started at row 742, mixed materials, position 23 form of item.
+* Ended at row 867, where will will pick up this mapping next time.
+
 ## Action items
+* None specified.
 # August 16, 2023 8:00am - 9:30am PDT
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230816T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
