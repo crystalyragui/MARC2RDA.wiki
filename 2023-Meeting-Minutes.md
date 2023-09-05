@@ -1,3 +1,16 @@
+# September 6, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Time:** <br>
+**Notes:** <br>
+**Recording:** Crystal (Junghae won't be here today!) <br>
+## Announcements
+* No meeting next week: Crystal & Adam will be presenting at [SWIB]((https://swib.org/swib23/)) in Berlin
+* Missing space we noticed in the Toolkit and reported to RSC has been fixed, will appear in next Toolkit release. See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/389)
+* Sita and Sofia attended [IFLA WLIC](https://2023.ifla.org/), and Sofia kindly shared her notes with us
+## 008 mapping review
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
+## Action items 
 # August 30 : NO MEETING
 # August 23, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
