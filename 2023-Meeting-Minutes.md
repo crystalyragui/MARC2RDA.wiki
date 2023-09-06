@@ -1,8 +1,8 @@
 # September 6, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:** <br>
+**Present:** Benjamin, Crystal, Ebe, Laura, Sita, Sofia<br>
+**Time:** Crystal<br>
+**Notes:** Crystal<br>
 **Recording:** Crystal (Junghae won't be here today!) <br>
 ## Announcements
 * No meeting next week: Crystal & Adam will be presenting at [SWIB]((https://swib.org/swib23/)) in Berlin
@@ -10,7 +10,14 @@
 * Sita and Sofia attended [IFLA WLIC](https://2023.ifla.org/), and Sofia kindly shared her [notes](https://docs.google.com/document/d/13MtdK5OeyKRbFUwZIkx9ODSgdtue7czE/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true) with us
 ## 008 mapping review
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
+* We noticed that we've been inconsistent in our mappings for punched paper tape and multimedia across different record formats. Sita suggested that someone go through the mappings at the end of the review to check for consistency, and bring inconsistencies back to the group for review. Others agreed.
+### There was some confusion about MUSIC 30-31 "Literary text for sound recordings"
+* Are we talking about supplementary material/aggregation aggregates? Or, is the literary text the "main work"? Or, is that unclear? 
+* When is code "s" for "sounds" applicable? Work or expression?
+### For next time:
+* We left off at music character position 33. Is it category of work?
 ## Action items 
+* Crystal will follow up on MUSIC 008 30-31 in the 008 issue and ping Gordon, Adam, and Cate
 # August 30 : NO MEETING
 # August 23, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
@@ -19,7 +26,7 @@
 **Time:** not assigned<br>
 **Notes:** <br>
 ## Announcements
-* No meeting next week, no meeting September 13
+* No meeting September 13
 * There's a new map in the RDA Registry, [Map from RDA properties to MARC 21 Bibliographic encodings](https://www.rdaregistry.info/Maps/mapRDA2M21B.html). 
 
 ## Inquiry into mapping MARC X00 fields
