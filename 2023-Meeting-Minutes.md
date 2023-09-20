@@ -1,13 +1,24 @@
 # September 20, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Time:** <br>
-**Notes:**<br>
-**Recording:** Crystal (Junghae won't be here today!) <br>
+**Present:** Gordon Dunsire, Jian Ping Lee, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Laura Akerman, Crystal Yragui<br>
+
 ## Announcements
+- Some discussion about SWIB 2023
+- Some discussion on BFWE 2023
+
 ## 008 mapping review
-* [Spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
-## Action items 
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*   
+
+- Did we get a reply to the [question about 008/30-31](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-1708785905) in issue 50? 
+	- Yes, see replies from Cate and Deborah
+	- Interesting note from Gordon, paraphrased, that in the LRM context, only humans can create Works
+- On 'has duration': a duration is *not* an instance of an RDA Timespan
+	- Ended up using note  on manifestation a couple of times because duration is an expression element, and there are some upcoming changes, I think...
+
+## Relevant aside
+- RDA is an integrating resource, it will change, mappings may change 
+
+
 # September 13, 2023 : NO MEETING
 # September 6, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
