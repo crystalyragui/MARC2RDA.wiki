@@ -1,3 +1,17 @@
+# September 27, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Notes:** <br>
+**Time:** <br>
+## Announcements
+* UW MLIS student Cypress Payne will be joining the project October 11. She has been working on the RDA Sinopia profiles project and has an undergraduate background in computer science. Crystal onboarding meeting scheduled October 4th. 
+## Meeting topics check-in
+* We are nearly done with the 008 mapping review. 
+* Topics for discussion seem to be slowing down, maybe due to conference season. 
+* What to discuss moving forward? Co-work on mappings next? More review?
+## 008 Mapping review
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+## Action items
 # September 20, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Gordon Dunsire, Jian Ping Lee, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Laura Akerman, Crystal Yragui, Benjamin Riesenberg<br>
