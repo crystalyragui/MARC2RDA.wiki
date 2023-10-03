@@ -1,17 +1,83 @@
 # September 27, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+**Present:** benjamin theo crystal junghae laura sits sofia jian adam ebe<br>
+**Notes:** theo<br>
+**Time:** n/a<br>
+
 ## Announcements
-* UW MLIS student Cypress Payne will be joining the project October 11. She has been working on the RDA Sinopia profiles project and has an undergraduate background in computer science. Crystal onboarding meeting scheduled October 4th. 
+
+* UW MLIS student Cypress Payne will be joining the project October 11. 
+    - She has been working on the RDA Sinopia profiles project
+    - undergraduate degree in computer science
+    - onboarding meeting with Crystal scheduled October 4th
+    - they will also consudt a "Directed Fieldwork" in cataloging
+
+## QUESTION
+* Laura asks if we should suspend 7XX mapping until after aggregates dicsussion. 
+    - No, Crystal says
+    - Crystal working on 700
+    - Laura working on 710
+    - Idea: a 7XX Work Party
+        - Crystal and Laura can organize that
+
 ## Meeting topics check-in
 * We are nearly done with the 008 mapping review. 
 * Topics for discussion seem to be slowing down, maybe due to conference season. 
 * What to discuss moving forward? Co-work on mappings next? More review?
+* Idea:
+    - October: let's do some group mapping
+    - November: aggregates
+    - December: data review
+* "Let's do some group mapping"
+    - beneficial to clarify how we conduct mapping work in this project. especially for newcomers
+    - maybe pick a new field to map, like when we did the 490 together
+    - Theo favors doing "reviews" rather than "fresh fields" in the interest of having mappings marked "done" for the transform.
+    - The group favors a mixture of both reviews and fresh
+    - **Next week we'll decide on a field**
+
+## THOUGHTS
+* Laura notes that Deborah is working on markers for aggregates; however, these and other aggregate-concerns are not reflected in the mapping.
+    - maybe we should have some indicators for further work?
+        - this would include indicators of "aggregateness"
+* Theo reminds the group that a phase 2 work plan is in progress
+    - 2024 and 2025 timespan
+    - hopefuly some grant money will be awarded
+* Ebe notes that she is involved in efforts to catalog aggregates in a MARC environment
+    - the effort focuses on what data belongs in what field
+    - maybe we could use those guidelines, engineer something that could use that information in the mapping
+    - she will be happy to share that documentation
+* Laura reminds us that a problem persists mapping identifiers, like with the 010 field
+    - Zhuo was involved in this previously, but he has a new job now and probably won't be around much.
+    - **after-meeting note:** Laura added to discussion 365, "Creating identifiers" to continue the identifier discussion
+
 ## 008 Mapping review
 *See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+
+* Started off at row 1025, Visual Materials, position 23-27
+* ended at Row 1067, Visual Material, position 33
+* Discussion included:
+    - Crystal has question for Cate on Visual Materials 23-27
+    - we have a missing value for 008/23-27 in the 008 MARC/RDF vocabularies: "m" for script materials
+        - **post meeting note:** David is working on this. There is a set of obsolete values that don't have a home vocabulary, llike "form of item," and "script material is one of them." David plans to add these in October.
+    - the distinction is not clear between direct electronic and online
+        - before the meeting:
+            - direct electronic (notation "q") is a media type (on a physical carrier)
+            - online (notation "o") is a carrier type (on RDA list as a carrier type; an "onine resource")
+        - after the meeting:
+            - online = has carrier type (no change from present)
+            - direct electronic = has carrier type (change all occurrences in spreadsheet)
+            - electronic (notation "s"): 
+                - do not map twice, once to media, once to carrier; map as has media type.
+        - noteworthy: in the beginning, there was only s; then o and q were added as more specific ... "categories"?
+        - Sofia: electronic is media type; direct electronic says something about the carrier; electronic does not say something more, direct electronic does. Electronic says something generic about how we access the resource; the other two say something more about the carrier. Note we can have double mappings if we want; also, we can derive media type from the carrier.
+    - Adam points out OCLC may have entirely wiped-out "s" values 
+    - What is a kit? Not a carrier type, but, rather, a category of manifestation.
+* Next time: continue 008 mapping, start at row 1067, Visual Materials, position 33, value "a", "Art original"
 ## Action items
+* Crystal will ask Cate the questions she has for 008/23-27
+* Benjamin will edit all 008 mapping of electronic/direct electronic/online so that it is done consistently for all types of material.
+* Theo will investigate missing obsolete values in the MARC/RDF vocabularies.
+
 # September 20, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Gordon Dunsire, Jian Ping Lee, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Laura Akerman, Crystal Yragui, Benjamin Riesenberg<br>
