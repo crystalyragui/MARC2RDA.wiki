@@ -1,20 +1,49 @@
-# October 3, 2023 8:00am - 9:30am PDT
+# October 4, 2023 8:00am - 9:30am PDT
+
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+
+**Present:** junghae theo jian laura sita adam gordon sofia crystal ebe<br>
+**Notes:** theo<br>
+**Time:** ebe<br>
+
 ## Announcements
 * Postponing Cypress onboarding by a couple of weeks
 * Crystal is behind on stuff but hasn't forgotten about 7XX work party
+
 ## 020 identifier review
 * See [comment from Laura](https://github.com/uwlib-cams/MARC2RDA/discussions/375#discussioncomment-7179702)
+    - Proposal: identifiers follow the pattern established in discussion 375.
+    - That is, value of has identifier for manifestation will not be a literal but an IRI identifying a Nomen instance.
+    - This will require a change in a number of mappings.
+    - Laura can identify which MARC fields contain identifiers and therefore will follow the pattern, then, in the spreadsheets, bring the corresponding rows into conformance with the pattern.
+    - :loudspeaker: AGREED: identifiers should be mapped following the pattern, establishing Nomen instances
+    - note: recording method for these identifiers is indeed "IRI."
+
+
 ## 008 Mapping review
 *See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+* 008 mapping started at Row 1067
+* 008 mapping ended at Row 1102, visual materials/type of visual material = q, model. 
 * Benjamin did some spreadsheets and unearthed some issues. Were they resolved? Should the group know about/look at them?
+    - Yes.
+    - Benjamin asked if form of material value 's' for electronic should become, in RDA/RDF, the value [https://doi.org/10.6069/uwlswd.dh5m-5y16#](https://doi.org/10.6069/uwlswd.dh5m-5y16#s) or [http://rdaregistry.info/termList/RDAMediaType/1003](http://rdaregistry.info/termList/RDAMediaType/1003)
+    - :loudspeaker: ANSWER: http://rdaregistry.info/termList/RDAMediaType/1003
+* Kit
+    - typeOfVisualMaterial in this case maps to category of manifestation
+    - this value ("b") set the stage for the discussion that followed about other values; namely, are we describing a work or manifestation; if the latter, are we describing a carrier type?
+    - kit also raises the question of what can and cannot br FRBRized. Kit cannot.
+    - at any rate, kit is not a carrier type. Usually it includes a range of carrier types.
+    - the correct property to map to: categoryOfManifestation
+* Obsolete value Electronic videorecording was deemed unmappable.
+* "Motion picture" is not a description of a Work. 
+    - media type = projection makes sense; we looked, but nothing else made sense. Carrier type was considered.
+* Microscope slide is not a work; a set of slides with a theme could be considered a work. 
+
 ## Pick a group mapping for next time
+* :loudspeaker: **FIELD CHOSEN: 534!**
 ## Action items
 * Crystal schedule 7XX work party with Laura and Jian(?)
-## Backburner
+* Laura will work on mapping identifiers
 # September 27, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** benjamin theo crystal junghae laura sits sofia jian adam ebe<br>
