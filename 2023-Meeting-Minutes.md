@@ -1,3 +1,20 @@
+# October 3, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Notes:** <br>
+**Time:** <br>
+## Announcements
+* Postponing Cypress onboarding by a couple of weeks
+* Crystal is behind on stuff but hasn't forgotten about 7XX work party
+## 020 identifier review
+* See [comment from Laura](https://github.com/uwlib-cams/MARC2RDA/discussions/375#discussioncomment-7179702)
+## 008 Mapping review
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+* Benjamin did some spreadsheets and unearthed some issues. Were they resolved? Should the group know about/look at them?
+## Pick a group mapping for next time
+## Action items
+* Crystal schedule 7XX work party with Laura and Jian(?)
+## Backburner
 # September 27, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** benjamin theo crystal junghae laura sits sofia jian adam ebe<br>
@@ -13,7 +30,7 @@
     - they will also consudt a "Directed Fieldwork" in cataloging
 
 ## QUESTION
-* Laura asks if we should suspend 7XX mapping until after aggregates dicsussion. 
+* Laura asks if we should suspend 7XX mapping until after aggregates discsussion. 
     - No, Crystal says
     - Crystal working on 700
     - Laura working on 710
