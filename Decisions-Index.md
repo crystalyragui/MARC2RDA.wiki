@@ -214,6 +214,12 @@ _...transforms to the following RDA/XML:_<br>
 ### II.M.4. Aggregates
 **II.M.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_ <br>
 
+## II.N. Identifiers
+**II.N.1.** We will consistently mint Nomens for nomen strings for identifiers found in MARC data. _2023-06-07_ <br>
+**II.N.2.** We will not use outside IRIs to identify these Nomens (although these could be mapped later), or link to these from the Nomens that we create at this time. _2023-06-07_ <br>
+**II.N.3.** Provide a scheme for the Nomen ('in scheme' + LC vocab IRI) _2023-06-07_ <br>
+**II.N.4.** Add a status for invalid identifiers (use n/P80168 'status of identification'...) _2023-06-07_ <br>
+
 # III. Workflow
 
 ## III.A GitHub
