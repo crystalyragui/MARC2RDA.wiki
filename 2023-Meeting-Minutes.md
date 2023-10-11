@@ -2,22 +2,52 @@
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+**Present:** Benjamin Riesenberg, Crystal Yragui, Adam Schiff, Laura Akerman, Ebe Kartus, Jian Ping Lee, Junghae Lee, Sita Bhagwandin<br>
+**Notes:** Benjamin Riesenberg<br>
 
 ## Announcements
-* 7XX work Party scheduled! Crystal, Laura, and Jian will be there. Others interested in 7XX mappings are welcome. [Zoom link](https://washington.zoom.us/j/99130062577) 9:30am - 11am Pacific time, Thursday November 2
+- 7XX work Party scheduled! Crystal, Laura, and Jian will be there. Others interested in 7XX mappings are welcome. Use [this Zoom link](https://washington.zoom.us/j/99130062577) to join. 9:30am - 11am Pacific time, Thursday November 2
 
 ## 008 Mapping review
-*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*    
+
+- What is the right element for mapping [Category of Material =] VISUAL MATERIALS, [Character Position Label =] Type of visual material, [Code Value Label =] Microscope slide?
+	- Is this a category of work or a category of manifestation??
+	- Viewing RDA Toolkit > Guidance > Entity boundaries > Work...
+	- Does a change in carrier type denote a new work? No
+	- We believe that 'has category of manifestation' is the correct element to use here
+	- See spreadsheet for Transformation Notes
+- IRI values for 'has carrier type' (P30001) vs. 'has category of manifestation' (P30335)
+	- Can an IRI from the RDA Carrier Type vocabulary be a value for the RDA/RDF property 'has category of manifestation'?
+	- For 'has carrier type', as a rule, we use IRIs from the RDA Carrier Type vocabulary\*
+	- Do we always use UWLSWD MARC 008 IRIs for 'has category of manifestation'?  
+	- \*Ha! Here's a case: RDA Carrier Type overhead transparency does not match Visual Materials / MARC 008/33 / t-Transparency, so we will use UWLSWD MARC 008 IRI for 'has carrier type' in this case 
+	- Thus it seems that *generally* we use RDA Carrier Type values for 'has carrier type' and UWLSWD MARC 008 values for 'has category of manifestation' but this rule is sometimes broken
+- Discussion of https://doi.org/10.6069/uwlswd.eje7-jq11#z
+	- Considering mapping VISUAL MATERIALS 008/34 - Technique - is this value useful?
+	- Property is 'has nature of content' 
+	- Group members discussed the limitations in usefulness of the label for this resource, considering a display for users which might look like: 
+
+> Nature of content: Other technique  
+
+- Continuing discussion of https://doi.org/10.6069/uwlswd.eje7-jq11#z
+     - Group members considered changing the label for this resource to something like 'other than animation or live action' or 'moving images which are neither animation nor live action'
+     - Group members decided to output *both* the UWLSWD MARC 008 IRI https://doi.org/10.6069/uwlswd.eje7-jq11#z *and* an unstructured value "Moving image technique: neither animation nor live action."
+- 008 mapping is finished!? BUT WAIT, STILL TO-DO is *an overall consistency check*...
+	- Benjamin will make some limited fixes based on email exchange with Theo and Crystal
+	- Group will ask Theo whether he would be able to report inconsistencies while coding the conversion
+	- We shall check back about finalizing the 008 mapping next week
 
 ## 534 Mapping
-*See [spreadsheet](https://docs.google.com/spreadsheets/d/1Q50gPhIrD2l5knlejjOVAsKJV1_KcFZBCvqYBPrvQjg/edit?usp=sharing)*
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/1Q50gPhIrD2l5knlejjOVAsKJV1_KcFZBCvqYBPrvQjg/edit?usp=sharing)*  
 
-## Action items
+- Looking at the [field spec for 534](https://www.loc.gov/marc/bibliographic/bd534.html), $b - 'Edition statement of original' threw us off - could the 534 indicate a new expression?
+	- Our working theory is that the 534 is a different manifestation of *the same expression* - the original which was used to create the new manifestation (a digital surrogate, for example), had an edition statement which the new manifestation may or may not include
+- Will we attempt to describe manifestations (mint IRIs for manifestations) described in a 534? What if we only have very minimal information??
+	- We might create very minimal manifestations that don't make any sense at all 😓
+	- Perhaps we might consider creating structured literal values for a property such as equivalent manifestation, and leave reconciliation with/creation of manifestation IRIs for a future time 
+	- We might set some conditions which could trigger minting a manifestation if sufficient information exists
 
-## Back burner
 
 # October 4, 2023 8:00am - 9:30am PDT
 
