@@ -1,3 +1,23 @@
+# October 11, 2023 8:00am - 9:30am PDT
+
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+
+**Present:** <br>
+**Notes:** <br>
+**Time:** <br>
+
+## Announcements
+* 7XX work Party scheduled! Crystal, Laura, and Jian will be there. Others interested in 7XX mappings are welcome. [Zoom link](https://washington.zoom.us/j/99130062577) 9:30am - 11am Pacific time, Thursday November 2
+
+## 008 Mapping review
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)*  
+
+## 534 Mapping
+
+## Action items
+
+## Back burner
+
 # October 4, 2023 8:00am - 9:30am PDT
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
