@@ -1,3 +1,18 @@
+# October 18, 2023 8:00am - 9:30am PDT
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:**<br>
+**Notes:**<br>
+**Time:**<br>
+## Roles/Agenda Review (5)
+## Announcements (5)
+## 008 Review? (10)
+* Wrapped up 008 review last week: do we need someone to go through and make sure we were consistent with ourselves throughout, or is this built into Theo's transformation-writing workflow? 
+* Benjamin finished their work from last week (Thank you Benjamin!)
+## 534 Mapping (70)
+*See [spreadsheet](https://docs.google.com/spreadsheets/d/1Q50gPhIrD2l5knlejjOVAsKJV1_KcFZBCvqYBPrvQjg/edit?usp=sharing)*  
+*See [field spec for 534](https://www.loc.gov/marc/bibliographic/bd534.html)*
+## Action items
+
 # October 11, 2023 8:00am - 9:30am PDT
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
