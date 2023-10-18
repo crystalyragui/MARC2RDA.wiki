@@ -5,7 +5,7 @@
 **Time:**<br>
 ## Roles/Agenda Review (5)
 ## Announcements (5)
-## 008 Review? (10)
+## 008 Review (10)
 * Wrapped up 008 review last week: do we need someone to go through and make sure we were consistent with ourselves throughout, or is this built into Theo's transformation-writing workflow? 
 * Benjamin finished their work from last week (Thank you Benjamin!)
 ## 534 Mapping (70)
