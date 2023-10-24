@@ -1,17 +1,73 @@
 # October 18, 2023 8:00am - 9:30am PDT
+
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:**<br>
-**Notes:**<br>
-**Time:**<br>
+
+**Present:** laura sita benjamin theo crystal Adam Gordon Jian Junghae Sofia<br>
+
+**Notes:** theo <br>
+
+**Time:** benjamin <br>
+
 ## Roles/Agenda Review (5)
+
 ## Announcements (5)
+* Laura sent an email to Crystal regarding the 020 field. It would be good if Laura could re-send the message.
+* Benjamin's project is working on descriptions sets for aggregates in Sinopia (Stage).
+    * They would like more eyes on those.
+    * Is there a good place to share those so m2r people can view?
+        * Of course they're in Sinopia, but elements are recorded using the opaque identifiers
+        * Can also save them somewhere with labels
+        :loudspeaker: Save in the aggregates discussion, discussion 354
+
+
 ## 008 Review (10)
+
 * Wrapped up 008 review last week: do we need someone to go through and make sure we were consistent with ourselves throughout, or is this built into Theo's transformation-writing workflow? 
-* Benjamin finished their work from last week (Thank you Benjamin!)
+:loudspeaker: this is built into Theo's transformation-writing workflow!
+
+* Benjamin finished their work from last week (Thank you Benjamin!) :partying_face:
+
+
 ## 534 Mapping (70)
 *See [spreadsheet](https://docs.google.com/spreadsheets/d/1Q50gPhIrD2l5knlejjOVAsKJV1_KcFZBCvqYBPrvQjg/edit?usp=sharing)*  
 *See [field spec for 534](https://www.loc.gov/marc/bibliographic/bd534.html)*
+* When a MARC 534 field is present, when, if ever, do we mint an IRI for an additional manifestation?
+* Remember the MARC record is for the reproduction; the 534 is a note on the original
+* If we create a manifestation for the original and the reproduction, there should be a lot of metadata in the MARC record shared by both manifestations.
+* For example, if there is a work or expression for the reproduction, those will be the same for the original.
+    * It is possible the two manifestations are two different expressions of the same work, but this is not a preferred use of the MARC fireld.
+* If we create a manifestation for the original, it's title will be 534$t if present, otherwise it will be 245$a.
+    * There are complications
+    * If reating a title statement for the original, usually the 245 only has a chance to suffice; the 534$t will not have other title information.
+        * Could also find the elsewhere-created full MARC description of the original to determine the title statement
+* * A lot of 534 values are values like a representation of "note on verso."
+* 534 values will always be strings; any values transformed into linked data would benefit from significant reconciliation efforts. However, often there is simply not enough information about the original for reconciliation efforts.
+* Looking at the MARC specification, the purpose of the field seems pretty clear: we are describing a reproduction and the 534 describes the original. They will have the same expression, same layout, same order.
+* Whatever info is missing in 534 describing the original should be present elsewhere in the MARC record.
+* The property in RDA intended to provide the same descriptive purpose as 534 is rdam:P30024, "equivalent manifestation."
+    * The definition of rdam:P30024 says the equivalent manifestations enbody a common expression.
+* Minting an IRI for the original is sound linked data practice.
+    *Likely the original will be described in some other description set; thus, if minting IRIs for MARC 534 manifestations, we will necessarily be creating some duplicates. Also these duplicates will be related to newly-created works and expressions, causing additional dupklication. 
+        * Mass reconciliation is a fact of life in the linked data world.
+        * AI tools may come to the rescue for the mass effort.
+* An alternative to minting IRIs for the originals: create a note on manifestation for the reproduction. 
+* More byproducts of transforming from string-based data stores to thing-based data stores:
+    * Mass reconsiliation
+    * Deciding when to maintain the string values and when to mint an IRI
+    * decide whether or not we're p[erforming single-entity cataloging.
+* At the meeting, some examples were worked-out and recorded in [Issue 208](https://github.com/uwlib-cams/MARC2RDA/issues/208#issuecomment-1768914518)
+* Because conformant RDA requires an appellation for each RDA entity, there are time we will need to record a stringified identifier. It could happen here, with originals. 
+    * could be the direct value of an element that expects a value that is an identifier string; could be a nomenString for a newly minted nomen.
+    * However, in the case of 534, we anticipate another appellation will be present, so the stringified identifier may not be needed.
+    * the property, for example, "identifier for manifestation" (rdam:P30004) plays a similar role as owl:sameAs
+* If we're not minting nomens for the reproduction's 245 field, then we should not mint nomens for the original's 534$t or 245.
+* The 534 $c presents some difficult: is it publication, production, or distribution information?
+    * We anticipate 534 $c will almost always be publication information; if there's production/distribution information, it will be in addition to publication information.
+* What complications arise when a MARC 240 is present?
+* What complications arise when we're describing a reproduction of an aggregate manifestation? 
+
 ## Action items
+* As time permits, please review the descriptions sets for aggregates in Sinopia (Stage).
 
 # October 11, 2023 8:00am - 9:30am PDT
 
