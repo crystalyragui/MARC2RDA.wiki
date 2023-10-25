@@ -23,11 +23,11 @@
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 
-**Present:** laura sita benjamin theo crystal Adam Gordon Jian Junghae Sofia<br>
+**Present:** Laura Sita Benjamin Theo Crystal Adam Gordon Jian Junghae Sofia Ebe<br>
 
-**Notes:** theo <br>
+**Notes:** Theo <br>
 
-**Time:** benjamin <br>
+**Time:** Benjamin <br>
 
 ## Roles/Agenda Review (5)
 
