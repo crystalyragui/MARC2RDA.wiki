@@ -20,9 +20,9 @@
 	- Some records may have indicator 3! Example, oral history cassette tapes still floating around
 - What does qualifier AM mean in spec?
 
-> Indicator 1 - Specifies additional information about custodian [USMARC only]
-> 0 - Repository (AM) [OBSOLETE, 1984]
-> 3 - Holder of oral tapes (AM) [OBSOLETE, 1984]
+> Indicator 1 - Specifies additional information about custodian [USMARC only]  
+> 0 - Repository (AM) [OBSOLETE, 1984]  
+> 3 - Holder of oral tapes (AM) [OBSOLETE, 1984]  
 > Values 0 and 3 were made obsolete when the scope of the field was redefined for the location of originals or duplicates that are housed in a repository different from the repository of the holder of the materials being described. Records created prior to that time may contain the name of the holder of described materials in this field as noted by indicator values 0 or 3.
 
 - 'AM' = Archival and Manuscript material
