@@ -1,15 +1,60 @@
+
+
 # November 1, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:**<br>
-**Notes:**<br>
+**Present:** Theo, Crystal, Sita, Junghae, Laura, Jian, Ebe, Benjamin, Sofia <br>
+**Notes:** Benjamin <br>
 **Time:**<br>
+
 ## Roles/Agenda Review
 ## Announcements
+- Work party tomorrow! Crystal will send a reminder
+
 ## 535 Mapping
-*See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*
-*See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*
-*See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*
+> *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
+> *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
+> *See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*  
+
+- First question: Map indicator 0 and 3, or no?
+	- Wouldn't be too painful, right? Set out to map, see how it goes
+	- Some records may have indicator 3! Example, oral history cassette tapes still floating around
+- What does qualifier AM mean in spec?
+
+> Indicator 1 - Specifies additional information about custodian [USMARC only]
+> 0 - Repository (AM) [OBSOLETE, 1984]
+> 3 - Holder of oral tapes (AM) [OBSOLETE, 1984]
+> Values 0 and 3 were made obsolete when the scope of the field was redefined for the location of originals or duplicates that are housed in a repository different from the repository of the holder of the materials being described. Records created prior to that time may contain the name of the holder of described materials in this field as noted by indicator values 0 or 3.
+
+- 'AM' = Archival and Manuscript material
+
+### ❓ Starting questions:
+1. Is 535 going to accompany a 534?
+2. Will 535 and 534 always refer to the same thing??
+
+### 💬 Discussion
+- I don't think there's any way to know if the 535 and [534](https://www.loc.gov/marc/bibliographic/bd534.html) refer to the same thing... I think this needs to be a 'note on manifestation'
+- Are we talking about a Manifestation or an Item? When one says 'original' it seems one is talking about an Item... So, how do we turn this into an Item description? And if we can't do that, this is a note on the manifestation (about an Item)
+- 535 indicators *should* tell us whether that field refers to an *original* or a *duplicate*... if it refers to the *original*, it follows that the 535 is talking about the same thing as 534...
+- We are using the WSU VE Sandbox MARC Field Search to look for 535 fields with first indicator = 2 
+- Some ideas from Sofia in the chat:
+	- `Indicator 1 534 Original Manifestation - rdam:P30460 "has holding" - Item - rdai:P40162 "has location of item"`
+	- `Indicator 2 Manifestation in the record - has holding - 2ndItem - has location of item - 535`
+- Why would we ever need to use the element 'equivalent item' to relate two items which are exemplifications of the same manifestation?
+- 🧠 'related item of manifestation' seems a safe choice for 535 mapping...
+- But then we would need to provide the location (535 is 'Location of (...)') so we wouldn't avoid needing to mint an item, in order to provide this location
+- \[See draft transformation rules written by Crystal during the meeting\]
+- \[See also [534 Sketches](https://docs.google.com/document/d/1RN5KzX4TuyUIUs-8TsBocbDd-nIINJ0WE9kqy6YLtKU/edit?usp=sharing)\]
+- Significant realization and point of consideration: *Seems that mostly 535 is associated with [533](https://www.loc.gov/marc/bibliographic/bd533.html)!* (And, later, "533 and 535 seem to have a problematic relationship")
+- ❓ What if we looked at all of the 5xxs which (can) indicate relationships between manifestations, and looked at these as a whole? Our discussion today is contradicting previous 5xx decisions made...
+	- 530, 533, 534, 535, ... (and more?)
+- See also [LC-PCC PS for 1.11: Facsimiles and Reproductions](https://www.loc.gov/aba/pcc/documents/1-11-LC-PCC-PS.docx)
+- Can we rely at all on form of item code 'r' for reproductions? Probably not for vendor records.
+- Let's look at the 533 next week
+
 ## Action items
+- Look at related issues before next week - [533](https://github.com/uwlib-cams/MARC2RDA/issues/207), [534](https://github.com/uwlib-cams/MARC2RDA/issues/208), [535](https://github.com/uwlib-cams/MARC2RDA/issues/209)
+
+
 
 # October 25, 2023 8:00am - 9:30am PDT
 
