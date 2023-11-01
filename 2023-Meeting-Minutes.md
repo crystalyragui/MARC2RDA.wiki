@@ -24,15 +24,25 @@
     * Plan: filter those out and create, in the description of the reproduction, only a noteOnManifestation for the 534 field.
     * Plan: drop the data. We have no way of knowing what the reproduction reproduces: an article? A section? An ongoing section? Half an article? Part B of an editorial comment?
         * We don't know what serial is being referred to in $x
-    * *loudspeaker* Plan for serials, integrating resources and 534 fields containing $x different from the 022 field: create note only.
+    * :loudspeaker: Plan for serials, integrating resources and 534 fields containing $x different from the 022 field: create note only.
 * What are we going to do about whole/part relationships?
 * Given this: 534	##$pOriginally published as a section of:$kNeology,$x0228-913X. 
     * We would erroneously generate a false manifestation.
         * We agreed to take that risk and clean-up downstream
     * For all minted IRIs, there is a strong likelihood of creating a duplicate. 
     * We're moving legacy data into a linked data environment; ket's strive to create the best linked data we can.
+* $z ISBNs can contain extraneous information and are not ISBN values necessarily
+* If a $3 is present, then we do not have an equivalent manifestation!
+    * Maybe create a note only if there is a $3?
+* $8 we don't map
+* $6 is processed the same for all fields
+* :loudspeaker: 534 MAPPING IS COMPLETE!
 
-*Notes stil not complete*
+## Action items
+* Enter the 534 mapping into the mapping spreadsheet
+* Think about a field to map next week
+    * Crystal favors 255
+    * Any other suggestions can be emaled to Crystal
 
 # October 18, 2023 8:00am - 9:30am PDT
 
