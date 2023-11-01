@@ -2,21 +2,37 @@
 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 
-**Present:** <br>
+**Present:** sita theo adam crystal jian gordon ebe junghae laura sophia<br>
 
-**Notes:** <br>
-
-**Time:** <br>
+**Notes:** theo<br>
 
 ## Roles/Agenda Review
+* Agenda approved
 
 ## Announcements
+* No announcements
 
 ## 534 Mapping
 *See [spreadsheet](https://docs.google.com/spreadsheets/d/1Q50gPhIrD2l5knlejjOVAsKJV1_KcFZBCvqYBPrvQjg/edit?usp=sharing)*  
 *See [field spec for 534](https://www.loc.gov/marc/bibliographic/bd534.html)*
+*See [Issue 534](https://github.com/uwlib-cams/MARC2RDA/issues/208)*
+* Continued with [examples](https://docs.google.com/document/d/1RN5KzX4TuyUIUs-8TsBocbDd-nIINJ0WE9kqy6YLtKU/edit?usp=sharing) 
+* 534$a is work information but there's noplace to move it in RDA/LRM/RDF
+* Our transform should consider using a function based on an algorithm for tuirning MARC fields into notes, where punctuation is processed consistently; currently this is done on a field-by-field basis
+* For serials and integrating resources (but not all diachronic works), due to the WEM lock, the original and the reproduction are different works.
+    * A good reason not to generate IRIs for the 534 field 
+    * Plan: filter those out and create, in the description of the reproduction, only a noteOnManifestation for the 534 field.
+    * Plan: drop the data. We have no way of knowing what the reproduction reproduces: an article? A section? An ongoing section? Half an article? Part B of an editorial comment?
+        * We don't know what serial is being referred to in $x
+    * *loudspeaker* Plan for serials, integrating resources and 534 fields containing $x different from the 022 field: create note only.
+* What are we going to do about whole/part relationships?
+* Given this: 534	##$pOriginally published as a section of:$kNeology,$x0228-913X. 
+    * We would erroneously generate a false manifestation.
+        * We agreed to take that risk and clean-up downstream
+    * For all minted IRIs, there is a strong likelihood of creating a duplicate. 
+    * We're moving legacy data into a linked data environment; ket's strive to create the best linked data we can.
 
-## Action items
+*Notes stil not complete*
 
 # October 18, 2023 8:00am - 9:30am PDT
 
