@@ -1,5 +1,18 @@
-
-
+# November 8, 2023 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:**<br>
+**Notes:**<br>
+**Time:**<br>
+## Roles/Agenda Review
+## Announcements
+## 7XX Work Party Report-Back
+* *See [notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing)*
+* What do we think of the relator term and code spreadsheet idea?
+## 535 Mapping
+> *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
+> *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
+> *See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*  
+## Action items
 # November 1, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Theo, Crystal, Sita, Junghae, Laura, Jian, Ebe, Benjamin, Sofia <br>
