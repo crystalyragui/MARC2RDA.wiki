@@ -7,7 +7,7 @@
 ## Announcements
 ## 7XX Work Party Report-Back
 * *See [notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing)*
-* What do we think of the relator term and code spreadsheet idea?
+* What do we think of the [relator term and code spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432) idea?
 ## 535 Mapping
 > *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
 > *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
