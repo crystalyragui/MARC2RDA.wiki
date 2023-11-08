@@ -3,12 +3,15 @@
 **Present:**<br>
 **Notes:**<br>
 **Time:**<br>
-## Roles/Agenda Review
-## Announcements
-## 7XX Work Party Report-Back
+## Roles/Agenda Review (5)
+## Announcements (5)
+## Aggregates Feedback Request (Benjamin) (20 minutes)
+* *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
+* *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
+## 7XX Work Party Report-Back (20 minutes)
 * *See [notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing)*
 * What do we think of the [relator term and code spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432) idea?
-## 535 Mapping
+## 535 Mapping (40 minutes)
 > *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
 > *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
 > *See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*  
