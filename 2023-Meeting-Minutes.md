@@ -10,7 +10,7 @@
 ## Aggregates Feedback Request (Benjamin) (20 minutes)
 * *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
 * *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
-# Meeting discussion included the following:
+## Meeting discussion included the following:
 * There has been significant response in discussion 180; take a look!
 * Benjamin and the Sinopia profile team are working on templates for describing aggregates.
 * Discussion 180 starts with 6 questions about their five options for describing the 3 types of aggregates.
