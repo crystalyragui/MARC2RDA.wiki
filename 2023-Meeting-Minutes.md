@@ -1,21 +1,121 @@
 # November 8, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:**<br>
-**Notes:**<br>
-**Time:**<br>
+**Present:**  Benjamin Riesenberg, Theo Gerontakos, Junghae Lee, Crystal Yragui, Gordon Dunsire, Sita Bhagwandin, Jian Lee, Ebe Kartus, Laura Akerman<br>
+**Notes:** Theo Gerontakos<br>
+**Time:** Ebe Kartus<br>
 ## Roles/Agenda Review (5)
 ## Announcements (5)
+* None!
+
 ## Aggregates Feedback Request (Benjamin) (20 minutes)
 * *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
 * *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
+# Meeting discussion included the following:
+* There has been significant response in discussion 180; take a look!
+* Benjamin and the Sinopia profile team are working on templates for describing aggregates.
+* Discussion 180 starts with 6 questions about their five options for describing the 3 types of aggregates.
+* The Sinopia Profile Team includes a coterie of template testers producing sample description sets, which they plan to continue.
+* They are dividing the 3 types of aggregates across the team fpor which they will produce sample description sets.
+* The description sets need to be reviewed.
+* Data will be put in the CaMS Sandbox GitHub repo.
+* Option D does not exist in Sinopia templates; they're ognoring it for now.
+* The information about aggregates is spread across multiple documents; Benjamin plans to update the documentation and, in the process, consolidate it.
+* Ebe forwarded the github discussion to their aggregates team; they're thinking about testing the way their doing aggregates against Benjamin's templates in Snopia. In any case, they;re finishing-up their policy on the treatment of aggregates in MARC.
+* National Library of New Zealand will be including the element extensionPlan on every single record they create; they'll do the same with modeOfIssuance. They'll also create a MARC tag to indicate the type of aggegate. 
+* Is there an RDA element to decribe type of aggregate?
+    * In RDA terms, there is a term for each of the three. For example, the [term for parallel aggregate](hhttp://www.rdaregistry.info/termList/RDATerms/#1169).
+    * We use categoryOfManifestation for this, as discussed by RSC. But RSC does not want to provide any detail to categorizations of manifestations, including a controled vocabulary. Same for all "categories", of works, etc. As a result, there has been a discussion about "kinds." Like kinds of aggregate. 
+    * RDA communities should feel free to elevate a kind to a category. The communities should feel free to use their preferred terms.
+    * This sort of effort would be a good test of the community resources area recently opened in the toolkit.
+* Work on 7XX analytics might be interesting here; specifically, how the template would model the similar data in original RDA produced by those templates compared to the output of our mapping.
+    * Maybe that could be on the template review team's radar. However, the mapping do need to be more worked-out for them to be used at this point.
+* So let's continue the discussion asynchronously.
+
 ## 7XX Work Party Report-Back (20 minutes)
 * *See [notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing)*
 * What do we think of the [relator term and code spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432) idea?
+* The team for this: Crystal, Jian, Ebe, Laura
+* Looked at 710 with a particular emphasis on how to map analtic entries (when 710 ind2=2).
+* Proposal: if there's a $1, then in RDA/LRM/RDF:
+    * mint an IRI for an aggregating Expression
+    * rdae:P20319 "aggregates"
+    * $1 value as IRI
+* Proposal: if there's $0 but no $1, then in RDA/LRM/RDF:
+    * mint an IRI for an aggregating Expression
+    * rdae:P20319 "aggregates"
+    * mint IRI for aggregated Expression
+        * rdae:P20310 "has access point for expression"
+        * mint IRI for Nomen
+            * some property like "has identifier for nomen" = value of $0 as string
+            * rdan:P80068 "has nomen string" = concates 710 subfield values as a string
+        * rdae:P20231 "has work expressed"
+        * mint IRI for that aggregated Work
+            * rdaw:P10531 "has creator corporate body of work"
+            * mint IRI for corporate body
+                * rdaa:P50352 "has related nomen of corporate body"
+                * mint IRI for nomen
+                    * rdan:P80068 "has nomen string" = $a value as string
+* Those working on 1XX and 7XX mappings found number of conditions needed to accommodate $e and $4 is overwhelming. Literally thousands of conditions are required to specify the RDA element needed to represent a specific relator term or relationship designator. 
+    * Instead of doing it line-by-line in the spreadsheet, how about we create a lookup table that maps relator terms and codes [as well as relationship designators] to RDA elements for whatever entity is referred to in the 1XX and 7XX fields.
+        * In spreadsheet, enter, "see table."
+    * Ebe can create the prototype using:
+        * RDA Registry [for RDA elements]
+        * https://www.loc.gov/marc/relators/relaterm.html
+        * [maybe something else?]
+* Reminder: rdae:P20319 "aggregates" is an expression-to-expression relation (domain is Expression, range is Expression). Expressions only aggregate expressions only.
+* In the model, consider the value of rdae:aggregates:
+    * 710_2 $a [CorpBodyAppellation] $t [Title] $1 [URI]
+    * [aggregatingExpression] aggregates [$1 value]
+    * That is, look at the [$1 value as the object of the triple].
+    * It needs to be an RDA Expression. Anything else would not be well-formed RDA.
+    * That isn't something we would ever describe.
+        * However, probably in most cases, the thing referred to by the $1 value will not be an RDA entity.
+    * Does the $1 value dereference to trustworthy data? 
+    * Is the data associated with the $1 value compatible with our data?
+    * The entry of a $1 IRI suggests it is a well-formed IRI. In our graph, that will be a value and that's all, we link. We don't absorb graphs into our graphs. The additional information is "out there." In terms of wht's out there, we have no control, all we can do is make statements.
+    * Summary: 
+        * so does the IRI refer the the entity required (an expression)? We are converting legacy data that is untrustworthy on many levels; here, errors will be inevitable; the MARC data is not RDA.
+        * In all cases, at some stage in the processing, there needs to be a test: dereference the IRI to retrieve the rdf:type.   
+* An IRI should be forever; if it dereferences ever, it should always. It should never be deleted or rendered invalid. If it evaluates to rdac:Expression of lrm:Expression, then it's good to go; otherwise it's invalid.
+        * If invalid, IRI must be stringified; data consumers will see that and see that someone is using this identifier (no longer an IRI) to identify an expression.
+            * There is not general agreement on this practice at a time when communities are not situated in an environment conducive to collaboration -- which is what's needed here.
+* Gordon says we can create a description set for an IRI minted at another institution. He says IRIs are not old-world identifiers where we have to go to the source of the IRI for more information.
+    * One way to negotiate this: have our description set with the common IRI dereference differently. Like maybe with a handshake service with the source of the IRI.
+* Are there any 700/710 with ind2=2 and $1?
+    * If so, what would that be? Wikidata items?
+        * Wikidata entities are not RDA entities; most often, the Q number will refer to a work
+* Thinking about the Sinopia RDA templates: any time we want to link to any of the 4 resource entities, we have to create it. Nothing else out there is modeled as RDA. There's some linked data we can link to and fit it into the data somehow. But if we want them to be RDA entities, we have to describe those resources.
+* So the $1: if not an RDA entity, what is its relationship to the actual thing being aggregated? Is there any way to represent it in the RDA?
+    * BF entities not useful here either. And no mapping exists to this day, as BF remains unstable, not singularly owned and maintained, plus classes and entity boundaries are not stable, otherwise a reliable mapping would be created. 
+        * BF community itself is divided on what $1 means, especially in the context of works and expressions. That's the difference between SVDE and LC BIBFRAME. 
+    * As for Wikidata: perhaps some effort should be put into registering RDA entities and properties in Wikidata. 
+        * After registration: analyses then statements: for example, RDA E is a sub-class  of some Wikidata class.
+        * There's a strong foundation for success here: CIDOC-CRM is influential in Wikidata, and CIDOC-CRM has a close relationship with LRM. 
+    * Noteworthy: there are several instances of expressions in VIAF, sometimes with accompanyng work links. 
+        * derived from name-title authorities?
+* That seems like plenty of feedback on 7XX with analytic entries
+* However, concerning the table: Theo agrees it is a good idea.
+    * Laura commented in the 7XX Work Party notes that beside columns for the relator term and code, a column for the three types of agents (person, corp body, family).
+    * There is an alignment between the MARC relator codes and the unconstrained RDA properties in the registry. There is also a map between the unconstrained and constrained RDA elements. Both should be reasonably up to date.  So run a 2 stage process.
+        * We don't know what entities the relators refer to, so the mapping was between relators and unconstrained properties.
+
+
+    
+## NOTES NOT YET COMPLETE; LEFT OFF HERE; WILL FINISH SOON. --Theo
+
+
 ## 535 Mapping (40 minutes)
 > *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
 > *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
 > *See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*  
 ## Action items
+* 7XX team will continue mapping the 7XX
+* Ebe will start a lookup table matching relator terms and relationship designators with RDA elements
+* Theo should also create what he thinks such a table would look like and compare to 7XX team's version
+
+
+
+
 # November 1, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Theo, Crystal, Sita, Junghae, Laura, Jian, Ebe, Benjamin, Sofia <br>
