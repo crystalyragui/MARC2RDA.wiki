@@ -11,7 +11,7 @@
 ## Aggregates Feedback Request (Benjamin) (20 minutes)
 * *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
 * *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
-## Meeting discussion included the following:
+# Meeting discussion included the following:
 * There has been significant response in discussion 180; take a look!
 * Benjamin and the Sinopia profile team are working on templates for describing aggregates.
 * Discussion 180 starts with 6 questions about their five options for describing the 3 types of aggregates.
@@ -100,21 +100,44 @@
     * There is an alignment between the MARC relator codes and the unconstrained RDA properties in the registry. There is also a map between the unconstrained and constrained RDA elements. Both should be reasonably up to date.  So run a 2 stage process.
         * We don't know what entities the relators refer to, so the mapping was between relators and unconstrained properties.
 
-
-    
-## NOTES NOT YET COMPLETE; LEFT OFF HERE; WILL FINISH SOON. --Theo
-
-
 ## 535 Mapping (40 minutes)
 > *See [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)*  
 > *See [field spec](https://www.loc.gov/marc/bibliographic/bd535.html)*  
 > *See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)*  
+
+* Usually a MARC record describes, for the most part, a manifestation that the cataloging institution has; if there's a 533, that changes everything, because most of the fields in the record are no longer describing the thing the institution has, which is, say, a microform; instead, a record for the original was cloned and a note slapped-in about the microform. That means the manifestation we mint for the microform probably cannot make use of the 245 field, the 260, etc., but has to depend on the contents of the 533 field. It changes the mapping practice and is challenging.
+
+* In issue 207 regarding MARC 533, Laura added a link to to "LC-PCC PS for 1.11: Facsimiles and Reproductions, October 23, 2014," which provides some guidance on where, in the MARC record, to describe the original or the reproduction. 
+    * It's going to be challenging to pick apart what MARC field describes what RDA entity.
+    * There are millions of MARC records (largely by vendors) that describe their specific reproduction using a MARC 533. Like think about microfilm sets alone.
+    * Mapping will require endless conditions and alternative mappings for each field when 533 is present
+    * Maybe there's a way to send some of the resulting RDA entities down a special path, like flag them somehow
+    * Or do we need special pipelines for the transform?
+    * Or maybe post-procssing will be our best bet
+* So there's a 533; we'll have 2 manifestations, one for the original and one for the reproduction; our challenge is to figure out what in the MARC record goes where in those manifestation (and possibly related entities) descriptions.
+* Proposed: "Naked IRI": a waystation between more important links. 
+    * However, naked IRIs cannot exist: there has to be statement(s) saying someting about it
+        * So: what entities are we talking about? What class(es)? 
+* In our case we end up with 2 entities, one manifestation each for the reproduction and the original. Agreed.
+* What subfield do we attach with what entity?
+    * Description set describing each manifestation will be based on conditional relations between different 5XX elements. 
+* Let's think of this as a two-stage process and that we're in an evolutionary process: we contribute IRIs now to an expanding interconnected global graph, including naked IRIs; later, as another stage, the graph expands
+    * Naked IRIs will get closed (someone will make statements using that IRI as the subject)
+    * we build things up, we make contributions, it expands as expected by the open world assumption, nothing is fixed
+    * part of the evolution: AI processes: it's likely to be routine to match 2-3 billion IRIs at the blink of an eye
+    * best to lose any fear of naked IRIs
+
+
+## Notes still not complete; one more block to go; left off here --TG 11/21
+
+ 
+
+
 ## Action items
 * 7XX team will continue mapping the 7XX
 * Ebe will start a lookup table matching relator terms and relationship designators with RDA elements
 * Theo should also create what he thinks such a table would look like and compare to 7XX team's version
-
-
+  
 
 
 # November 1, 2023 8:00am - 9:30am PDT
