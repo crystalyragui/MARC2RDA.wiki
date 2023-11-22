@@ -1,6 +1,6 @@
 # November 22, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** Crystal Yragui, Sofia Zapounidou, Adam Schiff, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Laura Akerman, Pengyan Sun, Theo Gerontakos, Benjamin Riesenberg<br>
+**Present:** Crystal Yragui, Sofia Zapounidou, Adam Schiff, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Laura Akerman, Pengyan Sun, Theo Gerontakos, Benjamin Riesenberg, Deborah Fritz<br>
 **Notes:** Benjamin Riesenberg<br>
 **Time:** Ebe Kartus<br>
 
