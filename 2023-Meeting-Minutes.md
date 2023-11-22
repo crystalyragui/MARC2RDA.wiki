@@ -1,3 +1,34 @@
+# November 21, 2023 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)
+**Present:** <br>
+**Notes:** <br>
+**Time:** <br>
+## Roles/Agenda Review (5)
+## Announcements (5)
+## BSR Milestone Adjustments (10)
+* From Laura: "there are only about 60 tags (not counting tasks) that are not obsolete and not in the holdings 8xx range (except for 856 which we must map).  If we decided to delay those 8xx holdings range tabs to another phase of the project, we’re getting closer.  My mental math says there are 113 other BSR tags in various stages including completion. "
+* **Proposal:** Move obsolete and 8XX range aside from 856 to another milestone to make "MVP" BSR mapping goal clearer and closer. Will also help with prioritizing/choosing new tags. 
+## 533 Mapping Update (15)
+*See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/207)*
+## Aggregates (60)
+* *See [Aggregates20231120 Google Drive Folder for today's discussion](https://drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X?usp=sharing)*
+* *See [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354)* (Points to RDA-MAPs repository discussion comment)
+* *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180)*
+### Initial source file and processing steps
+### Pattern matching and results (in process, beginning with collection aggregates)
+* [.txt files](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQlptpAfnD$) with
+    * Statistics
+    * Pattern match logic
+    * Full MARC records found
+* Mapping possibilities
+* Questions re: 
+    * pattern matching logic
+    * mapping possibilities
+### How to track and manage the process
+### Lists of terms indicating aggregates (beginning with collection aggregates): see [Term Lists folder](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1uLqfu-YxhlBUC2jD0heZs-c8w24CXXB3__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQltAS0KU_$)
+* Methodology
+* Additions, problem terms
+* Sources of additional lists
 # November 15, 2023 [NO MEETING]
 # November 8, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
@@ -7,7 +38,6 @@
 ## Roles/Agenda Review (5)
 ## Announcements (5)
 * None!
-
 ## Aggregates Feedback Request (Benjamin) (20 minutes)
 * *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
 * *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
