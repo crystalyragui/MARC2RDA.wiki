@@ -1,35 +1,85 @@
-# November 21, 2023 
+# November 22, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+**Present:** Crystal Yragui, Sofia Zapounidou, Adam Schiff, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Laura Akerman, Pengyan Sun, Theo Gerontakos, Benjamin Riesenberg<br>
+**Notes:** Benjamin Riesenberg<br>
+**Time:** Ebe Kartus<br>
+
 ## Roles/Agenda Review (5)
+
 ## Announcements (5)
+- Interest from National Library of Belgium in the project, interest in whether we will be clustering WEMI entities
+- Theo meeting with NEH to determine whether the MARC2RDA application can go to the next phase; if the grant application goes to a further stage Theo will be asking for letters of support
+- New student employee, Penny Sun, will be working on this project 
+
 ## BSR Milestone Adjustments (10)
-* From Laura: "there are only about 60 tags (not counting tasks) that are not obsolete and not in the holdings 8xx range (except for 856 which we must map).  If we decided to delay those 8xx holdings range tabs to another phase of the project, we’re getting closer.  My mental math says there are 113 other BSR tags in various stages including completion. "
-* **Proposal:** Move obsolete and 8XX range aside from 856 to another milestone to make "MVP" BSR mapping goal clearer and closer. Will also help with prioritizing/choosing new tags. 
+> * From Laura: "there are only about 60 tags (not counting tasks) that are not obsolete and not in the holdings 8xx range (except for 856 which we must map).  If we decided to delay those 8xx holdings range tabs to another phase of the project, we’re getting closer.  My mental math says there are 113 other BSR tags in various stages including completion. "
+📢 **Proposal:** Move obsolete and 8XX range aside from 856 to another milestone to make "MVP" BSR mapping goal clearer and closer. Will also help with prioritizing/choosing new tags.   
+
+- No objections, this will be carried out
+- We should discuss the deadline for phase 1, if we get a thumbs-up on our grant proposal let's discuss this 
+
 ## 533 Mapping Update (15)
-*See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/207)*
+*See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/207), see [MARC 533 spec](https://www.loc.gov/marc/bibliographic/bd533.html)*   
+
+- "If you can't determine whether something is published or not (...) the properties in RDA for publication statement and subproperties and so forth, have really been split into published or unpublished, so you have to pick one"
+	- Yes, there's a binary categorization which splits manifestations which are manufactured artisanally vs. ones manufactured industrially/mechanically; artisanal manifestations generally have only one item, industrial generally many items (of course there are edge cases)
+	- Likewise for reproductions, an artisanal reproduction is considered to be a 'copy' (not identical, not a reproduction)
+	- Is the definition of publishing, "making a mechanical reproduction"? Yes, drifting that way
+	- The means of production is a large influence on *how* manifestations are described
+	- Generally for conversion we may go with RDA properties which are associated with industrial/mechanical production 
+- Marker in 040 may indicate whether something is print-on-demand or photocopy... this may be used for conditional mappings 
+
 ## Aggregates (60)
-* *See [Aggregates20231120 Google Drive Folder for today's discussion](https://drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X?usp=sharing)*
-* *See [Aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354)* (Points to RDA-MAPs repository discussion comment)
-* *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180)*
-### Initial source file and processing steps
-### Pattern matching and results (in process, beginning with collection aggregates)
-* [.txt files](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQlptpAfnD$) with
-    * Statistics
-    * Pattern match logic
-    * Full MARC records found
-* Mapping possibilities
-* Questions re: 
-    * pattern matching logic
-    * mapping possibilities
-### How to track and manage the process
-### Lists of terms indicating aggregates (beginning with collection aggregates): see [Term Lists folder](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1uLqfu-YxhlBUC2jD0heZs-c8w24CXXB3__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQltAS0KU_$)
-* Methodology
-* Additions, problem terms
-* Sources of additional lists
-# November 15, 2023 [NO MEETING]
+> *See [Aggregates20231120 Google Drive Folder for today's discussion](https://drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X?usp=sharing)*  
+> *See [MARC2RDA aggregates discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/354)*  
+> *See [RDA-Maps Repository aggregates discussion](https://github.com/uwlib-cams/sinopia_maps/discussions/180)*  
+
+- At Natn'l Library of Greece, we are thinking in terms of providing guidance for *one scenario per type of aggregate*
+- We are also planning to create a local field, don't know which yet, probably 339, to explicitly state what kind of aggregate it is
+- Note that for RDA/RDF we understand 'category of work' to be the element for use in stating the kind of aggregate
+- Gordon discussed the need for communities to identify practices for how to indicate a type of aggregate, RDA won't provide guidance on this
+- An idea is to use an element on the manifestation to provide the kind of aggregate, perhaps a more narrow element specifically for indicating kind of aggregate - 📝 note that the current thinking for using <aggregating work> has category of work <RDA Terms parallel, augmentation, or collection aggregate> did not meet acceptance from the group
+- Thinking about options for kinds of aggregates:
+	- A collection aggregate can be augmented, for example, there's an awful lot of crossover
+	- So the 'options' currently published in guidance should guide and inform, but not be blindly followed
+- Basically--***basically***--3 options for describing aggregates:
+	- Aggregating work only
+	- Aggregated work(s) only 
+	- BOTH aggregating and aggregated works
+- Thus pinning down specific options to follow is tricky! 
+- Deborah presents on aggregates material - see [resources and outline below](#resources-on-aggregates-provided-outline-for-df-comments)
+	- A process for filtering out diachronic works and other out-of-scope records
+	- Discussed specific pattern matching for collection aggregates
+- Why not use 'work manifested'?
+	- It is my hope that you will be able to identify an an expression adequately, and describe an expression which is manifested, but if you can't you could fall back on the aggregated work only and use 'work manifested'
+- ❓ What is the difference between an aggregator and a compiler? Which to relate to from the aggregating work?? 📢 **Use *aggregator*, not compiler, to relate to the person who made the plan to aggregate expressions**.
+	- Does 'edited by' mean that that person made the decisions to aggregate expressions of works? Maybe, not necessarily.
+
+### From the chat, on aggregating expressions 
+> - Don’t we HAVE to mint aggregating expression in order to use the aggregates relationship
+> - Only when we want to use the aggregates relationship
+> - It is a shortcut element, and is only useful when an aggregate manifestation is issued in multiple formats.
+> - So then, we don't need an aggregating expression unless we are describing both the aggregating work and one or more aggregated works?
+> - Correct - Deborah and I advise to forget the aggregating expression in the context of the transform (...) I meant you don't need the aggregating expression at all.
+
+### Resources on aggregates, provided outline for DF comments
+-  Initial source file and processing steps\* (\*Deborah displayed a document detailing processing steps during the meeting, this document is not available at this time)
+-  Pattern matching and results (in process, beginning with collection aggregates)
+	- [.txt files](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/12w34p-0FztfyLQsY2afNudMJCvAH9-5X__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQlptpAfnD$) with
+		- Statistics
+		- Pattern match logic
+		- Full MARC records found
+	- Mapping possibilities
+	- Questions re: 
+		- pattern matching logic
+		- mapping possibilities
+- How to track and manage the process
+- Lists of terms indicating aggregates (beginning with collection aggregates): 
+	- *see [Term Lists folder](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1uLqfu-YxhlBUC2jD0heZs-c8w24CXXB3__;!!K-Hz7m0Vt54!n1kZ2y3YyB5Rc6-3rwWo5FsF16EFceeIKw-NJsoijtmVrXrV34NZYQeRCqjFHuspdnjmUyABK6vQltAS0KU_$)*  
+- Methodology
+- Additions, problem terms
+- Sources of additional lists
+
 
 # November 8, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
