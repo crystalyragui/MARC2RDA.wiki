@@ -30,6 +30,7 @@
 * Additions, problem terms
 * Sources of additional lists
 # November 15, 2023 [NO MEETING]
+
 # November 8, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:**  Benjamin Riesenberg, Theo Gerontakos, Junghae Lee, Crystal Yragui, Gordon Dunsire, Sita Bhagwandin, Jian Lee, Ebe Kartus, Laura Akerman<br>
@@ -38,6 +39,7 @@
 ## Roles/Agenda Review (5)
 ## Announcements (5)
 * None!
+
 ## Aggregates Feedback Request (Benjamin) (20 minutes)
 * *See [RDA-Maps Repository discussion comment](https://github.com/uwlib-cams/sinopia_maps/discussions/180#discussioncomment-7493204)*
 * *See [Aggregates discussion comment](https://github.com/uwlib-cams/MARC2RDA/discussions/354#discussioncomment-7493217)* (Points to RDA-MAPs repository discussion comment)
@@ -156,19 +158,34 @@
     * we build things up, we make contributions, it expands as expected by the open world assumption, nothing is fixed
     * part of the evolution: AI processes: it's likely to be routine to match 2-3 billion IRIs at the blink of an eye
     * best to lose any fear of naked IRIs
-
-
-## Notes still not complete; one more block to go; left off here --TG 11/21
-
- 
-
+* We need an efficient way to map 533 (and, therefore, 535) without exploding our mappings.
+    * Sift the record for subfields describing the original with its IRI
+    * Any subfields relating to the item reproduced need to be part of the description for the reproduction
+    * We have to keep track of which is which in the processing
+        * this goes all the way up to processing the 008
+    * Just get it in the spreadsheet and we can get it in the code
+        * However, 533/535 will affect much more than we might have originally thought
+            * Therefore conditions will have to appear in other spreadsheets, not just those for 533/535
+    * Propsed: some kind of variable (or function) to handle descriptions that involve reproductions.
+        * Can't process everything at once; either that or postprocess incorrectly processed records 
+        * XSLT modes might be able to handle it
+* A lot of libraries are following the [provider-neutral guidelines (https://www.oclc.org/bibformats/en/specialcataloging.html) and describe a reproduction with a record almost exactly like the original except there's a 533 stating only that it's a reproduction without any information about the reproduction
+    * This is another complexity we'll have to account for
+* For 535 with ind1=1, mint some manifestations, then run a first pass at this mapping with descriptions minimal featuring the RDA element isReproductionOf; when ind1=2, use some other property (like has equivalent manifestation) to represent the relationship between the original and the reproduction
+    * if there's a 533, then the description in the MARC record is going to be a description of the original
+    * Choice:
+        * do the above now, with minimal descriptions, and fine-tune it later (like add modes to the XSLT) 
+            * we'll look at some data, discuss it, then make adjustments
+        * do the detailed work now, if we think it will save time
+* The reproduction reproduces an item; may require the use of "is reproduction of item of." Location is of the item. Item needs to be minted. Depending on indicator, associate location with either the holder of the original or the holder of a reproduction.
+    * There's a special case, in the MARC specification at field 533, for mixed materials (materials under archival and manuscript control). Something else to take into account.
+* At the meeting, the document ["535 & 533 Sketches"](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing) was updated at this point.
+* phase 2: do we have to go back to the MARC data after we process it? (note taker's note: no, Theo misunderstood what Crystal meant by a two-phase approach; Crystal meant we would adjust the XSLT after we review the first pass, not re-use the original XSLT then process the MARC data a second time; Crystal's idea is good, and it maintains Theo's hope that we'd process the mARC and then nec=ver see it again).
 
 ## Action items
 * 7XX team will continue mapping the 7XX
 * Ebe will start a lookup table matching relator terms and relationship designators with RDA elements
 * Theo should also create what he thinks such a table would look like and compare to 7XX team's version
-  
-
 
 # November 1, 2023 8:00am - 9:30am PDT
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20230823T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
