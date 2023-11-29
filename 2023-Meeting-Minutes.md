@@ -6,6 +6,7 @@
 ## Roles/Agenda Review
 ## Announcements
 * Grant update
+* Penny and Crystal met twice and did a first pass on the 034 mapping. Penny is doing great!
 ## Aggregates
 * Deborah's [document](https://docs.google.com/document/d/1rOo8nHSsVs7VV4nNDt-ZX9b7lbbZLSCR/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) from last week (work in progress, not for external sharing)
 ### Collection terms
