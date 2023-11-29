@@ -1,3 +1,23 @@
+# November 29, 2023 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**Present:** <br>
+**Notes:** <br>
+**Time:** <br>
+## Roles/Agenda Review
+## Announcements
+* Grant update
+## Aggregates
+* Deborah's [document](https://docs.google.com/document/d/1rOo8nHSsVs7VV4nNDt-ZX9b7lbbZLSCR/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) from last week (work in progress, not for external sharing)
+### Collection terms
+* Deborah seeking feedback on collection terms that indicate that a collection aggregate is being described. 
+* Terms that are:
+    * Conventional collective titles in 240
+        * non-musical collections [ListTextsCCT.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/104FMa0V1tkx0dnDHZu9BPQafgBa1jUfP/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoWD0-KIZ$)
+        * musical collections [ListMusicCCT.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1Fr7FrAgcVsm4FvGwJd-kUnzkeLzsoyrb/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoTCCt7ms$)
+        * possible collection terms in 245$b [List245bCollectionTerms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1tLw87wf2dfDM0QN7ZNYEKPkshw1e61X_/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoQFvOgXO$) or 246$c [List245cCollectionTerms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1MZqJ7yKc3cJ7PzDW7_cTS1hqV4kUoEGN/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoWulMxkJ$)
+        * collection terms from LCGFT in 6XX$a [List6XXaLCGFTterms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1s5RKII1PAARz5lPKNE9lOSLkPm21Tq1E/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoZUEnLxo$)
+## Action items
+
 # November 22, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Crystal Yragui, Sofia Zapounidou, Adam Schiff, Sita Bhagwandin, Ebe Kartus, Gordon Dunsire, Laura Akerman, Pengyan Sun, Theo Gerontakos, Benjamin Riesenberg, Deborah Fritz<br>
