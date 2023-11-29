@@ -13,7 +13,7 @@
 
 ## Aggregates
 > See [TransformingAggregates.20231128](https://docs.google.com/document/d/1rOo8nHSsVs7VV4nNDt-ZX9b7lbbZLSCR/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) from last week (work in progress, not for external sharing)  
-> See [TransformingAggregates.20231129](https://docs.google.com/document/d/1wFB7QlVwCk_qwb1Eot_Fj1Y8zCgoWIuS/edit?usp=sharing&ouid=103235126934628753338&rtpof=true&sd=true)
+> See [TransformingAggregates.20231129](https://docs.google.com/document/d/1wFB7QlVwCk_qwb1Eot_Fj1Y8zCgoWIuS/edit?usp=sharing&ouid=103235126934628753338&rtpof=true&sd=true) (work in progress, ask Deborah regarding sharing)
 
 - QUESTION: RDA guidance on aggregates seems fuzzy on whether an aggregating expression is needed -- is this needed to use the 'aggregates' element? It seems that an aggregate manifestation is needed, it seems that some work properties are needed... what is needed?
 	- Once you know you have an aggregate manifestation, you'll always describe this. Your next decision is whether to describe the aggregating work, and possibly the aggregating expression, but only aggregating expression if you need an 'aggregates' relationship to one of the aggregated expressions. You'd only need this relationship if the aggregating work (the exact same plan!) is in more than one manifestation! This would allow for linking the aggregating expressions to more than one manifestation -- an example is paperback/hardback.
