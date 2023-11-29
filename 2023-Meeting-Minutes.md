@@ -1,15 +1,60 @@
 # November 29, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+**Present:** Benjamin Riesenberg, Crystal Yragui, Deborah Fritz, Laura Akerman, Adam Schiff, Ebe Kartus, Gordon Dunsire, Junghae Lee, Pengyan Sun, Sita Bhagwandin<br>
+**Notes:** Benjamin Riesenberg<br>
+**Time:** Crystal Yragui<br>
+
 ## Roles/Agenda Review
+
 ## Announcements
 * Grant update
 * Penny and Crystal met twice and did a first pass on the 034 mapping. Penny is doing great!
 * Crystal is onboarding another student, Cypress Payne, today
+
 ## Aggregates
-* Deborah's [document](https://docs.google.com/document/d/1rOo8nHSsVs7VV4nNDt-ZX9b7lbbZLSCR/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) from last week (work in progress, not for external sharing)
+> See [TransformingAggregates.20231128](https://docs.google.com/document/d/1rOo8nHSsVs7VV4nNDt-ZX9b7lbbZLSCR/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) from last week (work in progress, not for external sharing)  
+> See [TransformingAggregates.20231129](https://docs.google.com/document/d/1wFB7QlVwCk_qwb1Eot_Fj1Y8zCgoWIuS/edit?usp=sharing&ouid=103235126934628753338&rtpof=true&sd=true)
+
+- QUESTION: RDA guidance on aggregates seems fuzzy on whether an aggregating expression is needed -- is this needed to use the 'aggregates' element? It seems that an aggregate manifestation is needed, it seems that some work properties are needed... what is needed?
+	- Once you know you have an aggregate manifestation, you'll always describe this. Your next decision is whether to describe the aggregating work, and possibly the aggregating expression, but only aggregating expression if you need an 'aggregates' relationship to one of the aggregated expressions. You'd only need this relationship if the aggregating work (the exact same plan!) is in more than one manifestation! This would allow for linking the aggregating expressions to more than one manifestation -- an example is paperback/hardback.
+	- How are aggregated expressions related to aggregate manifestation? Standard relationship, 'expression manifested'... same as for relating aggregating expression to aggregate manifestation
+- QUESTION: When is it necessary to describe an aggregating work? Only describe when needed? For example, when the subject of another work?
+	- Not always. 
+	- Three options: 
+		1. Aggregating work only - for example a collection of 100 poems
+		2. Aggregating work and aggregated works that I think are useful (and aggregated expressions) - aggregated works might appear in another manifestation
+		3. Only aggregated works - for example Emma with an introduction - I'll add supplementary content for the manifestation description - another use case here is a manifestation with a limited number of aggregated works - "nobody cares about the aggregating work, let's just describe the aggregated works"
+	- There are really only three decisions -- aggrega**ting** only, aggrega**ted** only, or **both**
+	- "It is simple once you know it"
+- Do we really need the aggregated expressions? Couldn't we just describe aggregated works?
+	- Well, you could skip it if you think there's only ever going to be *one* expression of this work...
+	- It's the same reason we describe expressions at all 
+- ☝ Request: Please review the lists for Conventional Collective Titles (CCT) - see [additional details below](#collection-terms)
+	- *Do you have any terms we could add to the lists; do you know of any other sources for these terms?*
+		- Seems to be missing some terms, for example 'posters'
+		- Yes, please just add to the list 
+	- *Do you have any questions about the suitability of any of the terms in the lists?*
+- Why start with collections? Attempting to eliminate everything that is an aggregate until you're left with only records which are for single expressions. 
+- Another question: 
+
+> What should AAPs for aggregating works be?
+> - Title of work only + usual qualifiers
+> - Title of work + Name of single creator of aggregated works as qualifier + other usual qualifiers?
+> - Name of single creator of aggregated works + Title of work?
+> - Name and CCT
+>    - Use authorized access point for work group instead
+
+- ☝ Please also see lists of collection terms - see [additional details below](#collection-terms), more on collection terms:
+	- Is a 'bibliography' always an aggregate?
+	- Is a 'compendium' always an aggregate? 'Genealogy'? Concordance? Dictionary? Index? ...
+- LCGFT could also help find aggregates 
+	- Not safe (with 6xx) - most could be assigned to individual expressions
+	- Some expressions - 'Literature' should only be assigned to collections, for example
+	- OK, so LCGFT should be combined with other markers to determine status as aggregate 
+- Aside: Need to be careful about which subjects apply to the aggregating work vs. those which apply to aggregated works 
+	- Good news is that all subjects could be applied to aggregating work 
+	- But, subject headings that can be applied to aggregated are limited 
+
 ### Collection terms
 * Deborah seeking feedback on collection terms that indicate that a collection aggregate is being described. 
 * Terms that are:
@@ -18,6 +63,7 @@
         * musical collections [ListMusicCCT.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1Fr7FrAgcVsm4FvGwJd-kUnzkeLzsoyrb/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoTCCt7ms$)
         * possible collection terms in 245$b [List245bCollectionTerms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1tLw87wf2dfDM0QN7ZNYEKPkshw1e61X_/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoQFvOgXO$) or 246$c [List245cCollectionTerms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1MZqJ7yKc3cJ7PzDW7_cTS1hqV4kUoEGN/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoWulMxkJ$)
         * collection terms from LCGFT in 6XX$a [List6XXaLCGFTterms.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1s5RKII1PAARz5lPKNE9lOSLkPm21Tq1E/view?usp=drive_link__;!!K-Hz7m0Vt54!hdvPk50RhG1ebLftAspzxe6M2LLFq6qhkuiDsUhirGc3pHzAK9EuvdvAxT8iBj3pNUcN9SCEzC7ZoZUEnLxo$)
+
 ## Action items
 
 # November 22, 2023 
