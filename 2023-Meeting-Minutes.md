@@ -13,6 +13,7 @@
 and options for describing their embodied expressions/works and related agents](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 
 ## Action items
+* Next week: Continue aggregates and re-start 535 mapping discussions
 
 # November 29, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
