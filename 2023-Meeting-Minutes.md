@@ -1,19 +1,60 @@
 # December 6, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
-**Present:**<br>
-**Notes:**<br>
-**Time:**<br>
-## Roles/Agenda Review
+**Present:** Benjamin Riesenberg, Crystal Yragui, Laura Akerman, Adam Schiff, Deborah Fritz, Laura Akerman, Adam Schiff, Ebe Kartus, Jian Ping Lee, Junghae Lee, Pengyan Sun, Sita Bhagwandin, Sofia Zapounidou<br>
+**Notes:** Benjamin Riesenberg<br>
+**Time:** Benjamin Riesenberg<br>
 
 ## Announcements
 * Cypress started onboarding last week, will work on mapping and start meeting with Theo about the transform in January
 
 ## Aggregates
-* [Aggregate manifestations 
-and options for describing their embodied expressions/works and related agents](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+*See [Aggregate manifestations 
+and options for describing their embodied expressions/works and related agents](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)*  
+
+- Orientation to slides:
+	- In these slides, I used some items with interesting titles; we should probably touch on titles for aggregates later
+	- Might also be useful to find MARC for the examples in the slides, and test the transform on those records to see if it matches what I outline here
+	- I use the term expression/work for when I refer to both an RDA Work and RDA Expression
+	- I include notes in these slides to explain what I'm doing, but the notes don't include the relationships, those are in the diagram
+	- Bear in mind that the diagramming in slides linked above indicates how resources might be described newly--looking at the resource and creating relationships, what we will be able to do transforming from MARC may differ 
+
+- Emma: I call it a "single-expression manifestation", some people call it a "non-aggregate manifestation"
+- I said there were three basic options earlier, in slide 4 I present *three and a half options*
+	- You wouldn't bother to describe the aggregating expression unless you suspect that there may be more than one aggregate manifestation *of that same aggregating expression* (paperback/hardback example applies here?)
+- Understanding FRBR: Collection with 13 aggregated (collected) expressions/works
+	- My decision here was to describe *only* the aggregating work, I think this is what people will look for, that there are some subject headings that only apply to the aggregating work
+	- Brief discussion of 'editor' in RDA, this is an expression-level relationship
+- Who is the aggregator!? Humans can look at a piece and come to a conclusion--"OK, this editor is the aggregator" but how could a machine do this?
+	- Unless there is a clear distinction such as 'aggregator' in `$e` (relator term) for example, doesn't seem feasible to assign aggregator relationship at the work level based on information in a manifestation such as "Edited by Jane Smith" etc.
+	- A role as aggregator may be made clear by reading an introduction, etc., but the group doesn't expect this relationship to be made clear in a way clear for machine-processing in MARC (note also that `$e` may also contain 'compiler' which is intended to mean 'aggregator', but now means something different in Official RDA!)
+	- From chat: "A typical example is proceedings. Editors are definitely NOT the aggregators (...) But in journals, editors are the aggregators."
+- QUESTION: Is an editor a contributor to the text?
+	- Editor is an expression-level role, if we know that the resource is text then they are editing text 
+	- If we know that an aggregated expression was edited by someone, we can assign 'contributor person of text' (manifestation level) - 'contributor person to aggregate' is another, more generalized option, also at the manifestation level
+	- NOTE that it was decided to use element label 'contributor person to aggregate' *not* 'contributor person to manifestation' to make it clear that the element is for aggregate
+	- See also 'contributor person of text'
+- DISCUSSION OF [MARC TAG 075](https://www.loc.gov/marc/authority/ad075.html) - category of entity 
+	- PCC developing a vocab for use in the tag, based on list used by German Natn'l Library
+- A non-text: Speechless: The Instrumental Bruce Cockburn
+- If you know something is aggregate, is it invalid to ignore this and describe it as a non-aggregate?
+	- You could not mention all of the augmenting stuff (liner notes and the like), and end up with something that looks like a non-aggregate manifestation, but don't say that (in the non-text example) Cockburn is the *aggregator*! (did he put together the photos and liner notes!? we can still give him as 'related person of (aggregating) work')
+	- The only way to pick up a *specific* relationship to Cockburn is in a relationship to an *aggregated* work (a song)
+- English Prose: Many many aggregated works, but only nine authors
+- Two aggregate manifestations for *Sense and Sensibility, Emma, and Persuation* ...
+	- A different manifestation of the same content, but nothing about the relationship between the two 
+	- + Another rendering, utilizing an aggregating expression... 
+- Parallel expressions: Beckett - Waiting for Godot
+	- "NOTE no shortcut to link author of introduction to the aggregating work or aggregating expression" - *Wait! What about related person of work??* Yes, OK, that makes sense. 
+
+### Interesting 👀 from the chat
+> it would be so great if we got rid of 100 for records coded rda  
+> It can be done. There is nothing in MARC to say that you need a main entry (1XX). Yes you will need to have the first indicator as 0 in the 245  
+> I really like this idea, Ebe! I do not think that I could ever persuade our cataloguers, though...  
+> (...) we are on the cusp of making that decision. We are still discussing it as it will have major ramifications for our National Bibliography. If we do end up going this way then that is how the cataloguers will need to catalogue. I see this decision as moving away for having nothing more than a card catalogue in the cloud
 
 ## Action items
 * Next week: Continue aggregates and re-start 535 mapping discussions
+
 
 # November 29, 2023 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
