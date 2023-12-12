@@ -1,7 +1,27 @@
+
 # December 13, 2023
-* Classification numbers
-* Aggregates
-* 535
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Notes:** <br>
+**Time:** <br>
+## Announcements (5)
+## Meeting recordings (5)
+* Proposal: Keep them all in Google Drive without deleting until we run up against storage limits (could take more than 3 years based on current file sizes), then re-evaluate and store them locally at UW on OneDrive so they can be retrieved when needed
+## Classification numbers (10)
+* [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+## Aggregates (40)
+* [DescribingAggregates.TransformExamples.202312012.pptx](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+### Topics:
+- The identified entities and RDA description choices in the examples covered last week
+- MARC records found for those examples
+- Identifying makers found in those MARC records
+- The RDA entities that can be pulled from those MARC records and the elements that can be mapped for those entities, along with short forms of the mapping logic for those elements
+## 535 Mapping (30)
+* [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)
+* [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)
+* [sketch document](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)
+## Action items
 # December 6, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Benjamin Riesenberg, Crystal Yragui, Laura Akerman, Adam Schiff, Deborah Fritz, Laura Akerman, Adam Schiff, Ebe Kartus, Jian Ping Lee, Junghae Lee, Pengyan Sun, Sita Bhagwandin, Sofia Zapounidou<br>
