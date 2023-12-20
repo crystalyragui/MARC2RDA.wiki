@@ -16,6 +16,8 @@
 * Where to track questions
     * The existing [Aggregates](https:/github.com/uwlib-cams/MARC2RDA/discussions/354) discussion?
     * A new discussion for each question?
+        * :loudspeaker: Decision: We will add discussions for each aggregates question, and track them using a new label for questions about aggregates. 
+        * [Sample discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/435)
     * The [Decisions Index](https:/github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) for tracking decisions + link to relevant discussion
 * When should we discuss questions that have already been raised: Immediately, later, start on some today?
 * Start on own transformation application profiles for:
