@@ -7,10 +7,26 @@
 ## Announcements (5)
 ## Aggregates (85)
 ### Presentation from Deborah
+* Examples from MARC records
+* Identification markers
+* Mapping element values
+* Questions that have come up in the process
 ### Questions for Deborah
 ### Moving forward with aggregates
-* Best vehicle for moving forward? Continue with discussions and decisions index?
-* Goals for project w/r/t aggregates: application profiles? mapping to a certain level? transformation pipeline?
+* Where to track questions
+    * The existing [Aggregates](https:/github.com/uwlib-cams/MARC2RDA/discussions/354) discussion?
+    * A new discussion for each question?
+    * The [Decisions Index](https:/github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) for tracking decisions + link to relevant discussion
+* When should we discuss questions that have already been raised: Immediately, later, start on some today?
+* Start on own transformation application profiles for:
+    * SES, e.g., AAPs; subject headings
+    * VES, e.g., Extent of manifestation
+* Special kinds of resource descriptions
+    * Aggregate manifestations
+    * Single expression manifestations
+    * Reproduction manifestations
+    * Collection manifestations
+    * Diachronic works embodied in any of those manifestations
 ## Action items
 # December 13, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
