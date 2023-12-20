@@ -1,10 +1,11 @@
 # December 20, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Notes:** <br>
-**Time:** <br>
+**Present: Crystal, Deborah, Adam, Benjamin, Laura, Sofia, Sita, Theo, Cypress, Junghae, Ebe, Jian**<br>
+**Notes: Theo** <br>
+**Time: Crystal** <br>
 ## Announcements (5)
+* No meeting next week. Happy Holidays!
 ## Aggregates (85)
 ### Presentation from Deborah
 * Examples from MARC records
