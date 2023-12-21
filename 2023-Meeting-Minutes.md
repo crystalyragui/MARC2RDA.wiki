@@ -31,17 +31,62 @@
     * Collection manifestations
     * Diachronic works embodied in any of those manifestations
 ## Action items
+
+
 # December 13, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Notes:** <br>
-**Time:** <br>
+**Present:** Junghae Theo Adam Penny Sita Gordon Crystal Laura Deborah Jian Sofia Ebe<br>
+**Notes:** Theo<br>
+**Time:** Ebe<br>
 ## Announcements (5)
+* Laura is largely finished with the 533 mapping, but needs consultation about 008 field to go further. There's a special subfield containing 008 values that need to be mapped appropriately; however, the logic of some of the 008 mappings could use some clarification or simplification; not the whole 008, just parts; not format-specific fields except for serial frequency.
+    * CY and LA exchanged email messages about this. Maybe complete that email exchange -- maybe Crystal could take a look. She already replied, she thinks.
+* Ebe sent a spreadsheet: National Library of New Zealand subgroup on aggregates produced a [document with guidance on aggregates](https://docs.google.com/spreadsheets/d/110f6Me_7GbRHxxRF8FoTgFbDlvCqWREpFJXcP0cjbrM/edit?usp=drive_link). OK to share with our group: Crystal posted to our Google Drive, "Non-Mapping Materials". However, there are still issues in the document under discussion; it's not ok to share outside this group.
+
 ## Meeting recordings (5)
 * Proposal: Keep them all in Google Drive without deleting until we run up against storage limits (could take more than 3 years based on current file sizes), then re-evaluate and store them locally at UW on OneDrive so they can be retrieved when needed
+    * :loudspeaker: AGREED; proposal accepted by group.
 ## Classification numbers (10)
-* [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+### [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+* Some clarification needed to assign classification mapping to Penny
+* We know: subject part of class number uses the RDA element hasSubject (rdaw:P10256)
+    * That gets weird for maps; non-subject stuff may go into $a
+* What are classification numbers?
+    * Identifiers for Manifestations? Identifiers for subjects?
+    * If you classify something, it will almost always be subject information. Sub-classifications can get complex. However, you capture a number as a string and bring it into relation with a Work.
+    * If you have a map, in the MARC 050, you enter a publication date in the $a.
+        * That's subject information: tells you the time period when that map was appropriate
+* Main problem: you don't know if the subject is an LRM entity (like a person) or a Nomen or Place unless you know the classificaion scheme. 
+    * So: determine the classification number, detect the scheme; the date is important; note that the meanings of subjects drift over the years, resulting in semantics drift of the same number. 
+    * So: what is the given classification about?
+        * It's an identifier, but for what? Place? Person? Manifestation? Work?
+            * RDA and LRM say it can be an identifier for anything
+            * LRM sidesteps the issue, saying any Work hasSubject with range=Res
+            * RDA closes the entities; range becomes RDA Entity; Place can be subject of Work
+                * RDA choice: 
+                    * no range; Dewey URI would work fine here
+                    * if entity type of value is known, use appropriate RDA element, like hasSubjectPerson (rdaw:P10261)
+                * RDA features a hierarchy of subjects, with hasSubject at the top
+* Mapping recommendation: use default hasSubject (rdaw:P10256) without concern for range; leave it to somebody else to do the semantic parsing
+    * this is in part due to the distinction between subject analysis and descriptive cataloging
+        * Remember Gordon addressed, in discussion 434, that RDA doesn't deal with subjects or classification
+    * So: WORK   hasSubject   "classification number as identifier/nomenString"  -OR-  WORK   hasSubject   <IRIforNumber>
+        * We would not mint a Nomen here
+        * And the classification scheme? That's data provenance.
+            * Contrast out treatment of ISBNs where we decided to mint Nomens
+                * ISBNs have their own Nomen scheme, with IRIs assigned
+                    * Remember there is a DOI template for ISBNs that generates IRIs for ISBNs
+            * So do we have to reify the statement?
+                * Perhaps; alternative: sub-divide the hasSubject relationship (which RDA will not do): in the transform use a property called something like hasDeweySubject od hasDdcClassificationNumber
+                    * UW Libraries did this as a cohort member of LD4P2
+        * We can't reasonable mint a Nomen for every classification number in every data store
+            * It would be about 9.5 Nomens for every 10 records; it's too much
+            * But the class numbers are very useful!
+* Discussion ends here; should be discussed asynchronously going forward
+
+###meetng notes incomplete; left off here
+
 ## Aggregates (40)
 * [DescribingAggregates.TransformExamples.202312012.pptx](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### Topics:
@@ -54,6 +99,7 @@
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)
 * [sketch document](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)
 ## Action items
+
 # December 6, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **Present:** Benjamin Riesenberg, Crystal Yragui, Laura Akerman, Adam Schiff, Deborah Fritz, Laura Akerman, Adam Schiff, Ebe Kartus, Jian Ping Lee, Junghae Lee, Pengyan Sun, Sita Bhagwandin, Sofia Zapounidou<br>
