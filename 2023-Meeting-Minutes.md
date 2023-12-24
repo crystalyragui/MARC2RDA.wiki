@@ -57,7 +57,7 @@
     * If you classify something, it will almost always be subject information. Sub-classifications can get complex. However, you capture a number as a string and bring it into relation with a Work.
     * If you have a map, in the MARC 050, you enter a publication date in the $a.
         * That's subject information: tells you the time period when that map was appropriate
-* Main problem: you don't know if the subject is an LRM entity (like a person) or a Nomen or Place unless you know the classificaion scheme. 
+* Main problem: you don't know if the subject is an LRM entity (like a person) or a Nomen or Place unless you know the classification scheme. 
     * So: determine the classification number, detect the scheme; the date is important; note that the meanings of subjects drift over the years, resulting in semantics drift of the same number. 
     * So: what is the given classification about?
         * It's an identifier, but for what? Place? Person? Manifestation? Work?
@@ -85,8 +85,6 @@
             * But the class numbers are very useful!
 * Discussion ends here; should be discussed asynchronously going forward
 
-###meetng notes incomplete; left off here
-
 ## Aggregates (40)
 * [DescribingAggregates.TransformExamples.202312012.pptx](https://docs.google.com/presentation/d/1ZEnfnYDm3Taje7xviF65RQYjQiUABEaz/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### Topics:
@@ -94,11 +92,60 @@
 - MARC records found for those examples
 - Identifying makers found in those MARC records
 - The RDA entities that can be pulled from those MARC records and the elements that can be mapped for those entities, along with short forms of the mapping logic for those elements
+### Meeting discussion included:
+* Can a meeting be an aggregator as a collective agent? Maybe, but it's not clear that a meeting can be a creator; if it were a creator, it would be an aggregator. Sofia and Deborah can discuss asynchronously.
+* Deborah's talk aimed to look over the entities from last week using a simplified ER diagram, in an effort to find markers of aggregates.
+* For the talk, it's best to look at the video; here are the highlights:
+    * 27:22. Single expression/manifestation + single expression/work + author; Emma / Jane Austen.
+        * absence of markers for aggregates informs us this is a single expression
+        * also discussed:
+            * expanded aggregate markers for the MARC 546 field (specifically, using the phrase "tete-beche")
+            * using MARC 260 for the RDA manifestation's publication information -- or does it have to be creatorOfManifestation?
+            * using MARC 006/06 for the RDA expression's contentTypeOfExpression
+            * using MARC 008/35-37 for the RDA expression's languageOfExpression (if two languages are not represented in the 041, or if it can be determined there is a single expression in more than one language)
+            * When deriving the subject of a work from the MARC 6XX, do we represent the source of the heading as part of the value of as part of the data provenance description?
+            * using MARC 100 for the RDA work's authorPerson -- is that possible? Can we determine it is actually an authorPerson and not merely a creatorPerson? Proposed: yes, if the LDR/06=a "Language material" (i.e. text).
+                * Maybe not; sometimes compilers are in the 100; sometimes artists are in the 100 for exhibition catalogs; HOWEVER, those examples are aggregates, not single expression manifestations. This may allow only a mapping to relatedPersonOfWork.
+                * Proposed: indeed, we can, if the resource is a unitary WEMI stack and a single creator, in which case we can determine that the creator is either an author or an artist (if work has a visual characteristic)
+                    * A lookup table could cover the main cases, like when author should be used instead of creator
+                    * Warning: there may be complication with children's picture books with no words but cataloged as text! (That's not uncommon.)
+            * Proposed: compile a list of the questionable aggregates; dictionaries, encylopedias, atlases, etc.
+            * Special cases of ... aggregates?
+                * Dictionaries
+                * Directories
+                * Gordon discusses this at 43:44, proposing a reliable pattern cannot be discerned for determining whether or not a "dictionary" or "directory" is an aggregate and what descriptive elements can be derived from a MARC record.  
+            * Proposed: RDA person names derived from the MARC 100 cannot be considered preferred names, but, rather, simply nameOfPerson
+                * If lookups can be performed, the string for a person (but not for expression or manifestations, and only sometimes for works) can be searched in selected data stores, like authority files, for a URI that points to a description that likely includes a preferred name; in this way, we can avoid performing authority control for persons
+* Of note:
+    * how Deborah formulated authorized access points (discussion required still about AAPs):
+        * Works: PToW + AP
+        * Expressions: AAPfW + CtoE + LoE
+            * The AAPfW need to be formulated before creating an AAPfE
+        * Manifestations: TP + NoP + DoP + CT
+        * Person: PNoP + DoB
+    * RDA does passes AAP SES's to the community; the SES can be revealed using data provenance (a topic for another day!)
+
 ## 535 Mapping (30)
 * [spreadsheet](https://docs.google.com/spreadsheets/d/1-BssS2LxE_Rb4EkAKQj6hm7z2sLdgUwm-HypSIdaeZk/edit?usp=sharing)
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/209)
-* [sketch document](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)
+* [sketch document](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing) containing some ideas on mapping and minting entities
+* Meeting discussion included:
+    * We need to determine if MARC 535 values are about the original or duplicate item, thereby minting an item (which, generally speaking, is minting an item using a MARC note field, which is often frowned upon as a rule); or are MARC 535 values noteOnManifestation and, as such, unstructured values.
+    * Group was polled: should we mint items MARC 535 values? Few votes for this. Should we just create manifestation notes? Almost everyone preferred notes.
+        * As usual, the RDA noteOnManifestation value should begin with boilerplate as means to differentiate from other such notes. In this case, something like what's in the MARC record: "Location of Originals Note" or "Location of Duplicates Note" (depending on the indicator). However, we need to determine the boilerplate for the full field, combined subfields, or individual subfields.
+    * Also raised: would we also mint entities for the custodians?
+    * Note: in the MARC specification, the 535 examples all feature a $3! That means specific parts only are expected to be reproduced.
+        * There's no point in minting for something we know very little about - or if the information is valid. The subfield $3 materials specified immediately means that it is not an exemplar of the (whole) manifestation being described.
+    * Perhaps what's most anticipated as the type of thing being described by a MARC 535: government reports and rare materials. So it shouldn't be a frequently-used field.
+    * How does minting an item and associating it with a custodian, possibly as another entity, serve users? Another related concern: how does having yet another manifestation note, among many such notes, serve the user?
+        * We can anticipate complaints about the many notes; particularly those notes that contain entity-to-entity relationship information (but corresponding entities were not produced as needed to express the relationships).
+    * Another question: why isn't this a note on item? Because items are not specified in any meaningful way except in text as part of a note. Similar to stating "with illustrations" using noteOnManifestation (as illustrations refer to expressions).
+        * 533 is used to create a manifestation description of the reproduction (not yet decided)
+        * Perhaps this helps to clarify how the note is indeed a note on manifestation: if 533 can be used for a manifestation description (which we have not yet decided to do) with a 535 location, then the description of this manifestation is based on the original described in the 535 that is held somewhere else.
+
 ## Action items
+* Put the 535 decision in the decisions index (Crystal)
+* Create next week's agenda dedicated to aggregates (Crystal)
 
 # December 6, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
