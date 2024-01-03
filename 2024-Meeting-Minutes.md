@@ -45,7 +45,7 @@
 - Serials are aggregates, so if phase two is aggregates, phase two would include serials
 
 ## Pick a tag to review as a group (45 minutes)
-> ***Let's look at the 533 for the rest of the meeting***
+> ***Let's look at the 533 for the rest of the meeting***  
 > See [533 reproduction note issue](https://github.com/uwlib-cams/MARC2RDA/issues/207), see [533 spreadsheet](https://docs.google.com/spreadsheets/d/1lbrcZwWM8GaKqn4l8Zytx0mDX1q9C2k3InhEsLtLDzY/edit?usp=sharing)\*
 
 \* *Restricted access*  
