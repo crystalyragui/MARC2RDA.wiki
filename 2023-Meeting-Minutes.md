@@ -7,29 +7,34 @@
 ## Announcements (5)
 * No meeting next week. Happy Holidays!
 ## Aggregates (85)
-### Presentation from Deborah
-* Examples from MARC records
-* Identification markers
-* Mapping element values
-* Questions that have come up in the process
-### Questions for Deborah
-### Moving forward with aggregates
-* Where to track questions
-    * The existing [Aggregates](https:/github.com/uwlib-cams/MARC2RDA/discussions/354) discussion?
-    * A new discussion for each question?
-        * :loudspeaker: Decision: We will add discussions for each aggregates question, and track them using a new label for questions about aggregates. 
-        * [Sample discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/435)
-    * The [Decisions Index](https:/github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) for tracking decisions + link to relevant discussion
-* When should we discuss questions that have already been raised: Immediately, later, start on some today?
-* Start on own transformation application profiles for:
-    * SES, e.g., AAPs; subject headings
-    * VES, e.g., Extent of manifestation
-* Special kinds of resource descriptions
-    * Aggregate manifestations
-    * Single expression manifestations
-    * Reproduction manifestations
-    * Collection manifestations
-    * Diachronic works embodied in any of those manifestations
+### Presentation from Deborah <br>
+_Pre-meeting Notes:_<br>
+* areas we plan to address:
+    * Examples from MARC records
+    * Identification markers
+    * Mapping element values
+    * Questions that have come up in the process
+* Moving forward with aggregates
+    * Where to track questions
+        * The existing [Aggregates](https:/github.com/uwlib-cams/MARC2RDA/discussions/354) discussion?
+        * A new discussion for each question?
+            * :loudspeaker: Decision: We will add discussions for each aggregates question, and track them using a new label for questions about aggregates. 
+            * [Sample discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/435)
+        * The [Decisions Index](https:/github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) for tracking decisions + link to relevant discussion
+    * When should we discuss questions that have already been raised: Immediately, later, start on some today?
+    * Start on own transformation application profiles for:
+        * SES, e.g., AAPs; subject headings
+        * VES, e.g., Extent of manifestation
+    * Special kinds of resource descriptions
+        * Aggregate manifestations
+        * Single expression manifestations
+        * Reproduction manifestations
+        * Collection manifestations
+        * Diachronic works embodied in any of those manifestations  
+
+_Meeting discussion included the following_ <br>
+* 
+
 ## Action items
 
 
