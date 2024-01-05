@@ -1,9 +1,9 @@
 # December 20, 2023
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20231122T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Crystal, Deborah, Adam, Benjamin, Laura, Sofia, Sita, Theo, Cypress, Junghae, Ebe, Jian**<br>
-**Notes: Theo** <br>
-**Time: Crystal** <br>
+**Present:** Crystal, Deborah, Adam, Benjamin, Laura, Sofia, Sita, Theo, Cypress, Junghae, Ebe, Jian<br>
+**Notes:** Theo <br>
+**Time:** Crystal <br>
 ## Announcements (5)
 * No meeting next week. Happy Holidays!
 ## Aggregates (85)
@@ -33,9 +33,216 @@ _Pre-meeting Notes:_<br>
         * Diachronic works embodied in any of those manifestations  
 
 _Meeting discussion included the following_ <br>
-* 
+* Deborah's question: is this approach to aggregates generally useful?
+    * Theo: yes
+    * Sofia: yes, for more than just the transformation logic: 
+        * start a list of MARC21 fields related to aggregates; 
+        * National Library of Greece is about to release guidelines on cataloging aggregates and Deborah's presentations make strong contributions
+        * can translate Deborah's presentation and share with the NLG team
+            * Deborah: not ready to share; it's a quick-and-dirty presentation riddled with errors; better to work toward a more polished presentation; however, it could be shared with internal colleagues only at NLG but it should include a disclaimer 
+    * Laura: would like to see more RDF triples represented not just as visualized graphs or as entity/relationship diagrams
+        * Deborah notes the presentation currently represents the triples using an Excel table; it is possible, using RIMMF, to enter the data and output some RDF serialization, which can be done for some version of the presentation
+* Slides from Dec 13 have not yet been loaded to Google Drive; that will happen soon
+* **Tracking questions**: where and how
+    * Where: Github
+    * Use discussions
+    * Use multiple discussions, preferably one question per discussion
+        * Possible shortcoming of discussions: may not be able to add to project boards
+    * Use a Github label to distinguish these discussions as "Aggregate Question"
+        * Confirmed: can add a label to a discussion
+    * To get started, create a template question
+* Presentation begins at 12:36 of the meeting recording
+* Reviewed previous week's example: single expression manifestation (not an aggregate) using the MARC record for Emma, White's Books, 2009
+    * Assumptions include:
+        * single main entry (MARC 100), resource is textual (MARC LDR), assume person author
+* Next example (15:16): Augmentation aggregate: aggregate manifestation + 1 aggregated (augmented) expression/work + 2 agents using the MARC record for Emma, Airmont Pub., 1966
+    * Scenario: cataloger opts to describe the augmented work but not the introduction separately
+    * Entities anticipated: 2 persons (author and contributor/agent), aggregated/augmented work, aggregated/augmented expression, aggregate manifestation
+    * How do we know this MARC record describes an aggregate?
+        * 1 augmentation marker found: MARC 700 $e "writer of"
+    * Also noted:
+        * 1 person in main entry
+        * no collection markers
+        * no parallel markers
+    * After deciding this must be an augmentation, what distinguishes treatment of augmentations? What assumptions can we make? This will be logic passed to the programmers: IF [something in MARC record] THEN [something in RDA/RDF]
+        * In this case, note it is a single expression and only 1 augmented work
+            * The 008/35-37 value will be part of the expression description
+            * if MARC LRD/06 = a = text;
+                * that is, content type for the work is text
+        * Subject headings
+            * In general, for aggregates, we do not know what they apply to. Aggregated work or aggregating work?
+                * Some or all might apply to aggregating work, not to each aggregated work
+            * However, as an augmentation, we can assume the MARC record is only describing the primary augmented work and, therefore, the subject headings are for that one work
+        * Consider: 700 $e states specifically that Duffy is the writer of introduction; RDA output from this, if we only describe the augmentation by choice, only allows us to use the relation contributorPersonOfText.
+            * NLG uses $i and $4 alongside $e; they think, someday, there may be narrower elements to contributorPerson; even if not, $e values can be useful in descriptions of Works and Expressions.
+            * "writer of" allows us to assume a writer of text and so use contributorPersonOfText rather than contributorPersonOfAggregate
+        * Additional mappings that are possible:
+            * 245$c --> statementOfResponsibilityRelatingToTitleProper
+            * (260$a) or (008/15-17) or (008/17) --> placeOfPublication
+            * (LDR/07 = m) and (260$c not '-') --> extensionPlan = static
+            * (see 27:25 for more)
+* Next example (31:50): Aggregate manifestation + aggregating work + 1 agent from MARC record for Understanding FRBR, Libraries Unlimited, 2007
+    * Has collection markers
+        * 505$a or 505$r with '/'
+    * Has augmentation markers
+        * 504 bibliography note
+            * safe to assume bib notes are not part of the work?
+    * MARC record describes the aggregating work (and expression) as well as the aggregate manifestation
+    * Cannot describe any of the aggregated works: there are no analytical added entries
+    * (Many MARC subfields mapped to RDA element; see slides)
+    * Can create a aggregating work; use representative expression (RE) elements 
+    * Subject for the whole (since we're describing aggregating work)
+    * For any aggregating work, any person involved in the realization of the plan (not the creation of the plan, however) can be the value of relatedPersonOfWork
+    * Additional elements mapped (see 40:17) include:
+        * 245$b --> otherTitleInformation
+            * uses the colon as the marker
+        * 260$c contains 'c' -->copyrightDate
+        * 300$a contains 'p.' --> modeOfIssuance = 'single unit'
+        * 300$a --> extentStatement = '1 volume'
+        * 300$c --> dimensions
+* Next example (41:14): Aggregate manifestation + aggregating work + 2 agents from MARC record for My green hills of Jamaica amd five Jamaican short stories, Heinemann, 1979
+    * Collection markers
+        * 245 contains the collection term "short stories"
+            * recommended: compile list of collection terms
+    * Augmentation markers
+        * 245$c contains augmentation term "with a " or "with an "
+        * 504 bibliography
+    * What can we safely assume in the MARC?
+        * aggregate manifestation
+            * relate people using contributorPersonOfText
+        * 2 contributors
+        * aggregating work
+            * not an augmentation and not a parallel
+                * this is a method used to interpret MARC records: MARC tells me nothing about this, therefore that must be true
+            * all subject headings describe the aggregating work
+            * representative expression elements for contentType and language
+            * relate people using relatedPersonOfWork
+    * Cannot create any descriptions of aggregated works as there is a lack of MARC 700 with analytical entries
+    * No matter what, if subject headings exist for aggregated works, we won't be able to determine which heading goes with which aggregated work; as a result, subject headings for aggregates are only useful in the descriptions of the aggregating works 
+    * Additional elements (48:12) include:
+        * both agents
+        * same as seen above
+* Next example (49:53): aggregate manifestation + aggregating work + agent from MARC record for Speechless, True North, 2005.
+    * Collection markers
+        * LDR/06 + 008/18-19 + 505$a contains a list of titles
+        * An album is a collection of musical works
+    * No parallel markers
+    * No augmentation markers
+    * So we can say this MARC record describes an aggregating work, what can we pull out?
+        * aggregate manifestation
+        * Bruce Cockburn: may be the aggregator, but it does nt seem safe to always assume the performer/songwriter is always the aggregator; safer to map to contributorPersonToAggregate
+            * Can also be in work description as relatedPersonOfWork
+        * aggregating work
+        * additional elements (58:25) 
+            * values for things like carrierType are likely taken from a VES; do we want to convert to another VES?
+            * do we want to tidy-up abbreviations?
+            * do we want to clean up 650 values that are genre headings?
+* Next example (1:00:03): aggregate manifestation + aggregating work + 2 agents for MARC record for English prose, 1600-1660, Holt, Rinehart and Winston, 1965
+    * collection markers
+        * 100 $e contains 'ed.'
+            * one of many possible $e qualifiers safe to use as collection markers, which include: writer of, editor of, etc. 
+                * 'editor' is not safe; however, under old rules, would we ever enter 'editor' in any way as a main entry for only an editor of text? Probably not! 
+                    * Note: definitely not safe in a MARC 700 unless it says 'joint ed.': joint is only used as an accompaniment to main entry author; also, it is a pre-AACR2 entry
+        * given the above on editors, we can assume, in this MARC record, that Harris and Husain play the same role
+    * no parallel markers
+    * augmentation markers
+        * 504 bibliography note again.
+    * What cannot be assumed about this MARC record:
+        * There are 9 authors; we cannot relate them all to the appropriate RDA bibliographic entities, they're trapped in a 505 note; were they entered in 7XX fields, we might be able to
+        * The subject heading, for this MARC record, analyzed by a human, applies to all aggregated works; however, that cannot be assumed by the machine, so, as usual, we can only apply the subject heading to the aggregating work
+    * What should be considered for inclusion in our MARC-to-RDA output:
+        * 504$a --> noteOnManifestation should include boilerplate; Deborah uses "Includes: ..."
+    * What we can assume about this MARC record is nothing we haven't already seen
+* Next example (1:05:29): aggregate manifestation + 3 aggregated/collected expressions/works with a single author from MARC record for Sense and Sensibility ; Emma ; and Persuasion, Thomas Nelson, 1903.
+    * collection markers
+        * another iffy one: 245$a contains ' ;'
+        * something we used to do: 300$a contains '[2-9] v. in 1 v.'
+        * If we do not use these collection markers, we will create RDA that says this item is a single expression manifestation
+    * no parallel markers
+    * no augmentation markers
+    * If this is output to RDA as an aggregate/collection:
+        * Austen will relate to the work as relatedPersonOfWork
+        * contentType and language will be in the work description using representative expression elements
+        * Note from note taker: note that there is nothing in the MARC that allows us to describe the 3 aggregated works
+* Next example (1:08:38) aggregate manifestation + aggregating work + 2 agents + aggregated work + 2 aggregated expressions
+    * note: Deborah just started looking at this, it will be incomplete
+    * this would be described as a parallel aggregate; however, note that all parallel aggregates should have collection markers, as a parallel aggregate is a type of collection aggregate: it means more than one expression of a common work is collected
+    * collection markers
+        * 7XX 12 _2 (analytical added entries)
+            * These can be used for aggregated work markers too
+    * parallel markers
+        * (> 1 041$a) and (245 contains '= $b')
+        * 250$a = 'Bilingual edition'
+    * augmentation markers
+        * 504 bibliography
+    * recommendation: for all parallel aggregates
+        * describe the aggregating work
+        * if 700 analytical entries exist, describe the aggregated works and expressions
+            * note that, for this MARC record, description of the French language expression of En attendant Godot will be difficult/impossible to create due to the absence of the $1 in the first 700 field (this was common LC practice). 
+                * Is there any way to find that information elsewhere so that we can add representative expression elements to the work description? Maybe some logic using the 041$h?
+    * What can we assume:
+        * aggregating work (like any other collection aggregating work)
+            * includes representative expression elements for language and contentType
+        * 2 aggregated expressions
+        * 1 aggregated work
+        * aggregate manifestation
+* Some chat spilled into meeting discussion; chat:
+    * Ebe: What NLNZ has decided to do when we implement is to include language for Manifestation: expression manifested 758  ‡4 http://rdaregistry.info/Elements/m/P30139 ‡i Expression manifested: ‡a Mahy, Margaret. Man whose mother was a pirate. English.
+        * Sofia: Interesting! Do you have URIs for all works and expressions? Is this why you use 758 and not 700$t$l?
+        * Adam: 758 is particularly intended for linked data
+        * Ebe: we were looking at 700s, it got horribly complicated. Discovered 758 through OCLC, allows entry of all the data, and what's not wanted can be stripped (like for National Bibliography)
+        * Deb: is this in addition to or instead of the 700?
+        * Ebe: There will be some 700s but to be mostly clear about what we've got mostly for aggregates (or expressions)
+        * Deb: so in the last example (Beckett), you would have 758s instead of those two 700s?
+        * Ebe: yes, I think instead, but not totally sure, will take a look
+        * Adam: 758 not intended as access points, just labels; can configure systems as you like however
+* _Presentation ends here_
+* What's the way forward now with aggregates?
+    * simply incorporate what we've learned into the mapping now and carry on?
+    * go back to identifying aggregates? As well as what we pull out for aggregates.
+        * In RDA, aggregates are just one kind of resource 
+        * RDA is not about "books" "audio" "video" but, rather, is it an aggregate? Is it a reproduction? 
+            * Reproductions will be a bear for the transformation; for a brutal example, think about reproductions of diachronic works and how they must and new work and manifestation, not just a new manifestation.
+                * Diachronics: we'll have to think about identifying those. And how does that effect whether it's an aggregate or a single expression.
+        * in this case we'd be doing concurrently:
+            * how we pull data out of MARC fields
+            * how do we wrap it
+    * How about we just continue the discussion on January 3 (next meeting)
 
+* Chat included:
+    * Sofia:  We are currently oranizing RDA seminars for Greek librarians and we upload them on youtube. But it is in Greek :) Please share the email for (National Library of New Zealand] training to me.
+    * Sofia: For extension plan we can also consider 008 position 6, right?
+    * Laura: “If we mint an AAP for a person” - are there reasons to mint rather than use LCNAF authority….?
+    * Sofia: ... we are thinking something like this
+700 1# $i contributor of text $a name $e writer of introduction $4 RDA property for contributor of text
+    * Laura: AAP for Manifestation is a new thing to me.  Can you point to RDA guidance
+    * Laura: I think adding the subjects to ag work is something Gordon said not to do but it was awhile ago.
+    * Sofia: I do not think that RDA dictates how exactly this AAP must be. I think it is a matter of policy about the SES a library chooses.
+    * Laura: Sh’s should be replaced by genre terms.  This is old cataloging right?
+        * Adam: No. LCSH is still applied for music in addition to genre/form. These headings include medium of performance and those are not genre/form. Until 382 is added, LCSH couldn't be deleted.
+    * Ebe: I wish we could have an AAP for Work as: Speechless (Bruce Cockburn) rather than the usual card catalogue version of Cockburn, Bruce, Speechless
+        * Adam: That's sort of what FAST does: Speechless (Cockburn, Bruce)
+    * Laura: If I ruled the world, there would be a class of Theme of content for works of literature including plays, poems and novels…. Perhaps art as well… with a different tag - it might use LCSH but the relation would be different
+    * Ebe: What NLNZ has decided to do when we implement is to include language for Manifestation: expression manifested 758  ‡4 http://rdaregistry.info/Elements/m/P30139 ‡i Expression manifested: ‡a Mahy, Margaret. Man whose mother was a pirate. English.
+        * Sofia: Interesting! Do you have URIs for all works and expressions? Is this why you use 758 and not 700$t$l?
+* Notetaker thinks this is noteworthy (continued from Dec 20 notes) :
+    * how Deborah formulated authorized access points (discussion required still about AAPs):
+        * Works: 
+            * AP + PToW
+            * PToW + RPoW
+        * Expressions: AAPfW + CtoE + LoE
+            * The AAPfW need to be formulated before creating an AAPfE
+        * Manifestations: TP + NoP + DoP + CT
+            * This AAP introduced by RDA
+            * RDA makes recommendation on what to use for the base (title proper) plus what can be added as qualifiers
+            * elemnts used, their order, and how they're separated will be determined bt local SES's
+        * Person: 
+            * PNoP + DoB
+            * PNoP
 ## Action items
+* Start Github aggregate discussion by
+    * Crystal: create label "Aggregate Question" or something similar
+    * Crystal: create [template question](https://github.com/uwlib-cams/MARC2RDA/discussions/435) that can be used as a model
 
 
 # December 13, 2023
