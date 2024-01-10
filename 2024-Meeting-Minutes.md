@@ -1,16 +1,61 @@
-# January 10, 2024
+# January 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:** <br>
 **Notes:** <br>
 **Time:** <br>
 ## Announcements
+## Classification mappings
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+* A good number of the remaining unassigned mappings are classification fields. Students are ready to take them on if we can decide how we want to model them. Let's decide today! We can always change our minds down the line.
+## 700 field
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1UkdZcPlI8rSm39au1QH0KjAjnTy5l-wsxu9c-uiLFXY/edit?usp=sharing)
+* [7XX work party notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing) from November 2023
+* [Issue for relator terms and codes table/spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432)
+## Action items
+
+# January 10, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: Adam Schiff, Crystal Yragui, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Jian P. Lee, Junghae Lee, Laura Akerman, Penny Sun, Sita Bhagwandin** <br>
+**Notes: Crystal Yragui** <br>
+**Time: Ebe Kartus** <br>
 ## Project Milestones and Timeline
 ### Aggregates
+* DF: A problem with aggregates is that you can't describe non-aggregates until you eliminate all the aggregates. Her experience shows that it's a slow crawl through the database. The "let's deal with aggregates later" approach is probably a good idea due to this fact. Will need a completely different transformation pipeline for aggregates. One example of layers of complexity is aggregating works vs. multi-part works. WE lock in aggregating works, multiple expressions in multi-part works. Different creator relationships. Different work modeling. 
+* AS: Ignore small markers like "writer of preface" or "writer of introduction" relationships in 700 fields, treating those as singleton manifestations rather than aggregates since the aggregate isn't really described and users are not likely to care about small augmenting pieces of aggregates such as introductions to the extent that they need entities minted for them?
+* DH: Rephrase. Describe augmented aggregates as singleton expressions.
+* Explaining aggregates is difficult and will take more time. Where does it fit into our timeline?
+* LA: What are the limits of what we can automate with regard to aggregates?
+    * There may be limits to what we can pull out of MARC. What is an acceptable level of detail? What is the cost/benefit?
+    * New aggregates concepts not considered during legacy MARC creation. People going to have to review transformation output anyway. Add disclaimer to transformation stating that most aggregates will follow non-aggregate mapping?
+* GD: We're going down a rabbit hole here. We can't extract more information from MARC records than was put into them in the first place. Conflating what went before with what should happen in the future. We should be trying to extract what is useful from existing data, avoiding making false statements, optimizing the level of detail in the output. Results won't be pretty and cleanup is a necessary part of the process.
+    * Boils down to entity/identity management. Shouldn't get too bothered about whether something is an aggregate or not.
+    * Complicated aggregate MARC21 records present another deduplication challenge that needs to be met during a cleanup phase. The more we wish to retain, the more we will duplicate. Someone else (with more resources) will have to do this work.
+    * We need to accept limitations on transformation and acknowledge that tidying-up will be part of a future project.
+* :loudspeaker: We will do our best to map glaringly obvious RDA aggregate fields, such as 700_2, as well-formed RDA aggregates during this phase of the mapping. We will add markers to recognize potential aggregates in legacy MARC data for the benefit of future projects which may refine the transformation. Other aggregates will either be excluded from the transformation or passed through as singleton expressions. Let's check with Theo, review next week, and add to decisions index.
+###
+* Review has become a bottleneck. Let's get more serious about review and add it to meetings once we're through the 700 field. 
 ### BSR/CSR
+* Only 19 unassigned tags left in BSR
+* CSR after that should be less time-consuming due to overlap
+* We have enough serials expertise in the current group to tackle serials
+* There is the aggregates aspect to consider!
 ### Transformation
+* Laura should get in touch with Theo about potentially working on tranform if she has time
+* :pushpin: We need help on the transformation after May. If you or someone you know has XSLT expertise and some time to spend on this, please volunteer or put them in touch with Crystal and Theo.
 ### Timelines
+* Tentative first pass on BSR by end of May
+* Tentative review of BSR by end of September
+* Tentative transformation of BSR by end of 2024
+* Let's put our mapping hats on! :world_map:
+## Bound-withs
+* These are collections in RDA. 773 tag re-assigned to Laura, as she's working on it for a BIBFRAME project
 ## 700 field
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1UkdZcPlI8rSm39au1QH0KjAjnTy5l-wsxu9c-uiLFXY/edit?usp=sharing)
+* [7XX work party notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing) from November 2023
+* [Issue for relator terms and codes table/spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432)
+* We got half of one line finished. It's a start! 
 ## Action items
 
 # January 3, 2024
