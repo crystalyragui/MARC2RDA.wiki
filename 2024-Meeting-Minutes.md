@@ -34,7 +34,7 @@
     * Complicated aggregate MARC21 records present another deduplication challenge that needs to be met during a cleanup phase. The more we wish to retain, the more we will duplicate. Someone else (with more resources) will have to do this work.
     * We need to accept limitations on transformation and acknowledge that tidying-up will be part of a future project.
 * :loudspeaker: We will do our best to map glaringly obvious RDA aggregate fields, such as 700_2, as well-formed RDA aggregates during this phase of the mapping. We will add markers to recognize potential aggregates in legacy MARC data for the benefit of future projects which may refine the transformation. Other aggregates will either be excluded from the transformation or passed through as singleton expressions. Let's check with Theo, review next week, and add to decisions index.
-###
+### Review Workflow
 * Review has become a bottleneck. Let's get more serious about review and add it to meetings once we're through the 700 field. 
 ### BSR/CSR
 * Only 19 unassigned tags left in BSR
