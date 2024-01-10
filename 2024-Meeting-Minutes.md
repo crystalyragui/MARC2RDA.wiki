@@ -5,6 +5,7 @@
 **Notes:** <br>
 **Time:** <br>
 ## Announcements
+* Crystal considering doing a talk on the project at the ALA Core IG Week Session for the MARC Formats Transition Interest Group. Anyone want to join? See [CFP](https://connect.ala.org/discussion/marc-formats-transition-interest-group-call-for-proposals-2024-ala-core-ig-week-2#bme2c779b2-8a16-4f6f-aa6d-ac509b752f43)
 ## Classification mappings
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
 * A good number of the remaining unassigned mappings are classification fields. Students are ready to take them on if we can decide how we want to model them. Let's decide today! We can always change our minds down the line.
