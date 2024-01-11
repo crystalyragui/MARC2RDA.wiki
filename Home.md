@@ -21,6 +21,8 @@ General questions, announcements, and discussion that doesn't center around an i
 [RDA Registry Alignment between soft-deprecated and recommended properties](http://www.rdaregistry.info/Aligns/alignSoft2Rec.html)<br>
 [Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
+[Hierarchical list of RDA Properties by RDA entity with links to the Official Toolkit](https://uwlib-cams.github.io/map_storage/html/RDA_hierarchy
+)<br>
 [LC-PCC-PS (policy statements)](https://access.rdatoolkit.org/PolicyStatement/Index?externalId=en-US_lc_ps_landing)<br>
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
