@@ -22,6 +22,10 @@
 * for collections (aggregates), the only relations would be aggregator or contributor to aggregation. Cannot call them an "author" by default.  
 * Deborah, if record describes a single part etc. if you have x00, x10, x11, look at whether an expression relationship, mint expression and put name portion of agent...  if we don't have a relator, all we can say is that this name is simply related to the manifestation and we have no other information.  But if it is a collection aggregate, then based on what that relationship is, e.g. translator, corresponding to "text", you can say they are "contributor of text".  (or cartography, etc.)
 * Crystal - we can't do level of detail to tease out aggregation variants in Phase 1 = we don't have resources.  Gordon:  we have to take into account, needing to know aggregating status in order to know what entity (work, expression, manifestation) is being related to.  Gordon thinks we need to tackle other issue first - top down.  Deborah, if you can't process other than single part, you have to pre-process and have them fall about 
+* Long history in MARC, at one point, having an author of a collection if they authored all the parts was correct.  It's not wrong under those rules.  
+* Theo is thinking maybwe we do need to process aggretes and could do it in PHase 1... (tbc)
+* This looks like the data we wanted a table for for mapping 1xx, 7xx, etc relations.  It's in this projects spreadsheets.
+* Thank you Deborah!
 
 
 
