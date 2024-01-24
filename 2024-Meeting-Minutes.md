@@ -7,9 +7,11 @@
 ## Announcements
 ## Relationship label discussion
 * See [spreadsheet](https://docs.google.com/spreadsheets/d/1BfyFNwYr66RKoEluulQKr3Xm1R6YLT-gU0vuE3UWEh8/edit?usp=drive_link)
-Set up table for relators to RDA relationships.
-Want to use constrained properties.
-id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  always 5 mappings (person, family, corporatebody, collectiveagent, agent).  One unconstrained URI maps to 5 constrained URIs.  Use heading field and indicators to determine which of 5 relations to map to.
+*Deborah set up table for relators to RDA relationships.
+*Want to use constrained properties.
+*column for id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  
+* always 5 mappings (person, family, corporatebody, collectiveagent, agent).  One unconstrained URI maps to 5 constrained URIs.  Use heading field and indicators to determine which of 5 relations to map to.
+*discussion about conferences being mapped to corporate bodies.  should collective agent be used?  RDa might develop a more complex sub categories, if you want to you could use collective agent in anticipation.  RDA doesn't make distinction between corp bodies and conference/meetings currently.
 
 ## Classification mappings
 # January 17, 2024
