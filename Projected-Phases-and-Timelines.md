@@ -14,4 +14,4 @@
 * Accompanying materials, possibly including
     * Additional vocabularies and metadata properties published by the University of Washington Libraries
     * Non-mapping materials 
-* Time permitting, preprocessing code to exclude aggregates from input data
+* Time permitting, preprocessing code to mark suspected aggregates or exclude aggregates from input data
