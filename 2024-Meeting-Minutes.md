@@ -14,6 +14,13 @@
 * discussion about conferences being mapped to corporate bodies.  should collective agent be used (of which corp bodies are a subcategory)?  RDa might develop a more complex sub categories, if you want to you could use collective agent in anticipation.  RDA doesn't make distinction between corp bodies and conference/meetings currently.  
 *Gordon thinks on principle we should go from where we are and map to corporate body.  Suggests create statement "Has category of corporate body --- conference".  
 *Can a conference be a creator?  Note, a conf. proceeding will be an aggregating wk. (What about a ship?)
+*Mention of family being creators - yes, e.g. family bible...
+*we should not transform to toolkit labels, just to the RDA relation URI.
+*Deborah not sure about a few mappings, and some are missing from one side (MARC relators or Registry relations) or the other.  Gordon - says the relations are up to date, discuss any strange ones with him.
+*there are patterns for aggregates (single or multi part)
+*this table is only for agent fields that are differentiated but there may be older records with no relator code that we may need to have a more generic relation.  other parts of marc may have names in a subfield without a type of agent and without a relator that might be mapped to an agent category.
+
+
 
 ## Classification mappings
 # January 17, 2024
