@@ -18,7 +18,10 @@
 * we should not transform to toolkit labels, just to the RDA relation URI.
 * Deborah not sure about a few mappings, and some are missing from one side (MARC relators or Registry relations) or the other.  Gordon - says the relations are up to date, discuss any strange ones with him.
 * there are patterns for aggregates (single or multi part)
-*t his table is only for agent fields that are differentiated but there may be older records with no relator code that we may need to have a more generic relation.  other parts of marc may have names in a subfield without a type of agent and without a relator that might be mapped to an agent category.
+* this table is only for agent fields that are differentiated but there may be older records with no relator code that we may need to have a more generic relation.  other parts of marc may have names in a subfield without a type of agent and without a relator that might be mapped to an agent category.
+* for collections (aggregates), the only relations would be aggregator or contributor to aggregation. Cannot call them an "author" by default.  
+* Deborah, if record describes a single part etc. if you have x00, x10, x11, look at whether an expression relationship, mint expression and put name portion of agent...  if we don't have a relator, all we can say is that this name is simply related to the manifestation and we have no other information.  But if it is a collection aggregate, then based on what that relationship is, e.g. translator, corresponding to "text", you can say they are "contributor of text".  (or cartography, etc.)
+* Crystal - we can't do level of detail to tease out aggregation variants in Phase 1 = we don't have resources.  Gordon:  we have to take into account, needing to know aggregating status in order to know what entity (work, expression, manifestation) is being related to.  Gordon thinks we need to tackle other issue first - top down.  Deborah, if you can't process other than single part, you have to pre-process and have them fall about 
 
 
 
