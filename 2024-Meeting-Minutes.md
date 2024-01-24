@@ -2,11 +2,14 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:Gordon Dunsire, Crystal Yragui, Laura Akerman, Ebe Kartus, Deborah Fritz, Junghae Lee, Sita Bhagwandin, Theo Gerontakos, Pengyan Sun** <br>
-**Notes:** <br>
+**Notes: Crystal, Laura** <br>
 **Time:** <br>
 ## Announcements
 ## Relationship label discussion
 * See [spreadsheet](https://docs.google.com/spreadsheets/d/1BfyFNwYr66RKoEluulQKr3Xm1R6YLT-gU0vuE3UWEh8/edit?usp=drive_link)
+Set up table for relators to RDA relationships.
+Want to use constrained properties.
+id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  always 5 mappings (person, family, corporatebody, collectiveagent, agent).  One unconstrained URI maps to 5 constrained URIs.  Use heading field and indicators to determine which of 5 relations to map to.
 
 ## Classification mappings
 # January 17, 2024
