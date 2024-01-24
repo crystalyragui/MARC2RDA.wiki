@@ -11,7 +11,9 @@
 *Want to use constrained properties.
 *column for id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  
 * always 5 mappings (person, family, corporatebody, collectiveagent, agent).  One unconstrained URI maps to 5 constrained URIs.  Use heading field and indicators to determine which of 5 relations to map to.
-*discussion about conferences being mapped to corporate bodies.  should collective agent be used?  RDa might develop a more complex sub categories, if you want to you could use collective agent in anticipation.  RDA doesn't make distinction between corp bodies and conference/meetings currently.
+* discussion about conferences being mapped to corporate bodies.  should collective agent be used (of which corp bodies are a subcategory)?  RDa might develop a more complex sub categories, if you want to you could use collective agent in anticipation.  RDA doesn't make distinction between corp bodies and conference/meetings currently.  
+*Gordon thinks on principle we should go from where we are and map to corporate body.  Suggests create statement "Has category of corporate body --- conference".  
+*Can a conference be a creator?  Note, a conf. proceeding will be an aggregating wk. (What about a ship?)
 
 ## Classification mappings
 # January 17, 2024
