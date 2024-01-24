@@ -7,18 +7,19 @@
 ## Announcements
 ## Relationship label discussion
 * See [spreadsheet](https://docs.google.com/spreadsheets/d/1BfyFNwYr66RKoEluulQKr3Xm1R6YLT-gU0vuE3UWEh8/edit?usp=drive_link)
-*Deborah set up table for relators to RDA relationships.
-*Want to use constrained properties.
-*column for id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  
+* Deborah set up table for relators to RDA relationships.
+* Want to use constrained properties.
+* column for id.loc.gov relator URIs, MARC code from list for relators, MARC label combining, Registry label (TK label).  
 * always 5 mappings (person, family, corporatebody, collectiveagent, agent).  One unconstrained URI maps to 5 constrained URIs.  Use heading field and indicators to determine which of 5 relations to map to.
 * discussion about conferences being mapped to corporate bodies.  should collective agent be used (of which corp bodies are a subcategory)?  RDa might develop a more complex sub categories, if you want to you could use collective agent in anticipation.  RDA doesn't make distinction between corp bodies and conference/meetings currently.  
-*Gordon thinks on principle we should go from where we are and map to corporate body.  Suggests create statement "Has category of corporate body --- conference".  
-*Can a conference be a creator?  Note, a conf. proceeding will be an aggregating wk. (What about a ship?)
-*Mention of family being creators - yes, e.g. family bible...
-*we should not transform to toolkit labels, just to the RDA relation URI.
-*Deborah not sure about a few mappings, and some are missing from one side (MARC relators or Registry relations) or the other.  Gordon - says the relations are up to date, discuss any strange ones with him.
-*there are patterns for aggregates (single or multi part)
-*this table is only for agent fields that are differentiated but there may be older records with no relator code that we may need to have a more generic relation.  other parts of marc may have names in a subfield without a type of agent and without a relator that might be mapped to an agent category.
+* Gordon thinks on principle we should go from where we are and map to corporate body.  Suggests create statement "Has category of corporate body --- conference".  
+* Can a conference be a creator?  Note, a conf. proceeding will be an aggregating wk. (What about a ship?)
+* Mention of family being creators - yes, e.g. family bible...
+* we should not transform to toolkit labels, just to the RDA relation URI.
+* Deborah not sure about a few mappings, and some are missing from one side (MARC relators or Registry relations) or the other.  Gordon - says the relations are up to date, discuss any strange ones with him.
+* there are patterns for aggregates (single or multi part)
+*t his table is only for agent fields that are differentiated but there may be older records with no relator code that we may need to have a more generic relation.  other parts of marc may have names in a subfield without a type of agent and without a relator that might be mapped to an agent category.
+
 
 
 
