@@ -5,6 +5,14 @@
 **Notes: Crystal, Laura** <br>
 **Time:** <br>
 ## Announcements
+* Crystal responded to an email from Ex Libris expressing interest in the project
+* With the January release of Toolkit NLNZ will have 98% of our policy statements available. Ultimately NLNZ will have a policy statement against every option in Toolkit.
+    * The other documents that will be made publically available via Toolkit are:
+        * NLNZ guidance  (I think this will be public with the January release but it will be Draft)
+        * NLNZ String Encoding Schemes
+        * NLNZ language guidance for RDA
+        * NLNZ alternative arrangement of Manifestation: extent of manifestation
+        * NLNZ Vocabulary Encoding Schemes
 ## Relationship label discussion
 * See [spreadsheet](https://docs.google.com/spreadsheets/d/1BfyFNwYr66RKoEluulQKr3Xm1R6YLT-gU0vuE3UWEh8/edit?usp=drive_link)
 * Deborah set up table for relators to RDA relationships.
