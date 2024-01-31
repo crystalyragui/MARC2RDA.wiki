@@ -4,6 +4,7 @@
 * Phase I will exclude diachronic works (continuing resources)
 * Phase I will feature rudimentary treatments of aggregates and reproductions, meant to be built upon in future phases
     * Current goals: distinguish group 1 resources (non-aggregates, parallel aggregates, and augmentation aggregates) from group 2 resources (collection aggregates); process group 1 resources; group 2 resources can be treated in phase II. 
+    * Group 2 resources with MARC record quality high enough to be considered "low-hanging fruit" will be included in transform. For instance, records access points for aggregated works/expressions will be included.
 * Phase I will not include entity reconciliation or deduplication
 ## Timeline
 * End of 2024
