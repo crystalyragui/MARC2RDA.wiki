@@ -7,7 +7,13 @@
 ## Announcements
 * Per Gordon's recommendation, Crystal and Cypress decided not to map field 562. Reasoning: Diffuse semantics. 
 * Theo is leaving the project March 1. Coding will be left to Cypress; Theo will contribute in February, at least getting Cypress coding.  
-## Classification mappings
+* Gordon will be absent today, we'll discuss classification mappings next week
+* Crystal is meeting with Ex Libris in February, they are interested in the mapping and transform
+## Updates to [Projected Phases/Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) (Theo)
+## Review
+* This is a bottleneck in our workflow
+* Let's asynchronously review some mappings and get them ready for transformation!
+### 541 Immediate Source of Acquisition Note
 # January 24, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
