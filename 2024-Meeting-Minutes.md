@@ -50,22 +50,138 @@
 * Theo is thinking maybwe we do need to process aggretes and could do it in PHase 1... (tbc)
 * This looks like the data we wanted a table for for mapping 1xx, 7xx, etc relations.  It's in this projects spreadsheets.
 * Thank you Deborah!
+
+
 # January 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:** <br> (Laura absent, maybe until last 1/2 hr.)
-**Notes:** <br>
-**Time:** <br>
+**Present:** Deborah Theo Crystal Penny Benjamin Sita Gordon Ebe Jian Adam Junghae (left early) Laura (arrived late) <br>
+**Notes:** Theo <br>
+**Time:** Ebe <br>
 ## Announcements
 * Crystal considering doing a talk on the project at the ALA Core IG Week Session for the MARC Formats Transition Interest Group. Anyone want to join? See [CFP](https://connect.ala.org/discussion/marc-formats-transition-interest-group-call-for-proposals-2024-ala-core-ig-week-2#bme2c779b2-8a16-4f6f-aa6d-ac509b752f43)
+    * talk about new goalposts? Difficulties of aggregates? Something else?
+    * Contact Crystal is you want to collaborate; fill out your own proposal if you want to go solo
+        * only 15 minutes for each presentation, it will have to be short and concise
+    * Ebe thinks this is a good platform to highlight the work this group has done. Let people know about some of the complexities of transforming MARC, things people may not realize.
+* Cypress will be working on the project through Fall quarter at UW; can work on transform
+
 ## Classification mappings
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
-* A good number of the remaining unassigned mappings are classification fields. Students are ready to take them on if we can decide how we want to model them. Let's decide today! We can always change our minds down the line.
+* A good number of the remaining unassigned mappings are classification fields. Students are ready to take them on (as first passes; students not ready to review, they're still training with Crystal) if we can decide how we want to model them. Let's decide today! We can always change our minds down the line.
+* What are classification numbers? Manifestations? Identifiers?
+    * Discussion 434:
+        * Subject part of LC number or Dewey number is subject
+        * RDA/LRM has not addressed class numbers directly
+        * And lots more! (Take [a look](https://github.com/uwlib-cams/MARC2RDA/discussions/434).)
+    * Part of a classification number identifies a subject whereas another part talks about elements of an expression or manifestation that helps an institution place an physical resource on the library shelf.
+* We could mint new properties (non-RDA) 
+* We could not map these; RDA doesn't have properties so maybe just leave them behind
+* Could whole class number be used as one complete, distinct value (i.e. for a custom property minted by us)?
+    * Probably want to tease-out the subject part
+    * Sometimes full value is split across subfields; sometimes, like with NLM, it's all in $a
+* Do we need to map the classification part at all? Just let the location part remain lost legacy data.
+* Analysis:
+    * Local elements (we would sub-type them to RDA elements), i.e. relationship elements -- specifically, attribute elements -- containing information about which scheme from which the number is taken. 
+        * Cannot be done for every classification scheme used in MARC21
+        * However there are about a dozen commonly-used schemes; we can mint properties for those as sub-properties of RDA hasSubject
+            * RDA hasSubject has no range; probably best if sub-properties maintained no range
+            * for example, hasUdcNumber, rdfs:subPropertyOf rda:hasSubject
+        * Define the local elements/properties. 
+            * Definition will describe the data provenance (the source of the class number) by necessity
+        * Value of the property will not reveal the topic; that is revealed in the source of the class number; i.e. you have to go to the source to determine the topic; retrieving those as strings is out of scope for this project
+        * creating properties will shift the burden from having to state what kind of subject the number represents to the classification schemes themselves
+    * within $a there may be non-subject insertions; we cannot say with any certainty the contents of $a are subjects at all; like with government publications have us enter manifestation identifiers
+    * summary of analysis:
+        * the scheme itself; if we don't create sub-properties with embedded semantics, we end up with a data provenance issue that would need to be solved through reification (too complicated for this project)
+    * two viable alternatives:
+        * sub-properties
+        * map all class numbers to hasSubject without data provenance
+* If we create sub-properties, the sub-properties inherit the domain of the super-property; consequently, sub-properties of hasSubject are Work properties
+* The semantics of the sub-properties requires them to be subjects; will have to analyze field-by-field to determine what to do with non-subject subfield values, like Cutter numbers, which can be ignored (i.e., not mapped)
+    * Nevertheless, we have to treat class numbers as subjects and allow inaccuracies
+    * if numbers like Cutter numbers are embedded, they are bound to remain part of the value
+        * this has been widely discussed for a long time; there is no remedy
+* Maybe an item property for shelf mark?
+    * That's out of scope for RDA; best we can do is extend collection location; a shelf mark is ambiguous, as it is not necessarily an item identifier but more like a manifestation identifier or location; so we can create sub-collection, sub-sub-collection, etc., all the way down to the shelf mark level
+* A more sound task: separate the conflation between classification/categorization/identification
+    * this has been an ongoing effort over the past 20-30 years; prior to that, they were all considered to be the same thing
+* Recap of extreme options; there's a solution in-between:
+    * sub-properties of hasSubject; values would be pieces of the class numbers
+    * do not map as out-of-scope for RDA
+* RIMFF ignored classification numbers; wasn't sure where they would fit
+* Item information: can't use identifier for item element for classification number?
+    * that could work; there's no rule that identifiers need to identify separate things uniquely; identifiers may identify more than one item. It may not be ideal, but it's not prohibited.
+* It would be useful to look at the MARC fields for class numbers (050-088) and determine which are classification numbers; maybe make a spreadsheet, find the patterns, treat the fields accordingly
+    * Subfields, however, generally echo constructors used in synthetic classification schemes 
+    * Also, why did they create so many fields for classification numbers? Because they were trying, circa 1970s, to reflect the internal classification structures of the separate schemes, which all have different approaches to synthesis
+* We're now trying to produce semantically coherent data, so we'll take a dumbing-up approach where we treat the whole classification number as a subject number -- unless we know better; so, we assume it's a subject number and feed subsequent problems downstream
+* However, we could have a set of transformation rules specific to each MARC tag and/or scheme; anyone knowledgeable in those schemes could assist in mapping
+* select 12 or so schemes -- the big ones -- and parse them -- it can be done on the Wiki -- and have colleagues carry out more practical work on that; the community will find this valuable work
+    * RDA subjects are vaguely defined, and the work done here as some sort of RDA subjects will apply elsewhere, like in BIBFRAME
+    * Practical outcome: data elements that can be re-used with semantically coherent definitions plus practical transformations from MARC21
+    * Gordon will work on this; students can take that work, insert into the mapping, and coders can code into the transform:
+        * Gordon will do the initial analysis; one document; select MARC tags; some rationale on what transform should be; this will be posted on the Wiki; then we can determine how to develop the document into something more robust, including the registration of the sub-properties
+* [The classification discussion now ends at 37:16.]
+
 ## 700 field
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1UkdZcPlI8rSm39au1QH0KjAjnTy5l-wsxu9c-uiLFXY/edit?usp=sharing)
 * [7XX work party notes](https://docs.google.com/document/d/1KCfJqYNyxgTm_M3W9Opy6i-3BO-SHGqoavHODG_qXSo/edit?usp=sharing) from November 2023
 * [Issue for relator terms and codes table/spreadsheet](https://github.com/uwlib-cams/MARC2RDA/issues/432)
+* Meeting discussion included:
+    * What are we going to do with 7XX? Just the AAP? Mint IRIs?
+        * Mint IRIs
+            * But not for related added entries, when we have nothing in the MARC but the name? Deborah advises against that.
+    * And what about the patterns? 100 name portion = 700 name portion = 600 name portion = 800, etc. Process in groups, not line-by-line, indicator-by-indicator? The only thing that changes in the RDA is the relationship. Same applies to 1XX + title, 7XX + title, etc. Or, should we discuss the principles first then the details?
+        * this would be similar to what we want to do with relator terms, as the relator terms apply to all the headings
+            * For example, what do you do with a personal name in MARC when converting to RDA? There can be one position for the name in MARC but there may be more than one RDA element to map to
+        * Maybe when we have one of those fields mapped completely, we can consider combining solutions -- but we might benefit from getting something done first.
+        * All the rows may hinder the mental process; work may be expedited by determining the patterns
+        * Having these explicit to coders would be helpful; presumably, if these patterns exist, we will want to write more compact code to process the MARC re-using, say, functions to process 1XX, 7XX, etc. similarly. If this is not made explicit and the coders want to code it that way, then the burden will be on the coders to figure out the patterns, and that may be asking too much. 
+            * BIBFRAME conversion specs do decipher some of these patterns; worth a look; for example, see ConvSpec-1XX,7XX,8XX-Names-v.1.
+    * Deborah can create that spreadsheet that would show the patterns for personal name fields (100 600 700 800 = X00), providing the mapping-thought (thereby greatly reducing the number of rows in the mapping) and a model of how all those fields should be mapped
+    * Action items:
+        * Ebe is also working on a spreadsheet for marc relators mapped to RDA elements ("table of relationships")
+        * Crystal and students will fill in the spreadsheets that utilize the personal name spreadsheet and the table of relationships
+        * Coders (Theo/Cypress) will code the transform based on all the spreadsheets and the tables.
+    * Registry viewer produced by TMQ: a way of looking at all registry elements in tables; also mappings
+        * Thus there's a way to line up the RDA constrained elements with the unconstrained
+        * Also a way to line them up with the codes for mapping to marc
+        * Also line up with labels
+        * Could be helpful to Ebe; Deborah could wotj with Ebe with the Registry viewer
+    * Spreadsheet organization is easy to use as-is, very transparent; let's not lose that simplicity in the package we offer for phase 1.
+        * Crystal and students, when filling in the spreadsheets, plan to account for every field. Thus the simple structure of the spreadsheets will be retained. At the same time, we should be able to find a way to reference the tables/patterns.
+    * (A data review launches at the meeting at 58:35, starting with a look at the project board)
+    * No objection to performing review work at meetings, so we'll plan on doing that
+    * MARC 043 (issue 76) selected for review today.
+        * The 043 is repeatable: all subfields too; we don't know if the subfields refer to the same place or a different place.
+        * we can safely map to hasSubjectPlace with an identifier value however
+        * Also a problem with aggregates; we can assign value to aggregating work; we might even be able to assign to manifestation; but if we try to attach to an aggregated work, we won't know which place applies to which aggregated work.
+        * Note: 043 is not a BSR field; maybe next field for review should be a BSR field
+    * 043$a
+        * hasSubjectPlace rdaw:P10321 has range=Place
+        * Geographic area code is an identifier for place, and, thus, a nomen string; it can be the value of hasSubjectPlace using the identifier recording method
+        * The geographic area code nomenString, or appellation, is a adequate value for hasSubjectPlace; it maintains the usual issues of data provenance however; the meaning of the code is included in those issues
+            * How about a lookup in id.loc.gov and get an iri? That solves the data provenance problem.
+                * Actually lookup not required; the base IRI is consistent and the code is appended
+        * $2 not used with $a
+    * 043$b
+        * Local codes, source in $2; record as identifier/nomenString; mint IRI for Nomen
+        * If no $2 ... what? Do not map.
+        * A lot of errors in this field by catalogers; prehaps they think it's "code for local" or "code for local sub-entity" and not "local code."
+    * 
+    * (meeting ends here; resume at 043 review next week)
+
 ## Action items
+* :loudspeaker: Gordon will work on this; students can take that work, insert into the mapping, and coders can code into the transform:
+        * Gordon will do the initial analysis; one document; select MARC tags; some rationale on what transform should be; this will be posted on the Wiki; then we can determine how to develop the document into something more robust, including the registration of the sub-properties
+* :loudspeaker: Deborah can create that spreadsheet that would show the patterns for personal name fields (100 600 700 800 = X00), providing the mapping-thought (thereby greatly reducing the number of rows in the mapping) and a model of how all those fields should be mapped
+* :loudspeaker: Ebe is also working on a spreadsheet for marc relators mapped to RDA elements ("table of relationships")
+* :loudspeaker: Crystal and students will fill in the spreadsheets that utilize the personal name spreadsheet and the table of relationships
+* :loudspeaker: Coders (Theo/Cypress) will code the transform based on all the spreadsheets and the tables.
+
+
+
 
 # January 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
