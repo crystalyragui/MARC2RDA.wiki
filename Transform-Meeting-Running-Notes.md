@@ -1,5 +1,5 @@
 ## 2024-02-01
-0. We need to establish a scope for February, We would do well to establish a "map" for the remainder of phase 1.
+0. We need to establish a scope for February, We would do well to establish a "map" for the remainder of phase one.
 1. regular fields
     * Is it clear how to code those?
 2. relator terms/codes and RDA elements
