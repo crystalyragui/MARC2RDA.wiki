@@ -1,19 +1,60 @@
 ## 2024-02-01
-1. relator terms and codes and RDA elements
-where is the relator term spreadsheet?
-2. Aggregates
+0. We need to establish a scope for February, We would do well to establish a "map" for the remainder of phase 1.
+1. regular fields
+    * Is it clear how to code those?
+2. relator terms/codes and RDA elements
+    * Can we use the current [table](https://docs.google.com/spreadsheets/d/1BfyFNwYr66RKoEluulQKr3Xm1R6YLT-gU0vuE3UWEh8/edit?usp=sharing) to code relationships in MARC records, especially $e and $4, so they map to the appropriate RDA property?
+    * Yes/no answer needed
+    * If yes, how shall we get started?
+    * What is the official location for this table? Is it the latest version?
+    * Do we need a separate meeting with Deborah? Can we get started without that?
+3. Aggregates
+    * How are we going to process aggregates?
+    * How should we get started?
+    * Where is Cypress on the aggregates discussion?
+    * What tools do we have?
+4. 880 field: when is the 880 "in play"? Always? We need to know all fields where there may be an accompanying 880.
+5. Add to documentation:
+    * create a Wednesday agenda item: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft."
+    * This is too restrictive in the transformation decisions, it should be changed to allow more frequent committing: III.C.4.b. Do not commit until the coding is complete. 2022-07-28
+    * Change this in the transformation decisions: "III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23." Specifically, do not remove all the transformation-related tags; it is wise to leave the tag change this: retain "coded rft".
+    * Add to transformation decisions: when selected a field to code, assign yourself the issue in GitHub.
+6. We are expected to have some sort of logic or model for 1XX/6XX/7XX/8XX transformations. Any thoughts on coding that?
+7. Coding of MARC 533 has been highly anticipated by the project. No need to discuss today, but let's get that on the radar. Laura wants us to know the info in the spreadsheet is quite incomplete, and will require changes to other fields/spreadsheets (like 008) to be complete.
+8. We have been asked to devise a solution for including the full MARC record in the output RDA/RDF. It should probably travel with the manifestation. There is an element like rdam:P30254"is manifestation described by" that can be used. Or the unconstrained one: rdau:P60215"is described by".
+9. We've never handled the problem of correct IRIs for the output RDA/RDF.
+10. We need alt serializations, especially ntriples, as that's all that will display in RIMFF.
 
-3. regular fields
-
-coordinate with mappers: if ar or rip are codED, ask them to make a note in the issue
-
-III.C.4.b. Do not commit until the coding is complete. 2022-07-28 CHANGE THIS. 
-
-III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23.change this: retain "coded"
-
-issues: do we assign ourselves to an issue? as coders.
-
-solution for 880--ALL fields? edit issue; tag cypress
+11. stray messy notes not-ready-for-prime-time:
+    * if analytic entry present, it requires more agg thinking, so put aside.
+cec: I think we can deal with 700 12. 
+It is not a part. CEC: but we know what to do with those.
+What is URI? How create E or W without info?
+What about authorities? Many are controled.
+Aggg W: [uh oh]
+part work: lord of the rings is hasPart
+Coll of short stories is not.
+Aggd E? Agg w?
+Thing is embodies in M.
+IRI of triple: what's subject?
+What are E attributes?
+MARC records describes it all; which line up with this 700?
+If there's auth record, then maybe attributes
+Lots of things no auth, so mint uri
+DF
+See: it's complicates:
+augmented and parallels : it doesn't apply, although there's language sin parallels.
+It's going to take more thought: phase 2.
+LA
+if too many records fall out, the transform will be useless.
+prefers something less perfect
+label/identify as hybrids
+better to be inaccurate
+cec
+transform critical mass
+don't output something that doesn't make sense
+no aggs yet; 
+run non agg on parallel and aug, not collection
 
 
 ## 2023-06-02
