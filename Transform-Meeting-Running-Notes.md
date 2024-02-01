@@ -1,3 +1,21 @@
+## 2024-02-01
+1. relator terms and codes and RDA elements
+where is the relator term spreadsheet?
+2. Aggregates
+
+3. regular fields
+
+coordinate with mappers: if ar or rip are codED, ask them to make a note in the issue
+
+III.C.4.b. Do not commit until the coding is complete. 2022-07-28 CHANGE THIS. 
+
+III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23.change this: retain "coded"
+
+issues: do we assign ourselves to an issue? as coders.
+
+solution for 880--ALL fields? edit issue; tag cypress
+
+
 ## 2023-06-02
 present: <br>
 1. Theo has two things:
