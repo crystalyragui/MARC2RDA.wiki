@@ -63,6 +63,9 @@
 ### I.D.8. 381 "Other distinguishing characteristics of work or expression"
 **I.D.8.a.** No way to determine whether this applies to the work or expression entity. Field not widely used. _2023-06-06_ <br>
 
+### I.D.9. 562 "Copy and version identification note"
+**I.D.9.a.** Diffuse semantics _2024-02-01_ <br>
+
 ### I.E. Values Not Mapped
 **I.E.1.** Values not considered useful:
     * "Unknown" <br>
