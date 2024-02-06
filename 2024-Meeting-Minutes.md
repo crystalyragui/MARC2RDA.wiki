@@ -24,6 +24,9 @@
 * Gordon will be absent today, we'll discuss classification mappings next week
 * Crystal is meeting with Ex Libris in February, they are interested in the mapping and transform
 ## Updates to [Projected Phases/Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) (Theo)
+* If you put raw data in RIMMF, you can see the structures. 
+* Theo will separate collection aggregates from everything else. We need to figure out all the markers to reliably identify singles.
+* 700 indicator 2 should be addressed in Phase II. It could be a part work or a compilation of different works (collection aggregates). The relationship to manifestation will be embedded in the manifestation. If we are describing it as an expression, where are we going to find the expression attributes? There are expression attributes in that MARC record, but that MARC record describes the whole compilation (French, English, etc.). Many of these expressions lack authority records so we have to mint URIs, pull it out from WorldCat entities, or find somewhere else.  
 ## Review
 * This is a bottleneck in our workflow
 * Let's asynchronously review some mappings and get them ready for transformation!
