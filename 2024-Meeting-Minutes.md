@@ -9,13 +9,18 @@
 # January 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:** <br>
-**Notes:** <br>
+**Present: Crystal, Deborah, Adam, Laura, Theo, Pengyan, Jian, Sita, Sofia, Ebe, Junghae** <br>
+**Notes: Junghae** <br>
 **Time:** <br>
 ## Announcements
 * Per Gordon's recommendation, Crystal and Cypress decided not to map field 562. Reasoning: Diffuse semantics. 
-** It's hard to distinguish between notes on expression and notes on work.
-* Theo is leaving the project March 1. Coding will be left to Cypress; Theo will contribute in February, at least getting Cypress coding.  
+    * It's hard to distinguish between notes on expression and notes on work.
+* Theo is leaving the project March 1. Coding will be left to Cypress; Theo will contribute in February, at least getting Cypress coding. 
+    * Cypress will stay until the end of December, by which time Phase I should be completed. During February, Theo and Cypress will meet weekly, and Theo believes it will be a smooth transition. 
+    * Deborah will have a meeting with Theo and Cypress (transformation team) as necessary. 
+    * Jian, Crystal, and Laura will hold off on mapping the 700 and 710 fields. 
+    * Laura will arrange a meeting with the transformation team regarding the 533 field.
+    * The grant proposal is on hold as we currently don't have a project leader.  
 * Gordon will be absent today, we'll discuss classification mappings next week
 * Crystal is meeting with Ex Libris in February, they are interested in the mapping and transform
 ## Updates to [Projected Phases/Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) (Theo)
