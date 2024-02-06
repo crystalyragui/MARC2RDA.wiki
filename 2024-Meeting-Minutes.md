@@ -14,6 +14,7 @@
 **Time:** <br>
 ## Announcements
 * Per Gordon's recommendation, Crystal and Cypress decided not to map field 562. Reasoning: Diffuse semantics. 
+** It's hard to distinguish between notes on expression and notes on work.
 * Theo is leaving the project March 1. Coding will be left to Cypress; Theo will contribute in February, at least getting Cypress coding.  
 * Gordon will be absent today, we'll discuss classification mappings next week
 * Crystal is meeting with Ex Libris in February, they are interested in the mapping and transform
