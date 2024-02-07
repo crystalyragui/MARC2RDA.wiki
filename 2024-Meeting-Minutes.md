@@ -4,8 +4,14 @@
 **Present:** <br>
 **Notes:** <br>
 **Time:** <br>
-## Announcements
+## Agenda Review/Times/Roles (5)
+## Announcements (10)
 * New paper by the NLG: [Entity Management Using RDA and Wikibase: A Case Study at the National Library of Greece](https://doi.org/10.1080/19386389.2024.2307208). In case you do not have access, use [this link](https://www.tandfonline.com/eprint/KNB5AHUGEPRU2IETHSIK/full?target=10.1080/19386389.2024.2307208)
+* Junghae has another meeting and will arrive a bit late; Crystal will record the meeting this week (Crystal, record the meeting!)
+## Classification mappings (Gordon) (30)
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+## Relationship Elements Table (30)
+## Action Items
 # January 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -67,8 +73,6 @@
 * Theo is thinking maybwe we do need to process aggretes and could do it in PHase 1... (tbc)
 * This looks like the data we wanted a table for for mapping 1xx, 7xx, etc relations.  It's in this projects spreadsheets.
 * Thank you Deborah!
-
-
 # January 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
