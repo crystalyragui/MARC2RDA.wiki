@@ -1,13 +1,24 @@
 ## 2024-02-08
 1. Anything Cypress wants to discuss?
+    * Looked at metadata work; reciprocal properties? Actually it's easier to have only in md W.
+        * This is because item is created, code goes to template that generates item
+    * TG: let's make sure when we randomly generate id, we don't produce different IRIs every time
+        * Probably a phase 2 problem?
 2. Let's start narrowing the scope
     * project board rft and rip, maybe ar
         * BSR only?
     * example of roles-->RDA properties
-        * can it be incorporated into main transform?
+        * can it be incorporated into main transform? (Theo)
+            * Theo can do just 100, then have that meeting and get started on 1XX/6XX etc, see below
+        * Should have a meeting with Deborah/Cypress after we accomplish square one
+        
     * Some kind of start to preprocessing
         * aggregates
+            * what we're trying to do: weed out collection aggregates
             * what resources do we have?
+                * ask DF! We just need the basic set of markers for collection aggregates; I need a succinct list
+                    * send email to DF
+                    * If we need more, talk to Crystal, she'll work with Laura on it
             * where do we start?
             * Where is Cypress in the aggregates discourse?
             * Dialogue included:
@@ -16,6 +27,9 @@
     * start a model for 1XX/6XX/7XX/8XX transformations 
     * Some kind of code output around Feb 22?
 2. Did we resolve this: when is the 880 "in play"?
+    * Diana says OCLC doesn't display 880; as Adam; also ask Cynthia Whittaker at OCLC
+    * NOT RESOLVED! Agenda item next week
+    * Let's write down our specific questions (Cypress)
 3. Make sure Cypress hears this: We need alt serializations, especially ntriples, as that's all that will display in RIMFF.
 4. We've never handled the problem of correct IRIs for the output RDA/RDF.
 5. Still not added to documentation:
