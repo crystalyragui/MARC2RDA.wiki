@@ -12,6 +12,9 @@
 * Junghae has another meeting and will arrive a bit late; Crystal will record the meeting this week (Crystal, record the meeting!)
 ## Classification mappings (Gordon) (30)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
+* GD has created a document with analyses on the issue, [Transforming subject classification number data from MARC 21 to RDA.docx](https://github.com/uwlib-cams/MARC2RDA/files/14194400/Transforming.subject.classification.number.data.from.MARC.21.to.RDA.docx) 
+* 
+
 ## Relationship Elements Table (30)
 ## Action Items
 # January 31, 2024 
