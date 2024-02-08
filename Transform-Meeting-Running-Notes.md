@@ -1,3 +1,29 @@
+##2024-02-08
+1. Anything Cypress wants to discuss?
+2. Let's start narrowing the scope
+    * project board rft and rip, maybe ar
+        * BSR only?
+    * example of roles-->RDA properties
+        * can it be incorporated into main transform?
+    * Some kind of start to preprocessing
+        * aggregates
+            * what resources do we have?
+            * where do we start?
+            * Where is Cypress in the aggregates discourse?
+            * Dialogue included:
+                * cec: I think we can deal with 700 12.
+                * df: if analytic entry present, it requires more agg thinking, so put aside.
+    * start a model for 1XX/6XX/7XX/8XX transformations 
+    * Some kind of code output around Feb 22?
+2. Did we resolve this: when is the 880 "in play"?
+3. Make sure Cypress hears this: We need alt serializations, especially ntriples, as that's all that will display in RIMFF.
+4. We've never handled the problem of correct IRIs for the output RDA/RDF.
+5. Still not added to documentation:
+    * This is too restrictive in the transformation decisions, it should be changed to allow more frequent committing: III.C.4.b. Do not commit until the coding is complete. 2022-07-28
+    * Change this in the transformation decisions: "III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23." Specifically, do not remove all the transformation-related tags; it is wise to leave the tag change this: retain "coded rft".
+    * Add to transformation decisions: when selected a field to code, assign yourself the issue in GitHub.
+
+
 ## 2024-02-01
 0. We need to establish a scope for February, We would do well to establish a "map" for the remainder of phase one.
 1. regular fields
@@ -15,7 +41,7 @@
     * What tools do we have?
 4. 880 field: when is the 880 "in play"? Always? We need to know all fields where there may be an accompanying 880.
 5. Add to documentation:
-    * create a Wednesday agenda item: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft."
+    * create a Wednesday agenda item: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft." -- DONE (tg)
     * This is too restrictive in the transformation decisions, it should be changed to allow more frequent committing: III.C.4.b. Do not commit until the coding is complete. 2022-07-28
     * Change this in the transformation decisions: "III.C.5.a. Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23." Specifically, do not remove all the transformation-related tags; it is wise to leave the tag change this: retain "coded rft".
     * Add to transformation decisions: when selected a field to code, assign yourself the issue in GitHub.
