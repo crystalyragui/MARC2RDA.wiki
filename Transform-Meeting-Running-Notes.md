@@ -1,4 +1,4 @@
-##2024-02-08
+## 2024-02-08
 1. Anything Cypress wants to discuss?
 2. Let's start narrowing the scope
     * project board rft and rip, maybe ar
