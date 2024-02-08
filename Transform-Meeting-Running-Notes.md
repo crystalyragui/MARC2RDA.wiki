@@ -25,6 +25,12 @@
 
 
 ## 2024-02-01
+* Cypress issues:
+    * metadata works:
+        * triggered by "private" indicator, so we reference the md work from an item
+            * we sems to use both metadataDescriptionOfItem and ItemDescribedWithMetadataBy
+        * no md W or E
+        * Currently each item in a record has its own IRI; we never assume any item is equivalent to another item described in a MARC record 
 0. We need to establish a scope for February, We would do well to establish a "map" for the remainder of phase one.
 1. regular fields
     * Is it clear how to code those?
