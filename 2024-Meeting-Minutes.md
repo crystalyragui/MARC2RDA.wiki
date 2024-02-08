@@ -15,7 +15,7 @@
 * GD has created a document with analyses on the issue, [Transforming subject classification number data from MARC 21 to RDA.docx](https://github.com/uwlib-cams/MARC2RDA/files/14194400/Transforming.subject.classification.number.data.from.MARC.21.to.RDA.docx) 
 * Gordon's analysis provides 3 options. Gordon, Crystal and Sofia prefer the 3rd one. 
 * Open questions/issues
-## Do we drop the fields 051, 061, 071 from the mapping?
+**Do we drop the fields 051, 061, 071 from the mapping?
 *** CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
 ** How do we hadle accession numbers in 060 and 070?
 *** AS will contact NLM to find out how they use these fields
