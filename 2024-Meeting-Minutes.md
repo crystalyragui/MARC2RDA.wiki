@@ -16,13 +16,13 @@
 * Gordon's analysis provides 3 options. Gordon, Crystal and Sofia prefer the 3rd one. 
 * Open questions/issues
    * Do we drop the fields 051, 061, 071 from the mapping?
-      ** CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
+        * CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
    * How do we hadle accession numbers in 060 and 070?
-      ** AS will contact NLM to find out how they use these fields
+        * AS will contact NLM to find out how they use these fields
    * Are $0 and $1 subfields useful in this context? What do they describe?
-      ** AS mentioned this [MARC proposal (2024-3](https://www.loc.gov/marc/mac/2024/2024-03.html)
+        * AS mentioned this [MARC proposal (2024-3](https://www.loc.gov/marc/mac/2024/2024-03.html)
    * Do we include $q and $7 in the mapping?
-      ** GD suggests we do not. 
+        * GD suggests we do not. 
    * The id.loc.gov provides separate URIs for each DDC edition, but not for other schemes' editions. This complicates things, since the same classification number may have a different meaning depending on the scheme edition used
 * Clarifications. 
    * We do not map the shelving part of the classification number
