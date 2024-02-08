@@ -6,8 +6,9 @@
 **Time: Ebe <br>
 ## Agenda Review/Times/Roles (5)
 ## Announcements (10)
-* National Library of New Zealand has published its documents in the new release of the RDA Toolkit: SES, VES, Application profiles. They can be found under the Documents menu.  
-* New paper by the NLG: [Entity Management Using RDA and Wikibase: A Case Study at the National Library of Greece](https://doi.org/10.1080/19386389.2024.2307208). In case you do not have access, use [this link](https://www.tandfonline.com/eprint/KNB5AHUGEPRU2IETHSIK/full?target=10.1080/19386389.2024.2307208)
+* Ebe. National Library of New Zealand has published its documents in the new release of the RDA Toolkit: SES, VES, Application profiles. They can be found under the Documents menu.  
+* Laura. The IGELU Linked Open Data Working Group will recommend to Exlibris to consider the UoW MARC21 2 RDA Transformation project. Exlibris is interested in creating a MARC21-to-RDA conversion functionality in their products.  
+* Sofia. New paper by the NLG: [Entity Management Using RDA and Wikibase: A Case Study at the National Library of Greece](https://doi.org/10.1080/19386389.2024.2307208). In case you do not have access, use [this link](https://www.tandfonline.com/eprint/KNB5AHUGEPRU2IETHSIK/full?target=10.1080/19386389.2024.2307208)
 * Junghae has another meeting and will arrive a bit late; Crystal will record the meeting this week (Crystal, record the meeting!)
 ## Classification mappings (Gordon) (30)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
