@@ -15,20 +15,20 @@
 * GD has created a document with analyses on the issue, [Transforming subject classification number data from MARC 21 to RDA.docx](https://github.com/uwlib-cams/MARC2RDA/files/14194400/Transforming.subject.classification.number.data.from.MARC.21.to.RDA.docx) 
 * Gordon's analysis provides 3 options. Gordon, Crystal and Sofia prefer the 3rd one. 
 * Open questions/issues
-**Do we drop the fields 051, 061, 071 from the mapping?
-*** CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
-** How do we hadle accession numbers in 060 and 070?
-*** AS will contact NLM to find out how they use these fields
-** Are $0 and $1 subfields useful in this context? What do they describe?
-*** AS mentioned this [MARC proposal (2024-3](https://www.loc.gov/marc/mac/2024/2024-03.html)
-** Do we include $q and $7 in the mapping?
-*** GD suggests we do not. 
-** The id.loc.gov provides separate URIs for each DDC edition, but not for other schemes' editions. This complicates things, since the same classification number may have a different meaning depending on the scheme edition used
+   * Do we drop the fields 051, 061, 071 from the mapping?
+      ** CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
+   * How do we hadle accession numbers in 060 and 070?
+      ** AS will contact NLM to find out how they use these fields
+   * Are $0 and $1 subfields useful in this context? What do they describe?
+      ** AS mentioned this [MARC proposal (2024-3](https://www.loc.gov/marc/mac/2024/2024-03.html)
+   * Do we include $q and $7 in the mapping?
+      ** GD suggests we do not. 
+   * The id.loc.gov provides separate URIs for each DDC edition, but not for other schemes' editions. This complicates things, since the same classification number may have a different meaning depending on the scheme edition used
 * Clarifications. 
-** We do not map the shelving part of the classification number
-** CY proposes to ask the RSC to create new Item properties for full call numbers
-** The only scheme that has URIs for classification numbers is the DDC - dewey.info is not working though. 
-** There are URIs for [LCC](https://id.loc.gov/authorities/classification.html), e.g., https://id.loc.gov/authorities/classification/AC200.html
+   * We do not map the shelving part of the classification number
+   * CY proposes to ask the RSC to create new Item properties for full call numbers
+   * The only scheme that has URIs for classification numbers is the DDC - dewey.info is not working though. 
+   * There are URIs for [LCC](https://id.loc.gov/authorities/classification.html), e.g., https://id.loc.gov/authorities/classification/AC200.html
 * Discussion will continue asychronously
 
 ## Relationship Elements Table (30)
