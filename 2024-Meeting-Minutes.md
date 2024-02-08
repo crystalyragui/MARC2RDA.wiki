@@ -6,14 +6,30 @@
 **Time: Ebe <br>
 ## Agenda Review/Times/Roles (5)
 ## Announcements (10)
-* Ebe. National Library of New Zealand has published its documents in the new release of the RDA Toolkit: SES, VES, Application profiles. They can be found under the Documents menu.  
+* Ebe. National Library of New Zealand has published its documents in the new release of the RDA Toolkit: SES, VES, Application profiles. They can be found under the Documents menu. To be sure you see everything, select subscribe institution.  
 * Laura. The IGELU Linked Open Data Working Group will recommend to Exlibris to consider the UoW MARC21 2 RDA Transformation project. Exlibris is interested in creating a MARC21-to-RDA conversion functionality in their products.  
 * Sofia. New paper by the NLG: [Entity Management Using RDA and Wikibase: A Case Study at the National Library of Greece](https://doi.org/10.1080/19386389.2024.2307208). In case you do not have access, use [this link](https://www.tandfonline.com/eprint/KNB5AHUGEPRU2IETHSIK/full?target=10.1080/19386389.2024.2307208)
 * Junghae has another meeting and will arrive a bit late; Crystal will record the meeting this week (Crystal, record the meeting!)
 ## Classification mappings (Gordon) (30)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/434)
 * GD has created a document with analyses on the issue, [Transforming subject classification number data from MARC 21 to RDA.docx](https://github.com/uwlib-cams/MARC2RDA/files/14194400/Transforming.subject.classification.number.data.from.MARC.21.to.RDA.docx) 
-* 
+* Gordon's analysis provides 3 options. Gordon, Crystal and Sofia prefer the 3rd one. 
+* Open questions/issues
+** Do we drop the fields 051, 061, 071 from the mapping?
+*** CY proposes to drop them and leave them to US National Libraries to map and transform. Ebe agrees with CY proposal. 
+** How do we hadle accession numbers in 060 and 070?
+*** AS will contact NLM to find out how they use these fields
+** Are $0 and $1 subfields useful in this context? What do they describe?
+*** AS mentioned this [MARC proposal (2024-3](https://www.loc.gov/marc/mac/2024/2024-03.html)
+** Do we include $q and $7 in the mapping?
+*** GD suggests we do not. 
+** The id.loc.gov provides separate URIs for each DDC edition, but not for other schemes' editions. This complicates things, since the same classification number may have a different meaning depending on the scheme edition used
+* Clarifications. 
+** We do not map the shelving part of the classification number
+** CY proposes to ask the RSC to create new Item properties for full call numbers
+** The only scheme that has URIs for classification numbers is the DDC - dewey.info is not working though. 
+** There are URIs for [LCC](https://id.loc.gov/authorities/classification.html), e.g., https://id.loc.gov/authorities/classification/AC200.html
+* Discussion will continue asychronously
 
 ## Relationship Elements Table (30)
 ## Action Items
