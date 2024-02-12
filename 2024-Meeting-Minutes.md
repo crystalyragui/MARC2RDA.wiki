@@ -5,7 +5,7 @@
 **Notes:**<br>
 **Time:**
 ## Announcements
-* note from coders: coordinate with mappers: if "ar" or "rip" are coded but changes have been made to the mapping during review, ask them to make a note in the issue when they move to "rft."
+* note from coders: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft." It would be particularly helpful to note whether changes were made to the mapping during review. 
 *
 ## Full MARC record in the RDA/RDF output
 * Did not look for the issue/discussion on this, as some stuff has already been decided
