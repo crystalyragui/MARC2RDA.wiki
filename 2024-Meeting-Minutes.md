@@ -4,16 +4,21 @@
 **Present:**<br>
 **Notes:**<br>
 **Time:**
-## Announcements
-* New project supervisor as of March 1: Erin Grant, UW Libraries Head of Cataloging and Metadata Services
-## Transformation Workflow
+## Announcements (5)
+* Meeting will end at 9am PST due to scheduling conflict
+* Crystal and Adam met with Ex Libris: Crystal will put notes up in Google Drive soon
+## Transformation Workflow (10)
 * note from coders: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft." It would be particularly helpful to note whether changes were made to the mapping during review. 
 * note from mappers: how will mappers know whether coders have coded before mappers have moved to "rft"? this is not part of the established workflow
-## Full MARC record in the RDA/RDF output
+## Full MARC record in the RDA/RDF output (15)
 * Did not look for the issue/discussion on this, as some stuff has already been decided
 * Can we make a decision on how we want to do that? Specifically, what it should look like in the output RDA/RDF.
     * It should probably travel with the manifestation. 
     * There is an element like rdam:P30254"is manifestation described by" that can be used. Or the unconstrained one: rdau:P60215"is described by".
+## Classification (25)
+* Option 3 in Gordon's paper seems to be the way we are leaning. Decision? Details we need to work out?
+## Meeting needed between coders and Deborah w/r/t relator elements table? (5)
+* We are short on time today. Determine whether a meeting is needed to iron out details on this.
 ## Action Items
 # February 7, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
