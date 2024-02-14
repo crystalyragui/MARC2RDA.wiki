@@ -1,8 +1,8 @@
 ## 2024-02-14
 1. CP updates:
-- The [$6 issue](https://github.com/uwlib-cams/MARC2RDA/issues/344) answered my transform questions I think.
-  - Transform code for $6 in item-related fields
-- Figured out reciprocal properties for metadata work
+  * The [$6 issue](https://github.com/uwlib-cams/MARC2RDA/issues/344) answered my transform questions I think.
+     * Transform code for $6 in item-related fields
+  * Figured out reciprocal properties for metadata work
 
 ## 2024-02-08
 1. Anything Cypress wants to discuss?
