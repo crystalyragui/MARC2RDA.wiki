@@ -5,8 +5,10 @@
 **Notes:**<br>
 **Time:**
 ## Announcements
+* New project supervisor as of March 1: Erin Grant, UW Libraries Head of Cataloging and Metadata Services
+## Transformation Workflow
 * note from coders: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft." It would be particularly helpful to note whether changes were made to the mapping during review. 
-*
+* note from mappers: how will mappers know whether coders have coded before mappers have moved to "rft"? this is not part of the established workflow
 ## Full MARC record in the RDA/RDF output
 * Did not look for the issue/discussion on this, as some stuff has already been decided
 * Can we make a decision on how we want to do that? Specifically, what it should look like in the output RDA/RDF.
