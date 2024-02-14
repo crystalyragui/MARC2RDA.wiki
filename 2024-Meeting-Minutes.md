@@ -1,25 +1,60 @@
 # February 14, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Notes:**<br>
-**Time:**
+**Present: deborah theo laura penny jian gordon junghae adam crystal sofia ebe**<br>
+**Notes: Theo**<br>
+**Time: Ebe**
 ## Announcements (5)
 * Meeting will end at 9am PST due to scheduling conflict
 * Crystal and Adam met with Ex Libris: Crystal will put notes up in Google Drive soon
+* Meeting notes:
+    * They're interested in our code but they were vague. Our project expressed interest in open code; they do share code as open on CloudOps. Even the idea of covering some expenses was floated. Perhaps their developers can help code. But there needs to be more discussion.
 ## Transformation Workflow (10)
 * note from coders: coordinate with mappers: if "ar" or "rip" are coded, ask them to make a note in the issue when they move to "rft." It would be particularly helpful to note whether changes were made to the mapping during review. 
 * note from mappers: how will mappers know whether coders have coded before mappers have moved to "rft"? this is not part of the established workflow
+* Meeting notes:
+    * The goal is to get a note in the issue from mappers when something is moved from ar or rip to rft AND it was previously marked coded. The coders need to look at the code again when something gets recategorized on the job board AND it has been coded. A note in the issue is what the coders would like. It will not be a perfect system (since it is manual) but it will be an additional safeguard that code that needs to be re-written will be re-written.
+    * However, whatever the case, it should be documented in the mapping and transformation workflows documents.
 ## Full MARC record in the RDA/RDF output (15)
 * Did not look for the issue/discussion on this, as some stuff has already been decided
 * Can we make a decision on how we want to do that? Specifically, what it should look like in the output RDA/RDF.
     * It should probably travel with the manifestation. 
     * There is an element like rdam:P30254"is manifestation described by" that can be used. Or the unconstrained one: rdau:P60215"is described by".
+* Meeting notes:
+    * Deborah added to [Issue 367](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
+    * relate the manifestation to the MARCXML (could just as well be the binary MARC if that's preferred)
+        * marc record does not need to be a nomen
+            * description of property in the toolkit is misleading
+                * maybe this would be better: access point as an option for the property's value, and another option is the structured metadata thing itself.
+            * the marc record is the metadata, not an access point for the metadata
+        * no point in putting a link to the metadata from multiple entities, just a direct relationship to the metadata itself in the description of the manifestation
+            * the marc is included only for people consuming the transform; they can find their way to the manifestation.
+    * use the property manifestationDescribedWithMetadataBy
+    * prefer getting inverse relationship explicit in the data
+    * an iri does not need to be assigned to the metadata; that would be preferred if we needed to describe the metadata, but the metadata describes itself
+    * another alternative: relate the metadata to the description of the metadata description sets; Laura will look into this.
+
+
 ## Classification (25)
-* Option 3 in Gordon's paper seems to be the way we are leaning. Decision? Details we need to work out?
+* Option 3 in Gordon's paper seems to be the way we are leaning. Decision? Details we need to work out? 
+* Meetng notes:
+* (available soon)
+
+
+
 ## Meeting needed between coders and Deborah w/r/t relator elements table? (5)
 * We are short on time today. Determine whether a meeting is needed to iron out details on this.
+* Meeting notes:
+    * meeting should include Deborah, Theo, Cypress, Gordon (if he's available) and Ebe (also if available)
+    * Week of Feb 19 preferred by Theo; Deborah not available Feb 23
+    * Crystal will schedule the meeting
+    * Coders will prepare for the meeting somehow
+
 ## Action Items
+* Crystal set-up relator elements table meeting
+* Someone (Theo?) write into mapping procedure the note to coders that a coded field was moved to ready-for-transform
+* Coders prepare for the relator elements table meeting; maybe by writing some sample code using the table
+* Cypress (with Crystal) start working on the classification transform, including the lookups 
 # February 7, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
