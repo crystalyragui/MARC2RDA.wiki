@@ -1,8 +1,12 @@
-## 2024-02-14
+## 2024-02-15
 1. CP updates:
-  * The [$6 issue](https://github.com/uwlib-cams/MARC2RDA/issues/344) answered my transform questions I think.
-     * Transform code for $6 in item-related fields
-  * Figured out reciprocal properties for metadata work
+    * The [$6 issue](https://github.com/uwlib-cams/MARC2RDA/issues/344) answered my transform questions I think.
+    * Transform code for $6 in item-related fields
+    * Figured out reciprocal properties for metadata work
+2. Scope, or, who does what now:
+    * Cypress: pull fields from project board
+    * Theo
+
 
 ## 2024-02-08
 1. Anything Cypress wants to discuss?
