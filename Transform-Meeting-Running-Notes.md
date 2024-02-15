@@ -5,11 +5,15 @@
     * Figured out reciprocal properties for metadata work
 2. Scope, or, who does what now:
     * Cypress: 
-        * pull fields from project board
+        * pull fields from project board -- BSR -- working on 380
         * continue wiki transform how-to
     * Theo
         * Look at $6 solution
-
+        * see reciprocal props for md work (fields 583, 526)
+        * $0 and $1: how are we flipping loc.gov in media types etc? Finish coding. Output examples.
+        * Prep meeting w Deb &co about relators--prioritize--bring examples--1XX/6XX/7XX
+        * Aggregates--email! 
+        * grab stuff from board
 
 ## 2024-02-08
 1. Anything Cypress wants to discuss?
