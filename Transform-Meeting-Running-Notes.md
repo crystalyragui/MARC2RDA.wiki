@@ -4,8 +4,11 @@
     * Transform code for $6 in item-related fields
     * Figured out reciprocal properties for metadata work
 2. Scope, or, who does what now:
-    * Cypress: pull fields from project board
+    * Cypress: 
+        * pull fields from project board
+        * continue wiki transform how-to
     * Theo
+        * Look at $6 solution
 
 
 ## 2024-02-08
