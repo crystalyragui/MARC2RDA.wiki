@@ -20,13 +20,11 @@
 *Side discussion on whether some author/title subjects in 6xx that follow a pattern are aggregating works or and/or expressions.  Language for an ag. work is an indication of a new ag. work!  rather than expression of an ag. work.  WE lock for aggregating work.
 * Gordon cautions to avoid erroneous data in conversion.  Adam points out that it's erroneous to say a subject is a work with representative expression English, when the 6xx has $l English of what is probably a translation of a work originally published in German.  
 *Deborah points out that for ag. works, use of $l shouldn't be how the language is handled.  
-*Adam:  h, s, l and f indicate expression properties.  Maybe subfield m and r also.
+*Adam:  h, s, l and f indicate expression properties.  Maybe subfield m and r also.  Gordon had mapped some of these as "representative expression" properties.  
+*Alternative:  mint an expression when we have expression properties?  Cleaner or more complex.?  vs.  Just remove $l, s, etc. from the Work and...  
+Work about an expression is about a Work....  
 
-
-
-
-
-
+To be continued.  Gordon will add questions and more to his draft.
 
 ## Action items
 # February 14, 2024 
