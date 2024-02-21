@@ -17,13 +17,17 @@
 *Subjects which are name/title have a work as the subject, not the person, Debora points out.  
 *Discussion around MARC $c not being included in the nomen properties except as part of an authorized access point, etc.
 *Subjects that have a $t we can assume it's Work?  Discussion - they might be expressions, and certain subfields indicate expression properties.  Could we use language of representative expression? (Adam says - dangerous) Can we only treat as work?  Or can we have an expression as subject?  (OCLC use of word "work" in documentation is probably not RDA definition).  
-*Side discussion on whether some author/title subjects in 6xx that follow a pattern are aggregating works or and/or expressions.  Language for an ag. work is an indication of a new ag. work!  rather than expression of an ag. work.  WE lock for aggregating work.  
+*Side discussion on whether some author/title subjects in 6xx that follow a pattern are aggregating works or and/or expressions.  Language for an ag. work is an indication of a new ag. work!  rather than expression of an ag. work.  WE lock for aggregating work.
+* Gordon cautions to avoid erroneous data in conversion.  Adam points out that it's erroneous to say a subject is a work with representative expression English, when the 6xx has $l English of what is probably a translation of a work originally published in German.  
+*Deborah points out that for ag. works, use of $l shouldn't be how the language is handled.  
+*Adam:  h, s, l and f indicate expression properties.  Maybe subfield m and r also.
 
 
 
 
 
-* Roll in with subjects? 
+
+
 ## Action items
 # February 14, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
