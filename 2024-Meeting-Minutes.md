@@ -8,6 +8,7 @@
 * Erin Grant will be the manager for this project going forward.  
 * 11:00am PST today we will meet about the relator table and coding in the same zoom room as this meeting.
 ## Classification
+
 *Issue:  minting multiple IRIs for the same classification as a SKOS concept subject - use some kind of convention that embeds the classification number in the URI?  Or use a hash URI?  If we create identical URIs, they don't have to be "deduped".  Otherwise, create a map between local URIs and URIs for the scheme if available.
 *Some of same issues come up for names but with AAPs and authorities for names, etc. there are other aspects that haven't been sorted
 *Gordon's Transforming Subject data from MARC21 to RDA https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit (shared with individuals only) 3b looks at subject headings or terms.  But the diagram shows has subject Concept which has notation, Classification Number, has alternate label "Classification number"  is in scheme "Classification scheme".  Example 7 - a SKOS graph generated from 050, using alt labels which allow to get the full scheme notation because only one preflabel allowed in SKOS
