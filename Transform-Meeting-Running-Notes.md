@@ -1,4 +1,27 @@
 ## 2024-02-15
+
+NOTES THAT NEED TO BE FORMATTED INTO AGENDA:<BR>
+mint uri using algo that embeds part of value in uri
+use ark? for instanceURIs
+use has code algo.
+same source, diff uri.
+
+easy w class numbers  
+
+collision udc ddc
+
+headings could use hash codes
+
+DF: any relat:
+do it with agents too?
+700 AAP.
+Hash for that?
+Unique AAPs for agents not as common as unique class numbers.
+
+LA. names. $0 $1 connecting to auth
+need to mint IRI
+
+## 2024-02-15
 1. CP updates:
     * The [$6 issue](https://github.com/uwlib-cams/MARC2RDA/issues/344) answered my transform questions I think.
     * Transform code for $6 in item-related fields
