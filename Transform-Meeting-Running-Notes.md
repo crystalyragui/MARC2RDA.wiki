@@ -1,25 +1,20 @@
 ## 2024-02-15
 
-NOTES THAT NEED TO BE FORMATTED INTO AGENDA:<BR>
-mint uri using algo that embeds part of value in uri
-use ark? for instanceURIs
-use has code algo.
-same source, diff uri.
+* Cypress concerns
+* $6 in 561
+* complete coding on metadata work (regarding 561 also?) not pushed?
+* X00 solution
+* what about what DF sent about aggregates (ideas for preprocessing)?
+* There was a suggestion to help us avoid duplication of concept entities:
+    * mint uri using an algorithm that embeds part or all of value in uri
+        * val=383.6984, iri could be somethin like 10.6069/uwrda.class.383.6984
+        * ark identifiers suggested; probably could use DOIs but that's a lot of registration!
+            * Only if we can get DOI-registration API working in mass production
+            * Still, probably need another IRI solution
+        * that's for classification numbers; same could apply for subject headings (and other headings
+            * turn strings into hash codes? 
+            * how feasible is it for agents? They're not as uniform as class numbers of thesaurus headings
 
-easy w class numbers  
-
-collision udc ddc
-
-headings could use hash codes
-
-DF: any relat:
-do it with agents too?
-700 AAP.
-Hash for that?
-Unique AAPs for agents not as common as unique class numbers.
-
-LA. names. $0 $1 connecting to auth
-need to mint IRI
 
 ## 2024-02-15
 1. CP updates:
