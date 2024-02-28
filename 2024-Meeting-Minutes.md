@@ -5,7 +5,7 @@
 **Notes:*Laura Akerman*<br>
 **Time:**
 ## Announcements (5)
-* Erin Grant will be the manager for this project going forward.  
+* Erin Grant will be the supervisor for this project going forward.  
 * 11:00am PST today we will meet about the relator table and coding in the same zoom room as this meeting.
 ## Classification
 
