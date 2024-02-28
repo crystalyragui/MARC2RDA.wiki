@@ -7,7 +7,7 @@
 ## Announcements (5)
 * Theo's last meeting (for a while, at least!) Thank you for all your work, Theo!
 * Gordon and Erin absent today
-## 770 and Similar Linking Entry Fields
+## 770 and Similar Linking Entry Fields (15)
 * See [Question] in 770 issue: Essentially, asking whether mappers ought to be using linking entry notes to attempt to mint new entities for the things being described or whether we should create notes. Guidance will help with many similar 77x fields.
 * Crystal sees these as similar to 505 notes and thinks they should be notes (for Phase I at least), but wanted to consult with the group before deciding.
 ## Relator Table and Related Code
