@@ -3,7 +3,8 @@
 * Cypress updates & concerns
     * Any chance to look at [$6](https://github.com/uwlib-cams/MARC2RDA/issues/443)?
     * Relator table implementation test is [here](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/m2r-relator-test.xsl)
-         * How did Theo generate the xml from the table? were the column names changed manually? 
+         * How did Theo generate the xml from the table? were the column names changed manually?
+         * How are we handling $0s and $1s that don't have a match in the table?  
     * Implemented a [function for $2](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/m2r-functions.xsl) that can be replaced once decisions are made - meaning $2 won't hold back field by field transform
 
 ## 2024-02-15
