@@ -8,7 +8,7 @@
     * Implemented a [function for $2](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/m2r-functions.xsl) that can be replaced once decisions are made - meaning $2 won't hold back field by field transform
     * Re: minting uris and avoiding duplication of concept entities: 
          * embedding all or part of value is the best way to go
-         * I'm not even sure hash tables can be done in xslt which is *not a functional programming language* 
+         * I'm not even sure hash tables can be done in xslt, which is not a functional programming language
 
 ## 2024-02-15
 
