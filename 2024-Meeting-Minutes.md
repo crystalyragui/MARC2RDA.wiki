@@ -13,17 +13,36 @@
 # February 28, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:** <br>
-**Notes:** <br>
-**Time:** <br>
+**Present:Crystal, Theo, Jian, Junghae, Adam, Deborah, Ebe, Sofia, Sita, Penny** <br>
+**Notes: Jian** <br>
+**Time: Ebe** <br>
 ## Announcements (5)
 * Theo's last meeting (for a while, at least!) Thank you for all your work, Theo!
 * Gordon and Erin absent today
 ## 770 and Similar Linking Entry Fields (15)
 * See [Question] in 770 issue: Essentially, asking whether mappers ought to be using linking entry notes to attempt to mint new entities for the things being described or whether we should create notes. Guidance will help with many similar 77x fields.
 * Crystal sees these as similar to 505 notes and thinks they should be notes (for Phase I at least), but wanted to consult with the group before deciding.
-## Relator Table and Related Code
+* Laura: they are not note fields like 505, they are linking fields. There should be enough information to mint an entity. 
+* 770 indicates relation to a work. If we are minting a work, then we will also need to mint an expression or item to meet the minimum description of work.
+* Adam commented that when looking at all the subfields in 770, such as subfields for physical descriptions and publication information, 770 field looks more like describing a manifestation.
+* Similar situation to series. A series statement most of the time only has a series title
+* Need further discussion. It may depend on each linking field. Need a new discussion page and lots of examples
+* Crystal will set up a discussion for this. 
 
+## Relator Table and Related Code
+* Theo: Code is functioning, passed codes to Cypress. Cypress is going to eliminate the repetition of conditions, such as counting same conditions over and over again.
+* Crystal will be the person to communicate for the conversion sheet in Google drive.
+* The relationship table will need to be updated regularly. There are new relator codes that have been added to the LC relator terms.
+* PCC label? Currently PCC policy is not to use $4 at all.
+* Table needs to be maintained. Adding a new role when there is a new relator code should not be a problem.
+* Debra has been adding more conditions to the table and the MARC relator terms explanation document.  How to coordinate that with Cypress’s work when she works on the table and the transformation code? How to accomplish feedback to Cypress? 
+* The explanation document is a first pass, prefer Cypress not to use it until is more polished.
+* Debra: x00 and x10 has the same pattern. Debra will on a table for x10, and x11.
+## $0
+* Cypress does not know what to know with subfield 0. 
+* The current decision is to ignore $0 when $1 exists. This does not look right. Will need to revisit the decision index for treatment of $0 and $1
+* most $0 will have a LC URI, what to do if that’s the case? Map to identifier that’s been referenced?
+ 
 # February 21, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
