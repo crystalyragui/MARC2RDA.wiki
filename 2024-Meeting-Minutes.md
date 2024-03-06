@@ -13,6 +13,7 @@
     * However, this doesn't seem to match the comment in the 380 spreadsheet, which says: "record as IRI if string begins with "http", else as identifier. Do not map if it duplicates $1 --LNA 4/5/2023"
 * This is proving challenging to transform, and impractical from a code output standpoint. Will users of our transform be happy with this result? Can we put together a sub-committee to rethink this issue and come back to the group with a fresh proposal?
 ## Subject and Classification Mappings (30)
+* [Gordon's document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
 ## 100/600/700/800 Mappings (25)
 ## Action Items
 
