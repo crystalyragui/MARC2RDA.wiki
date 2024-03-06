@@ -5,7 +5,13 @@
 **Notes:** <br>
 **Time:** <br>
 ## Announcements (5)
-## $0's nd $1's: Revisiting our Choices
+## $0's and $1's: Revisiting our Choices
+* [Decisions Index $0/$1 Section](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic-01)
+* [Discussion on $0's and $1's](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+* Cypress's observations from 380:
+    * The current code only maps $0 values if they begin with '[http://rdaregistry.info/termList](http:/rdaregistry.info/termList)' or '[http://id.loc.gov](http:/id.loc.gov)'. Any $0 values that don't begin with either of those are not mapped and outputs a comment instead.
+    * However, this doesn't seem to match the comment in the 380 spreadsheet, which says: "record as IRI if string begins with "http", else as identifier. Do not map if it duplicates $1 --LNA 4/5/2023"
+* This is proving challenging to transform, and impractical from a code output standpoint. Will users of our transform be happy with this result? Can we put together a sub-committee to rethink this issue and come back to the group with a fresh proposal?
 ## Subject and Classification Mappings
 ## 100/600/700/800 Mappings
 ## Action Items
