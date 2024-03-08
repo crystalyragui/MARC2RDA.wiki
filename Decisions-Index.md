@@ -110,6 +110,7 @@ _For information on rationale and other ideas we considered, see [this discussio
 **II.D.1.b.ii.** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/) <br>
 ### II.D.2. Properties
 **II.D.2.a.** Assigning properties from outside the RDA Registry is out of scope at this time. Assign the next-most-specific appropriate RDA property and record "loss" in the Status column. We will compile these later and send to RSC for advice. _2022-04-06_ <br>
+**II.D.2.b.** An exception to Decision II.D.2.a has been made with regard to concepts, such as those represented by classification numbers and subject headings. We will follow RDA's lead and use SKOS properties to refer to skos:Concepts in this mapping. _2024-03-06_ <br>
 
 ## II.E. Control Fields
 **II.E.1.** Unknown/Other as values: Will not be mapped/recorded. We only want to include "valuable values". _2022-02-02_ <br>
