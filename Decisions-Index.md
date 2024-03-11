@@ -242,19 +242,20 @@ _...transforms to the following RDA/XML:_<br>
 **III.B.1** Mapping contributors will edit the draft mappings in [Google Sheets](https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA). _2022-05-18_ <br>
 
 ## III.C Transformation
-**III.C.1.** Select fields to code, field by field. Select field using the main project board. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform"; follow the procedure below in (III.C.4). 2022-07-28. <br>
+**III.C.1.** Select fields to code, field by field. Select field using the main project board and assign yourself to the issue on GitHub. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform"; follow the procedure below in (III.C.4). 2024-03-11. <br>
 **III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform." 2022-07-28 <br>
 **III.C.3.**   When selecting a field to code in "Awaiting Review" or "Review in Progress": <br>
-**III.C.3.a.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX [awaitingReview OR reviewInProgress] #[issueNumber]." Example: "Code for field 100 awaitingReview #102." 2022-07-28 <br> 
-**III.C.3.b.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-ar" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress"). 2022-07-28 <br>
+**III.C.3.a.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-ar" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress"). 2022-07-28 <br>
+**III.C.3.b.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX [awaitingReview OR reviewInProgress] #[issueNumber]." Example: "Code for field 100 awaitingReview #102." 2022-07-28 <br> 
+**III.C.3.c.** When coding is complete, manually edit the issue by removing the "coding-ar" or "coding-rip" label and replacing it with the "coded-ar" or "coded-rip" label as appropriate. 2024-03-11 <br>
 **III.C.4.** When selecting a field to code in "Ready for Transform": <br>
 **III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). 2022-07-28 <br>
-**III.C.4.b.** Do not commit until the coding is complete. 2022-07-28 <br>
-**III.C.5.** To complete a field<br>
-**III.C.5.a.** Remove the transformation-related tags and close the issue for the field. This can be done in using a commit message (see UNDECIDED items below). 2022-09-23.<br>
-**III.C.6.** Pending decisions regarding the transformation workflow <br>
-**III.C.6.a.** UNDECIDED: the proper commit message when we commit a field marked "coding-rft." We may be able to auto-change status to some flavor of "DONE." 2022-07-28 <br>
-**III.C.6.b.** UNDECIDED: should there be a separate project board for Transformation Workflow? If that project board is created, does it need any more columns than "To Do" and "In Progress"? 2022-07-28 <br>
+**III.C.4.b.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX #[issueNumber]." Example: "Code for field 100 #102." 2024-03-11 <br> 
+**III.C.4.c.** When coding is complete, remove the "coding-rft" label and replace it with the "coded-rft" label. 2024-03-11 <br>
+**III.C.5.** To complete a field:<br>
+**III.C.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field. 2024-03-11.<br>
+**III.C.6.** Pending decisions regarding the transformation workflow: <br>
+**III.C.6.a.** UNDECIDED: How to indicate when a "coded-ar" or "coded-rip" mapping has changed during review and the code needs to be reviewed/updated. 2024-03-11 <br>
 
 
 # IV. Meeting Norms
