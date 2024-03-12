@@ -1,9 +1,9 @@
 # March 6, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Deborah, Crystal, Gordon, Jian, Laura, Junghae, Sita, Ebe ** <br>
-**Absent: Sophia, Erin ** <br>
-**Notes: Junghae ** <br>
+**Present: Deborah, Crystal, Gordon, Jian, Laura, Junghae, Sita, Ebe, Penny** <br>
+**Absent: Sophia, Erin** <br>
+**Notes: Junghae** <br>
 **Time: Ebe** <br>
 ## Announcements (5)
 ## $0's and $1's: Revisiting our Choices (30)
@@ -16,14 +16,14 @@
     * The current code only maps $0 values if they begin with '[http://rdaregistry.info/termList](http:/rdaregistry.info/termList)' or '[http://id.loc.gov](http:/id.loc.gov)'. Any $0 values that don't begin with either of those are not mapped and outputs a comment instead.
     * However, this doesn't seem to match the comment in the 380 spreadsheet, which says: "record as IRI if string begins with "http", else as identifier. Do not map if it duplicates $1 --LNA 4/5/2023"
 * This is proving challenging to transform, and impractical from a code output standpoint. Will users of our transform be happy with this result? Can we put together a sub-committee to rethink this issue and come back to the group with a fresh proposal?
-* Gordon: We are talking about dataset instances, not properties. $4 represents the property URIs, not $0 or $1. Which entities are we identifying or using an IRI for? All of this is explained in the RSC notes sent to the PCC. $1 is the real world object which is the value of the property in the subfield. What does $0 identify or represent as an IRI? 
-* Adam: $0 represents the authorized access point, that is the value given for the object of the property - that would be a nomen. 
-* Laura: Is it the identifier for the authorized access point or identifier for the collection of data supporting authorized entity referencing in the field? I think it is the collection of data.  
-* Deborah: What about $0 is for the reference source for the nomen so that would take care of both Laura and Adam say. It's an identifier for an AAP and an identifier for a nomen but really it's the reference source for the AAP and reference source for the nomen. If you're doing the IRI for a nomen, then there's an element reference source in that description of the nomen that links out to where  you got this AAP from. 
+  * $1 is the real world object which is the value of the property in the subfield. What does $0 identify or represent as an IRI? 
+  * Adam: $0 represents the authorized access point, that is the value given for the object of the property - that would be a nomen. 
+  * Laura: Is it the identifier for the authorized access point or identifier for the collection of data supporting authorized entity referencing in the field? I think it is the collection of data.  
+  * Deborah: What about $0 is for the reference source for the nomen so that would take care of both Laura and Adam say. It's an identifier for an AAP and an identifier for a nomen but really it's the reference source for the AAP and reference source for the nomen. If you're doing the IRI for a nomen, then there's an element reference source in that description of the nomen that links out to where  you got this AAP from. 
 * What kind of RDA entity is the reference source? It wouldn't be the RDA entity. The RDA entity would be the nomen and then in the description of the nomen, there is a relationship, reference source. A name authority file is not an RDA entity. Therefore, we don't want that (Gordon).
-* Think about that reference source element for nomen. Is it also restricted to linking to an RDA entity? We're in the description for the nomen, and there is an element that says 'reference source.' Then where is the source for the AAP? Does it have to be an RDA entity as well? 
+  * Think about that reference source element for nomen. Is it also restricted to linking to an RDA entity? We're in the description for the nomen, and there is an element that says 'reference source.' Then where is the source for the AAP? Does it have to be an RDA entity as well? 
 * Gordon: What entity do you think the contents of $0 refer to? Is it an RDA entity? If it's not, we're not mapping it. That's the decision we've already made.
-* Adam: In practice, the answer depends on the property. For 380, such as category of work, the value would be terms describing genre/form, which falls outside of RDA values. In the case of affiliated institution, the value would be a corporate body, which is an RDA entity.    
+  * Adam: In practice, the answer depends on the property. For 380, such as category of work, the value would be terms describing genre/form, which falls outside of RDA values. In the case of affiliated institution, the value would be a corporate body, which is an RDA entity.    
  
 ## Subject and Classification Mappings (30)
 * [Gordon's document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
