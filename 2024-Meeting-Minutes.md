@@ -1,3 +1,20 @@
+# March 12, 2024 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:** <br>
+**Time:** <br>
+## Announcements (5)
+## Relator Table Transform Round 1 (20)
+* First test has been a success! Report-back from Cypress
+* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/432)
+## $0's and $1's: Revisiting our Choices, Cont'd (30)
+## Subject and Classification Mappings (30)
+* Minting IRIs: We don't really have a strategy for minting these uniquely in a way that stays consistent each time we run the code. Deduplication/entity management is a phase II effort.
+* [Gordon's document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing) 
+    * Check in: Have we all read this? Has it been substantially updated since last week?
+## Action items
 # March 6, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
