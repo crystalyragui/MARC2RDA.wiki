@@ -2,9 +2,9 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240313T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou**<br>
-**Absent:Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee, Penny Sun**<br>
-**Notes:Crystal Yragui** <br>
-**Time:Ebe Kartus** <br>
+**Absent: Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee, Penny Sun**<br>
+**Notes: Crystal Yragui** <br>
+**Time: Ebe Kartus** <br>
 ## Announcements (5)
 * Many members are attending the CEAL 2024 Annual Meeting today
 * Event of interest: MARC and Its Transition in the Linked Data Environment: Pt.2: MARC to Linked Data - More Possibilities -- Friday, 3/15/2024 (2-3pm EST/1-2pm CST/11am-12pm PST). [Registration Link](https://ala-events.zoom.us/webinar/register/WN_8W3jzHC_QuStcNIsIcyg3A*/registration)
