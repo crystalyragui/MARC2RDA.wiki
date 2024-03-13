@@ -1,5 +1,5 @@
-# March 12, 2024 
-**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+# March 13, 2024 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240313T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
