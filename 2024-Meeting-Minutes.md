@@ -1,25 +1,69 @@
 # March 13, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240313T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Notes:** <br>
-**Time:** <br>
+**Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou**<br>
+**Absent:Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee, Penny Sun**<br>
+**Notes:Crystal Yragui** <br>
+**Time:Ebe Kartus** <br>
 ## Announcements (5)
+* Many members are attending the CEAL 2024 Annual Meeting today
+* Event of interest: MARC and Its Transition in the Linked Data Environment: Pt.2: MARC to Linked Data - More Possibilities -- Friday, 3/15/2024 (2-3pm EST/1-2pm CST/11am-12pm PST). [Registration Link](https://ala-events.zoom.us/webinar/register/WN_8W3jzHC_QuStcNIsIcyg3A*/registration)
 ## Relator Table Transform Round 1 (20)
 * First test has been a success! Report-back from Cypress
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/432)
+* Cypress gave a run-through of the code for the relator table in Oxygen. There were lots of questions!
+* Adam: Will we use constrained or unconstrained properties?
+    * Constrained.
+* What happens when $4 contains unconstrained properties?
+    * Cypress: We will need to figure this out. 
+    * Deborah: There is a default to add here in the table.
+    * The PCC needs to revisit the decision to prefer unconstrained properties, which came from a preference for simplified labels.
+* Discussion on the Authority Toolkit and URIs it supplies
+* Case does not matter for matching 
+* Issue to work on: When a code or relator in $4 or $e has a domain that could be two or more entities from WEMI stack, table needs to determine which entity to set as the "default" domain for the code to choose. The code will need to be adjusted to follow these choices once they are integrated into the table. 
+    * Example: acp/art copyist could be creative person of manifestation, expression, or work. We don't know which it is. We need to set defaults. How? 
+* RDA constrained labels are not user-friendly and definitely not intended for display. Unconstrained are friendlier and more adaptable for display. 
+    * Ebe: NLNZ uses constrained properties, maps them to simplified display labels for users.  
+* Deborah: We don't need to bring skos:closeMatch or inverse properties over to results from tables in future code iterations (note to Cypress)
 ## $0's and $1's: Revisiting our Choices, Cont'd (30)
+* Reviewed discussion from last week
+* Are the differences between $0 and $1 confusing?
+* Adam: No. The PCC has produced clear documentation on the differences between these subfields, and where to put URIs from various sources.
+* Ebe: heard during a BIBFRAME presentation that LC is putting everything in $0, not using $1 at all. 
+    * Crystal: That is incorrect practice! 
+    * Adam: Is this about converting BIBFRAME to MARC? Possibly. 
+    * Conversation about LC practice. Not sure what this looks like, but won't base our mapping on incorrect practice.
+### What is $0 Referring to, Really?
+* Gordon: We can't determine the entity for which $0 is a referent.
+* Laura: It's referring to a document on the web to support an AAP. A manifestation of a Work.
+* Let's take an example. 380 $a Motion Pictures $2 lcgft $0 (DLC)gf2011026406 $0 [http://id.loc.gov/authorities/genreForms/gf2011026406](http://id.loc.gov/authorities/genreForms/gf2011026406)
+    * The relationship for 380 is Work --> category of work --> [$0]
+    * Sofia: RDA is agnostic about the range for category of work. Using the URI as a value here is fine. Use it. 
+    * Crystal: Decide for $0 on a case by case basis based on ranges?
+    * Gordon: This makes sense here because this is an attribute field. Relationship fields are completely different.
+* Gordon: In RDA, for genre/form, elements that take value vocabularies, or, attribute fields, we should interpret $0 values as $1 values for our mapping. For relationship fields, where the element is pointing to something that is potentially an RDA entity (but also potentially not), our approach needs to be different. Our mission is to create well-formed RDA data.
 ## Subject and Classification Mappings (30)
 * Minting IRIs: We don't really have a strategy for minting these uniquely in a way that stays consistent each time we run the code. Deduplication/entity management is a phase II effort.
+    * Cypress: Generate ID function is what the transformation is using.
+    * Gordon: This is trivial. The subject transformation mappings paper (below) describes a separated transform for each. ARK transform scheme. 
+        * Sounds great to Cypress
 * [Gordon's document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing) 
     * Check in: Have we all read this? Has it been substantially updated since last week?
-## Action items
+    * Adam: Looking up IRIs for LCSH/id.loc vocabularies: will we do this before minting our own IRIs, or after?
+        * After. id.loc.gov metadata attached to IRIs is incoherent. We will re-mint and define subjects as skos:Concepts. Recommended course of action: Don't deduplicate in post-processing. Instead, create and publish a mapping. Assert that minted entities are equivalent, not sameAs. Keep id.loc.gov metadata at arm's length from ours.
+## Phase II Questions
+* We've talked about Sinopia as a home for our output. What do we think about Wikidata or Wikibase instead? 
+    * See Sofia's recent work: ["Entity Management Using RDA and Wikibase: A Case Study at the National Library of Greece"](https://doi.org/10.1080/19386389.2024.2307208)
+    * We've got a problem with minting IRIs...haven't even talked about a neutral base domain for the transform. Could Wikibase/Wikidata offer a solution? We know both Sinopia and Wikibase can mint unique persistent IRIs for entities created natively in those interfaces.
+    * Automatic deduplication and dereferencing
+    * What about RIMMF?
+    * We need to discuss these things further before releasing the tranformation.
+    * Who will host?
 # March 6, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240103T160000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Deborah, Crystal, Gordon, Jian, Laura, Junghae, Sita, Ebe, Penny** <br>
-**Absent: Sophia, Erin** <br>
+**Absent: Sofia, Erin** <br>
 **Notes: Junghae** <br>
 **Time: Ebe** <br>
 ## Announcements (5)
