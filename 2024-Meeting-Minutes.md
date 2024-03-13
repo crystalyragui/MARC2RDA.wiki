@@ -39,13 +39,25 @@
   * Deborah: What about $0 is for the reference source for the nomen so that would take care of both Laura and Adam say. It's an identifier for an AAP and an identifier for a nomen but really it's the reference source for the AAP and reference source for the nomen. If you're doing the IRI for a nomen, then there's an element reference source in that description of the nomen that links out to where  you got this AAP from. 
 * What kind of RDA entity is the reference source? It wouldn't be the RDA entity. The RDA entity would be the nomen and then in the description of the nomen, there is a relationship, reference source. A name authority file is not an RDA entity. Therefore, we don't want that (Gordon).
   * Think about that reference source element for nomen. Is it also restricted to linking to an RDA entity? We're in the description for the nomen, and there is an element that says 'reference source.' Then where is the source for the AAP? Does it have to be an RDA entity as well? 
-* Gordon: What entity do you think the contents of $0 refer to? Is it an RDA entity? If it's not, we're not mapping it. That's the decision we've already made.
   * Adam: In practice, the answer depends on the property. For 380, such as category of work, the value would be terms describing genre/form, which falls outside of RDA values. In the case of affiliated institution, the value would be a corporate body, which is an RDA entity.    
+* We will continue to discuss this topic next week.
  
 ## Subject and Classification Mappings (30)
 * [Gordon's document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+  * The paper is a working document.
+  * It has been decided to select option 3B for classification numbers and extend it to subject headings. While there's a similar treatment of classification numbers as concepts, we can also retain additional information embedded in subject heading fields because of semantics embedded in those fields. If we wish to retain as much RDA compliant and compatible information from legacy MARC21 records, then this would be the most suitable to use.
+  * The presence of expressional level subfields in AAP raises a question: whether it is a sufficient indication that we were dealing with an expression rather than a work. It is challenging to discern this from the AAP because of issues with aggregates and the inclusion of a language in a work.   
+
 ## 100/600/700/800 Mappings (25)
+* [Deborah's spreadsheet](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?pli=1#gid=1691044164)
+* This shows patterns among 100/600/700/800, e.g., indicators remain consistent most of the time. 
+* $c is problematic since it includes a variety of information, such rank, roman numeral, etc. Problematic name subfields are highlighted in red in spreadsheet.   
+* We assume these are authorized access points as long as they follow schemes.
+* We will continue to discuss this topic next week.  
+
 ## Action Items
+* Erin will send more data to Deborah.
+* Crystal will upload the meeting notes with Ex Libris in the shared Google Drive.
 
 
 # February 28, 2024
