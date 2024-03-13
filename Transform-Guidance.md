@@ -101,3 +101,16 @@ This function [returns the position of the node within the current context](http
 For Metadata Works describing Items, the IRI is generated using "http://marc2rda.edu/fake/MetaWor/" + [item's $genID] + `position()`. This `position()` is the marc:field position if the entire field is private, or the marc:subfield position if it is a specific subfield that is private. **See 583 for an example**.
 
 For Metadata Works describing Works, Expressions, and Manifestations, the IRI is generated using "http://marc2rda.edu/fake/MetaWor/" + [marc:field`position()`] if the entire field is private, and 'http://marc2rda.edu/fake/MetaWor/' + [marc:field `position()`] + [marc:subfield `position()`] if the marc:subfield is private.  **See 526 for an example**.
+
+## $6, 880, and item templates - see 561 
+
+For each field template, there are three possible matches: 
+-	The original field
+-	A linked 880 field with a matching occurrence number
+-	An unlinked 880 field with a 00 occurrence number 
+
+Currently, we mint a new item for each field that indicates the existence of an item in order to prevent wrongly assuming two items are the same ([Decision I.C.1](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#ic1-rdamp30103-has-exemplar-of-manifestation)). 
+
+For fields that indicate the existence of an item that also have a $6 subfield, we know that the associated 880 field is referring to the same object as the original field. 
+
+Therefore, each item template for a field should match on the field, as well as any 880s with a $6 value of [field]-00. Then, if the field has a $6, match to the associated 880 field *within the template* using the occurrence number, and perform the same mapping within the template so that this field is linked to the same item. **See 526 for an example**.  
