@@ -1,3 +1,32 @@
+# March 27, 2024 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:<br>
+**Absent:<br>
+**Notes:<br>
+**Time:<br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Announcements (5)
+## Vendor Relationships and Licensing (5)
+* Notes from Crystal and Adam's meeting with Ex Libris are up on Google Drive [here](https://docs.google.com/document/d/11yJMZNs3xzsBXc3A45gz6p8yXu9BoXvK6kMLYQ2Yt6I/edit?usp=drive_link)
+* Our work is currently published under a [CCO 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/?ref=chooser-v1) (Public Domain) license. 
+* License description: "By marking the work with a CC0 public domain dedication, the creator is giving up their copyright and allowing reusers to distribute, remix, adapt, and build upon the material in any medium or format, even for commercial purposes."
+## :flashlight: $0's and $1's: Out of the Fog (30)
+### Definitions
+#### $0 Authority record control number or standard number
+* Subfield $0 contains the system control number of the related authority or classification record, or a standard identifier. These identifiers may be in the form of text or a Uniform Resource Identifier (URI). If the identifier is text, the control number or identifier is preceded by the appropriate MARC Organization code (for a related authority record) or the Standard Identifier source code (for a standard identifier scheme), enclosed in parentheses. When the identifier is given in the form of a Web retrieval protocol, e.g., HTTP URI, no preceding parenthetical is used. 
+* Subfield $0 may contain a URI that identifies a name or label for an entity. When dereferenced, the URI points to information describing that name. A URI that directly identifies the entity itself is contained in subfield $1.
+* See [MARC Code List for Organizations](https://www.loc.gov/marc/organizations/orgshome.html) for a listing of organization codes and [Standard Identifier Source Codes](https://www.loc.gov/standards/sourcelist/standard-identifier.html) for code systems for standard identifiers. Subfield $0 is repeatable for different control numbers or identifiers.
+#### $1 Real World Object URI
+* Subfield $1 contains a URI that identifies an entity, sometimes referred to as a Thing, a Real World Object or RWO, whether actual or conceptual. When dereferenced, the URI points to a description of that entity. A URI that identifies a name or label for an entity is contained in $0.
+#### We know how to create well-formed RDA data from $1. Can we agree that the problem is $0?
+#### Determining a way forward with $0
+* 
+## Update on Relator Table Update (15) 
+## Transforming Subject Data (30) 
+
+# March 20, 2024
+No meeting
 # March 13, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240313T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
