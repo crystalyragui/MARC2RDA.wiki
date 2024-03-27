@@ -2,7 +2,7 @@
 
 This page contains information on the organization of the transform code and its files as well as guidance for handling specific conditions. 
 
-For these conditions, this page may indicate that a field within the transform code can act as an example and contains comments to show why it is coded a specific way. 
+For these conditions, this page may indicate that a field within the transform code can act as an example, as it contains comments to show why it is coded a specific way. 
 
 ## Organization
 The transform code is divided into three layers. m2r.xsl contains templates which process the file that contains the MARC records and then each individual record. Templates for processing individual fields are split by field number into files 0xx.xsl, 1xx.xsl, 2xx.xsl etc. Each of these files has an associated file that ends in -named.xsl. These contain named templates that process the field or its subfield under specific circumstances. 
@@ -75,10 +75,9 @@ This is a [unique id generated to describe the current node being processed](htt
 
 The item IRI is generated within the template for the field that identifies this item, so `generate-id()` is generating an ID for the that specific instance of that field within the input MARC record. 
 
-
 ## Metadata Works - see 583, 526
 
-Metadata Works are created for private fields and nonpublic notes.
+*Currently, Metadata Works are created for private fields and for nonpublic notes. If more cases are added, this may need to be revisited.*
 
 **For Items:**
 Both the Item's rdf:Description and the Metadata Work's rdf:Description are generated within the field match template and named templates. **See 583 for an example**. 
@@ -90,17 +89,15 @@ Because the field template is called within the rdf:Description for the entity, 
 
 Metadata works also need to have unique IRIs. 
 
-We can't simply use `generate-id()` because even a single field (and thus a single node) may map to multiple metadata works. 
+The same IRI needs to be generated from multiple templates, because the metadata work is described both within the associated WEMI rdf:Description and within its own rdf:Description. 
 
-The other challenge is that the same IRI needs to be generated from multiple templates, because the metadata work is described both within the associated WEMI rdf:Description and within its own rdf:Description. 
 
-To ensure that 1) Each metadata work has a unique IRI and 2) This IRI can be repeatedly generated from within different templates, metadata work IRIs are generated using `position()`. 
+We currently use "http://marc2rda.edu/fake/MetaWor/"+ `generate-id()`. As stated above, this is a [unique id generated to describe the current node being processed](https://www.w3schools.com/xml/func_generateid.asp). It will be the same value for that node the entire transformation, but is not guaranteed to be the same value when the transformation is run again.
 
-This function [returns the position of the node within the current context](https://www.oreilly.com/library/view/xslt/0596000537/re59.html). This means that when iterating through a marc:record, each marc:field will have its own position (1, 2, 3, etc.), and when iterating through a marc:field, each marc:subfield will also have its own position within the marc:field context (also 1, 2, 3, etc.). 
+This works because there will always be a unique node associated with each metadata work. For a private field, the metadata work is associated with that field's node. For a nonpublic note, the metadata work is associated with the nonpublic note subfield's node. 
 
-For Metadata Works describing Items, the IRI is generated using "http://marc2rda.edu/fake/MetaWor/" + [item's $genID] + `position()`. This `position()` is the marc:field position if the entire field is private, or the marc:subfield position if it is a specific subfield that is private. **See 583 for an example**.
+To ensure we are getting the same generated id in multiple templates, *we need to ensure that the context, that is the node we are processing, is the same in both templates (i.e. for a nonpublic note, we need to use a for-each to enter the subfield's context instead of accessing the subfield from the field's context.)*
 
-For Metadata Works describing Works, Expressions, and Manifestations, the IRI is generated using "http://marc2rda.edu/fake/MetaWor/" + [marc:field`position()`] if the entire field is private, and 'http://marc2rda.edu/fake/MetaWor/' + [marc:field `position()`] + [marc:subfield `position()`] if the marc:subfield is private.  **See 526 for an example**.
 
 ## $6, 880, and item templates - see 561 
 
@@ -113,4 +110,6 @@ Currently, we mint a new item for each field that indicates the existence of an 
 
 For fields that indicate the existence of an item that also have a $6 subfield, we know that the associated 880 field is referring to the same object as the original field. 
 
-Therefore, each item template for a field should match on the field, as well as any 880s with a $6 value of [field]-00. Then, if the field has a $6, match to the associated 880 field *within the template* using the occurrence number, and perform the same mapping within the template so that this field is linked to the same item. **See 526 for an example**.  
+Therefore, each item template for a field should match on the field, as well as any 880s with a $6 value of [field]-00. Then, if the field has a $6, match to the associated 880 field *within the template* using the occurrence number, and perform the same mapping within the template so that this field is linked to the same item. **See 561 for an example**.  
+
+For Works, Expressions, and Manifestations, these extra steps are not needed, because the field templates are called from within the rdf:Description for that entity. Each field template should simply match on that field tag and 880s with $6 values that begin with that field tag. 
