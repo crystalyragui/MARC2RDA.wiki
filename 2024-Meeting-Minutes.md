@@ -11,6 +11,8 @@
 * Notes from Crystal and Adam's meeting with Ex Libris are up on Google Drive [here](https://docs.google.com/document/d/11yJMZNs3xzsBXc3A45gz6p8yXu9BoXvK6kMLYQ2Yt6I/edit?usp=drive_link)
 * Our work is currently published under a [CCO 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/?ref=chooser-v1) (Public Domain) license. 
 * License description: "By marking the work with a CC0 public domain dedication, the creator is giving up their copyright and allowing reusers to distribute, remix, adapt, and build upon the material in any medium or format, even for commercial purposes."
+* Vendors have been expressing interest in using our product, so if this license is not what we want to do, now is the time to change it
+* Everyone seems in agreement that this is the correct license to be using
 ## :flashlight: $0's and $1's: Out of the Fog (30)
 ### Definitions
 #### $0 Authority record control number or standard number
@@ -23,8 +25,51 @@
 #### Determining a way forward with $0
 * Problem: What is the RDA entity of the related authority or classification record, if any? And can we represent it as well-formed RDA in a consistent way?
 * If we can't come up with a model during the meeting time, is anyone willing to give it a try asynchronously?
+
+### Discussion
+What is the RDA entity of the related authority or classification record, if any? And can we represent it as well-formed RDA in a consistent way?
+* Gordon: This can't be determined; If we are minting IRIs for instances of entities (persons, corporate bodies, things with authority records), we can relate that $0 as some kind of identifier.
+    * We would have to make an interpretation – treating the identifier of an authority record as if it was an identifier of descriptive work about the entity we are attaching it to (and noting this in the transform)
+    * Best that can be done is to use ‘is person described by’ with the identifier recording method, with the entire contents of $0
+* $0 points at name authority document
+* Deborah: : This is saying the name is authorized, $0 applies to person’s name, $1 applies to the person. We aren’t identifying the person we’re identifying the name (nomen)
+* Crystal: the closest thing we’re going to get is “person described by” and treating authority records as work.
+* This isn’t going to uniformly apply to every $0, we’re currently talking about agents
+* With lc we’ve already decided we’re converting lc $0s to $1s
+* We need a transform meeting to discuss minting IRIs
+
 ## Update on Relator Table Update (15) 
+[New version of relator table](https://docs.google.com/spreadsheets/d/1G_XtbRTEMfIox2mYcJNTvJDE5CVgOD9C/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) is up!
+Major changes:
+* Split field and indicator into separate columns
+* Added new columns
+    * Unconstrained curies
+        * Adam: these are in $4s as https
+    * Column identifying which relators map to multiple domains
+        * Cypress can put conditions into transform: if $4 has RDA URI, map as same URI. Otherwise, if it has an RDA relationship label, rely on that. But if it only has MARC info and multiple domains, we need to default to manifestation
+    * X11 $j columns
+* 700 and 711s split up
+* 720s are split into ind1 = 1 and ind1 = #|2 
+* There are 93 RDA to WEMI relationships that do not have MARC relators
+* Question for Cypress from Laura: can the code account for changes in the table?
+    * Cypress: new rows or values won’t require changes to code. New logic or new columns that are added will require adjustments. 
+
 ## Transforming Subject Data (30) 
+* Looked at "Heading or term" examples in [Gordon's Transforming subject data document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+    * Started at Example 50
+    * We may know there’s an IRI for a person, but the computer doesn’t 
+    * Relating subject work to subject person hasn’t been added yet, but it will be
+    * Gordon switched $v to 'has category of work'
+    * Punctuation in skos:prefLabel needs to be worked out 
+       * Crystal (in chat): Once this document is finished and we have talked it through, maybe a subgroup of us can run through it with a finer tooth comb before the students use it as a basis for mapping and transformation to address punctuation etc.?
+    * Anything with ind2=4 we need to use datatype. We don’t know anything about it, so we’re not minting an IRI.
+    * Example 59 contains $0 values
+       * We looked at processing $0 values as FAST URIs
+
+## Action Items
+* Look at [Gordon's Transforming subject data document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing) and add comments asynchronously
+* Use the [discussion page on $0s and $1s](https://github.com/uwlib-cams/MARC2RDA/discussions/328) to try to come to decision on how to treat $0s by next week ('described by work' solution or any other potential fleshed out solution)
+
 
 # March 20, 2024
 No meeting
