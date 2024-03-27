@@ -1,10 +1,10 @@
 # March 27, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:<br>
-**Absent:<br>
-**Notes:<br>
-**Time:<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+**Time:**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Announcements (5)
 ## Vendor Relationships and Licensing (5)
@@ -21,7 +21,8 @@
 * Subfield $1 contains a URI that identifies an entity, sometimes referred to as a Thing, a Real World Object or RWO, whether actual or conceptual. When dereferenced, the URI points to a description of that entity. A URI that identifies a name or label for an entity is contained in $0.
 #### We know how to create well-formed RDA data from $1. Can we agree that the problem is $0?
 #### Determining a way forward with $0
-* 
+* Problem: What is the RDA entity of the related authority or classification record, if any? And can we represent it as well-formed RDA in a consistent way?
+* If we can't come up with a model during the meeting time, is anyone willing to give it a try asynchronously?
 ## Update on Relator Table Update (15) 
 ## Transforming Subject Data (30) 
 
