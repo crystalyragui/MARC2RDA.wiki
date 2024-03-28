@@ -1,3 +1,13 @@
+## 2024-03-27 03:00pm PDT
+### Crystal, Cypress, Adam
+#### Minting URIs
+#### Relator Table: How's it going?
+#### Does Cypress need another student? How about a Penny?
+#### Transformation Meetings Moving Forward
+* As-needed? Regular meetings? 
+* Who attends? We always pester Adam on Slack. Gordon has offered to help with coding. Penny? Crystal's practical usefulness is limited so just Crystal and Cypress seems cruel for Cypress.
+
+
 ## 2024-02-29
 
 * Cypress updates & concerns
