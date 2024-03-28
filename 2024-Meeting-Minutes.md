@@ -1,7 +1,7 @@
 # March 27, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou, Penny Sun**<br>
+**Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou, Penny Sun**<br>
 **Absent: Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee**<br>
 **Notes: Cypress Payne** <br>
 **Time: Ebe Kartus** <br>
