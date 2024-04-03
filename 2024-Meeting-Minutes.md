@@ -1,3 +1,28 @@
+# April 3, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:** <br>
+**Time:** <br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Announcements (5)
+* All BSR fields have been assigned and are in progress!
+* Transform update: We will mint IRIs where they are needed for well-formed RDA. Right now, we are minting fake IRIs which are unique within each transform run but are not persistent and do not resolve. Much needs to be decided, and Cypress has not looked at this in depth yet. We should discuss URI minting as we approach publication of the Phase I transformation code.
+* Cypress is going to begin marking things "URGENT" if they will hold up her work if they go unaddressed. This is to alert Crystal that they need attention
+## Relator Table (30) 
+* Relator table is functional, Cypress and Deborah are in communication about updates
+* Can resume mapping other aspects of second layer of relevant fields. Let's figure out how this ought to be done so that assigned folks can get to work. 
+* Check in with Deborah on what she has been working on with regard to this?
+## Transforming Subject Data (30) 
+* [Gordon's Transforming subject data document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+## Brainstorm: Options for Storing Transformed Data and Publishing URIs (15)
+* Where do we imagine our URIs living at the end of Phase I? Phase II? Permanently?
+* What about our transformed data? 
+* These aren't questions we need to answer soon, but it is important that we start thinking seriously about them.
+## Wrap-Up (5)
+## Backburner
+## Action Items
 # March 27, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -38,7 +63,7 @@ What is the RDA entity of the related authority or classification record, if any
 * With lc we’ve already decided we’re converting lc $0s to $1s
 * We need a transform meeting to discuss minting IRIs
 
-## Update on Relator Table Update (15) 
+## Update on Relator Table (15) 
 [New version of relator table](https://docs.google.com/spreadsheets/d/1G_XtbRTEMfIox2mYcJNTvJDE5CVgOD9C/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) is up!
 Major changes:
 * Split field and indicator into separate columns
