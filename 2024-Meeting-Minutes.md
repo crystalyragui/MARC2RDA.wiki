@@ -10,13 +10,13 @@
 * All BSR fields have been assigned and are in progress!
 * Transform update: We will mint IRIs where they are needed for well-formed RDA. Right now, we are minting fake IRIs which are unique within each transform run but are not persistent and do not resolve. Much needs to be decided, and Cypress has not looked at this in depth yet. We should discuss URI minting as we approach publication of the Phase I transformation code.
 * Cypress is going to begin marking things "URGENT" if they will hold up her work if they go unaddressed. This is to alert Crystal that they need attention
-* Joint meeting with National Library of Finland to discuss M2R and their LKD data model: similarities, differences, and approaches
+* Joint meeting with National Library of Finland to discuss M2R and their LKD data model: similarities, differences, and approaches. The meeting will be organized during one of the team's weekly meetings. 
 ## Relator Table (30) 
 * Relator table is functional, Cypress and Deborah are in communication about updates
 * Can resume mapping other aspects of second layer of relevant fields. Let's figure out how this ought to be done so that assigned folks can get to work. 
 * Check in with Deborah on what she has been working on with regard to this?
 
-* Deborah has started working on a similar approach for WEMI to Agent using the X00 fields. 
+* Deborah has started working on a similar approach for WEMI to Agent using the X00 fields. One question
 * Cypress will turn into code Deborah's table. Agent instances will be minted but information about these entities found in their AAPs will not be extracted separately. As an example, a Person agent will be minted using the 100 field, the relationship between this Person and the Work will be based on $e/$4, but information about the Person like birth and death dates from 100$d will not be extracted at this point. Probably, this should be done later. 
 
 ## Transforming Subject Data (30) 
