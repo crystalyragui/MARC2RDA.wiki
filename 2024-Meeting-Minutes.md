@@ -17,11 +17,11 @@
 * Check in with Deborah on what she has been working on with regard to this?
 
 * Deborah has started working on a similar approach for WEMI to Agent using the X00 fields.<br>Some questions<br>
-**No official mapping regarding $i. Some of them will probably match with RDA relationships, some will not.**<br>
-**Aggregates remain tricky. Probably to be handled in Phase II. Propose to split dataset aggregates/non aggregates before transformation**<br>
+** No official mapping regarding $i. Some of them will probably match with RDA relationships, some will not. <br>
+** Aggregates remain tricky. Probably to be handled in Phase II. Propose to split dataset aggregates/non aggregates before transformation <br>
 * Cypress will turn into code Deborah's table. Agent instances will be minted but information about these entities found in their AAPs will not be extracted separately. As an example, a Person agent will be minted using the 100 field, the relationship between this Person and the Work will be based on $e/$4, but information about the Person like birth and death dates from 100$d will not be extracted at this point. Probably, this should be done later. 
 * Gordon thinks that the mapping of WEMI to WEMI relationships is a really important task, especially the inherent relationships W-E-M-I (same tree)<br>
-**Regarding aggregates, we are not sure to which work we are attaching the graph created based on the record info**<br>
+** Regarding aggregates, we are not sure to which work we are attaching the graph created based on the record info <br>
 *Crystal proposes to map aggregates, but since their mapping will be messy, add a disclaimer for aggregates (aka that they will be handled in a next phase)
 
 ## Transforming Subject Data (30) 
