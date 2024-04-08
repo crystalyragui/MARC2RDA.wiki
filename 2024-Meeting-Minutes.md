@@ -3,7 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou, Penny Sun**<br>
 **Absent: Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee**<br>
-** Notes: Sofia Zapounidou ** <br>
+**Notes: Sofia Zapounidou** <br>
 **Time: Ebe Kartus** <br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Announcements (5)
@@ -16,8 +16,13 @@
 * Can resume mapping other aspects of second layer of relevant fields. Let's figure out how this ought to be done so that assigned folks can get to work. 
 * Check in with Deborah on what she has been working on with regard to this?
 
-* Deborah has started working on a similar approach for WEMI to Agent using the X00 fields. One question
+* Deborah has started working on a similar approach for WEMI to Agent using the X00 fields.<br>Some questions
+**No official mapping regarding $i. Some of them will probably match with RDA relationships, some will not.**
+**Aggregates remain tricky. Probably to be handled in Phase II. Propose to split dataset aggregates/non aggregates before transformation**
 * Cypress will turn into code Deborah's table. Agent instances will be minted but information about these entities found in their AAPs will not be extracted separately. As an example, a Person agent will be minted using the 100 field, the relationship between this Person and the Work will be based on $e/$4, but information about the Person like birth and death dates from 100$d will not be extracted at this point. Probably, this should be done later. 
+* Gordon thinks that the mapping of WEMI to WEMI relationships is a really important task, especially the inherent relationships W-E-M-I (same tree)
+**Regarding aggregates, we are not sure to which work we are attaching the graph created based on the record info**
+*Crystal proposes to map aggregates, but since their mapping will be messy, add a disclaimer for aggregates (aka that they will be handled in a next phase)
 
 ## Transforming Subject Data (30) 
 * [Gordon's Transforming subject data document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
