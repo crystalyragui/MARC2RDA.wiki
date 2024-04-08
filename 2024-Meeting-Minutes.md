@@ -3,7 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Adam Schiff, Crystal Yragui, Cypress Payne, Deborah Fritz, Ebe Kartus, Gordon Dunsire, Laura Akerman, Sita Bhagwandin, Sofia Zapounidou, Penny Sun**<br>
 **Absent: Benjamin Riesenberg, Erin Grant, Jian Ping Lee, Junghae Lee**<br>
-**Notes: Sofia Zapounidou ** <br>
+** Notes: Sofia Zapounidou ** <br>
 **Time: Ebe Kartus** <br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Announcements (5)
