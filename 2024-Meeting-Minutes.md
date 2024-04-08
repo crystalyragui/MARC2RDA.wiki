@@ -17,19 +17,29 @@
 * Check in with Deborah on what she has been working on with regard to this?
 
 * Deborah has started working on a similar approach for WEMI to Agent using the X00 fields.<br>Some questions<br>
-**No official mapping regarding $i. Some of them will probably match with RDA relationships, some will not. <br>
-**Aggregates remain tricky. Probably to be handled in Phase II. Propose to split dataset aggregates/non aggregates before transformation <br>
+    * No official mapping regarding $i. Some of them will probably match with RDA relationships, some will not. <br>
+    * Aggregates remain tricky. Probably to be handled in Phase II. Propose to split dataset aggregates/non aggregates before transformation <br>
 * Cypress will turn into code Deborah's table. Agent instances will be minted but information about these entities found in their AAPs will not be extracted separately. As an example, a Person agent will be minted using the 100 field, the relationship between this Person and the Work will be based on $e/$4, but information about the Person like birth and death dates from 100$d will not be extracted at this point. Probably, this should be done later. 
 * Gordon thinks that the mapping of WEMI to WEMI relationships is a really important task, especially the inherent relationships W-E-M-I (same tree)<br>
-**Regarding aggregates, we are not sure to which work we are attaching the graph created based on the record info <br>
-*Crystal proposes to map aggregates, but since their mapping will be messy, add a disclaimer for aggregates (aka that they will be handled in a next phase)
-
+    * Regarding aggregates, we are not sure to which work we are attaching the graph created based on the record info <br>
+* Crystal proposes to map aggregates, but since their mapping will be messy, add a disclaimer for aggregates (aka that they will be handled in a next phase)
+* Deborah asks Gordon if he has any ideas on the mapping of aggregates, since there is no field that explicitly states this work is an aggregating one. Probably, we will have to create a model for handling the cases of multiple expressions embodied into the same manifestation. It can be done, but the algorithm must include many IFs.
 ## Transforming Subject Data (30) 
 * [Gordon's Transforming subject data document](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+    * Gordon presented the examples for 630 
+    * regarding the rule that if LDR/18=c, Gordon proposed to use the British Library table for punctuation
+    * SZ tried to find this table online, but could not. 
+    * parts of the aap for 630 works can be split
+    * propose to ignore more analytic subject relationships, use just the generic one
 ## Brainstorm: Options for Storing Transformed Data and Publishing URIs (15)
 * Where do we imagine our URIs living at the end of Phase I? Phase II? Permanently?
 * What about our transformed data? 
 * These aren't questions we need to answer soon, but it is important that we start thinking seriously about them.
+* Crustal proposes to change the PCC view on the use of $0
+* Regarding the transformed data
+    * Gordon. idea for central storage of the trasnformed data and deduplication algorithm
+    * Gordon. creation of persistent URIs 
+    * Cypress. we can use multiple bases for the URIs 
 ## Wrap-Up (5)
 ## Backburner
 ## Action Items
