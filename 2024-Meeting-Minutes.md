@@ -1,14 +1,14 @@
-# April 9, 2024
+# April 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:<br>
-**Absent:<br>
+**Absent: Benjamin Riesenberg, Sofia Zapounidou<br>
 **Time:<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Announcements (10)
 * Next week, we will be joined by guests from the [LKD Model](https://github.com/NatLibFi/lkd) team from the National Library of Finland to hear about their project and exchange ideas about MARC21, RDA, and BIBFRAME
 ### UW Staffing Updates
-* Benjamin Riesenberg has taken a position at the University of Oregon Libraries as a Metadata Librarian, and is leaving the UW Libraries in May. 
+* Benjamin has taken a position at the University of Oregon Libraries as a Metadata Librarian, and is leaving the UW Libraries in May. 
 * Crystal is moving into a temporary Metadata Librarian and co-Interim Head of Metadata and Cataloging Initiatives Unit position in May. 
 * Junghae is serving as co-Interim Head of Metadata and Cataloging Initiatives. 
 * Translation: Crystal is temporarily serving in Benjamin's prior position, and Crystal and Junghae are sharing Theo's former position on an interim basis. UW is still down two people on our linked data team.
@@ -18,8 +18,25 @@
 * Deborah is getting these ready for Cypress to use to continue working on transformation logic
 ### ["HeadingsFieldsPersonalNames"](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?pli=1*gid=1691044164)
 * Still some outstanding questions, but potential for students or others to start working on this
+## Next steps: Subjects (10)
+* Transforming subject data document is going well--is it time to finalize and integrate with spreadsheets? Is this what we will do with this documentation, or will it live somewhere else? 
+* Sofia asks whether 630 information should be transferred to Google Sheets or if it overrides what is in Google Sheets.
 ## Project Plans: (We've got just under 9 months projected) (30)
-* Relationships: Deborah is working on relator tables, we still need to work out WEMI-to-WEMI relationships
+* Portion of the project = identifying entities described by the MARC record and related entities.
+    * Primary WEMI relationships
+    * WEMI-Agent relationships
+    * WEMI-WEMI relationships
+        * found in 130, 100/110/111 + 240, 100/110/111 + 245, 440, 6xx, 70x-75x, 76x-78x and 80x-83x fields
+    * Concept relationships
+        * Classification
+        * Subject headings
+* Portion of the project = Describing entities
+    * Minting IRIs
+        * How to formulate those IRIs
+        * Mapping attributes from:
+            * The entire record for entities with primary relationships
+            * AAPs for entities with secondary (?) relationships
+        * Using NAF IRIs if provided
 * At some point, we will need to decide that we have intellectually arrived at our Phase I draft for big decisions
 * Then, move into aggressive review of first-pass mappings along with transformation code writing and output review
 * Once first pass mappings are reviewed, focus on revamping documentation ahead of publication
