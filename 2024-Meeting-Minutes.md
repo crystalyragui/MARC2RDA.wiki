@@ -1,9 +1,24 @@
+# April 17, 2024 
+**See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+## Housekeeping/Roles for Meeting (5)
+* Recording
+* Notes
+* Agenda
+## Introductions (10)
+## About LKD Model Project
+## About MARC2RDA Project
+## Discussion
 # April 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:<br>
-**Absent: Benjamin Riesenberg, Sofia Zapounidou<br>
-**Time:<br>
+**Present: Cypress Payne, Sita Bhagwandin, Gordon Dunsire, Junghae Lee, Adam Schiff, Ebe Kartus, Laura Akerman, Deborah Fritz, Crystal Yragui, Penny Sun, Jian Lee**<br>
+**Absent: Benjamin Riesenberg, Sofia Zapounidou**<br>
+**Time: Ebe Kartus**<br>
+**Notes: Jian Lee**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Announcements (10)
 * Next week, we will be joined by guests from the [LKD Model](https://github.com/NatLibFi/lkd) team from the National Library of Finland to hear about their project and exchange ideas about MARC21, RDA, and BIBFRAME
@@ -13,14 +28,29 @@
 * Junghae is serving as co-Interim Head of Metadata and Cataloging Initiatives. 
 * Translation: Crystal is temporarily serving in Benjamin's prior position, and Crystal and Junghae are sharing Theo's former position on an interim basis. UW is still down two people on our linked data team.
 * Crystal and Cypress are looking to hire another student in May/June.
+* Deborah: Anyone attending ALA? Jamie Handling (sp?) is interested in meeting with members of this group there.
 ## Next Steps: Relationships (30)
 ### “Agent Relator Transformation Table” and the “Using the Agent Relator Transformation Table” 
 * Deborah is getting these ready for Cypress to use to continue working on transformation logic
+* Agent relationships are moving along. May need some changes on the using the relator transformation table document about aggregates
+* The latest MARC relator values mapped to RDA_2024049 is up in the Google drive.
 ### ["HeadingsFieldsPersonalNames"](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?pli=1*gid=1691044164)
 * Still some outstanding questions, but potential for students or others to start working on this
+* Outstanding questions from the HeadingsFieldsPersonalNames table. Maybe students can work on it to free up Deborah’s time. But need to answer the questions on the spreadsheet first. Penny agrees to pick up the table and continues Deborah’s work.
+### WEMI to WEMI
+* Deborah has started on a WEMI to WEMI table similar to the agents table. Still need a list all of the relationships so they could be mapped. So anything isn’t that a default for it. Is it worth looking at the PCC relationships? 
+    * We can’t do anything about the PCC relationships label can only map to an unconstraint property and unconstraint properties are not proper RDA. Also it is making more work and reducing the quality of the first phase project.
+### Agent as Subject
+* Where to keep agent as Subject notes? Combine with Gordons’s subject document?
+* Deborah’s document should be the master document, Gordon’s document can be folded in.
 ## Next steps: Subjects (10)
 * Transforming subject data document is going well--is it time to finalize and integrate with spreadsheets? Is this what we will do with this documentation, or will it live somewhere else? 
 * Sofia asks whether 630 information should be transferred to Google Sheets or if it overrides what is in Google Sheets.
+* There are a whole bunch of questions in the document still not answered. After that, we can fold that into the relationships document.
+* Sofia’s question about how to identify an expression can also be folded in the WEMI to WEMI document
+* We should also transfer the information regarding 630 to the 630 Google sheet because that is the master mapping document.
+* Should think about what the folding in ought to look like for the relationships and subjects document.
+* Penny will go through the subject document to pull out all the open questions so we can address them. 
 ## Project Plans: (We've got just under 9 months projected) (30)
 * Portion of the project = identifying entities described by the MARC record and related entities.
     * Primary WEMI relationships
@@ -42,9 +72,18 @@
 * Once first pass mappings are reviewed, focus on revamping documentation ahead of publication
 * End of year, publish as a GitHub package and spend time in the new year writing papers, giving conference publications, etc. 
 * Plan phase II
+### Notes
+* Crystal went over project plan
+* Identifying aggregates should be added to the plan somewhere, and types of aggregates
+* Output of phase I needs to be coherent RDA linked metadata. Standard technique is to identify instances of entities (identify primary-level WEMI stack of entities in a MARC record) and establish WEMI-to-WEMI relationships.
+* Identifying entities sounds like the important next step. Deborah will work on aggregates first, then the WEMI relationships
 ## Wrap-Up (10)
 ## Backburner
+* Revisiting 008. Laura will provide a summary of what should be changed, or a proposed plan for changes, and then we could talk more about it. 
 ## Action Items
+* Penny will go through the subject document to gather open questions
+* Deborah will address aggregates questions. It will delay the work on the WEMI relationships
+* Crystal will send out an email regarding the LDK model discussion next week
 # April 3, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
