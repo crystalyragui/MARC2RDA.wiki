@@ -1,16 +1,43 @@
 # April 24, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Notes:**<br>
+**Present: Crystal Yragui, Adam Schiff, Deborah Fritz, Laura Akerman, Cypress Payne, Junghae Lee, Ebe Kartus, Penny Sun, Jian Lee, Sofia Zapounidou**<br>
+**Absent: Gordon Dunsire, Sita Bhagwandin**<br>
+**Notes: Cypress Payne**<br>
+**Time: Ebe Kartus**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
-## Announcements (10)
+## Reflection on last week (10)
+* Chicken/egg issue with LRM model – no systems are using it because there's no data, but there's no data because there are no systems
+* Is there a system out there that can actually use this? 
+    * Sinopia? Wikibase? 
+    * We have time to think about/explore options on where we want to store our data
+
 ## Project Plan Draft (Deborah) (20)
+Disclaimers – this is an unfinished document and is based on Gordon’s outline talking about identifying, relating, and describing the entities described in MARC record. Deborah is expanding it and pulling in the pieces the group has been working on. 
+* WEMI entities described by MARC record
+* Related entities described by data in headings fields in the record
+   * Agents, works, expressions, manifestations, items, nomens, places, timespans (also concepts)
+
+Deborah’s question: is my approach worth pursuing or is there another/better way of doing this? 
+* Crystal: From a project management perspective, this is a really thorough description of what we’ve been doing & where we’re headed. We should put this in shared drive so we can potentially collaborate on it and maybe eventually publish on GitHub
+* Laura: I agree, this is what we’ve been doing – identifying entities field by field. Biggest challenge has been when the entity is ambiguous – those decisions will need to be documented and clarified
+* Sofia: This gives order to what we’ve been doing – I like the approach. Can we identify the fields we are going to use to identify entities described by record? This document can be an outline for the transformation algorithm. 
+
 ## Aggregate Markers (Deborah) (30)
+* Looked at Deborah's Excel sheet, which is organized by tag
+* Deborah is compiling lists of terms that identify aggregates, we looked at music terms. 
+    * Adam: single music works will still have a plural term
+* What’s the next step? We need dedicated specialists/help for some of these special formats such as music in order to proceed with lists 
+
 ## 533 and 008: Need a separate meeting to discuss? LA, CY, anyone else? SB? GD? CP? (10)
+Laura is going through field by field with conditions for how to handle them when 533 is present and has a spreadsheet. Crystal will set up a meeting and invite Laura, Sita, Cypress, Adam, Jian, and Gordon. 
+
 ## Wrap-Up (10)
 ### Action Items
+* Deborah will try to get the project plan doc up next week so we can begin collaborating on that
+* Crystal will reach out to Cate about music markers for aggregates
+* Crystal will set up a meeting to discuss 533 and 008
+
 ### Backburner
 # April 17, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
