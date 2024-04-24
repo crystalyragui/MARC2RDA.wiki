@@ -23,14 +23,30 @@ LKD Project team
 
 Matias Frosterus presented
 
-Timeline: 2022-2024<br>
-NLF Strategy: use of LOD, open-source, open interfaces, collaboration <br>
-Linked data project for which the Bibframe model was selected. The reason behind the adoption of Bibframe has been that it can accomodate bibliograpic data under the RDA rules. <br>
+**Timeline**: 2022-2024<br>
+**NLF Strategy**: use of LOD, open-source, open interfaces, collaboration <br>
+**Description**: Linked data project for which the Bibframe model was selected. The reason behind the adoption of Bibframe has been that it can accomodate bibliograpic data under the RDA rules, there is a community behind it, conversions and related systems/tools exist, and it seems to have a wide adoption. <br>
 Currently, NLF and partners use a common metadata repository called Melinda. Melinda is based on commercial software Aleph+custom services. The goal is to replace Melinda with a linked data capable system. In this contaxt, LibrisXL and Folio have been considered, but this task remains on hold till 2028 (initial planning was 2025)<br>
 Nevertheless, the data model part is needed as some libraries already migrating to linked data systems (namely Quria from Axiell company)<br>
+**Infrastructure**: Besides the Melinda infrastructure, the NLF has created many controlled vocabularies to be used in linked data projects. These include 
+* "Finnish Metadata Thesaurus", includes the RDA vocabularies + new terms + URIs
+* FINTO, ontology and thesaurus service
+**Model**:The model is based on Bibframe (bffi namespace is used), but it has been expanded to accomodate the semantics of the LRM/RDA Expression entity. As a result the properties of a given bf:Work will be mapped to properties of the bffi:Work and bffi:Expression classes.     
 
 ## About MARC2RDA Project
+
+CY has presented the MARC2RDA project at the UoW.
 ## Discussion
+The discussion touched many issues relating to the versions of Bibframe, the relationships in Bibframe, systems, the modelling of aggregates and diachronic works, and datasets and publications.  
+
+**Versions of Bibframe**: There is a Bibframe Interoperability Group. NLF will participate. NLF colleagues perceive the mapping between bf:Work to bffi:Work and bffi:Expression as an easy one. They do not expect problems on this. 
+**Relationships**: the NLF will enrich their model with more relationships than the official BF if needed 
+**Systems**: the NLF considers LibrisXL and Folio. They are also investigating Sinopia and Wikibase. Regarding Sinopia, the NLF colleagues expressed the difficulty in creating templates. 
+**Modelling issues**: Aggregates is one of the issues studied by the NLF team and there may be a collaboration between the two projects (NLF LKD and UoW MARC2RDA) on this. Diachronic works will be the next cataloguing case (after aggregates) they will work on. 
+**Datasets**: there are thoughts about ingesting BF data from Sweden National Library (Libris), and the Library of Congress
+**Publications**: There are no publications regarding the LKD project so far. 
+**Decision**: Teams will follow each other's work and there will be another meeting between the teams in the Fall 2024.
+
 # April 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
