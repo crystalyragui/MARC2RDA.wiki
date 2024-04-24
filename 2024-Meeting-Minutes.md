@@ -1,15 +1,34 @@
 # April 17, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal Yragui, Adam Schiff, Gordon Dunsire, Deborah Fritz, Laura Akerman, Cypress Payne, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Penny Sun, Jian Lee, Sofia Zapounidou**<br>
+**LKD Project members (guests): Matias Frosterus, Jurmo Saarikko, Minna Kantanen, Marja-Liisa Seppala, Antii Impivaara, Alex Kourijoki**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Sofia Zapounidou**<br>
 ## Housekeeping/Roles for Meeting (5)
 * Recording
 * Notes
 * Agenda
 ## Introductions (10)
+
+LKD Project team
+* Matias Frosterus, IS manager at the National Library of Finland (NLF), project leader for LKD Project
+* Jurmo Saarikko, responsible for the modelling part (Bibframe-based), previous project Agent model
+* Minna Kantanen, Cataloguer, systems librarian, MARC21 & RDA expertise
+* Marja-Liisa Seppala, RDA coordinator
+* Antii Impivaara, Technical resources for the LKD project
+* Alex Kourijoki, Information specialist, National metadata repository of Finland (Melinda)
+
 ## About LKD Model Project
+
+Matias Frosterus presented
+
+Timeline: 2022-2024<br>
+NLF Strategy: use of LOD, open-source, open interfaces, collaboration <br>
+Linked data project for which the Bibframe model was selected. The reason behind the adoption of Bibframe has been that it can accomodate bibliograpic data under the RDA rules. <br>
+Currently, NLF and partners use a common metadata repository called Melinda. Melinda is based on commercial software Aleph+custom services. The goal is to replace Melinda with a linked data capable system. In this contaxt, LibrisXL and Folio have been considered, but this task remains on hold till 2028 (initial planning was 2025)<br>
+Nevertheless, the data model part is needed as some libraries already migrating to linked data systems (namely Quria from Axiell company)<br>
+
 ## About MARC2RDA Project
 ## Discussion
 # April 10, 2024
