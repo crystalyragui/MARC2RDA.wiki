@@ -40,13 +40,13 @@ CY has presented the MARC2RDA project at the UoW.
 ## Discussion
 The discussion touched many issues relating to the versions of Bibframe, the relationships in Bibframe, systems, the modelling of aggregates and diachronic works, and datasets and publications.  
 
-**Versions of Bibframe**: There is a Bibframe Interoperability Group. NLF will participate. NLF colleagues perceive the mapping between bf:Work to bffi:Work and bffi:Expression as an easy one. They do not expect problems on this. 
-**Relationships**: the NLF will enrich their model with more relationships than the official BF if needed 
-**Systems**: the NLF considers LibrisXL and Folio. They are also investigating Sinopia and Wikibase. Regarding Sinopia, the NLF colleagues expressed the difficulty in creating templates. 
-**Modelling issues**: Aggregates is one of the issues studied by the NLF team and there may be a collaboration between the two projects (NLF LKD and UoW MARC2RDA) on this. Diachronic works will be the next cataloguing case (after aggregates) they will work on. 
-**Datasets**: there are thoughts about ingesting BF data from Sweden National Library (Libris), and the Library of Congress
-**Publications**: There are no publications regarding the LKD project so far. 
-**Decision**: Teams will follow each other's work and there will be another meeting between the teams in the Fall 2024.
+* **Versions of Bibframe**: There is a Bibframe Interoperability Group. NLF will participate. NLF colleagues perceive the mapping between bf:Work to bffi:Work and bffi:Expression as an easy one. They do not expect problems on this. 
+* **Relationships**: the NLF will enrich their model with more relationships than the official BF if needed 
+* **Systems**: the NLF considers LibrisXL and Folio. They are also investigating Sinopia and Wikibase. Regarding Sinopia, the NLF colleagues expressed the difficulty in creating templates. 
+* **Modelling issues**: Aggregates is one of the issues studied by the NLF team and there may be a collaboration between the two projects (NLF LKD and UoW MARC2RDA) on this. Diachronic works will be the next cataloguing case (after aggregates) they will work on. 
+* **Datasets**: there are thoughts about ingesting BF data from Sweden National Library (Libris), and the Library of Congress
+* **Publications**: There are no publications regarding the LKD project so far. 
+* **Decision**: Teams will follow each other's work and there will be another meeting between the teams in the Fall 2024.
 
 # April 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240327T150000&p1=234&p2=25&p3=304&p4=26&p5=264)**<br>
