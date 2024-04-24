@@ -4,11 +4,19 @@
 **Present:**<br>
 **Absent:**<br>
 **Notes:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Announcements (10)
+## Project Plan Draft (Deborah) (20)
+## Aggregate Markers (Deborah) (30)
+## 533 and 008: Need a separate meeting to discuss? LA, CY, anyone else? SB? GD? CP? (10)
+## Wrap-Up (10)
+### Action Items
+### Backburner
 # April 17, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal Yragui, Adam Schiff, Gordon Dunsire, Deborah Fritz, Laura Akerman, Cypress Payne, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Penny Sun, Jian Lee, Sofia Zapounidou**<br>
-**LKD Project members (guests): Matias Frosterus, Jurmo Saarikko, Minna Kantanen, Marja-Liisa Seppala, Antii Impivaara, Alex Kourijoki**<br>
+**LKD Project members (guests): Matias Frosterus, Jarmo Saarikko, Minna Kantanen, Marja-Liisa Seppala, Antii Impivaara, Alex Kourijoki**<br>
 **Absent: Benjamin Riesenberg**<br>
 **Notes: Sofia Zapounidou**<br>
 ## Housekeeping/Roles for Meeting (5)
