@@ -3,7 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal Yragui, Adam Schiff, Gordon Dunsire, Deborah Fritz, Laura Akerman, Cypress Payne, Sita Bhagwandin, Junghae Lee, Ebe Kartus, Penny Sun, Jian Lee, Sofia Zapounidou**<br>
 **LKD Project members (guests): Matias Frosterus, Jurmo Saarikko, Minna Kantanen, Marja-Liisa Seppala, Antii Impivaara, Alex Kourijoki**<br>
-**Absent:**<br>
+**Absent: Benjamin Riesenberg**<br>
 **Notes: Sofia Zapounidou**<br>
 ## Housekeeping/Roles for Meeting (5)
 * Recording
