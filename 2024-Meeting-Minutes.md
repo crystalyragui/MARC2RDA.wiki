@@ -30,7 +30,7 @@ Currently, NLF and partners use a common metadata repository called Melinda. Mel
 Nevertheless, the data model part is needed as some libraries already migrating to linked data systems (namely Quria from Axiell company)<br>
 **Infrastructure**: Besides the Melinda infrastructure, the NLF has created many controlled vocabularies to be used in linked data projects. These include 
 * "Finnish Metadata Thesaurus", includes the RDA vocabularies + new terms + URIs
-* FINTO, ontology and thesaurus service
+* FINTO, ontology and thesaurus service<br>
 **Model**:The model is based on Bibframe (bffi namespace is used), but it has been expanded to accomodate the semantics of the LRM/RDA Expression entity. As a result the properties of a given bf:Work will be mapped to properties of the bffi:Work and bffi:Expression classes.     
 
 ## About MARC2RDA Project
