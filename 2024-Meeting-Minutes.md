@@ -1,18 +1,51 @@
 # May 1, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Notes:**<br>
+**Present: Crystal Yragui, Deborah Fritz, Laura Akerman, Cypress Payne, Junghae Lee, Ebe Kartus, Gordon Dunsire, Sita Bhagwandin**<br>
+**Absent: Adam Schiff, Penny Sun, Jian Lee, Sofia Zapounidou**<br>
+**Notes: Cypress Payne**<br>
+**Time: Ebe Kartus**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting
 ## Updates
 * [Project plan draft](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+   * Quick overview of content and organization of document
+   * Will be really useful as an introduction to M2R project
+   * This week: review document, and comments and suggested edits
 * Crystal, Cate, Deborah, and Adam meeting next week about MLA table
 * Crystal still needs to set up 533 meeting (will do so today)
+* Cypress is working on getting output from relator transformation code for feedback
 ## Minting IRIs
+[Minting IRIs Google Doc](https://docs.google.com/document/d/1I81ICKfBNgG5EWznR8vaAosOwtSchjStmFAZsGM_IAc/edit)
+
+The group needs to decide how we want to mint IRIs. 
+### Minting IRIs for identified entities
+* IRI is concatenation of AAP for identified entity
+* Normalization process – removing spaces, punctuation (except – ), rendering result in upper or lowercase 
+* Don’t need to worry about length
+* Local identifier transparency can aid in cleanup although they _should_ be completely opaque, but this solution works for inside the transform
+### Extension to manifestation
+* Main aim is to produce something that allows automatic de-duplication of manifestation IRIs 
+### Questions
+* Crystal: is it easier to reconcile things that are the same or pull apart things that have been falsely reconciled?
+   * Seems to be easier to merge than unmerge
+   * Original MARC record is available which can help with de-merging
+   * In order to avoid contaminating a triple store, this interception needs to be done beforehand in the output from the transform, but this might be a tremendous human intervention 
+* Where is our data going? Might determine how we need to do this
+   * Wikidata? Wikibase?
+   * Closed vs open 
+        * Open means we can’t delete
+* Can we check when processing whether a name is undifferentiated or not? 
+
+* Lots of complications to discuss
+   * Undifferentiated iris
+      * Gordon: some kind of scoping analysis should be done – extract all 7XX fields from single MARC database to see duplicates. Also know about undifferentiated name headings
+   * Duplicates vs false merges
+
 ## Wrap-Up
 ### Backburner
 ### Action Items
+* Team will asynchronously review the [project plan draft](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) before next meeting and add comments or suggest edits
+ 
 # April 24, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
