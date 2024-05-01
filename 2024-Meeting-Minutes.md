@@ -4,8 +4,7 @@
 **Present:**<br>
 **Absent:**<br>
 **Notes:**<br>
-**Time:**<br>
-## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Water Cooler/Agenda Review/Roles for Meeting
 ## Updates
 * [Project plan draft](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Crystal, Cate, Deborah, and Adam meeting next week about MLA table
