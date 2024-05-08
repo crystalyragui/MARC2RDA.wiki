@@ -1,32 +1,84 @@
 # May 8, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Notes:**<br>
-**Time:**<br>
+**Present: Crystal Yragui, Deborah Fritz, Penny Sun, Cypress Payne, Sita Bhagwandin, Junghae Lee, Adam Schiff, Ebe Kartus, Laura Akerman, Jian Lee**<br>
+**Absent: Sofia Zapounidou, Gordon Dunsire**<br>
+**Time: Ebe Kartus**<br>
+**Notes: Cypress Payne**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (15)
 * MARC 533 and 008 meeting scheduled next Wednesday the 15th at 11am Pacific. Conflicts with RDA webinar, needs to be rescheduled.
 * Crystal will be out of town June 3-7, so that week's meeting is canceled
 * [SWIB 2024](https://swib.org/swib24/) is at the end of November this year, and the proposal deadline is May 26. Good timing to present preliminary results from phase I of this project, or to begin talking about it to colleagues. Anyone want to collaborate on a proposal? Conference is virtual this year. 
+   * Crystal and Junghae will email those absent today and also put together a brainstorming document for everyone to contribute to/give feedback on
 * Crystal posted two new student positions which close at the end of this month.
 * Deborah, Cate, Adam, and Crystal met on May 7th about the MLA conventional collective titles list and aggregate markers
+   * Crystal will create a discussion for music issues
+   * Deborah put lists & examples into [Aggregates Mother Folder](https://drive.google.com/drive/u/1/folders/1GV65eLHGkXzpjg8VSSbTSPI3EY7XhWV3) 
+
 ## [Project plan](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Thoughts? Comments? Where does this live?
 * How does this play with our current project plan? [Current](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) is much simpler and more of an outline. Does that also have a place? Or is is replaced by this more detailed version?
+
+### Discussion
+Deborah and Gordon met and have a refinement/starting point to propose
+* Focus on structure/framework as opposed to detail
+    * Identify Work, Expression, and Manifestation
+    * Identify entities related to WEM 
+    * Get this done and in the transform to review/share
+         * Transform already identifies WEM first, but this adds details. The additional code would be templates & functions for the relationships, which is already modelled with the relator code
+* Nomens – everything will have a scheme of nomen, but many will be “transform” 
+* What this means is that Cypress should be working on this as opposed to field by field 
+    * Deborah suggests constructing access points as next step in the transform, but there is work that needs to be done beforehand. Cypress will need at least some fields/subfields for access points first. 
+* What about the mapping spreadsheets? 
+    * We need both
+    * Review is not necessary, many of the relevant fields have not been done
+    * This is identify & relate, the mapping spreadsheets are descriptive
+    * This will cover the minimal descriptions of the RDA entities. Gives us what to concentrate on. 
+* Next is to get it somewhere we can show it – need to discuss where this data is going 
+    * RIMMF for looking at test output
+    * UW could take a look at what National Library of New Zealand is doing with application profiles 
+
+* Deborah will merge her presentation with the project plan document
+* The [current project plan](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) is useful in its simplicity as a project overview/executive summary
+
 ## Check-In Round-Up (30)
 ### Penny's Work
-* How's it going? Ready to report/review? Need another pair of eyes?
+* Penny is working on combining Gordon’s documentation and Deborah’s spreadsheet, which involves: 
+    * Determining what to map individually vs combined
+    * Using combined subfields for access points
+    * Re-using the same elements in different combinations for different purposes
+* $x, $y, $z concepts in subject headings
+* What about $v – form subdivision 
+    * We already had a discussion about this – using category of work
+    * Deborah: someone needs to go through genre form terms at some point to separate them out. We need to revisit the subjects/concepts stuff and answer some questions/make some decisions 
+    * Adam can get a list of all form subdivisions 
+    * Crystal will make this an agenda item at next meeting 
+
 ### Transform
 * Updates? Test data from relator table?
    * [test data from relator table](https://docs.google.com/document/d/1ZX8y4cGVAzI6OkK7aURHQfgew-68K8dY/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
+       * Discussed 1XX with joint 7XX relator subfields
    * [In progress documentation about relator table code](https://docs.google.com/document/d/1nUjwd1eEZZRddOHGuaSO6vtYKnBHXOzYTtRBHZWz1HQ/edit?usp=sharing)
+
+* We should do test data review during a meeting at some point
+
 ### IRI Discussion
 * Should we create a discussion or put this on the meeting agenda again first?
+    * Crystal will open a discussion and add this to the meeting agenda 
 ## Wrap-Up (5)
 ### Backburner
+* For next meeting agenda:
+  * IRIs 
+  * genre form terms
 ### Action Items
+* Crystal: 
+   * Create discussions for music issues and for IRIs
+   * Email absent members about SWIB 2024 and set up brainstorming document
+   * Reschedule 533 and 008 meeting
+* Anyone with time to do so can review "Awaiting Review" mappings, which can be viewed in the [project board](https://github.com/uwlib-cams/MARC2RDA/projects/1)
+* [test data from relator table](https://docs.google.com/document/d/1ZX8y4cGVAzI6OkK7aURHQfgew-68K8dY/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) is also up and can be reviewed
+
 # May 1, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
