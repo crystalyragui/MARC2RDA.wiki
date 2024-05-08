@@ -1,3 +1,29 @@
+# May 8, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+**Time:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Updates (15)
+* MARC 533 and 008 meeting will be next Wednesday the 15th at 11am Pacific. There wasn't a time that worked for everyone but most of us could make that time
+* Crystal will be out of town June 3-7, so that week's meeting is canceled
+* [SWIB 2024](https://swib.org/swib24/) is at the end of November this year, and the proposal deadline is May 26. Good timing to present preliminary results from phase I of this project, or to begin talking about it to colleagues. Anyone want to collaborate on a proposal? Conference is virtual this year. 
+* Crystal posted two new student positions which close at the end of this month.
+## [Project plan](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
+* Thoughts? Comments? Where does this live?
+* How does this play with our current project plan? [Current](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) is much simpler and more of an outline. Does that also have a place? Or is is replaced by this more detailed version?
+## Check-In Round-Up (30)
+### Penny's Work
+* How's it going? Ready to report/review? Need another pair of eyes?
+### Transform
+* Updates? Test data from relator table?
+### IRI Discussion
+* Should we create a discussion or put this on the meeting agenda again first?
+## Wrap-Up (5)
+### Backburner
+### Action Items
 # May 1, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
