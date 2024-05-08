@@ -21,6 +21,7 @@
 ### Transform
 * Updates? Test data from relator table?
    * [test data from relator table](https://docs.google.com/document/d/1ZX8y4cGVAzI6OkK7aURHQfgew-68K8dY/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
+   * [In progress documentation about relator table code](https://docs.google.com/document/d/1nUjwd1eEZZRddOHGuaSO6vtYKnBHXOzYTtRBHZWz1HQ/edit?usp=sharing)
 ### IRI Discussion
 * Should we create a discussion or put this on the meeting agenda again first?
 ## Wrap-Up (5)
