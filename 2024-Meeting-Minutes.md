@@ -11,7 +11,7 @@
 * Crystal will be out of town June 3-7, so that week's meeting is canceled
 * [SWIB 2024](https://swib.org/swib24/) is at the end of November this year, and the proposal deadline is May 26. Good timing to present preliminary results from phase I of this project, or to begin talking about it to colleagues. Anyone want to collaborate on a proposal? Conference is virtual this year. 
 * Crystal posted two new student positions which close at the end of this month.
-* Deborah, Cate, Adam, and Crystal met on May 7th about the MLA concentional collective titles list and aggregate markers
+* Deborah, Cate, Adam, and Crystal met on May 7th about the MLA conventional collective titles list and aggregate markers
 ## [Project plan](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Thoughts? Comments? Where does this live?
 * How does this play with our current project plan? [Current](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines) is much simpler and more of an outline. Does that also have a place? Or is is replaced by this more detailed version?
