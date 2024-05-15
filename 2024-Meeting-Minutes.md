@@ -10,8 +10,9 @@
 * Crystal and Junghae are meeting later today to work on a [SWIB proposal](https://docs.google.com/document/d/1-dyzR4rWOXR-wuwB687vyVA-MoHCOKTZGUPwc2_Wrz8/edit?usp=sharing)
 * MARC 533 and 008 meeting is rescheduled for tomorrow at 11am Pacific (we'll record and take notes)
 * Crystal asked UW ITS about the possibility of a Wikibase instance for this project 
-## Errors in Source Data for 7XX Fields: Deborah (15)
-## Transforming Subject Data (Penny's work) (40)
+## Errors in Source Data for 7XX Fields: Deborah (10)
+## Data Relationships Stuff (10)
+## Transforming Subject Data (Penny's work) (35)
 * 6XX for Agents, WEMI, Timespan, Place when they have subject subdivisions, and Concepts and Classification numbers: Meet to discuss when Gordon returns from vacation. Main meeting or separate?
 * See [HeadingsFieldsPersonalNames](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * See [Transforming subject data from MARC21 to RDA](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
