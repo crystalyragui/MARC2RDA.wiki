@@ -1,3 +1,23 @@
+# May 14, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: **<br>
+**Absent: **<br>
+**Time: **<br>
+**Notes: **<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Updates (15)
+* Crystal and Junghae are meeting later today to work on a [SWIB proposal](https://docs.google.com/document/d/1-dyzR4rWOXR-wuwB687vyVA-MoHCOKTZGUPwc2_Wrz8/edit?usp=sharing)
+* MARC 533 and 008 meeting is rescheduled for tomorrow at 11am Pacific (we'll record and take notes)
+* Crystal asked UW ITS about the possibility of a Wikibase instance for this project 
+## Errors in Source Data for 7XX Fields: Deborah (15)
+## Transforming Subject Data (Penny's work) (40)
+* 6XX for Agents, WEMI, Timespan, Place when they have subject subdivisions, and Concepts and Classification numbers: Meet to discuss when Gordon returns from vacation. Main meeting or separate?
+* See [HeadingsFieldsPersonalNames](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* See [Transforming subject data from MARC21 to RDA](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+## Wrap-Up (10)
+### Backburner
+### Action items
 # May 8, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
