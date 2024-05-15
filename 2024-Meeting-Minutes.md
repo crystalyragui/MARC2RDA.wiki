@@ -1,24 +1,70 @@
 # May 14, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:Crystal, Cypress, Adam, Deborah, Penny, Junghae, Jian, Ebe**<br>
 **Absent:Laura, Sita, Gordon**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (15)
 * Crystal and Junghae are meeting later today to work on a [SWIB proposal](https://docs.google.com/document/d/1-dyzR4rWOXR-wuwB687vyVA-MoHCOKTZGUPwc2_Wrz8/edit?usp=sharing)
 * MARC 533 and 008 meeting is rescheduled for tomorrow at 11am Pacific (we'll record and take notes)
 * Crystal asked UW ITS about the possibility of a Wikibase instance for this project 
+* Crystal has created discussions for music and for IRIs 
+
 ## Errors in Source Data for 7XX Fields: Deborah (10)
+* The errors Deborah found look like they're from batch-loaded e-resource records
+* Junghae says they're from OCLC
+* UW will need to investigate/communicate with people to clean them up
+
+This raises a bigger question with the project: what do we do about known errors? Does this go into the code? 
+* Ideally this would be in preprocessing
+* We previously discussed providing cleanup for people to do before running the transform
+* This will also be a problem with 650 where genre/form music and literature headings from LCSH may be mapped to work 
+* Performers in 1XX as AAP shouldn’t get mapped to a creator relationship (in aggregates)
+   * This will need to be a condition in the transform
+   * What relationship designator is used? 
+We need to think about/decide whether we are including conditions for errors in MARC in the transform or do/recommend cleanup before transform
+
 ## Data Relationships Stuff (10)
+Work related to work relationship issues: 
+* We don’t have a way to describe the expression, is this a problem for minimal description? If so, we need to just record an AAP not an IRI. 
+* Have we previously discussed this? 
+* AACR2 practice of giving a related work for a variant title – results in multiple works minted for what is technically a single work * 
+* Weed to do more thinking about how to handle problems that come up with work to work relationships
+
 ## Transforming Subject Data (Penny's work) (35)
 * 6XX for Agents, WEMI, Timespan, Place when they have subject subdivisions, and Concepts and Classification numbers: Meet to discuss when Gordon returns from vacation. Main meeting or separate?
 * See [HeadingsFieldsPersonalNames](https://docs.google.com/spreadsheets/d/1_wszM48Mrr2KTGsZgAboUVFVvAmJJm02/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * See [Transforming subject data from MARC21 to RDA](https://docs.google.com/document/d/1T5VyAH6bPKBTJp_j4l2ecOLUlP00u-GK7Ubti58mtqU/edit?usp=sharing)
+
+### Discussion
+$y$z 
+* Are these concepts? Yes, but they aren’t topical subdivisions, but they are subject subdivisions
+
+Names
+
+* Family name AAP will be $a$c$d$g
+* In a MARC access point, there would never be $u or $j 
+* $c – c is used for occupation and other distinguishing characteristics, not just affiliation, so needs different mapping – it is a catch-all
+* looked at MARC, Bib field and authority documentation
+* LCSH and Name Authority File have different approaches to family name
+
+Subject work
+
+* Splitting heading, including both broader and more specific headings should be revisited
+Cypress thinks she can code based on the Google sheet at this point
+
 ## Wrap-Up (10)
+
+Need to discuss how to handle MARC errors - whether this will be preprocessing or in the transform (specifically ind2 in 7XX fields)
+   * Ebe - If Ex Libris starts creating or enhancing records using AI, could that add another layer of complication to the transform 
+   * Transformation vs validation/clean up 
+
 ### Backburner
+
 ### Action items
+* UW will follow up on 7XX errors
 # May 8, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
