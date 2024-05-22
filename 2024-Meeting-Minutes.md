@@ -1,3 +1,22 @@
+# May 22, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Updates (15)
+* Crystal, Junghae, and Cypress submitted a SWIB proposal
+* Laura, Adam, Jian, and Crystal met about the 533/008 reproductions stuff
+## 533/008 Update: Reproductions (30)
+* See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
+* Does an approach stand out to the group as being best? What does Laura recommend?
+## Handling MARC Errors (15)
+## Project Timeline: Phase I Deliverables (10)
+## Wrap-Up (10)
+### Backburner
+### Action items
 # May 14, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -11,7 +30,7 @@
 * MARC 533 and 008 meeting is rescheduled for tomorrow at 11am Pacific (we'll record and take notes)
 * Crystal asked UW ITS about the possibility of a Wikibase instance for this project 
 * Crystal has created discussions for music and for IRIs 
-
+* Crystal is meeting with new ITS director about Wikibase possibility next Thursday
 ## Errors in Source Data for 7XX Fields: Deborah (10)
 * The errors Deborah found look like they're from batch-loaded e-resource records
 * Junghae says they're from OCLC
