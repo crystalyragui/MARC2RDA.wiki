@@ -50,7 +50,7 @@ Work related to work relationship issues:
 * We don’t have a way to describe the expression, is this a problem for minimal description? If so, we need to just record an AAP not an IRI. 
 * Have we previously discussed this? 
 * AACR2 practice of giving a related work for a variant title – results in multiple works minted for what is technically a single work * 
-* Weed to do more thinking about how to handle problems that come up with work to work relationships
+* We need to do more thinking about how to handle problems that come up with work to work relationships
 
 ## Transforming Subject Data (Penny's work) (35)
 * 6XX for Agents, WEMI, Timespan, Place when they have subject subdivisions, and Concepts and Classification numbers: Meet to discuss when Gordon returns from vacation. Main meeting or separate?
