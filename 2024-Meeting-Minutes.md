@@ -1,4 +1,4 @@
-# May 22, 2024
+# May 29, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
@@ -6,17 +6,66 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Phase I Timeline
+## 533/008: Reproductions (30)
+* See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
+## $2
+## Wrap-Up
+### Action Items
+### Backburner
+# May 22, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: Crystal, Cypress, Adam, Deborah, Penny, Junghae, Jian, Ebe, Laura, Sita**<br>
+**Absent: Gordon, Sofia**<br>
+**Time: Ebe**<br>
+**Notes: Jian**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (15)
+* Crystal will meet with UW's new head of ITS about setting up a UW Wikibase instance. It is possible they will say no.
+    * Sofia has experience with setting up Wikibase at her institution. We may want to ask her for more information
+    * Not sure what Wikibase Cloud is able to do yet, but worth exploring
+    * How much storage space is needed? How much data can be stored in Wikibase Cloud? Probably the same as the LC catalog that was converted to BF?
+    * Another option might be using a computer?
+* Ebe/NLNZ willing to do a test once the transform is ready
 * Crystal, Junghae, and Cypress submitted a SWIB proposal
 * Laura, Adam, Jian, and Crystal met about the 533/008 reproductions stuff
 ## 533/008 Update: Reproductions (30)
 * See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
 * Does an approach stand out to the group as being best? What does Laura recommend?
+* Went over options for mapping:<br>
+(1) Convert notes as notes <br>
+(2) Try to map based on markers to the original or the reproduction manifestation, but cleanup will be needed <br>
+(3) Reject reproductions based on makrers and put the problem down-stream <br>
+* When there is a 533, the bib record is describing the original. It would look odd to have this note. 
+* PCC policy statement for reproduction of manifestation of is a relationship. Instead of a note, could create a relationship
+* Laura's mapping work is opting for this option 2
+* PCC guideline on reproduction, not everyone is following exactly the same
+* Add a boilerplate to indicate the library actually has the reproduction on the original manifestation? Don't think that would work because some libraries might actually have both.
+* Think about what to do about manifestation not held by a library, how to make that clear to users?
+* Will continue conversation
 ## Handling MARC Errors (15)
+* Deborah identified errors in which 7XX fields were miscoded. Junghae found the source of the errors (vendor records) and is getting in touch with OCLC to correct them
+* If we identify a batch of errors, do we fix them before the transform, write code into the transform to handle them, or let them go through?
+* Do we make this decision based on the percentage of records affected?
+* How do we notice them and count the percentage of the errors if we were to consider the numbers of errors?
+* We will look at sample transformation data to see what patterns emerge. Generally leaning towards assembling some pre-processing recommendations to clean up common errors before the transform. Case-by-case treatment depending on prevalence and nature of errors is likely.
 ## Project Timeline: Phase I Deliverables (10)
+* Crystal went over the end of 2024 deliverables: see [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
+* End of 2024 will have an official release of phase 1 resources
+* Need to decide timelines for first pass of the mapping complete and first review complete
+* Figure deadlines next week
+* Cypress pointed out areas to prioritize:
+    * Relationships
+    * Classification and subjects
+    * $2
 ## Wrap-Up (10)
+* Cypress is experimenting with $2 now
+* Laura asked whether Cypress has worked on 008 (not yet). Laura has questions on the 008 mapping and will add to the issue.
 ### Backburner
 ### Action items
+* Deborah and Laura will give sample data (test files) to Cypress via Google Drive to test the transformation
+* Where Cypress encounters inconsistencies in mappings, she will ask the person who did the review for clarification in the issue
 # May 14, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
