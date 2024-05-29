@@ -1,10 +1,10 @@
 # May 29, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Cypress, Ebe, Deborah, Gordon, Adam, Laura, Jian, Penny, Sofia**<br>
+**Absent: Sita**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
 * Crystal is meeting with head of UWIT tomorrow about possible Wikibase instance for this project (still possible they will say no)
@@ -12,19 +12,51 @@
 * Crystal learned to use Alma to isolate and export groups of records based on presence of certain fields (such as 533) at the end of last week and can send to Cypress if that's helpful
 * Deadline was extended for SWIB contributions, so it will be a bit longer before Crystal, Junghae, and Cypress hear back about the proposal they submitted.
 * The IT person at the National Library of Greece is willing to meet with us about Wikibase. Sofia is working with them on finding a date to come to one of our meetings.
+* Penny’s last day is Friday, subject headings may need a hand-off.
 ## 534 Questions (10)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/208#issuecomment-2128054830)
+* Cypress has most of this coded as long as we still agree on the mapping
+* LDR/06-08 should be LDR/06-07
+* Clarified conditions in document above
+
 ## Phase I Timeline (10)
 * See [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
 * Establish some deadlines for deliverables (Cypress is coding as we go but we need to move to an output review phase at some point)
-## Relationships table (10
+* Need to plan for a mapping review phase and a coding review phase 
+* Started project deadline draft 
+* All BSR are in progress
+
+## Relationships table (10)
+* WEMI relationships table 
+* Mapping unconstrained -> constrained when there is only one domain is safe
+* What do we use as default when there are multiple domains? 
+    * Deborah is suggesting manifestation as default 
+    * Aggregates and music makes it complicated
+    * We can’t tell from a heading whether something is an aggregating work or not
+
 ## $2 (20)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
+* Cypress needs to know what loc rdf files we are using to look up $2s 
+* Gordon: we discussed this with the 6XXs and came to the same solution 
+
 ## 533/008: Reproductions (20)
+* [spreadsheet]( https://docs.google.com/spreadsheets/d/14b6_gyuwoVf9_d-9j-yu85dEQwvzdblD87SLoibELXE/edit#gid=1517787708)
+* Needs to be integrated into main work plan
+* Gordon’s stance: map all 5XX as note on manifestation for phase 1
+* 533 is not a typical note on manifestation
+* Laura thinks if we put this to the side, a large number of records would be missed - this is a substantial set of records 
+* What people want is the original content, even through a reproduction, so the data from this record should not be dropped
+
 * See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
 ## Wrap-Up (5)
 ### Action Items
+* Cypress will ping Crystal and mappers if she runs into fields where she doesn’t know where sources could be
+* Email to discuss possibly scheduling a side meeting for relationships – Deborah, Cypress, Crystal, Gordon, Laura (can’t guarantee she can make it), Ebe
 ### Backburner
+* Relationships table
+* 533/008
+* 534
+
 # May 22, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
