@@ -10,6 +10,8 @@
 * Crystal is meeting with head of UWIT tomorrow about possible Wikibase instance for this project (still possible they will say no)
 * No meeting next week (Crystal out on vacation)
 * Crystal learned to use Alma to isolate and export groups of records based on presence of certain fields (such as 533) at the end of last week and can send to Cypress if that's helpful
+* Deadline was extended for SWIB contributions, so it will be a bit longer before Crystal, Junghae, and Cypress hear back about the proposal they submitted.
+* The IT person at the National Library of Greece is willing to meet with us about Wikibase. Sofia is working with them on finding a date to come to one of our meetings.
 ## 534 Questions (10)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/208#issuecomment-2128054830)
 ## Phase I Timeline (15)
