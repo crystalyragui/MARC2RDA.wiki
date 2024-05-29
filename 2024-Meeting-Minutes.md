@@ -14,14 +14,15 @@
 * The IT person at the National Library of Greece is willing to meet with us about Wikibase. Sofia is working with them on finding a date to come to one of our meetings.
 ## 534 Questions (10)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/208#issuecomment-2128054830)
-## Phase I Timeline (15)
+## Phase I Timeline (10)
 * See [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
 * Establish some deadlines for deliverables (Cypress is coding as we go but we need to move to an output review phase at some point)
+## Relationships table (10
 ## $2 (20)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
 ## 533/008: Reproductions (20)
 * See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
-## Wrap-Up (10)
+## Wrap-Up (5)
 ### Action Items
 ### Backburner
 # May 22, 2024
