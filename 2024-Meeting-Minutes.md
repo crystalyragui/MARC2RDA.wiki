@@ -6,11 +6,18 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
-## Phase I Timeline
-## 533/008: Reproductions (30)
+## Updates (10)
+* Crystal is meeting with head of UWIT tomorrow about possible Wikibase instance for this project (still possible they will say no)
+* No meeting next week (Crystal out on vacation)
+* Crystal learned to use Alma to isolate and export groups of records based on presence of certain fields (such as 533) at the end of last week and can send to Cypress if that's helpful
+## Phase I Timeline (20)
+* See [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
+* Establish some deadlines for deliverables (Cypress is coding as we go but we need to move to an output review phase at some point)
+## $2 (20)
+* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
+## 533/008: Reproductions (20)
 * See [notes](https://docs.google.com/document/d/1kOZNAi7TGieHcoRoLp2XxCfe1v5bCppM8Zq8evm7T7k/edit?usp=sharing)
-## $2
-## Wrap-Up
+## Wrap-Up (10)
 ### Action Items
 ### Backburner
 # May 22, 2024
