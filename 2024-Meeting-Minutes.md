@@ -7,7 +7,13 @@
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
-## Mapping X00s - Penny's Work (15) 
+## Mapping X00s - Penny (15) 
+## WEMI Relationships Table - Deborah (25)
+   * [WEMI Relationships Table.20240525](https://docs.google.com/spreadsheets/d/1eZysF8vc-fjWHn90OaTw1ZAr7_OiZdId/edit#gid=334496971)
+   * [Using the WEMI added entry relationships table](https://docs.google.com/document/d/1VV-yElDgrOZ9KvDvYYeqrevh1mK7sLjc/edit)
+## Access Points - Deborah (15)
+   * [Access Point Mapping Table.20240528](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/172rsUQOJLk8dL71r4KweQr6ZUf2RULFc/edit*gid=673207336__;Iw!!K-Hz7m0Vt54!mCR7c7XjM-fUR6rM0Ya20KI0xzZapMC90rJjiJHRpvuamFG7nQfoDB5yYxwWq4Qe8_Piu3SdprNmWupHC5aa$)
+## Additional transformation tables - Deborah (15)
 ## Wrap-Up (5)
 ### Action Items
 ### Backburner
