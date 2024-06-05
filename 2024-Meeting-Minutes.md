@@ -1,21 +1,47 @@
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Ebe, Cypress, Gordon, Deborah, Laura, Adam, Penny, Sita**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
 ## Access Points - Deborah (20)
    * [Access Point Mapping Table.20240528](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/172rsUQOJLk8dL71r4KweQr6ZUf2RULFc/edit*gid=673207336__;Iw!!K-Hz7m0Vt54!mCR7c7XjM-fUR6rM0Ya20KI0xzZapMC90rJjiJHRpvuamFG7nQfoDB5yYxwWq4Qe8_Piu3SdprNmWupHC5aa$) 
+   * Deborah has divided the HeadingsFieldsPersonalNames table to create an access point mapping table separate from the attributes
+   * No objections from the group to the suggestion that we include all valid name subfields as part of the access point, even if they are not typically used
+### Authorized Access Point vs Access Point
+   * Gordon - if $1 is present, no further processing is required, there's already an IRI
+   * Deborah suggests having approved $0s that are decided on by the group
+   * Adam - aren't these fields all AAPs?
+   * Gordon - authorized doesn't mean anything if the authority source is unknown, the only reason to mint a nomen is if we have a source
+   * $1 often points to wikidata, viaf, etc. 
+   * $0 and $1 for agent fields needs further discussion
+   * Authorized access point vs access point also needs furthur discussion, but Cypress can begin putting together the function to produce the string
+   * We should not try to make families consistent, just handle them as is 
+  
 ## WEMI Relationships Table - Deborah (35)
    * [WEMI Relationships Table.20240525](https://docs.google.com/spreadsheets/d/1eZysF8vc-fjWHn90OaTw1ZAr7_OiZdId/edit#gid=334496971)
    * [Using the WEMI added entry relationships table](https://docs.google.com/document/d/1VV-yElDgrOZ9KvDvYYeqrevh1mK7sLjc/edit)
+   * We can't always know whether a relationship is with a work or expression
+   * If we have a work to work relationship does the second work need an expression and manifestation for well-formed RDA? We don't have enough information from the heading to do so. 
+     * Suggestion - create non-conformant RDA and note this in the project documentation
+   * Determined we can include unconstrained to constrained RDA mappings when it is 1 to 1
+   * What is the default triple when domain and range cannot be determined - work or expression to manifestation? This needs to be decided
+     * Current conclusion - it is better to have the expression as the default range with manifestation as domain 
 ## Additional transformation tables - Deborah (15)
+Additional transformation tables for primary relationships and linking entity 76X and 78X will be needed and who is working on these should be decided.
+   
 ## Wrap-Up (5)
 ### Action Items
+ * People who have time can look at the [Using the WEMI added entry relationships table document](https://docs.google.com/document/d/1VV-yElDgrOZ9KvDvYYeqrevh1mK7sLjc/edit) to prepare for further discussion
+ * Cypress will begin work on access point transformation
 ### Backburner
+ * $2 discussion
+ * $0s and $1s for agents and WEMs
+ * Authorized access points vs access points
+ * Default mapping for WEMI relationships
 
 # May 29, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
