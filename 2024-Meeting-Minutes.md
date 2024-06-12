@@ -1,6 +1,13 @@
 # June 12, 2024
 Deborah and I have found some 6XX fields with relator and relationship subfield values that aren't subject relationship properties (as seen in Deborah's [600$e$4_610$e$4_LC.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1C69GCKMWjvMw1PvAjXEuW81GsBVkEwEy/view?usp=sharing__;!!K-Hz7m0Vt54!mpnmLfluxTTDhtmyHc6cxY9MMAx0omuppK_IRITY9E9J13jTIOoyeFiOaXchlrYPxbYvAB7FFg0DLQ$) file).
 <br>
+Can we get on the agenda for tomorrow to go over some of the questions that were raised and discussed and somewhat decided?  Cypress and I added the Access point questions as a Discussion page, and it looks like there are still some outstanding questions that need resolving.
+-	See [Access Point Questions](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/discussions/453__;!!K-Hz7m0Vt54!jrbOGqO9jTW0SpqhjvVBVKLjYCp3v1jQwe76JmEQ9t0I5exFH61P7CGYSkat7QDCpySzrRw16XDEFP567gH-$)
+-	See Relationship Questions
+
+I’m hoping to get at least some of the Relationship questions up as a new Discussions page, by the end of today. Some of these were discussed (e.g., the default triple for Work vs. Expression headings), but we ran out of time for the others, e.g., what to do about:
+-	RDA labels that have changed over time
+-	PCC relationship labels that are slightly different from the RDA Uncon labels
 Maybe NLG Wikibase discussion?
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
