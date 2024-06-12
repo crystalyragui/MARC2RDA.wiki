@@ -1,16 +1,30 @@
 # June 12, 2024
-Deborah and I have found some 6XX fields with relator and relationship subfield values that aren't subject relationship properties (as seen in Deborah's [600$e$4_610$e$4_LC.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1C69GCKMWjvMw1PvAjXEuW81GsBVkEwEy/view?usp=sharing__;!!K-Hz7m0Vt54!mpnmLfluxTTDhtmyHc6cxY9MMAx0omuppK_IRITY9E9J13jTIOoyeFiOaXchlrYPxbYvAB7FFg0DLQ$) file).
-<br>
-Can we get on the agenda for tomorrow to go over some of the questions that were raised and discussed and somewhat decided?  Cypress and I added the Access point questions as a Discussion page, and it looks like there are still some outstanding questions that need resolving.
--	See [Access Point Questions](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/discussions/453__;!!K-Hz7m0Vt54!jrbOGqO9jTW0SpqhjvVBVKLjYCp3v1jQwe76JmEQ9t0I5exFH61P7CGYSkat7QDCpySzrRw16XDEFP567gH-$)
--	See Relationship Questions
-
-I’m hoping to get at least some of the Relationship questions up as a new Discussions page, by the end of today. Some of these were discussed (e.g., the default triple for Work vs. Expression headings), but we ran out of time for the others, e.g., what to do about:
--	RDA labels that have changed over time
--	PCC relationship labels that are slightly different from the RDA Uncon labels
-Maybe NLG Wikibase discussion?
-<br>
-https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Updates (5)
+* NLG Wikibase discussion is being scheduled; apologies Sofia for missing your email--Crystal just returned from vacation yesterday
+* Wikibase discussion at UW is open, investigating other options before moving forward such as other ways to host (Wikibase Cloud)
+    * An estimation of how much data we want to put into the Wikibase instance for the first year or so would be enormously helpful with scoping the ask with UW ITS and with exploring options for Wikibase
+* SWIB conference proposal was acknowledged and proposal acceptance period has closed, they're reviewing proposals now
+* David (student mapping OMR vocabularies for MARC 006-008) has left, and work is nearly complete. Crystal, Cypress, and Penny will meet soon about wrapping this up
+## [Access Point Questions](https:/github.com/uwlib-cams/MARC2RDA/discussions/453)
+* See discussion
+## Relationship Questions
+* Discussion coming soon
+* Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
+    * See [600$e$4_610$e$4_LC.txt file](https:/drive.google.com/file/d/1C69GCKMWjvMw1PvAjXEuW81GsBVkEwEy/view?usp=sharing)
+* RDA labels that have changed over time
+* PCC relationship labels that are slightly different from the RDA unconstrained labels
+## BSR Mapping Progress
+* Penny made us a handy [spreadsheet](https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing) to visualize our progress
+## Wrap-up
+### Backburner
+### Action items
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
