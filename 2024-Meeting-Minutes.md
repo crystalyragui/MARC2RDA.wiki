@@ -9,6 +9,8 @@ I’m hoping to get at least some of the Relationship questions up as a new Disc
 -	RDA labels that have changed over time
 -	PCC relationship labels that are slightly different from the RDA Uncon labels
 Maybe NLG Wikibase discussion?
+<br>
+https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
