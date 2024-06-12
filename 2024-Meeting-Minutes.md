@@ -1,10 +1,10 @@
 # June 12, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Deborah, Junghae (left early), Cypress, Adam, Sofia, Jian, Laura, Gordon, Penny, Sita, Ebe, Lazaros Ioannidis (Guest from NLG Wikibase project)**<br>
 **Absent:**<br>
 **Time:**<br>
-**Notes:**<br> 
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
 * NLG Wikibase discussion is being scheduled; apologies Sofia for missing your email--Crystal just returned from vacation yesterday
@@ -13,19 +13,87 @@
 * SWIB conference proposal was acknowledged and proposal acceptance period has closed, they're reviewing proposals now
 * David (student mapping OMR vocabularies for MARC 006-008) has left, and work is nearly complete. Crystal, Cypress, and Penny will meet soon about wrapping this up
 ## Wikibase Discussion NLG
-* 
+Sofia gave summary of project
+   * https://doi.org/10.1080/19386389.2024.2307208
+   * Data is structured according to RDA/RDF
+   * Lazaros built additional tools in order to serve use-case 
+
+### Q&A
+Is there a landing page for this Wikibase that we can look at? Is it publicly accessible? 
+* Separated viewing from editing environment
+* Front-end: http://data.nlg.gr/
+
+What tools were needed?
+* Front-end interface that users see
+* Bootstrap – takes RDA ontology and replicate/create in Wikibase instance with Wikibase properties & items using Wikibase API
+
+When you do mappings are they by hand or transformed?
+* Google Drive with mappings Entity by Entity
+* Not full mapping, seeing what they have used so far and what application profile they want to implement e.g. not including gender 
+* Transformed by Lazaros
+
+Is this Wikibase instance hosted by National Library of Greece? Yes
+
+How did you get them to agree to host this?
+* Sofia: I don’t know but it wasn’t so difficult. 
+* Lazaros: told them give me a server so I can upload my program and they did. This is not necessarily the best/final host, it is proof of concept.
+How much space is this taking up? 
+* 300,000 authority records ~70 GB
+* 120 GB of space
+* Other stuff e.g. log files can take up space and need to get cleared
+
+How much staff time does it take to maintain the server, wikibase instance, and tools?
+* Has run for ~2.5 years
+* Currently it is not on Lazaros' main work time, just works on it if something needs to be fixed
+* Main work is updating to keep it secure and clearing log files
+
+Are you importing LOC name authorities as well? No. 
+
+Are the RDA properties that you set up in your wikibase reusable by others?
+* No, the URLs are not persistent
+* Purpose is not to have entities in wikibase instance, it’s to have them available to convert to final version of RDA URIs 
+
+Are your tools open source?
+* We haven’t open sourced the final tools, but we would like to at some point
+* May need to find more standard way to express mappings before making tools usable for everyone
+* Current workflow involves multiple passes – creating entities in wikibase and then going back through to create relationships 
+* M2R wants to use Wikibase to store RDA/RDF
+ * But wikibase has its own ontology
+ * We already have entities and relationships formed before putting data in
+ * Easier because we aren’t dealing with MARC21
+ * Wikibase API is very simple, but it has its own identifiers
+
+Are there local extensions to properties that aren't in RDA?  I'm thinking of, for example, the MARC 386 field (creator characteristics).
+* We have decided not to create local extensions and stay as close to official RDA as we can
+
+Docker hosted wikibase vs wikibase cloud for importing pre-existing relationships in data?
+* Local settings for wikibase needed to enable extensions
+* Uploading large amounts of data as a regular user is very slow & have limits
+
+What coding language used?
+* Typescript (javascript) – server side
+* Most of stuff that needs to be done is based on http web, can be done with Python etc. 
+Are there any editors outside National Library of Greece? No for the time being
+
+Main question UW ITS had was how much space do we need 
+* M2R might need to scope our output for phase one
+* Could email Theo to find out how much data they ended up with in their bibframe version?
+* Lazaros: I would definitely create my own docker instance of wikibase for something of this size
+
+How much technical support did you get from Wikimedia foundation? None, tried to follow recommendations online, but did everything themselves. 
+
+## Wrap-up
+### Backburner
 ## [Access Point Questions](https:/github.com/uwlib-cams/MARC2RDA/discussions/453)
 * See discussion
 ## Relationship Questions
 * Discussion coming soon
 * Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
-    * See [600$e$4_610$e$4_LC.txt file](https:/drive.google.com/file/d/1C69GCKMWjvMw1PvAjXEuW81GsBVkEwEy/view?usp=sharing)
+    * See [600$e$4_610$e$4_LC.txt file](https://drive.google.com/drive/u/0/folders/1m5tP46eD2E00T5RBQ5qfOwzeDXvRANAn)
 * RDA labels that have changed over time
 * PCC relationship labels that are slightly different from the RDA unconstrained labels
 ## BSR Mapping Progress
 * Penny made us a handy [spreadsheet](https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing) to visualize our progress
-## Wrap-up
-### Backburner
 ### Action items
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
@@ -76,7 +144,7 @@ Additional transformation tables for primary relationships and linking entity 76
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Cypress, Ebe, Deborah, Gordon, Adam, Laura, Jian, Penny, Sofia**<br>
-**Absent: Sita**<br>
+**Absent: Sita, Junghae**<br>
 **Time: Ebe**<br>
 **Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
