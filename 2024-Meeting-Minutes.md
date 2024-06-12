@@ -12,6 +12,8 @@
     * An estimation of how much data we want to put into the Wikibase instance for the first year or so would be enormously helpful with scoping the ask with UW ITS and with exploring options for Wikibase
 * SWIB conference proposal was acknowledged and proposal acceptance period has closed, they're reviewing proposals now
 * David (student mapping OMR vocabularies for MARC 006-008) has left, and work is nearly complete. Crystal, Cypress, and Penny will meet soon about wrapping this up
+## Wikibase Discussion NLG
+* 
 ## [Access Point Questions](https:/github.com/uwlib-cams/MARC2RDA/discussions/453)
 * See discussion
 ## Relationship Questions
