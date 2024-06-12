@@ -1,3 +1,7 @@
+# June 12, 2024
+Deborah and I have found some 6XX fields with relator and relationship subfield values that aren't subject relationship properties (as seen in Deborah's [600$e$4_610$e$4_LC.txt](https://urldefense.com/v3/__https:/drive.google.com/file/d/1C69GCKMWjvMw1PvAjXEuW81GsBVkEwEy/view?usp=sharing__;!!K-Hz7m0Vt54!mpnmLfluxTTDhtmyHc6cxY9MMAx0omuppK_IRITY9E9J13jTIOoyeFiOaXchlrYPxbYvAB7FFg0DLQ$) file).
+<br>
+Maybe NLG Wikibase discussion?
 # June 4, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
