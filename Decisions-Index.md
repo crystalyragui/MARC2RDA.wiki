@@ -255,9 +255,6 @@ _...transforms to the following RDA/XML:_<br>
 **III.C.4.c.** When coding is complete, remove the "coding-rft" label and replace it with the "coded-rft" label. 2024-03-11 <br>
 **III.C.5.** To complete a field:<br>
 **III.C.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field. 2024-03-11.<br>
-**III.C.6.** Pending decisions regarding the transformation workflow: <br>
-**III.C.6.a.** UNDECIDED: How to indicate when a "coded-ar" or "coded-rip" mapping has changed during review and the code needs to be reviewed/updated. 2024-03-11 <br>
-
 
 # IV. Meeting Norms
 **IV.A.** We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
