@@ -237,6 +237,7 @@ _...transforms to the following RDA/XML:_<br>
 **III.A.3.e.** Any project participant except for the person who performed the initial mapping may elect to take on the role of "reviewer" on a piece of the mapping. Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-09-21_ <br>
 **III.A.3.f.** Transformers select issues from "ready for transform" and write code for them. Once code is complete, issue is closed and automatically moved to "done". <br>
 **III.A.3.g.** If changes are needed after an issue has been moved to "done", the issue is re-opened and re-assigned, and moved to the appropriate column. Notes should be made in the issue to indicate to mappers that transformation code needs to be adjusted/checked against any changes. <br>
+**III.A.3.h.** If a reviewer makes changes to the mapping and the mapping has a tag indicating a transformer is writing code for that mapping, ("coding-ar", "coded-ar", "coding-rip", "coded-rip", "coding-rft", or "coded-rft"), the reviewer should add the "code re-check" label to the issue to indicate that transformers need to update the code. 2024-06-12<br>
 
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in [Google Sheets](https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA). _2022-05-18_ <br>
