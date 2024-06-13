@@ -143,7 +143,8 @@ _For information on rationale and other ideas we considered, see [this discussio
 `[Nomen1] [isEquivalentTo](rdand:P80113) ["literal value of 880"]` _2022-10-18_ <br>
 **II.G.4.c.** Where a Nomen is not minted, the MARC 880 and regular field linked by $6 are mapped this way: <br>
 `[WemiEntity1] [propertyWORangeNomen] ["literal value of either field"]` _2022-10-18_ <br>
-**II.G.5.** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped. _2022-10-18_ <br>
+**II.G.5.d** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped. _2022-10-18_ <br>
+See [2022-10-05 meeting notes for more notes on this decision](https://github.com/uwlib-cams/MARC2RDA/wiki/2022-Meeting-Minutes#6-documentation-review-discussion-approval-30-minutes)
 
 ## II.I. Priorities
 ### II.I.1. Milestones
@@ -237,24 +238,24 @@ _...transforms to the following RDA/XML:_<br>
 **III.A.3.e.** Any project participant except for the person who performed the initial mapping may elect to take on the role of "reviewer" on a piece of the mapping. Reviewers self-assign issues from "awaiting review" to review mappings. Once review is complete, issues are moved to "ready for transform". _2022-09-21_ <br>
 **III.A.3.f.** Transformers select issues from "ready for transform" and write code for them. Once code is complete, issue is closed and automatically moved to "done". <br>
 **III.A.3.g.** If changes are needed after an issue has been moved to "done", the issue is re-opened and re-assigned, and moved to the appropriate column. Notes should be made in the issue to indicate to mappers that transformation code needs to be adjusted/checked against any changes. <br>
-**III.A.3.h.** If a reviewer makes changes to the mapping and the mapping has a tag indicating a transformer is writing code for that mapping, ("coding-ar", "coded-ar", "coding-rip", "coded-rip", "coding-rft", or "coded-rft"), the reviewer should add the "code re-check" label to the issue to indicate that transformers need to update the code. 2024-06-12<br>
+**III.A.3.h.** If a reviewer makes changes to the mapping and the mapping has a tag indicating a transformer is writing code for that mapping, ("coding-ar", "coded-ar", "coding-rip", "coded-rip", "coding-rft", or "coded-rft"), the reviewer should add the "code re-check" label to the issue to indicate that transformers need to update the code. _2024-06-12_<br>
 
 ## III.B Google Sheets
 **III.B.1** Mapping contributors will edit the draft mappings in [Google Sheets](https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA). _2022-05-18_ <br>
 
 ## III.C Transformation
-**III.C.1.** Select fields to code, field by field. Select field using the main project board and assign yourself to the issue on GitHub. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform"; follow the procedure below in (III.C.4). 2024-03-11. <br>
-**III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform." 2022-07-28 <br>
+**III.C.1.** Select fields to code, field by field. Select field using the main project board and assign yourself to the issue on GitHub. Do not code fields in "To Do" or "In Progress." It is OK to code fields in "Awaiting Review" or "Review in Progress" if the procedure below (III.C.3) is followed. It is best to select fields from "Ready for Transform"; follow the procedure below in (III.C.4). _2024-03-11_ <br>
+**III.C.2.** A field can be moved into "Done" on the main project board if two conditions are met: (1) the coding is done; (2) mappers have moved the field into "Ready for Transform." _2022-07-28_ <br>
 **III.C.3.**   When selecting a field to code in "Awaiting Review" or "Review in Progress": <br>
-**III.C.3.a.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-ar" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress"). 2022-07-28 <br>
+**III.C.3.a.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-ar" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress"). _2022-07-28_ <br>
 **III.C.3.b.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX [awaitingReview OR reviewInProgress] #[issueNumber]." Example: "Code for field 100 awaitingReview #102." 2022-07-28 <br> 
-**III.C.3.c.** When coding is complete, manually edit the issue by removing the "coding-ar" or "coding-rip" label and replacing it with the "coded-ar" or "coded-rip" label as appropriate. 2024-03-11 <br>
+**III.C.3.c.** When coding is complete, manually edit the issue by removing the "coding-ar" or "coding-rip" label and replacing it with the "coded-ar" or "coded-rip" label as appropriate. _2024-03-11_ <br>
 **III.C.4.** When selecting a field to code in "Ready for Transform": <br>
-**III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). 2022-07-28 <br>
-**III.C.4.b.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX #[issueNumber]." Example: "Code for field 100 #102." 2024-03-11 <br> 
-**III.C.4.c.** When coding is complete, remove the "coding-rft" label and replace it with the "coded-rft" label. 2024-03-11 <br>
+**III.C.4.a.** Manually edit the issue by adding the label "coding-rft" (i.e. "We are coding this field in the main project board's category 'Ready for Transform"). _2022-07-28_ <br>
+**III.C.4.b.** Add/Commit the code for the single field; include a commit message that includes the following: -m "Code for field XXX #[issueNumber]." Example: "Code for field 100 #102." _2024-03-11_ <br> 
+**III.C.4.c.** When coding is complete, remove the "coding-rft" label and replace it with the "coded-rft" label. _2024-03-11_ <br>
 **III.C.5.** To complete a field:<br>
-**III.C.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field. 2024-03-11.<br>
+**III.C.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field. _2024-03-11_<br>
 
 # IV. Meeting Norms
 **IV.A.** We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
