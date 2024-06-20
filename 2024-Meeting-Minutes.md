@@ -178,7 +178,7 @@ How much technical support did you get from Wikimedia foundation? None, tried to
 ## BSR Mapping Progress
 * Penny made us a handy [spreadsheet](https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing) to visualize our progress
 ### Action items
-# June 4, 2024 - Optional Meeting
+# June 5, 2024 - Optional Meeting
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Ebe, Cypress, Gordon, Deborah, Laura, Adam, Penny, Sita**<br>
