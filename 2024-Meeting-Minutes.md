@@ -1,33 +1,85 @@
 # June 20, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:Adam**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Gordon, Cypress, Sita, Deborah, Junghae, Penny, Jian (left early), Laura, Ebe**<br>
+**Absent: Adam**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
 * Wikidata Cloud responded to Crystal's questions and would like to meet about the project, and Crystal and Cypress are meeting with UW ITS again. We are investigating the size of our target input dataset (LC catalog) and trying to predict the size of our output data, to figure out the feasibility of using Wikibase or Wikibase Cloud to host output rather than something else such as Sinopia
 * Interviews for 2-3 more students are ongoing
 
-## Access Point Questions (30)
-* See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453)
-* [Question: Is it ok to transform a heading in a 1XX, 6XX, 7XX, or 8XX as an Authorized access point for an entity when no $0 or $1 has been provided?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-9763948)
-
 ## Relationship Questions (30)
 * See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/455)
-* Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
-    * See 600$e$4_610$e$4_LC.txt file in [Headings Field Examples](https://drive.google.com/drive/u/0/folders/1m5tP46eD2E00T5RBQ5qfOwzeDXvRANAn)
-* RDA labels that have changed over time
-* PCC relationship labels that are slightly different from the RDA unconstrained labels
+### Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
+* See 600$e$4_610$e$4_LC.txt file in [Headings Field Examples](https://drive.google.com/drive/u/0/folders/1m5tP46eD2E00T5RBQ5qfOwzeDXvRANAn)
+* What does it mean when someone adds WEMI to agent relationships in a subfield heading? 
+* Deborah’s inclination is to not map $e and $4 in 6XX agent headings
+* We would like Adam’s input
+* UW held records were not edited by UW
+* It’s not incorrect
+* Going by the dates, these are all 17th century works, which looks like this is a batch done from one source
+* Crystal – what about treating them like 7XXs when $e or $4
+* Gordon – we aren’t correcting errors. We don’t know why they’re used and it doesn’t make sense, so we should drop them.
+* Crystal – what about creating two statements? If the cataloger put it in as a subject, we aren’t going to correct that. 
+* Let’s get Adam’s thoughts on how these $es and $4s are being used
+
+### Conforming with RDA’s resource description guidance when making relationship between resource WEMI and associated WEMI
+* Gordon suggested adding a disclaimer to documentation
+* Rather than just doing a literal, wherever possible we mint an IRI for the entity but not totally conformant
+* Crystal: in a future phase, we may want to flesh these out and create the data, are we going to be able to pull out these non-conformant entities? Should we mark them in some way? Yes, can be found based on primary relationships
+* This is for nonanalytical added entries
+* We are in agreement that it is OK to make a relationship between a resource WEMI and an associated WEMI when we do not have enough information to describe and relate any WEMIs that are related to those associated WEMIs. We will include a disclaimer about this in our documentation.
+
+### Mapping unconstrained labels and URIs
+* Crystal: has RSC been in touch with PCC about use of unconstrained labels? Can I poke them about it?
+* Gordon: unconstrained properties are not official RDA, this has been pointed out. People don’t like the constrained properties bc they aren’t ‘user friendly’
+* Deborah: the program cannot determine whether the $e or $4 is meaningful, etc. What we’ve told them is to adjust the system not the MARC. We do need to get them to stop. 
+* Decision: yes we are mapping them, do we still need to decide on the default?
+
+### RDA labels that have changed over time
+* Is it useful to map these over? If so, Richard will work on a script for this
+* Is this a priority? Phase 1 is running out
+* Crystal: If this something that can be done by someone outside this room.
+* This can probably be a priority, should check with Adam
+
+### PCC relationship labels that are slightly different from the RDA unconstrained labels
+* Deborah is okay saying we are ignoring them
+* Crystal thinks we should include them
+* We ran out of time, lets see what Adam thinks
+
+## Access Point Questions (30)
+* See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453)
+* Reviewed decisions made, all in consensus
+    * Family – should we fix this? Decision: no 
+* [Question: Is it ok to transform a heading in a 1XX, 6XX, 7XX, or 8XX as an Authorized access point for an entity when no $0 or $1 has been provided?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-9763948)
+    * Is a heading in a 1XX, 6XX, 7XX an AAP even if there is no $0 or $1 with a source
+    * RDA definition for AAP is that it is “selected for preference in a specific vocabulary encoding scheme”
+    * Crystal strongly cautions against calling all of these AAPs “"Selected for preference" is a big distinction between any old string under a scheme and the one that is preferred by a VES”
+    * Laura – If we formulate a URI intended to help perform reconciliation, we are taking a chance on these that don’t have any indication of an external vocabulary where these headings are found
+    * Crystal – these are access points not authorized access points, we should not be calling uncontrolled fields authorized access points
+    * Laura - Should we provide guidance for pre-processing? 
+    * Let’s come back next week and decide
 
 ## BSR Mapping Progress (10)
 * Penny made us a handy [spreadsheet](https://docs.google.com/spreadsheets/d/11rf1gstlB_142SXDX4w5BIu-rkFXA501k28MeUaDdSU/edit?usp=sharing) to visualize our progress
+* There’s also the MVP for Transform Milestone
+* Cypress will review 0XX identifiers
+* We have a lot of mapping to do and little time to do so, it would be fabulous if people could be working on mappings 
+* We will also have new students soon 
 
 ## Wrap-up (5)
 ### Backburner
+* RDA labels that have changed over time
+* PCC relationship labels that are slightly different from the RDA unconstrained labels
+* AAPs vs. APs
+
 ### Action items
+* Cypress will add decisions to decisions index
+* Crystal follow up with Sofia about wikibase stuff
+* Everyone should review the [Access Point Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-9763948) to prepare for next week
 
 # June 12, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
