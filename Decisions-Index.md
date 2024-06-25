@@ -392,9 +392,11 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 ### II.N.2. We will not use outside IRIs to identify these Nomens (although these could be mapped later), or link to these from the Nomens that we create at this time. _2023-06-07_
 
-### II.N.3. Provide a scheme for the Nomen ('in scheme' + LC vocab IRI) _2023-06-07_ <br>
+### II.N.3. Provide a scheme for the Nomen ('in scheme' + LC vocab IRI) _2023-06-07_
 
-### II.N.4. Add a status for invalid identifiers (use n/P80168 'status of identification'...) _2023-06-07_ <br>
+### II.N.4. Add a status for invalid identifiers (use n/P80168 'status of identification'...) _2023-06-07_
+
+### II.N.5. [II.G.4.b](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for nomens minted for identifiers. Paired 0XX fields are rarely used. _2024-06-25_
 
 # III. Workflow
 
