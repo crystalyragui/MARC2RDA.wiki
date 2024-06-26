@@ -79,7 +79,7 @@
 ### Action items
 * Cypress will add decisions to decisions index
 * Crystal follow up with Sofia about wikibase stuff
-* Everyone should review the [Access Point Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-9763948) to prepare for next week
+* Everyone should review the [Access Point Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453#discussioncomment-9693909) to prepare for next week
 
 # June 12, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
