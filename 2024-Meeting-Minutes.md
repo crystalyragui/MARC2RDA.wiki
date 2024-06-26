@@ -11,9 +11,9 @@
 * Working on figuring out input dataset for transform. Thinking 2TB of data from LC. Wikibase Cloud folks have not gotten back to Crystal after initial email exchange. Crystal emailed Semantic Web Partnerships team from Wikimedia Deutschland directly yesterday
 * The [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) has been updated and may be worth a readthrough, especially II. Mappings as we do review to keep things organized (although some older decisions, such as $0s and $1s have not been updated). If there are decisions that people aren’t seeing in the index, they can tag or email Cypress.
 ## Mapping Review Workflow Walk-Through (10)
-Wiki -> [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)
-[Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)
-[Project board](https://github.com/uwlib-cams/MARC2RDA/projects/1) -> look at Awaiting Review
+* Wiki -> [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)
+* [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)
+* [Project board](https://github.com/uwlib-cams/MARC2RDA/projects/1) -> look at Awaiting Review
 
 1. Assign self as reviewer
 2. Change status to Review in Progress
