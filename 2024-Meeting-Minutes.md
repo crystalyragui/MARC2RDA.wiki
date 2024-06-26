@@ -1,32 +1,79 @@
 # June 26, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Cypress, Sita, Adam, Laura (left early), Penny, Deborah, Jian, Ebe, Gordon, Junghae**<br>
+**Absent: Sofia**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
 * We're finishing up interviews for new student employees today, hopefully new students will be joining us next week
 * Working on figuring out input dataset for transform. Thinking 2TB of data from LC. Wikibase Cloud folks have not gotten back to Crystal after initial email exchange. Crystal emailed Semantic Web Partnerships team from Wikimedia Deutschland directly yesterday
+* The [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) has been updated and may be worth a readthrough, especially II. Mappings as we do review to keep things organized (although some older decisions, such as $0s and $1s have not been updated). If there are decisions that people aren’t seeing in the index, they can tag or email Cypress.
 ## Mapping Review Workflow Walk-Through (10)
+Wiki -> [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)
+[Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)
+[Project board](https://github.com/uwlib-cams/MARC2RDA/projects/1) -> look at Awaiting Review
+
+1. Assign self as reviewer
+2. Change status to Review in Progress
+3. Go to mapping spreadsheet in Google Drive
+4. If you have questions you can ask in the issue
+5. If you change a lot and want a second review, move it back to Awaiting Review
+   ** If you want someone to review your work, put it in Awaiting Review and email someone to ask
+6. Once it’s reviewed, move to “Ready for Transform”
+7. If the issue has a coded or coding label, that means the coders have already started coding it, add code re-check label if anything has been changed. 
+
 ## Relationship Questions (30)
 * See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/455)
 ### Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
 * See 600$e$4_610$e$4_LC.txt file in [Headings Field Examples](https://drive.google.com/drive/u/0/folders/1m5tP46eD2E00T5RBQ5qfOwzeDXvRANAn)
 * What does it mean when someone adds WEMI to agent relationships in a subfield heading? 
+    * Adam: the only valid $e in 6xx are “setting” and “depicted”
+Decision: We will ignore subfield e and 4, the mapping will be “has subject ____”
+
 ### Mapping Non-Official-RDA Labels
 * Original RDA Labels/RDA Labels that have changed over time?
 * PCC relationship labels that are slightly different from the RDA unconstrained labels?
+
+* Q: Do we want to include those labels in this mapping or not? Someone would have to go through and anywhere a label differed, ensure that the definition still matched.
+    * Adam: I think these RDA labels have not yet been implemented bc we haven’t implemented Official RDA, so any records now are Original RDA Labels. 
+    * Currently, labels will be from the Original RDA Labels
+    * Sounds like we might want to map Original RDA Labels to Official RDA Labels when labels have changed (and not URI). We have to have somebody do this mapping. Deborah & Richard will get a comparison list, and we’ll go from there. 
+    * PCC relationship labels that are slightly different from the RDA unconstrained labels may not be in scope. 
+    * Ebe might be able to help.  
+
+Decision: We will map Original RDA Labels (that have changed or become deprecated), we will not map PCC relationship labels that are slightly different from RDA unconstrained labels. 
+
 ## Access Point Questions (30)
 * See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453)
 * Biggest question: authorized vs. non-authorized access points
+
+* Adam: There’s an implicit understanding that these things are constructed according to a SES
+* Before we processed data we’d want to add $0s and $1s as much as possible, but LC will not have these, we’ll have to run data through a lookup service
+* Ebe: If we’re running this transform not only on OCLC/North American data, then we have authority files like GND
+* Preprocessing will be separate from transform but should be documented. We can’t assume people will run preprocessing with NAF 
+Decision in discussion
+
+Decisions:
+* Yes, we will mint Agents (and WE) 
+   * If no $0, $1 or source it will be opaque IRI
+* Nomens will be minted when we need to add an appellation and we have more to say about it (we have a source/scheme of nomen), otherwise it will be a string
+* If we have a scheme we make the assumption that it is an authorized access point
+* In preprocessing we will try to import $0s and $1s
+
 ## Wrap-up (5)
 ### Backburner
-
+* $0's and $1's
 
 ### Action items
-
+* Crystal will continue working on wikibase and LC catalog stuff
+* UW new students will be onboarded
+* Cypress will work on access points
+* Group can work on review 
+* Group review $0s/$1s meeting notes and discussion to prepare for next meeting
+     * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
+     * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 
 # June 20, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
