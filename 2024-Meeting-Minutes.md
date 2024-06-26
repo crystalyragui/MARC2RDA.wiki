@@ -1,3 +1,27 @@
+# June 26, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Updates (5)
+* We're finishing up interviews for new student employees today, hopefully new students will be joining us next week
+* Working on figuring out input dataset for transform. Thinking 2TB of data from LC. Wikibase Cloud folks have not gotten back to Crystal after initial email exchange. Crystal emailed Semantic Web Partnerships team from Wikimedia Deutschland directly yesterday
+## Mapping Review Workflow Walk-Through (10)
+## Relationship Questions (30)
+* See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/455)
+### Some 6XX fields with relator and relationship subfield values that aren't subject relationship properties
+* See 600$e$4_610$e$4_LC.txt file in [Headings Field Examples](https://drive.google.com/drive/u/0/folders/1m5tP46eD2E00T5RBQ5qfOwzeDXvRANAn)
+* What does it mean when someone adds WEMI to agent relationships in a subfield heading? 
+### Mapping Non-Official-RDA Labels
+* Original RDA Labels/RDA Labels that have changed over time?
+* PCC relationship labels that are slightly different from the RDA unconstrained labels?
+## Access Point Questions (30)
+* See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453)
+* Biggest question: authorized vs. non-authorized access points
+
 # June 20, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
