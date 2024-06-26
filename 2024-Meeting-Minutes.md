@@ -21,6 +21,12 @@
 ## Access Point Questions (30)
 * See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/453)
 * Biggest question: authorized vs. non-authorized access points
+## Wrap-up (5)
+### Backburner
+
+
+### Action items
+
 
 # June 20, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
