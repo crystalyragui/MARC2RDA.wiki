@@ -25,7 +25,7 @@ Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issu
 
 **I.A.4.c.** Updated [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells. _2022-04-06_
 
-**I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ <br>
+**I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ 
 
 ## I.B. Versioning
 
@@ -112,7 +112,10 @@ Could not find sufficient MARC documentation _2023-06-13_
 No way to determine whether this applies to the work or expression entity. Field not widely used. _2023-06-06_ 
 
 ### I.D.9. 562 "Copy and version identification note"
-Diffuse semantics _2024-02-01_ <br>
+Diffuse semantics _2024-02-01_
+
+### I.D.10 6XX Fields $e and $4
+All relationships for all 6XX fields map to ‘subject _____’ _2024-06-26_
 
 ## I.E. Values Not Mapped
 
@@ -138,7 +141,7 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 **II.B.1.** We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
 
-## II.C. $0/$1
+## II.C. $0/$1 - not up to date
 
 ### II.C.1. Transform structure for $0/$1
 
@@ -295,7 +298,7 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) 
 
 
-## II.K. $2: in 3XX and in X30/65X with indicator 2
+## II.K. $2: in 3XX and in X30/65X with indicator 2 - not up to date
 
 ### II.K.1. Source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data.
 
@@ -397,6 +400,15 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 ### II.N.4. Add a status for invalid identifiers (use n/P80168 'status of identification'...) _2023-06-07_
 
 ### II.N.5. [II.G.4.b](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for nomens minted for identifiers. Paired 0XX fields are rarely used. _2024-06-25_
+
+## II.O WEMI-to-Agent and WEMI-to-WEMI Relationships
+
+### II.O.1 We will default to related agent of manifestation
+When the relationship between an Agent and a WEMI Entity cannot be determined from the MARC field and relator subfields, the default will be a relationship with the manifestation. _2024-06-28_
+
+### II.O.2 We will map original RDA labels
+
+MARC records are using Original RDA, so we will map Original RDA Labels that have changed or become deprecated alongside our mapping of Official RDA labels. _2024-06-28_
 
 # III. Workflow
 
