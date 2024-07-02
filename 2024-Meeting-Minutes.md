@@ -15,6 +15,12 @@
 ### Mini-topic: Minting IRIs for Agents etc. 
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
 
+* When there is a $1 value from an approved source should we use this value as the Entity IRI instead of minting an IRI?
+    * If we are using $1 as the Entity IRI, what additional triples will we use to describe this Entity?
+    * Do we need to develop a list of approved sources of RWO IRIs to check $1s against? Will this be different for Agents vs Works and Expressions? 
+* We previously decided that when there is a $0 or $2, we will mint an Agent Entity (and Nomen Entity) and use an IRI based on the authorized access point to allow for automatic de-duplication. We will need to develop a list of approved sources for $0s, which will help determine the 'source' part of the IRIs we mint (i.e. http://marc2rda.edu/agent/source/accesspoint) and the scheme of nomen value.
+    * What $0 sources do we want to approve? Is this something that should be done as a group through a discussion/meeting or by one person and reviewed?
+
 ## $2's
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
 
