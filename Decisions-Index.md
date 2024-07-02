@@ -137,9 +137,11 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 ### II.A.2. Map the redundant data, push any duplicate triple issues downstream. _2022-01-26_ <br>
 
-## II.B. 500 Notes
+## II.B. 5xx Notes
 
-**II.B.1.** We will map as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_ <br>
+**II.B.1.** We will map 500 notes as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_
+
+**II.B.2.** When subfields are collated into one unstructured description, we will separate subfields with a '; ' _2024-07-02_
 
 ## II.C. $0/$1 - not up to date
 
