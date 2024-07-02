@@ -7,7 +7,7 @@
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
-
+* New students are hired! One is starting next week (day/time TBD), and we are setting up regular transform meetings again. Anyone interested in attending?
 ## $0's and $1's  
 * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
 * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
