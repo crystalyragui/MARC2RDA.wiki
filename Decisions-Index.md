@@ -137,7 +137,7 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 ### II.A.2. Map the redundant data, push any duplicate triple issues downstream. _2022-01-26_ <br>
 
-## II.B. 5xx Notes
+## II.B. 5XX Notes
 
 **II.B.1.** We will map 500 notes as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_
 
