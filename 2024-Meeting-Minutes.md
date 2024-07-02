@@ -12,7 +12,7 @@
 * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
 * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 
-## Minting IRIs - confirming decisions 
+### Mini-topic: Minting IRIs for Agents etc. 
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
 
 ## $2's
