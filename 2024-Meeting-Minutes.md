@@ -11,6 +11,7 @@
     * Thanks to Junghae, Jian, Penny and Cypress for their help during the interview process and to Cypress for her help with training and onboarding.
 * The project board has been migrated, it is now available under Projects -> [MARC21 to RDA-RDF Mapping](https://github.com/orgs/uwlib-cams/projects/12) (Thank you Cypress!!)
 * Crystal is in an all-day training on July 24. Would moving this meeting to the same time on July 25th work for most of us? Another option is to have someone else facilitate.
+* Crystal is meeting with the Wikimedia Foundation Semantic Web Partnerships team next week, day/time TBD. They want to host our data but it's going to be complicated with the size of the dataset and they've got questions. Crystal is also meeting again with the head of UW ITS the following week.
 * We want to make lots of decisions today!
 
 ### Mini-topic: Minting IRIs for Agents etc. (15)
