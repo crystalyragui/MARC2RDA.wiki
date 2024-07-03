@@ -5,25 +5,28 @@
 **Absent:Deborah**<br>
 **Time:**<br>
 **Notes:**<br> 
-## Water Cooler/Agenda Review/Roles for Meeting (10)
+## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
-* New students are hired! One is starting Monday, and we are setting up regular transform meetings again (Day/Time TBD). Anyone interested in attending?
+* New students are hired! One is starting Monday, and we are setting up regular transform meetings again (Day/Time TBD). Anyone interested in attending? Another student is toward the end of this month, and the other two are starting in September. They are all brilliant. 
+    * Thanks to Junghae, Jian, Penny and Cypress for their help during the interview process and to Cypress for her help with training and onboarding.
 * The project board has been migrated, it is now available under Projects -> [MARC21 to RDA-RDF Mapping](https://github.com/orgs/uwlib-cams/projects/12) (Thank you Cypress!!)
 * Crystal is in an all-day training on July 24. Would moving this meeting to the same time on July 25th work for most of us? Another option is to have someone else facilitate.
-## $0's and $1's  
-* [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
-* [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+* We want to make lots of decisions today!
 
-### Mini-topic: Minting IRIs for Agents etc. 
+### Mini-topic: Minting IRIs for Agents etc. (10)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
 
 * When there is a $1 value from an approved source should we use this value as the Entity IRI instead of minting an IRI?
     * If we are using $1 as the Entity IRI, what additional triples will we use to describe this Entity?
     * Do we need to develop a list of approved sources of RWO IRIs to check $1s against? Will this be different for Agents vs Works and Expressions? 
 * We previously decided that when there is a $0 or $2, we will mint an Agent Entity (and Nomen Entity) and use an IRI based on the authorized access point to allow for automatic de-duplication. We will need to develop a list of approved sources for $0s, which will help determine the 'source' part of the IRIs we mint (i.e. http://marc2rda.edu/agent/source/accesspoint) and the scheme of nomen value.
-    * What $0 sources do we want to approve? Is this something that should be done as a group through a discussion/meeting or by one person and reviewed?
+    * What $0 sources do we want to approve? Is this something that should be done as a group through a discussion/meeting or by one person and reviewed? What about a small working group?
 
-## $2's
+## $0's and $1's (20)
+* [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
+* [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
+
+## $2's (20)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
 
 ## Wrap-up (5)
