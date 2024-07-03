@@ -2,13 +2,14 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
-**Absent:**<br>
+**Absent:Deborah**<br>
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 ## Updates (5)
-* New students are hired! One is starting next week (day/time TBD), and we are setting up regular transform meetings again. Anyone interested in attending?
-* The project board has been migrated, it is now available under Projects -> [MARC21 to RDA-RDF Mapping](https://github.com/orgs/uwlib-cams/projects/12)
+* New students are hired! One is starting Monday, and we are setting up regular transform meetings again (Day/Time TBD). Anyone interested in attending?
+* The project board has been migrated, it is now available under Projects -> [MARC21 to RDA-RDF Mapping](https://github.com/orgs/uwlib-cams/projects/12) (Thank you Cypress!!)
+* Crystal is in an all-day training on July 24. Would moving this meeting to the same time on July 25th work for most of us? Another option is to have someone else facilitate.
 ## $0's and $1's  
 * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
 * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
