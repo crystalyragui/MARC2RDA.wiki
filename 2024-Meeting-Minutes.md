@@ -13,7 +13,7 @@
 * Crystal is in an all-day training on July 24. Would moving this meeting to the same time on July 25th work for most of us? Another option is to have someone else facilitate.
 * We want to make lots of decisions today!
 
-### Mini-topic: Minting IRIs for Agents etc. (10)
+### Mini-topic: Minting IRIs for Agents etc. (15)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
 
 * When there is a $1 value from an approved source should we use this value as the Entity IRI instead of minting an IRI?
@@ -22,11 +22,11 @@
 * We previously decided that when there is a $0 or $2, we will mint an Agent Entity (and Nomen Entity) and use an IRI based on the authorized access point to allow for automatic de-duplication. We will need to develop a list of approved sources for $0s, which will help determine the 'source' part of the IRIs we mint (i.e. http://marc2rda.edu/agent/source/accesspoint) and the scheme of nomen value.
     * What $0 sources do we want to approve? Is this something that should be done as a group through a discussion/meeting or by one person and reviewed? What about a small working group?
 
-## $0's and $1's (20)
+## $0's and $1's (30)
 * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
 * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 
-## $2's (20)
+## $2's (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
 
 ## Wrap-up (5)
