@@ -1,16 +1,18 @@
 # July 3, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:Deborah**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Cypress, Laura, Junghae, Penny, Adam, Gordon, Sita, Jian**<br>
+**Absent: Deborah, Ebe**<br>
+**Time: Junghae**<br>
+**Notes: Cypress, Jian**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
 * New students are hired! One is starting Monday, and we are setting up regular transform meetings again (Day/Time TBD). Anyone interested in attending? Another student is toward the end of this month, and the other two are starting in September. They are all brilliant. 
     * Thanks to Junghae, Jian, Penny and Cypress for their help during the interview process and to Cypress for her help with training and onboarding.
+    * If anyone would like to join the meetings, they can email Crystal or Cypress.
 * The project board has been migrated, it is now available under Projects -> [MARC21 to RDA-RDF Mapping](https://github.com/orgs/uwlib-cams/projects/12) (Thank you Cypress!!)
 * Crystal is in an all-day training on July 24. Would moving this meeting to the same time on July 25th work for most of us? Another option is to have someone else facilitate.
+     * July 24th meeting moved to July 25th
 * Crystal is meeting with the Wikimedia Foundation Semantic Web Partnerships team next week, day/time TBD. They want to host our data but it's going to be complicated with the size of the dataset and they've got questions. Crystal is also meeting again with the head of UW ITS the following week.
 * We want to make lots of decisions today!
 
@@ -20,18 +22,62 @@
 * [When there is a $1 value from an approved source should we use this value as the Entity IRI instead of minting an IRI?](https://github.com/uwlib-cams/MARC2RDA/discussions/450#discussioncomment-9906698)
     * If we are using $1 as the Entity IRI, what additional triples will we use to describe this Entity?
     * Do we need to develop a list of approved sources of RWO IRIs to check $1s against? Will this be different for Agents vs Works and Expressions? 
-* [What $0 sources do we want to approve?](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
+### Discussion
+* We should uses $1 values as the Entity IRIs when they are present
+* Laura: how are we accounting for multiple? This is a repeatable field
+     * Option 1:  Create a triple for each one
+          * Gordon: Using 2 different triples introduces redundancy
+          * Laura: We would end up duplicating what we are saying about each person
+          * Crystal: maybe use sameAs
+          * This should be a separate process, not during the transform
+     * Option 2: Decide preference and select one
+          * Wikidata, LoC, Worldcat
+          * Research needs to be done to decide the highest quality one – maybe something a student can do
+     * Decision: option 2. 
+* What are we saying about these entities?
+     * Dates etc. will likely already be described in source of IRI
+     * Including an inverse property is not necessary
+     * Decision: authorized access point only 
 
+* [What $0 sources do we want to approve?](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
+     * Ran out of time, more discussion needed asynchronously
 ## $0's and $1's (30)
 * [$0's and $1's Catchup Doc](https://docs.google.com/document/d/1Nbl6CmdmnKSo4DGMPvNj9rkCPufU7coI/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)
 * [$0's and $1's Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/328)
 
+### Discussion
+* Can we break up $0s and $1s for concepts versus for related entities?
+     * Yes, we should because of PCC (which is being revisited BUT won’t affect legacy data)
+* Concept vocabularies – attribute values
+     * If there is a $1 value we prefer it
+     * 3XX fields in bib records:
+         * Most use LC vocabularies but not always (AAT, Wikidata)
+         * Adam cannot think of instances of both a $0 and $1, but can’t rule it out
+         * Gordon: if there’s an http value in $0 it’s probably safe to treat as a RWO IRI bc they’re all concepts
+         * All of the 3XX $0s that Adam is aware of begin with http: or https:
+             * Are we treating these as RWO IRIs?
+             * [Wikidata table based on PCC FAQ on $0/$1 for 3XX & 6XX](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)
+         * Need more discussion/research on how $0s and $1s are being used for concepts
+         * Cypress can get a stand-in function for handling concept $0s and $1s for now
+    * $0s for related entities  
+         * Agents: previously decided that we would mint an IRI when there was a $0, Cypress’ understanding was that we would need approved $0s
+         * We also previously talked about flipping $0s to $1s for LC NAFs
+             * Decision: We will be doing this
+
 ## $2's (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/439)
+* Currently doing 3 different things with $2.
+* Should follow the pattern/approach used for subject field concepts in the 6xx: use skos:Concept as the type of the minted IRI, use skos:prefLabel for the attribute value, and use skos:inScheme for the source. 
+   * Penny will update the mapping.
 
 ## Wrap-up (5)
+* Laura reported that the website [http://marc21rdf.info](https://urldefense.com/v3/__http://marc21rdf.info__;!!K-Hz7m0Vt54!lG0SFq_aYLx01BQUlpV-LO3MDqvKAJmTBC35fENpgeDsTUolaVd3qjOEHXzZ29KCsj2S8uR8ZLOs-w$)  is not working. Does anyone know what happened?
 ### Backburner
+* Further $2 discussion
 ### Action items
+* Crystal and Cypress will on onboarding the new student next week.
+* Cypress will work on code
+* Penny will work on updating 3XX mappings
 
 # June 26, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
