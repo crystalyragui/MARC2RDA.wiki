@@ -1,3 +1,21 @@
+# July 10, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Updates (5)
+
+## Mini-topic: 257 (15)
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/123)
+* [Google sheet](https://docs.google.com/spreadsheets/d/1xtIJPAYCWrIslJ9ad7jR4iSixTd9WqDFEXMFf1z1Y_o/edit?gid=360579225#gid=360579225)
+Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this field. 
+
+## Wrap-up (5)
+### Action items
+
 # July 3, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
