@@ -11,6 +11,7 @@
 ## Mini-topic: 257 (15)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/123)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1xtIJPAYCWrIslJ9ad7jR4iSixTd9WqDFEXMFf1z1Y_o/edit?gid=360579225#gid=360579225)
+
 Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this field. 
 
 ## Wrap-up (5)
