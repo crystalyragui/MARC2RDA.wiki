@@ -14,6 +14,11 @@
 
 Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this field. 
 
+
+## 3XX with $3 Present (30)
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/456)
+* See [344 issue](https://github.com/uwlib-cams/MARC2RDA/issues/153)
+
 ## Wrap-up (5)
 ### Backburner
 ### Action items
