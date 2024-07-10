@@ -143,25 +143,17 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 **II.B.2.** When subfields are collated into one unstructured description, we will separate subfields with a '; ' _2024-07-02_
 
-## II.C. $0/$1 - not up to date
+## II.C. $0/$1 
 
-### II.C.1. Transform structure for $0/$1
+### II.C.1 $0's and $1's for RDA Entities
 
-_For information on rationale and other ideas we considered, see [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/384) and [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#irirwo-discussion-decision-review-15-minutes)_
+**II.C.1.a** We will record an external IRI in a subfield $1 from a headings field as the object of a triple with a relationship property. _2024-07-03_
 
-**II.C.1.a.** When $1 exists:
-* Value can be used in RDA as the direct value of the appropriate RDA property
-* We will avoid minting extra entities or relating IRI's as authorities
-* If $0 exists alongside a $1 in the same field, ignore $0
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.i._** We will not make statements about the IRI in subfield $1 except for adding an authorized access point triple with the heading as the object. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted, we will make statements about the nomen that include the nomen string and the scheme/source of the nomen. _2024-07-03_
 
-**II.C.1.b.** When $0 exists and $1 does not exist:
-* We will not mint an entity and then assign the $0 as an identifier or IRI for a metadata work about that entity.
-* For transform:
-    * Write conditions for when an IRI is known to be an IRI for an RDA Entity and flip those to $1. These conditions should be recorded in the Decisions Index, outside of the mapping spreadsheets. Conditions may be RDA-entity-specific and/or MARC-field-specific
-    * When we cannot determine what type of thing the IRI is an instance of, transformation code should output a report. Possibilities for reports:
-        * Alert that a $0 value is not recognized and may benefit from human analysis
-        * Alert that $0 value is recognized and is not appropriate for RDA for specified reasons
-        * Create sorted list of unused $0 values into an HTML document with live anchors that allow each IRI to be dereferenced by clicking _2023-03-01_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.ii._** We will develop a preference list of subfield $1 sources if the field contains multiple $1 values. _2024-07-03_
+
+**II.C.2.b** 
 
 ## II.D. Properties and IRIs from Outside the RDA Registry
 
