@@ -292,71 +292,19 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) 
 
 
-## II.K. $2: in 3XX and in X30/65X with indicator 2 - not up to date
+## II.K. $2 and X30/65X indicator 2
 
-### II.K.1. Source of term is entered in $2 or in indicator 2 but there is no accompanying IRI. This means the $2 value is a literal in the RDA output data.
+### II.K.1. When there is no accompanying IRI, retain the source in either $2 or X30/65X indicator 2
 
-**II.K.1.a.** Solution: Follow [Dodds/Davis](https://patterns.dataincubator.org/book/custom-datatype.html) Chapter 3 "Custom Datatype":
+**II.K.1.a.** For a concept, use as skos:inScheme _2024-07-03_
 
-> "A data model contains structured values that don't correspond to one of the pre-existing XML Schema datatypes."
+**II.K.1.b.** For a nomen, use as rdan:P80069 has scheme of nomen _2024-07-03_
 
-> "Create a URI to identify the custom datatype and use that URI when creating Typed Literals."
+### II.K.2. If we expect the source vocabulary to have an IRI somewhere (for example, a "Source Vocabulary" at id.loc.gov, or an RDA vocabulary at the RDA Registry), enter that information in the spreadsheet in the "Transformation Notes" column.
 
-That is, if there is no $1 or $0, retain the source in either $2 (explcitly associated with an IRI) or X30/65X indicator 2 by appending a datatype IRI.
+**II.K.4.a.** The transform will have to perform look-ups for the source IRIs. This should be easier than searching all the specific source vocabularies for specific string values, which will be done later in the transformation pipeline.
 
-**II.K.1.b.** NOTE on this solution for 3XX fields: Generally we expect 3XX literal values to be easily matched ("reconciled") in the source vocabulary and associated IRIs extracted and inserted in the RDA data. We are not reconciling with external vocabularies at this time, however. That will be done in a second transformation phase and added to the transformation pipeline. At that stage, these datatype IRIs can be used to identify the source vocabulary, thus preventing the necessity of returning to the MARC data for $2 values.
-
-### II.K.3. For X30/650 indicator 1 not equal to 7, we can use the following IRIs as datatype IRIs:
-
-&nbsp;&nbsp;&nbsp;&nbsp;0 - LCSH.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://id.loc.gov/vocabulary/subjectSchemes/lcsh
-
-&nbsp;&nbsp;&nbsp;&nbsp;1 - LCSH for children's. &nbsp;https://id.loc.gov/vocabulary/subjectSchemes/cyac
-
-&nbsp;&nbsp;&nbsp;&nbsp;2 - MeSH. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/mesh
-
-&nbsp;&nbsp;&nbsp;&nbsp;3 - NAL. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/nal
-
-&nbsp;&nbsp;&nbsp;&nbsp;4 - Source not specified. Ignore
-
-&nbsp;&nbsp;&nbsp;&nbsp;5 - Canadian SH. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/cash
-
-&nbsp;&nbsp;&nbsp;&nbsp;6 - RVM.	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://id.loc.gov/vocabulary/subjectSchemes/rvm
-
-&nbsp;&nbsp;&nbsp;&nbsp;[7 -Source in $2.  &nbsp;&nbsp;convert code to URI from http://id.loc.gov/vocabulary/subjectSchemes; if necessary convert to lower-case letters]
-
-### II.K.4. When indicator 2 is 7, the source code will be in $2; for 3XX fields, the source code will be in $2 regardless of indicator values.
-
-**II.K.4.1.** If we expect the source vocabulary to have an IRI somewhere (for example, a "Source Vocaulary" at id.loc.gov, or an RDA vocaulary at the RDA Registry), enter that information in the spreadsheet in the "Transformation Notes" column.
-
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.K.4.1.i._** The transform will have to perform look-ups for the source IRIs. This should be easier than searching all the specific source vocabularies for specific string values, which will be done later in the transformation pipeline.
-
-**II.K.4.2.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
-
-### II.K.5. Notes on Identifiers
-
-**II.K.5.1.** The solution above will not apply to identifiers.
-
-**II.K.5.2.** RDA is equipped to represent identifiers using an appropriate "has identifier" property with the value entified as a Nomen instance.
-
-**II.K.5.3.** In addition, identifier values are usually associated with MARC fields/subfields, i.e. they are values for MARC "properties." Sources of identifiers in this case are determined by the MARC field/subfield rather than the code entered specifically in $2.
-
-### II.K.6. Example:
-
-_Original data MARC field 650:_
-
-```650 _7 $a subject headings. $2 aat```
-
-_...transforms to the following RDA/XML:_
-
-```xml
-<rdf:Description 
- rdf:about="https://open-na.hosted.exlibrisgroup.com/alma/01ALLIANCE_UW/bf/entity/99129883740001452#Work">
-    <!--(rdawd:hasSubject)_-->
-   <rdawd:P10256 rdf:datatype="https://id.loc.gov/vocabulary/subjectSchemes/aat">
-      subject headings
-   </rdawd:P10256>
-</rdf:Description>
-```
+**II.K.4.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
 
 ## II.L. Reproductions and 533
 
