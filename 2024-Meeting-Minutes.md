@@ -1,7 +1,7 @@
 # July 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Cypress, Sita, Deborah, Sofia, Ying-Hsiang, Jian, Adam, Penny, Junghae, Gordon, Ebe, Laura**<br>
 **Absent:**<br>
 **Time: Ebe**<br>
 **Notes: Cypress**<br> 
@@ -10,26 +10,72 @@
 Ying-Hsiang Huang (he/him) is currently a second-year residential Master of Library and Information Science student at the University of Washington-Seattle. He works as a Library Linked Data Metadata Student Specialist at the University of Washington Libraries, where he contributes to mapping MARC21 to RDA among other linked data projects. With a robust background in software engineering, he is committed to enhancing library services through digital transformation initiatives.
 ## Updates (10)
 * Crystal, Cypress, and Ying-Hsiang met with Dr. Christos Varvantakis, a Partner Manager from the Semantic Web Partnerships team at Wikimedia Deutschland, this morning. They are excited to work with our project and we need to decide whether we want to use Wikibase Cloud or Wikibase Suite. There are pros and cons to both. Resources, as ever, will likely be the deciding factor. Crystal took her notes with pen and paper and will transcribe them later today.
+    * Crystal's notes are [here](https://docs.google.com/document/d/1GaxMfmPitJA-WwWWX4L6SISJdnsresn2TxevVITjJdY/edit?usp=sharing)
+    * Cloud vs Suite
+        * Suite would be better
+        * Cloud would support the data in perpetuity
+        * We can start with Wikibase suite and move to the cloud, it's a good place to experiment & correct data before uploading
+    * Crystal will create a discussion on this topic. We will be doing some research, this will be on the agenda for next week. [Discussion available now](https://github.com/uwlib-cams/MARC2RDA/discussions/457)
 * Ying-Hsiang was onboarded to the project yesterday
 * Transformation team meetings will begin soon
+    * If anyone is interested in attending, contact Crystal or Cypress
 ## Mini-topic: 257 (15)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/123)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1xtIJPAYCWrIslJ9ad7jR4iSixTd9WqDFEXMFf1z1Y_o/edit?gid=360579225#gid=360579225)
 
 Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this field. 
+* Property is incorrect, this should be mapped to related place of work
+* Let’s add a note explaining what it is
+* The $0 example on id.loc.gov is a name authority record
+    * LC treats countries as agents
+    * Using the LC name authority we could look up/match wikidata which is often there
+        * Preferences from Adam: Wikidata, Geonames, Getty TGN
+    * Gordon: With $0s irrespective of tag, we need to know what type of thing the IRI is referring to
+    * We can use Adam’s table in wikidata to say what type or class is the IRI
+    * Alternatively, map to LC geographic code URI
+    * Both options require lookups
+    * Minting a place when there’s a $2 makes sense
 
+Decision: when $0 is an loc IRI for a name authority file, lookup the LC geographic code in the file and use the LC geographic code URI, which can be pieced together with this information.
 
 ## 3XX with $3 Present (25)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/456)
 * See [344 issue](https://github.com/uwlib-cams/MARC2RDA/issues/153)
 
+* For the manifestation fields - 34Xs, 337, 338,  the presence of $3 indicates there is more than one physical carrier involved in the manifestation, therefore these can all be applied to the manifestation, with a note that says this applies to $3
+* If a field is talking about content, is it a multipart work? Aggregating work? 
+* Does everything that applies to the aggregated expressions apply to the aggregating work, based on guidance on representative expression?
+
+Decision: The 3XX fields that map to a manifestation property (34Xs, 337, 338), $3 can be mapped to a note that states something like "[value] applies to: [$3]"
+
+Additional discussion will be needed for 3XX fields that map to expression properties. 
 ## WEMI-to-WEMI Relationship Questions (20)
 *  Q: [What should we do with 7XX name/title added entry fields that contain $e, or that have $4 that contain Agent relator values?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10002218) 
+   * Added in the very beginning, but PCC decided this didn’t make sense bc access point should not contain a relationship in the middle of it
+   * But, we were told we shouldn’t be doing this, it is not in many records, so should we go ahead and ignore it? Or should we account for people not following PCC?
+   * If we’re minting entities for these Works or Expressions, we can use these for the relationship between the described Agent and the described Work or Expression
+   * Do we: Ignore $es and $4s, select one to use, or use both? 
+   * Can we evaluated what $4 is referring to and use it when it’s referring to relationship of manifestation to work or expression in 7XX field? 
+        * Yes, will need to be coded 
+   * Ebe thinks she might have seen these in German records, can we look in OCLC? 
+   * Sofia: With 700, do we mint an agent based on name part? If so, then we can use $e
+   * For $4, we can create a step-by-step process for relator codes
+   * Laura: it really depends whether we create a work/expression for $t and can then assign agent relationship
+        * There is a linked data best practices PCC document, policy is to use $e and not $4 with codes, but preRDA, codes were commonly used 
+
+Tentative decision: We are considering keeping relationships between Agents and these Works and Expressions from $e's and $4's
+
 *  Q: [Is it OK if an access point for a work has the same Nomen string as an access point for its expression?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10002990)
+
+We ran out of time, we will revisit this question next week. 
 
 ## Wrap-up (5)
 ### Backburner
+* Wikibase discussion
+* WEMI-to-WEMI Questions
+* 3XX fields that map to expression properties
 ### Action items
+* [Wikibase Cloud discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/457) is open 
 
 # July 3, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
