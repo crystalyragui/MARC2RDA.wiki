@@ -9,7 +9,7 @@
 ## Introductions (Welcome, Ying-Hsiang!) (5)
 Ying-Hsiang Huang (he/him) is currently a second-year residential Master of Library and Information Science student at the University of Washington-Seattle. He works as a Library Linked Data Metadata Student Specialist at the University of Washington Libraries, where he contributes to mapping MARC21 to RDA among other linked data projects. With a robust background in software engineering, he is committed to enhancing library services through digital transformation initiatives.
 ## Updates (10)
-* Crystal, Cypress, and Ying-Hsiang are meeting with WMF Semantic Web Partnerships team and UWL ITS about Wikibase as a host for our data
+* Crystal, Cypress, and Ying-Hsiang met with Dr. Christos Varvantakis, a Partner Manager from the Semantic Web Partnerships team at Wikimedia Deutschland, this morning. They are excited to work with our project and we need to decide whether we want to use Wikibase Cloud or Wikibase Suite. There are pros and cons to both. Resources, as ever, will likely be the deciding factor. Crystal took her notes with pen and paper and will transcribe them later today.
 * Ying-Hsiang was onboarded to the project yesterday
 * Transformation team meetings will begin soon
 ## Mini-topic: 257 (15)
