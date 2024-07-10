@@ -153,8 +153,6 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.ii._** We will develop a preference list of subfield $1 sources if the field contains multiple $1 values. _2024-07-03_
 
-**II.C.2.b** 
-
 ## II.D. Properties and IRIs from Outside the RDA Registry
 
 ### II.D.1. IRIs
