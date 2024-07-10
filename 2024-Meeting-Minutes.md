@@ -3,8 +3,8 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Introductions (Welcome, Ying-Hsiang!) (5)
 Ying-Hsiang Huang (he/him) is currently a second-year residential Master of Library and Information Science student at the University of Washington-Seattle. He works as a Library Linked Data Metadata Student Specialist at the University of Washington Libraries, where he contributes to mapping MARC21 to RDA among other linked data projects. With a robust background in software engineering, he is committed to enhancing library services through digital transformation initiatives.
@@ -24,8 +24,8 @@ Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this fi
 * See [344 issue](https://github.com/uwlib-cams/MARC2RDA/issues/153)
 
 ## WEMI-to-WEMI Relationship Questions (20)
-•  Q: [What should we do with 7XX name/title added entry fields that contain $e, or that have $4 that contain Agent relator values?](https:/github.com/uwlib-cams/MARC2RDA/discussions/455*discussioncomment-10002218) 
-•  Q: [Is it OK if an access point for a work has the same Nomen string as an access point for its expression?](https:/github.com/uwlib-cams/MARC2RDA/discussions/455*discussioncomment-10002990)
+*  Q: [What should we do with 7XX name/title added entry fields that contain $e, or that have $4 that contain Agent relator values?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10002218) 
+*  Q: [Is it OK if an access point for a work has the same Nomen string as an access point for its expression?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10002990)
 
 ## Wrap-up (5)
 ### Backburner
