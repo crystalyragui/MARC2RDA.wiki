@@ -6,8 +6,12 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
-## Updates (5)
-
+## Introductions (Welcome, Ying-Hsiang!) (5)
+Ying-Hsiang Huang (he/him) is currently a second-year residential Master of Library and Information Science student at the University of Washington-Seattle. He works as a Library Linked Data Metadata Student Specialist at the University of Washington Libraries, where he contributes to mapping MARC21 to RDA among other linked data projects. With a robust background in software engineering, he is committed to enhancing library services through digital transformation initiatives.
+## Updates (10)
+* Crystal, Cypress, and Ying-Hsiang are meeting with WMF Semantic Web Partnerships team and UWL ITS about Wikibase as a host for our data
+* Ying-Hsiang was onboarded to the project yesterday
+* Transformation team meetings will begin soon
 ## Mini-topic: 257 (15)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/123)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1xtIJPAYCWrIslJ9ad7jR4iSixTd9WqDFEXMFf1z1Y_o/edit?gid=360579225#gid=360579225)
@@ -15,9 +19,13 @@
 Let's look  at 257 and see if we can get a mapping of $0 and $1 done for this field. 
 
 
-## 3XX with $3 Present (30)
+## 3XX with $3 Present (25)
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/456)
 * See [344 issue](https://github.com/uwlib-cams/MARC2RDA/issues/153)
+
+## WEMI-to-WEMI Relationship Questions (20)
+•  Q: [What should we do with 7XX name/title added entry fields that contain $e, or that have $4 that contain Agent relator values?](https:/github.com/uwlib-cams/MARC2RDA/discussions/455*discussioncomment-10002218) 
+•  Q: [Is it OK if an access point for a work has the same Nomen string as an access point for its expression?](https:/github.com/uwlib-cams/MARC2RDA/discussions/455*discussioncomment-10002990)
 
 ## Wrap-up (5)
 ### Backburner
