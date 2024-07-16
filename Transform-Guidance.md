@@ -240,4 +240,4 @@ The function `uwf:fillConcept()` is used inside the `<rdf:Description>` for the 
 
 #### **When an 880 is linked with the field**
 
-and the field results in a concept being minted, `uwf:fillConcept()` can be called again with the 880 `skos:prefLabel` and `skos:notation` values within the same `rdf:Description`. This may result in multiple `skos:inScheme` triples, but the values should be the same, and these can be automatically de-duplicated in post-processing.
+and the field results in a concept being minted, `uwf:fillConcept()` can be called again with the 880 `skos:prefLabel` and `skos:notation` values within the same `rdf:Description`. The fieldNum param should be '880' to prevent an additional rdf:type triple being added to the rdf:Description. 
