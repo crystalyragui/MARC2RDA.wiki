@@ -219,3 +219,25 @@ For fields that indicate the existence of an item that also have a $6 subfield, 
 Therefore, each item template for a field should match on the field, as well as any 880s with a $6 value of [field]-00. Then, if the field has a $6, match to the associated 880 field *within the template* using the occurrence number, and perform the same mapping within the template so that this field is linked to the same item. **See 561 for an example**.
 
 For Works, Expressions, and Manifestations, these extra steps are not needed, because the field templates are called from within the rdf:Description for that entity. Each field template should simply match on that field tag and 880s with $6 values that begin with that field tag. 
+
+## Handling 3XX fields
+
+### Lookups with RDA vocabularies
+
+When vocabulary terms are from RDA vocabularies or LC's cloned RDA vocabularies, the term's IRI can be looked up and retrieved to be used as the object of the attribute property. The functions `uwf:rdaTermLookup` and `uwf:rdaCodeLookup` located in m2r-functions.xsl are used to do this. 
+
+These functions take the scheme code from the subfield $2 in the field and perform a lookup in lookups/[rdaVocabularies.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/lookup/rdaVocabularies.xml), matching the scheme code with the document that will contain the IRI for that vocabulary term or code. 
+
+A second lookup is then done in that document for the IRI associated with that term or code, and if it is found, the IRI is returned. 
+
+### Minting concepts
+
+When a $2 is present that is not an RDA vocabulary, we mint a skos:Concept for the term. 
+
+The function `uwf:fillConcept()` is used inside the `<rdf:Description>` for the concept, and has params for the prefLabel, scheme, notation, and field number. If any of these values are not present, a blank string can be used as the param. 
+
+`uwf:fillConcept()` will look up the scheme code provided in id.loc.gov's various scheme and code lists and attempt to match it with an IRI that can be used as the value of skos:inScheme.
+
+#### **When an 880 is linked with the field**
+
+and the field results in a concept being minted, `uwf:fillConcept()` can be called again with the 880 `skos:prefLabel` and `skos:notation` values within the same `rdf:Description`. This may result in multiple `skos:inScheme` triples, but the values should be the same, and these can be automatically de-duplicated in post-processing.
