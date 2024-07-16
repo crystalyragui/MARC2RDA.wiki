@@ -9,11 +9,10 @@
 
 ## Updates (10)
 * Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu).
+
 ## Wrap-up (5)
 ### Backburner
-* Wikibase discussion
-* WEMI-to-WEMI Questions
-* 3XX fields that map to expression properties
+
 ### Action items
 
 # July 10, 2024
