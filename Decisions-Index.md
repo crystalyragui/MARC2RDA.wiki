@@ -155,9 +155,9 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 ### II.C.2 $0's and $1's for 3XX fields
 
-**II.C.2.a** We will record an external IRI in a subfield $0 or $1 from a 3XX field as the object of a triple of an attribute property. _2024-07-03_
+**II.C.2.a** We will record an external IRI in a subfield $0 or $1 from a 3XX field as the object of a triple of an attribute property. _2024-07-16_
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.2.a.i._** We will recognize and use subfield $0 values as IRIs when they contain 'http'. _2024-07-03_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.2.a.i._** We will recognize and use subfield $0 values as IRIs when they contain 'http'. _2024-07-16_
 
 [See discussion for more details](https://github.com/uwlib-cams/MARC2RDA/discussions/456)
 
