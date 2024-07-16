@@ -220,7 +220,7 @@ Therefore, each item template for a field should match on the field, as well as 
 
 For Works, Expressions, and Manifestations, these extra steps are not needed, because the field templates are called from within the rdf:Description for that entity. Each field template should simply match on that field tag and 880s with $6 values that begin with that field tag. 
 
-## Handling 3XX fields
+## Handling 3XX fields - see 337
 
 ### Lookups with RDA vocabularies
 
