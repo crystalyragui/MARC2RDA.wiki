@@ -298,9 +298,9 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 **II.J.2.d.** [Example Mapping:  MARC Record with Multiple $5's](https://github.com/uwlib-cams/MARC2RDA/discussions/361#discussioncomment-3655941) 
 
 
-## II.K. $2 and X30/65X indicator 2
+## II.K. $2 and 65X indicator 2
 
-### II.K.1. When there is no accompanying IRI, retain the source in either $2 or X30/65X indicator 2
+### II.K.1. When there is no accompanying IRI, retain the source in $2 or 65X indicator 2
 
 **II.K.1.a.** For a concept, use as skos:inScheme _2024-07-03_
 
@@ -422,7 +422,7 @@ Select field using the main project board and assign yourself to the issue on Gi
 # IV. Meeting Norms
 
 ## IV.A. 
-We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_ <br>
+We will talk and listen in turns, using hand-raising functionality in Zoom interface to order discussions. _2022-08-03_
 
 ## IV.B. 
 Agendas, set by Crystal and edited by anyone, will include time limits for items. Unused time can be rolled over to the next item. _2022-08-03_
