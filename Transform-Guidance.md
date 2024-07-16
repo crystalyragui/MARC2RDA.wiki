@@ -82,6 +82,8 @@ m2r-functions.xsl contains custom functions that are repeatedly used across the 
 
 These include functions for handling $2 and $5 subfields that retrieve IRIs based on MARC codes. 
 
+[Detailed documentation is available here](https://docs.google.com/document/d/1VlGHtYDQ9CfuYGZsfHfIbEGM1foNPZltwDNEaO9R_uw/edit?usp=sharing)
+
 #### m2r-relators.xsl
 
 m2r-relators.xsl contains templates and functions specific to handling relator relationships.
@@ -128,9 +130,9 @@ This file is used to produce [Lookups/$5-preprocessedRDA.xml](https://github.com
 [RDA Classes are available here.](http://www.rdaregistry.info/Elements/c/)
 
 
-## Reciprocal properties
+## Inverse properties
 
-Relationships between RDA Entities should be reciprocal whenever possible.
+Relationships between RDA Entities should be reciprocal whenever possible, using inverse properties. 
 
 ## Generating IRIs
 
@@ -168,6 +170,16 @@ Nomen IRIs also use `generate-id()` and begin with 'http://marc2rda.edu/fake/nom
 ### Agents
 
 Still in draft format - [see detailed documentation on m2r-relators.xsl](https://docs.google.com/document/d/1nUjwd1eEZZRddOHGuaSO6vtYKnBHXOzYTtRBHZWz1HQ/edit?usp=sharing)
+
+### Concepts
+
+skos:Concepts are minted for vocabularies, subject headings, and classification numbers. IRIs are genereated based on the source provided in the field's subfield $2 and the term used as the skos:prefLabel. 
+
+```xml
+<rdf:Description rdf:about="{'http://marc2rda.edu/fake/concept/'||encode-for-uri(lower-case($scheme))||'/'||encode-for-uri(translate(lower-case($value), ' ', ''))}"
+```
+
+This is done using the function `uwf:conceptIRI()` located in m2r-functions.xsl
 
 ### Metadata Works - see 583, 526
 
