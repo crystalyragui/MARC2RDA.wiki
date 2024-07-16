@@ -1,6 +1,24 @@
 # July 10, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu).
+## Wrap-up (5)
+### Backburner
+* Wikibase discussion
+* WEMI-to-WEMI Questions
+* 3XX fields that map to expression properties
+### Action items
+
+# July 10, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Cypress, Sita, Deborah, Sofia, Ying-Hsiang, Jian, Adam, Penny, Junghae, Gordon, Ebe, Laura**<br>
 **Absent:**<br>
 **Time: Ebe**<br>
