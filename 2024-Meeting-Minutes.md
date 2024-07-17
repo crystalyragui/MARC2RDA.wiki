@@ -6,7 +6,7 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
-
+* EURIG meeting videos, slides and notes are now posted at https://www.rdatoolkit.org/rsc/eurig-annual-meeting-15-16th-may-2024
 ## Updates (10)
 * Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu)
 * Next week's meeting is Thursday rather than Wednesday (sorry and thanks for your flexibility!)
