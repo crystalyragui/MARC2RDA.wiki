@@ -15,14 +15,14 @@
 * Cypress onboarded Ying-Hsiang to the transformation and set up transformation meetings
 * Crystal, Cypress and Ying-Hsiang will meet with UW ITS about Wikibase again tomorrow
 
-## WEMI-to-WEMI Question
+## WEMI-to-WEMI Question (15)
 * [See question: What should we use as the default relationship between a described WEMI and an associated WEMI when we have no recorded or mapped RDA URI to use?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10067307)
 
-## Wikibase Cloud or Wikibase Suite?
+## Wikibase Cloud or Wikibase Suite? (30)
 * Pros & cons to each
 * What will be best for project?
 
-## Code on Hold
+## Code on Hold (20)
 ### [538 System Details Note](https://github.com/uwlib-cams/MARC2RDA/issues/212)
 ### [257 Country of producing entity](https://github.com/uwlib-cams/MARC2RDA/issues/123)
 
