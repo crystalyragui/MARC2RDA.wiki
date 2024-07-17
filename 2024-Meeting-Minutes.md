@@ -1,4 +1,4 @@
-# July 10, 2024
+# July 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
@@ -8,7 +8,23 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu).
+* Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu)
+* Next week's meeting is Thursday rather than Wednesday (sorry and thanks for your flexibility!)
+* Doreen starting next week, will be trained on mapping and transformation and will start by finishing up OMR vocabularies and (if desired) helping Laura with reproductions tags
+* Ying-Hsiang has downloaded an instance of docker and is experimenting with Wikibase Suite
+* Cypress onboarded Ying-Hsiang to the transformation and set up transformation meetings
+* Crystal, Cypress and Ying-Hsiang will meet with UW ITS about Wikibase again tomorrow
+
+## WEMI-to-WEMI Question
+* [See question: What should we use as the default relationship between a described WEMI and an associated WEMI when we have no recorded or mapped RDA URI to use?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10067307)
+
+## Wikibase Cloud or Wikibase Suite?
+* Pros & cons to each
+* What will be best for project?
+
+## Code on Hold
+### [538 System Details Note](https://github.com/uwlib-cams/MARC2RDA/issues/212)
+### [257 Country of producing entity](https://github.com/uwlib-cams/MARC2RDA/issues/123)
 
 ## Wrap-up (5)
 ### Backburner
