@@ -1,10 +1,10 @@
 # July 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Cypress, Deborah, Adam, Penny, Jian, Ying-Hsiang, Junghae (left early), Sita, Gordon, Ebe, Laura**<br>
+**Absent: Sofia**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 * EURIG meeting videos, slides and notes are now posted at https://www.rdatoolkit.org/rsc/eurig-annual-meeting-15-16th-may-2024
 ## Updates (10)
@@ -18,15 +18,79 @@
 ## WEMI-to-WEMI Question (15)
 * [See question: What should we use as the default relationship between a described WEMI and an associated WEMI when we have no recorded or mapped RDA URI to use?](https://github.com/uwlib-cams/MARC2RDA/discussions/455#discussioncomment-10067307)
 
+### Discussion
+
+* We can’t tell simply by the heading what the relationship is. 
+* We decided that the default for the subject is manifestation
+* Most of these added entry fields will be a work or expression
+* Originally settled on related expression of manifestation, but expression would need a work and these would have the same nomen string as an access point. Works would have the same problem, but having a work without an expression is less peculiar
+* We could put a disclaimer in our documentation that in this situation we are not conformant to RDA
+* If the heading includes expression qualifiers, then calling it a work will include those qualifiers in the work
+* Access points are just strings.
+* What about “related entity of manifestation”? We lose information. 
+* Gordon: No method has been developed that can distinguish an aggregate from a non-aggregate. Subfields in the heading are not a reliable test. 
+We don’t do aggregating expressions, only aggregating works, so we have to default to work. We could safely use some subfields as descriptive elements that only apply to a work
+
+Decision: default to related work of manifestation
+
 ## Wikibase Cloud or Wikibase Suite? (30)
-* Pros & cons to each
-* What will be best for project?
+See [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/457)
+See [Notes on meeting with Christos](https://docs.google.com/document/d/1GaxMfmPitJA-WwWWX4L6SISJdnsresn2TxevVITjJdY/edit?usp=sharing)
+
+### Pros & cons to each
+Cloud
+* They are interested in hosting us, but have never had a project at this scale
+* May need adjustments as we go and ingest and querying may take a while
+* Hosting done outside of UW
+* Stable and provided by MediaWiki foundation
+* Would not have to constantly negotiate for space 
+* Support on a telegram channel, can open issues in their system
+* Less options, less customization than wikibase suite
+* No cost to us 
+* They are interested in this project because we share values of free, open knowledge for everyone + we have no funding which is why they started cloud 
+* Want to test their product with our project, want to work with us on this
+
+Wikibase suite
+* Same support as cloud except for space
+* Christos said this was advisable for the project
+* Third party support vendors available, but we’d have to pay them
+* Have not encountered any security problems
+* We’d need to set up and host it ourselves
+* Currently have a student with software engineering expertise, but may not always have that
+* Would need to negotiate with ITS
+* Better ability to ingest and query data
+
+### What will be best for project?
+Ying-Hsiang has been experimenting on setting up a test wikibase
+We are meeting with ITS tomorrow to discuss
+
+LD4 working group available
+* Ying-Hsiang: With suite we have full control over instance and customization, but there are some technical concerns such as insufficient resources, hardware which we can discuss with ITS tomorrow
+* Ying-Hsiang will work on a list of what we would need from ITS to pull this off
+* We can always switch from one to the other! 
+* If we have the Wikimedia people very interested at this point in time, will that be the case 2 years down the line when/if we decide to switch?They’ve said yes
+* What about both? Concerns about capacity to handle both routes. 
+* Gordon: we could use wikibase to test and then switch to the cloud when it’s ready. We want crowdsourcing. Wikimedia are experts on this and have a triple-store that never deletes anything. The size of our data will be nothing to Wikimedia. 
+
+What do we think about working in wikibase locally for testing, but moving towards using the cloud – continuing to explore both options with an eye towards using the cloud? Yes
 
 ## Code on Hold (20)
 ### [538 System Details Note](https://github.com/uwlib-cams/MARC2RDA/issues/212)
+We reviewed decision on $5. We will mint items for each $5, including multiple $5s in one field. 
+
 ### [257 Country of producing entity](https://github.com/uwlib-cams/MARC2RDA/issues/123)
+We’re still in agreement, this was left over from last week, but Cypress had not had the chance to revisit it yet. 
 
 ## Wrap-up (5)
+Reviewed big plans but not ready to code:
+* Filtering out (some) aggregates
+* Fields 533 & 534
+* Classification fields
+* Subject heading fields
+* Agents/agent subfields (partially coded)
+* primary WEMI to associated WEMI relationships
+* Primary relationship access points
+
 ### Backburner
 
 ### Action items
