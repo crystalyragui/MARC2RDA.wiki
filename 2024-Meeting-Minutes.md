@@ -8,7 +8,7 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 * EURIG meeting videos, slides and notes are now posted at https://www.rdatoolkit.org/rsc/eurig-annual-meeting-15-16th-may-2024
 ## Updates (10)
-* Regular transform meetings will be Thursdays at 8 am PST starting next week(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu)
+* Regular transform meetings will be Thursdays at 8 am PST starting week after next(?), Cypress will set up a Zoom room and send out invites. If anyone would like an invite and hasn't reached out already, they can email Cypress (cspayne@uw.edu)
 * Next week's meeting is Thursday rather than Wednesday (sorry and thanks for your flexibility!)
 * Doreen starting next week, will be trained on mapping and transformation and will start by finishing up OMR vocabularies and (if desired) helping Laura with reproductions tags
 * Ying-Hsiang has downloaded an instance of docker and is experimenting with Wikibase Suite
