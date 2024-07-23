@@ -143,6 +143,20 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 **II.B.2.** When subfields are collated into one unstructured description, we will separate subfields with a '; ' _2024-07-02_
 
+**II.B.3** When a field or subfield is private, the field or subfield is reified as a metadata work with category of work "private" _2024-07-23_
+
+e.g. 
+
+```
+ex:Item1 rdaio:P40164 ex:MetaWork1 [is item described with metadata by]
+ex:MetaWork1 rdf:type rdf:statement .
+ex:MetaWork1 rdf:subject ex:Item1
+ex:MetaWork1 rdf:predicate http://rdaregistry.info/Elements/i/P40026 [has custodial history of item]
+ex:MetaWork1 rdf:object "[contents of private field or subfield]" .
+ex:MetaWork1 rdawd:P10004 "private" [category of work]
+```
+[See issue for field 561 for discussion on decision](https://github.com/uwlib-cams/MARC2RDA/issues/225)
+
 ## II.C. $0/$1 
 
 ### II.C.1 $0's and $1's for RDA Entities
