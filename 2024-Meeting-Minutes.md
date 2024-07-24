@@ -1,6 +1,8 @@
 # July 25, 2024
 ## Check each of the commonly-used source vocabularies that the semantics are ok and that identifier normalization has a regular pattern.
 * [See Subject Headings](https://github.com/uwlib-cams/MARC2RDA/discussions/447#discussioncomment-10137261)
+## $0 in 518
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/196#issuecomment-2246378681)
 # July 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
