@@ -7,7 +7,6 @@
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
-* Cypress has posted a [tiny dataset for review](https://github.com/uwlib-cams/MARC2RDA/discussions/461). However, Gordon pointed out that some changes that were discussed the last time output was provided to review were never implemented. Cypress is working on documenting and implementing these changes in the mappings. Is anyone who was present during this last output review willing to review her work? 
 
 ## Relationships for Works, Expressions, and Agents in Main Entry fields and Added Entry fields (40)
 * Deborah has created combined instructions for these
