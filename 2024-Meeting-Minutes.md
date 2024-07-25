@@ -7,7 +7,8 @@
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
-
+## Introductions (5) 
+* Welcome new UW student employee, Doreen Chen!
 ## Relationships for Works, Expressions, and Agents in Main Entry fields and Added Entry fields (40)
 * Deborah has created combined instructions for these
 
