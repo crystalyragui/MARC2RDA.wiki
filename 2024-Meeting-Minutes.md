@@ -6,11 +6,19 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
-## Updates (10)
-## Check each of the commonly-used source vocabularies that the semantics are ok and that identifier normalization has a regular pattern.
+## Updates (5)
+## Relationships for Works, Expressions, and Agents in Main Entry fields and Added Entry fields (40)
+* Deborah has created combined instructions for these
+
+## Check each of the commonly-used source vocabularies that the semantics are ok and that identifier normalization has a regular pattern (15)
 * [See Subject Headings](https://github.com/uwlib-cams/MARC2RDA/discussions/447#discussioncomment-10137261)
-## $0 in 518
+
+## $0 in 518 (15)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/196#issuecomment-2246378681)
+
+## Wrap-up (5)
+### Action items
+### Backburner
 # July 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
