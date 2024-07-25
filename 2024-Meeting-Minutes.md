@@ -1,22 +1,59 @@
 # July 25, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Cypress, Penny, Junghae, Doreen, Adam, Deborah, Ying-Hsiang, Laura, Ebe, Gordon, Jian**<br>
+**Absent: Sofia, Sita**<br>
+**Time: Junghae**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
+* UW team members met with head of UW ITS about the possibility of hosting a wikibase instance. The biggest hurdle would be finding money for a server. We will continue exploring Docker but Wikibase cloud is looking more and more attractive. 
+* Deborah will be in New Zealand for 3 months starting August 20th and will be unable to attend meetings, but will be able to have discussions with people in Europe and the US separately given time zones. 
+* Cypress is working on getting a tiny dataset output ready to review.
+* Laura emailed Crystal about special mappings for 533 etc. She has made it through the 008 and does not expect the rest of the mappings to be as time consuming.
 ## Introductions (5) 
 * Welcome new UW student employee, Doreen Chen!
 ## Relationships for Works, Expressions, and Agents in Main Entry fields and Added Entry fields (40)
-* Deborah has created combined instructions for these
+* Deborah has created combined instructions for mapping WEMI-WEMI and WEMI-Agent relationships
+* Not in Google Drive yet
+* Guidance for transformation code
+* Looked at aggregating work
+     * discussed defaulting to contributor [Agent] to aggregate or related [Agent] of person
+     * If it's name-only, the added entry could be a co-creator of the aggregate, but we can't tell because there's only a name
+     * Deborah says if we can sort this out, it is simple enough to implement in phase one 
+* Looked at single expression work (quickly)
+     * For a main entry, the default is related [Agent] of work
+     * for an added entry, the default is related [Agent] of manifestation
+
+* Deborah is going to have this up in the Google Drive by next week and then we can discuss again
 
 ## Check each of the commonly-used source vocabularies that the semantics are ok and that identifier normalization has a regular pattern (15)
 * [See Subject Headings](https://github.com/uwlib-cams/MARC2RDA/discussions/447#discussioncomment-10137261)
 
+* Penny has been working on subject headings
+* Adam says there will be very few other than fast in $0 that are parentheticals followed by identifiers. If they're putting a $0 in manually, they are probably puting an IRI
+* What do we do when there are multiple $0s and $1s? 
+     * Gordon says it's not our business to make same as statements and that the transform cannot safely do this
+     * Adam says we should prefer the one that corresponds with the MARC indicator or $2, which can be determined by the base IRI
+     * We can also create multiple statements
+
+* For subjects, we are minting concepts with the string. Is this only if there isn't an LC authority record for the string? Or in all cases? What if there's a $0 or $1 that has an IRI? Do we still mint a concept? 
+
+No clear answers came from this discussion.
+
 ## $0 in 518 (15)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/196#issuecomment-2246378681)
+
+* Other issues with this mapping: place here is much broader than RDA place, we cannot map it to a place
+* With $0 you have to check semantics of what $0 is pointing to if it's a URI - take the wikidata table, and then add a column for rdf:type. We need someone to do this.
+
+## Wrap-up (5)
+### Action items
+* Assign someone to determine semantics of sources in [Wikidata table](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)
+### Backburner
+* Continue with relationships for Works, Expressions, and Agents in Main Entry fields and Added Entry fields
+* Check each of the commonly-used source vocabularies that the semantics are ok and that identifier normalization has a regular pattern
+* $0 in 518
 
 ## Wrap-up (5)
 ### Action items
