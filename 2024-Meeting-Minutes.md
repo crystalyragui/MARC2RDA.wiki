@@ -1,3 +1,21 @@
+# July 31, 2024 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Updates (5)
+## Report-back from Wikibase Meeting with Enslaved.org Team (20)
+* [See notes](https://docs.google.com/document/d/1vHNvG2_VtNzt0OdSBODMAnPQKe2UxsMm-67xgJjU2kM/edit?usp=sharing)
+* UW doesn't have funds for the amount of server space required or the staff resources needed for a project of this scope
+* Should compile new list of questions for Wikibase Cloud folks, and continue experimenting with Wikibase Suite but not plan on using it for any sort of production
+## Transforming Main and Added Entries (50)
+* [See paper](https://docs.google.com/document/d/10SSgtSvVqkH80b_-7lOMZTLesltRLbaq/edit)
+## Wrap-up (5)
+### Action items
+### Backburner
 # July 25, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240417T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
