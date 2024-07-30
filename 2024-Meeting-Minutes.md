@@ -7,6 +7,7 @@
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
+* LD4 Conference is accepting [proposals](https://docs.google.com/forms/d/e/1FAIpQLSeNg1ZHS7ZjwPyU2pWOXplNJ_Xh-dtMYeetXlNrpgUOmICL8g/viewform) until August 25th for their October conference 
 ## Report-back from Wikibase Meeting with Enslaved.org Team (20)
 * [See notes](https://docs.google.com/document/d/1vHNvG2_VtNzt0OdSBODMAnPQKe2UxsMm-67xgJjU2kM/edit?usp=sharing)
 * UW doesn't have funds for the amount of server space required or the staff resources needed for a project of this scope
