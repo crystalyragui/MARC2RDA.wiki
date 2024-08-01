@@ -1,18 +1,24 @@
 # July 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Deborah, Adam, Penny, Jian, Ying-Hsiang, Junghae, Sita, Gordon, Ebe, Laura, Doreen**<br>
+**Absent: Cypress**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Doreen**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
-* LD4 Conference is accepting [proposals](https://docs.google.com/forms/d/e/1FAIpQLSeNg1ZHS7ZjwPyU2pWOXplNJ_Xh-dtMYeetXlNrpgUOmICL8g/viewform) until August 25th for their October conference 
+* LD4 Conference is accepting [proposals](https://docs.google.com/forms/d/e/1FAIpQLSeNg1ZHS7ZjwPyU2pWOXplNJ_Xh-dtMYeetXlNrpgUOmICL8g/viewform) until August 25th for their October conference. 
+     * Might be a bit early but we could do a presentation. Contact Crystal if interested. 
 * Transform meeting is cancelled this week
 ## Report-back from Wikibase Meeting with Enslaved.org Team (20)
 * [See notes](https://docs.google.com/document/d/1vHNvG2_VtNzt0OdSBODMAnPQKe2UxsMm-67xgJjU2kM/edit?usp=sharing)
 * UW doesn't have funds for the amount of server space required or the staff resources needed for a project of this scope
 * Should compile new list of questions for Wikibase Cloud folks, and continue experimenting with Wikibase Suite but not plan on using it for any sort of production
+* Response: 
+     * Temporary funding might be necessary to get us to the end of Phase I. 
+     * Suggestion to explore commercial alternatives and companies that may have special rates for non-profits.   
+     * Open Library Foundation might be a place to ask for guidance. 
+     * Wikimeida Foundation has funding programs to support projects. 
 ## Transforming Main and Added Entries (50)
 * [See paper](https://docs.google.com/document/d/10SSgtSvVqkH80b_-7lOMZTLesltRLbaq/edit)
 ## Wrap-up (5)
