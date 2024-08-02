@@ -21,6 +21,18 @@
      * Wikimeida Foundation has funding programs to support projects. 
 ## Transforming Main and Added Entries (50)
 * [See paper](https://docs.google.com/document/d/10SSgtSvVqkH80b_-7lOMZTLesltRLbaq/edit)
+* Revisited Issue: 
+     * Agreement to default to Work.
+     * Transform Cannot Distinguish Between Work or Expression or between aggregating work, multi-part work or single-part work. 
+* Non-aggregate Manifestation
+     * Inverse Triples not added for external or internal entities because of bad practice, increase data loading and process time due to practical limits.  
+* Agent Added Entry Field and Agent Relator Value not provided, related work or expression or manifestation? 
+     * Agreed on Manifestation (Might leave until Phase II to sort it out)
+* Associated Added Entry Field and Agent Relator Value Provided,
+     * We don't know whether it is right or wrong with a 7xx with T(itle).
+     * If relationship not provided or doesn't map to work, the suggestion is to default to related agent of work. (Might revisit at a later date)
+* Subject and series conditions will be added and discussed at another time. 
+
 ## Wrap-up (5)
 ### Action items
 ### Backburner
