@@ -1,7 +1,7 @@
 # July 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Crystal, Deborah, Adam, Penny, Jian, Ying-Hsiang, Junghae, Sita, Gordon, Ebe, Laura, Doreen**<br>
+**Present: Crystal, Deborah, Adam, Penny, Jian, Ying-Hsiang, Junghae, Sita, Gordon, Ebe, Laura, Doreen, Sofia**<br>
 **Absent: Cypress**<br>
 **Time: Ying-Hsiang**<br>
 **Notes: Doreen**<br> 
@@ -22,8 +22,8 @@
 ## Transforming Main and Added Entries (50)
 * [See paper](https://docs.google.com/document/d/10SSgtSvVqkH80b_-7lOMZTLesltRLbaq/edit)
 * Revisited Issue: 
-     * Agreement to default to Work.
      * Transform Cannot Distinguish Between Work or Expression or between aggregating work, multi-part work or single-part work. 
+     * Agreement to default to Work.
 * Non-aggregate Manifestation
      * Inverse Triples not added for external or internal entities because of bad practice, increase data loading and process time due to practical limits.  
 * Agent Added Entry Field and Agent Relator Value not provided, related work or expression or manifestation? 
