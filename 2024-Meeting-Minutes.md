@@ -1,3 +1,29 @@
+# August 7, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:Adam**<br>
+**Time:**<br>
+**Notes:**<br> 
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Updates (5)
+### Doreen's work/training
+* Doreen was trained on mapping last week
+* Doreen will start working with Laura on reproductions after the group meets about it next Thursday
+* Doreen is doing a transformation orientation and 006-008 project orientation this week
+### Ying-Hsiang
+* Ying-Hsiang is working remotely in Taiwan until September 16--big time zone change
+* Ying-Hsiang is working on an XSLT extension to recognize the types of URI objects, starting with places
+* Ying-Hsiang is going to work with Deborah on aggregates
+### Other
+* LD4 Conference is accepting [proposals](https://docs.google.com/forms/d/e/1FAIpQLSeNg1ZHS7ZjwPyU2pWOXplNJ_Xh-dtMYeetXlNrpgUOmICL8g/viewform) until August 25th for their October conference.
+* First transform meeting is tomorrow. Contact Cypress
+## Transforming Main and Added Entries
+* See Deborah's revised paper, [Transforming Main and Added Entry Relationships 2](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+    * We should go over the points in yellow, and be ready to make decisions on these
+## Wrap-up
+### Action items
+### Backburner
 # July 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
