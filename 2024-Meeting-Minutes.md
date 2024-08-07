@@ -1,10 +1,10 @@
 # August 7, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Cypress, Penny, Doreen, Deborah, Ying-Hsiang, Laura, Ebe, Gordon, Jian**<br>
 **Absent: Adam, Junghae**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ying-Hsiang**<br>
+**Notes: Penny**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 ### Doreen's work/training
@@ -22,13 +22,21 @@
 ## Code on hold (5)
 Please take a look and discuss asynchronously. 
  - [506 Restrictions on Access Note](https://github.com/uwlib-cams/MARC2RDA/issues/185) 
-    - Coded as "restriction on access to item"
-    - For online resources, it should be "restriction on access to manifestation" 
-    - how to identify online resources
+    - Coded as "restriction on access to manifestation" for online resources
+      - How to identify online resources
+        - Gordon: primarily recorded in field 338
+        - Crystal: 006/00 = m - Computer file/Electronic resource & 006/06 = o - Online
+     - Coded as "restriction on access to item"
+       - If it is another type of computer carrier (electronic resource) and there is a subfield $5
+       - mint the item, mint the holding collection expression/work, and mint the collecting agent.
+
 - [534 Original Version Note](https://github.com/uwlib-cams/MARC2RDA/issues/208)
-    - Suggestion to provisionally map as a note on manifestation, and consider revisiting the decision during Phase II given work and time constraints
+    - Crystal: Suggest to provisionally map as a note on manifestation, and consider revisiting the decision during Phase II given work and time constraints
+    - Laura: $i in 776 where original is in a different format and 787 where original is in the same format can be used. If they are present, it can be mapped in a structured way. Mint a IRI for the original. But 534 is just a note.
+
 - [542 Information Relating to Copyright Status](https://github.com/uwlib-cams/MARC2RDA/issues/215)
     - [Questions](https://github.com/uwlib-cams/MARC2RDA/issues/215#issuecomment-2248715079) that should be discussed in the issue
+    - Crystal’s answers should be checked by others. 
 
 ## [264 $c Dates](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecomment-2253670775) (15)
 
@@ -50,13 +58,73 @@ Gordon has [proposed](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecom
 
 Does this solution, of using the first available date as the value of the property (date of production, date of distribution, date of manufacture, date of publication, copyright date) work? Note that the entire value of the subfield will also appear in statement properties, so the data will not be lost. 
 
+- Deborah: 
+Pick the 1st one doesn’t make sense. It does make sense to do both dates. $c is defined as a timespan which can contain structured description or an iri or an unstructured description. It is part of the aggregated publication manifestation. Keep it as the string we have. But we need to check conditions:
+  - If there is “or”: keep both dates as a string as the date of publication. First date mapped as a timestamp. 
+  - If there is “between”: not sure. But the whole 264 will be a string as a manifestation statement, nothing will be lost.
+  - Brackets can’t be picked out.
+
+- Laura: 
+  - Not picking the earliest year, but giving the range of years gonna make the people who do indexing crazy. 
+  - We can’t tell whether brackets used indicate a questionable date or a supplied date range, like for serial.
+  - Date range should be kept as date range, if possible.
+
+- Sofia: 
+  - $3 is too messy, and just take the 1st data.
+  - Use 008 as publication date, then copy property whatever it is for $c of 264 using unstructured description. 
+  - 264 is transcribed, and 008 is structured.
+
+- Ebe: Agree to pick the 1st data.
+
+- Crystal: 
+  - There is a lot of variation in $c besides “or”, “between” and “list” because of different content standards like RDA, DCRM and AACR2. 
+  - Transforming 264 $c just as a string as part of the manifestation publication statement.
+  - Picking the first date is expedient.
+- Decision: 
+Use date in 008 as publication date, if it has one.
+If we can’t get a date from a more reliable field, pick the 1st date in 264 $c.
+
 ## Transforming Main and Added Entries (40)
 * See Deborah's revised paper, [Transforming Main and Added Entry Relationships 2](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
     * We should go over the points in yellow, and be ready to make decisions on these
+- Crystal: 
+  - has’t seen 440. It is obsolete but exists  in old records. 
+  - The 8xx is the series  that the manifestation actually appears in and the 490 is the series title that appears. Maybe the series title page includes a parallel title for the series.
+  - 8XX for series can't just be for the original series. We have to make one for such as English.
+- Deborah:
+  - It's impossible to tell when people used 440 & 800-830 to describe part work but refer to the whole, which is not aggregating. We use <workIRI> is issue of <workIRI>, which means it's a successive, aggregating work.
+  - Changed: 
+    - IF a Work or Expression [Main entry describes a Single-Part Expression Work](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.4i7ojhp) 
+      - IF an [Agent Main entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.2s8eyo1)  is also provided
+       - IF an [Agent Relator value](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.tyjcwt) is not provided in the Agent Main entry field or is provided in the Agent Main entry field with a value that does not map to any RDA URI from the [Agent Relator Transformation Table](https://docs.google.com/spreadsheets/d/1Z_AqsuVULXvihLuCS9Xrlw6OGIeWCXmQ/edit?gid=1079470556#gid=1079470556):
+        - THEN map the [Agent Main entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.2s8eyo1) as default:<WorkIRI> has related [Agent] of work <AgentIRI> (Previously of manifestation)
+     - IF an [Agent Added entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.3rdcrjn)  is provided, the default is still <ManifestationIRI> has related [Agent] of manifestation <AgentIRI>
+       - Laurel: if there is a $5 here, it will be an item relationship.
+       - Deborah: <ManifestationIRI> has related [Agent] of item <AgentIRI>
+     - IF an [Associated added entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.35nkun2) is provided 
+       - AND IF an Agent heading is also provided in an [Associated added entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.35nkun2):
+       - THEN map the name portion of the [Associated added entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.35nkun2) as default:<ManifestationIRI> has related [Agent] of work <AgentIRI> (Previously of manifestation)
 
+- Subject added entry Work heading fields:
+Work/ expression/manifestation/  item can all be a subject of a work, but we are going to focus on the work, because there is nothing in MSRC that allows us to make manifestation information in a 6 xx.
+
+   - AND IF an Agent heading is also provided in a [Subject added entry Work field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.1ksv4uv):
+   - THEN map the [Subject added entry Agent field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.44sinio) as default:<Main entry WorkIRI> has subject [Agent] <AgentIRI>
+
+- IF a [Series added entry Work field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.2jxsxqh) is provided 
+  - THEN map a [Series added entry Work field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.2jxsxqh) as default:
+<staticWorkIRI> is issue of <WorkIRI>
+    - Gordon: The question is from the record, what is the work that is being described?
+    - Laurel: It's the aggregated work aggregated by the series or serial or an open-ended monographic series.
+    - Deborah: Make a work entity for 100+240/245, 245 by itself, 130 by itself. Now it has a relationship to this larger work, which is a diachronic, a successive, aggregating work. There's only one relationship between these two, and it's issue or issue of.
 ## Wrap-up (10)
+- Time ran out.
 ### Action items
+- Transform main entry and added entry in Thursday’s transformation meeting.
 ### Backburner
+- Serials need more discussion.
+- 490 =$a (parallel language), needs research and discussion. If found, there is a problem with the 8XX. They're putting an 8xx for the language of the original. That isn't the language of the work in hand. It  would be correct if it was static. It's not correct, if it's serial. And we are going to have to address that at a later date.
+- Reproduction related to 8xx.
 
 # July 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
