@@ -1,3 +1,14 @@
+# August 8, 2024
+**Present:**<br>
+**Notes:**<br> 
+## Check-in
+What are the coders working on? 
+## URIs in Marc
+
+## Transforming Main and Added Entry Relationships
+- What will this look like in the transform? 
+- Are there pieces that we can begin working on? 
+
 ## 2024-03-27 03:00pm PDT
 ### Crystal, Cypress, Adam
 #### Minting URIs
