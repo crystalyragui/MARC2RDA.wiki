@@ -129,11 +129,6 @@ This file is used to produce [Lookups/$5-preprocessedRDA.xml](https://github.com
 
 [RDA Classes are available here.](http://www.rdaregistry.info/Elements/c/)
 
-
-## Inverse properties
-
-Relationships between RDA Entities should be reciprocal whenever possible, using inverse properties. 
-
 ## Generating IRIs
 
 ### Works, Expressions, Manifestations
