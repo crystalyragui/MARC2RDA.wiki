@@ -18,6 +18,38 @@
 ### Other
 * LD4 Conference is accepting [proposals](https://docs.google.com/forms/d/e/1FAIpQLSeNg1ZHS7ZjwPyU2pWOXplNJ_Xh-dtMYeetXlNrpgUOmICL8g/viewform) until August 25th for their October conference.
 * First transform meeting is tomorrow. Contact Cypress
+
+## Code on hold (5)
+Please take a look and discuss asynchronously. 
+ - [506 Restrictions on Access Note](https://github.com/uwlib-cams/MARC2RDA/issues/185) 
+    - Coded as "restriction on access to item"
+    - For electronic resource, it should be "restriction on access to manifestation" 
+    - how to identify electronic resources
+- [534 Original Version Note](https://github.com/uwlib-cams/MARC2RDA/issues/208)
+    - Suggestion to provisionally map as a note on manifestation, and consider revisiting the decision during Phase II given work and time constraints
+- [542 Information Relating to Copyright Status](https://github.com/uwlib-cams/MARC2RDA/issues/215)
+    - [Questions](https://github.com/uwlib-cams/MARC2RDA/issues/215#issuecomment-2248715079) that should be discussed in the issue
+
+## [264 $c Dates](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecomment-2253670775)
+
+Previously, we have wanted to extract dates as structured descriptions. This gets more complicated when there are multiple dates, brackets, and additional text.
+
+- `264 #1 $a[Pullman, Washington] : $bCenter for Northwest Anthropology, $c[1995 or 1996]`
+- `264 #4 $c©2004, 2001, 1998`
+- `264 #1 $6880-04 $aTihrān : $bNashr-i Chashmah, $cZamistān-i 1400 [2021 or 2022]`
+
+Gordon has proposed using the first available year in these cases. He has also explained: 
+
+> In short, the transform options for subfield $c and similar subfields are:
+> - Transform to an unstructured description string for the appropriate RDA element
+> - Transform to an unstructured description string for selected RDA elements, such as copyright
+> - Extract a year date as structured description string for the appropriate RDA element
+> - Extract a year date as structured description string for selected RDA elements, such as copyright
+
+> More than one option can be applied. Structured and unstructured values are for RDA datatype properties, but a structured year date can have an xsd date/time qualifier added to make the distinction.
+
+Does this solution, of using the first available date as the value of the property (date of production, date of distribution, date of manufacture, date of publication, copyright date) work? Note that the entire value of the subfield will also appear in statement properties, so the data will not be lost. 
+
 ## Transforming Main and Added Entries
 * See Deborah's revised paper, [Transforming Main and Added Entry Relationships 2](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
     * We should go over the points in yellow, and be ready to make decisions on these
