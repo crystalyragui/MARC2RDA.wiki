@@ -3,6 +3,7 @@
 **Notes:**<br> 
 ## Check-in
 What are the coders working on? 
+Any hold-ups? 
 ## URIs in Marc
 
 ## Transforming Main and Added Entry Relationships
