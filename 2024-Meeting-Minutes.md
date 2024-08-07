@@ -23,8 +23,8 @@
 Please take a look and discuss asynchronously. 
  - [506 Restrictions on Access Note](https://github.com/uwlib-cams/MARC2RDA/issues/185) 
     - Coded as "restriction on access to item"
-    - For electronic resource, it should be "restriction on access to manifestation" 
-    - how to identify electronic resources
+    - For online resources, it should be "restriction on access to manifestation" 
+    - how to identify online resources
 - [534 Original Version Note](https://github.com/uwlib-cams/MARC2RDA/issues/208)
     - Suggestion to provisionally map as a note on manifestation, and consider revisiting the decision during Phase II given work and time constraints
 - [542 Information Relating to Copyright Status](https://github.com/uwlib-cams/MARC2RDA/issues/215)
