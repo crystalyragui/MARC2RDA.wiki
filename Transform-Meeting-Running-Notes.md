@@ -5,7 +5,8 @@
 What are the coders working on? 
 Any hold-ups? 
 ### URIs in Marc
-
+- How does the extension work?
+- Can we use it with open source tools? 
 ### Transforming Main and Added Entry Relationships
 - What will this look like in the transform? 
 - Are there pieces that we can begin working on? 
