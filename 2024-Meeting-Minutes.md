@@ -38,7 +38,7 @@ Previously, we have wanted to extract dates as structured descriptions. This get
 - `264 #4 $c©2004, 2001, 1998`
 - `264 #1 $6880-04 $aTihrān : $bNashr-i Chashmah, $cZamistān-i 1400 [2021 or 2022]`
 
-Gordon has proposed using the first available year in these cases. He has also explained: 
+Gordon has [proposed](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecomment-2266684846) using the first available year in these cases. He has also explained: 
 
 > In short, the transform options for subfield $c and similar subfields are:
 > - Transform to an unstructured description string for the appropriate RDA element
