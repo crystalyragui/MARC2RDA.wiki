@@ -1,12 +1,12 @@
-# August 8, 2024
+## 2024-08-08
 **Present:**<br>
 **Notes:**<br> 
-## Check-in
+### Check-in
 What are the coders working on? 
 Any hold-ups? 
-## URIs in Marc
+### URIs in Marc
 
-## Transforming Main and Added Entry Relationships
+### Transforming Main and Added Entry Relationships
 - What will this look like in the transform? 
 - Are there pieces that we can begin working on? 
 
