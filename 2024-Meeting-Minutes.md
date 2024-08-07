@@ -2,11 +2,11 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
-**Absent:Adam**<br>
+**Absent:Adam, Junghae**<br>
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
-## Updates (5)
+## Updates (10)
 ### Doreen's work/training
 * Doreen was trained on mapping last week
 * Doreen will start working with Laura on reproductions after the group meets about it next Thursday
@@ -30,7 +30,7 @@ Please take a look and discuss asynchronously.
 - [542 Information Relating to Copyright Status](https://github.com/uwlib-cams/MARC2RDA/issues/215)
     - [Questions](https://github.com/uwlib-cams/MARC2RDA/issues/215#issuecomment-2248715079) that should be discussed in the issue
 
-## [264 $c Dates](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecomment-2253670775)
+## [264 $c Dates](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecomment-2253670775) (15)
 
 Previously, we have wanted to extract dates as structured descriptions. This gets more complicated when there are multiple dates, brackets, and additional text.
 
@@ -50,12 +50,14 @@ Gordon has [proposed](https://github.com/uwlib-cams/MARC2RDA/issues/129#issuecom
 
 Does this solution, of using the first available date as the value of the property (date of production, date of distribution, date of manufacture, date of publication, copyright date) work? Note that the entire value of the subfield will also appear in statement properties, so the data will not be lost. 
 
-## Transforming Main and Added Entries
+## Transforming Main and Added Entries (40)
 * See Deborah's revised paper, [Transforming Main and Added Entry Relationships 2](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
     * We should go over the points in yellow, and be ready to make decisions on these
-## Wrap-up
+
+## Wrap-up (10)
 ### Action items
 ### Backburner
+
 # July 31, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
