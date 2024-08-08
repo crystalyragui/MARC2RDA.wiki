@@ -1,15 +1,46 @@
 ## 2024-08-08
-**Present:**<br>
-**Notes:**<br> 
+**Present:Cypress, Doreen, Deborah, Ying-Hsiang, Gordon, Sita, Penny**<br>
+**Notes:Penny**<br> 
 ### Check-in
-What are the coders working on? 
-Any hold-ups? 
+Cypress is working on 
+* removing inverse properties (going back up from item, nomen, metadata and agent)
+* Code on hold issues such as 538, 043, 257
+
+Ying-Hsiang is working on xml extension to check the semantics of URI of 518
+ 
 ### URIs in Marc
-- How does the extension work?
-- Can we use it with open source tools? 
+Why and how does the extension work?
+* Static uriInMARC.xml table is not enough to track the RDF types
+* Use XSLT extension to access and retrieve RDF type of any uri during runtime
+* Create a new MARC2RDA extensions project that can be invoked in Oxygen XML editor to fetch and check RDF types 
+
+Can we use it with open source tools?-Yes
+
 ### Transforming Main and Added Entry Relationships
-- What will this look like in the transform? 
-- Are there pieces that we can begin working on? 
+Deborah went over main and added entry relationships document 
+* Even if there is no $5,  $e like the former owner still needs to be mapped to item relationship
+* Discuss about $e and $4 in 7XX again ([previously discussed on July 10 Group Meeting](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes))
+  - Sita: ignore them, name and title used as a AP as a whole
+  - Gordon: ignore them
+* Family names should be treated differently 
+  - Gordon: no, just appellation strings
+  - Deborah: $4, $e, $i are all unreliable
+* Agents in 8XX should be discussed in main meeting
+
+Gordon: boiling all these down in general 
+Added entry is related to the primary WEMI stack through high-level relationships depending on the field. Entity is determined by indicator 1, not by heading
+*  If 6XX: subject entity related to 
+* If 7XX: related entity 
+* If 4XX and 8XX: issue of 
+Relationship between name porion and title portion in added entry field 
+Related entity (can only be the high-level)
+
+**Gordon: A whole record with basic core fields should be transformed as soon as possible so that we can start feedback loops.**
+
+**Sita: we should focus on the structure first, not details**
+
+**Cypress show the coding progress**
+
 
 ## 2024-03-27 03:00pm PDT
 ### Crystal, Cypress, Adam
