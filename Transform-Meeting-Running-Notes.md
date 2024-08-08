@@ -24,7 +24,7 @@ Deborah went over main and added entry relationships document
   - Gordon: ignore them
 * Family names should be treated differently 
   - Gordon: no, just appellation strings
-  - Deborah: $4, $e, $i are all unreliable
+* Deborah: $4, $e, $i are all unreliable
 * Agents in 8XX should be discussed in main meeting
 
 Gordon: boiling all these down in general 
@@ -32,6 +32,7 @@ Added entry is related to the primary WEMI stack through high-level relationship
 *  If 6XX: subject entity related to 
 * If 7XX: related entity 
 * If 4XX and 8XX: issue of 
+
 Relationship between name porion and title portion in added entry field 
 Related entity (can only be the high-level)
 
