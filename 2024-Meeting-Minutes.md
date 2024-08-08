@@ -28,7 +28,7 @@ Please take a look and discuss asynchronously.
         - Crystal: 006/00 = m - Computer file/Electronic resource & 006/06 = o - Online
      - Coded as "restriction on access to item"
        - If it is another type of computer carrier (electronic resource) and there is a subfield $5
-       - mint the item, mint the holding collection expression/work, and mint the collecting agent.
+        - Mint the item, mint the holding collection expression/work, and mint the collecting agent.
 
 - [534 Original Version Note](https://github.com/uwlib-cams/MARC2RDA/issues/208)
     - Crystal: Suggest to provisionally map as a note on manifestation, and consider revisiting the decision during Phase II given work and time constraints
@@ -65,16 +65,16 @@ Pick the 1st one doesn’t make sense. It does make sense to do both dates. $c i
   - Brackets can’t be picked out.
 
 - Laura: 
-  - Not picking the earliest year, but giving the range of years gonna make the people who do indexing crazy. 
+  - Not picking the earliest year but giving the range of years gonna make the people who do indexing crazy. 
   - We can’t tell whether brackets used indicate a questionable date or a supplied date range, like for serial.
   - Date range should be kept as date range, if possible.
 
 - Sofia: 
-  - $3 is too messy, and just take the 1st data.
+  - $3 is too messy, and just take the 1st date.
   - Use 008 as publication date, then copy property whatever it is for $c of 264 using unstructured description. 
   - 264 is transcribed, and 008 is structured.
 
-- Ebe: Agree to pick the 1st data.
+- Ebe: Agree to pick the 1st date.
 
 - Crystal: 
   - There is a lot of variation in $c besides “or”, “between” and “list” because of different content standards like RDA, DCRM and AACR2. 
@@ -86,7 +86,7 @@ If we can’t get a date from a more reliable field, pick the 1st date in 264 $c
 
 ## Transforming Main and Added Entries (40)
 * See Deborah's revised paper, [Transforming Main and Added Entry Relationships 2](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
-    * We should go over the points in yellow, and be ready to make decisions on these
+    * We went over the points in yellow, and made decisions on these
 - Crystal: 
   - has’t seen 440. It is obsolete but exists  in old records. 
   - The 8xx is the series  that the manifestation actually appears in and the 490 is the series title that appears. Maybe the series title page includes a parallel title for the series.
@@ -106,7 +106,7 @@ If we can’t get a date from a more reliable field, pick the 1st date in 264 $c
        - THEN map the name portion of the [Associated added entry field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.35nkun2) as default:<ManifestationIRI> has related [Agent] of work <AgentIRI> (Previously of manifestation)
 
 - Subject added entry Work heading fields:
-Work/ expression/manifestation/  item can all be a subject of a work, but we are going to focus on the work, because there is nothing in MSRC that allows us to make manifestation information in a 6 xx.
+Work/ expression/manifestation/  item can all be a subject of a work, but we are going to default to work, because there is nothing in MARC that allows us to make manifestation information in a 6xx.
 
    - AND IF an Agent heading is also provided in a [Subject added entry Work field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.1ksv4uv):
    - THEN map the [Subject added entry Agent field](https://docs.google.com/document/d/1-rvHEPOycmPVtdoD33LQyg9aTW_6hqdq/edit#heading=h.44sinio) as default:<Main entry WorkIRI> has subject [Agent] <AgentIRI>
@@ -122,8 +122,8 @@ Work/ expression/manifestation/  item can all be a subject of a work, but we are
 ### Action items
 - Transform main entry and added entry in Thursday’s transformation meeting.
 ### Backburner
-- Serials need more discussion.
-- 490 =$a (parallel language), needs research and discussion. If found, there is a problem with the 8XX. They're putting an 8xx for the language of the original. That isn't the language of the work in hand. It  would be correct if it was static. It's not correct, if it's serial. And we are going to have to address that at a later date.
+- Serial need more discussion.
+- 490 =$a (parallel language), needs research and discussion. If found, there is a problem with the 8XX. They're putting an 8xx for the language of the original. That isn't the language of the work in hand. It  would be correct if it was static. It's not correct if it's serial. And we are going to have to address that at a later date.
 - Reproduction related to 8xx.
 
 # July 31, 2024 
