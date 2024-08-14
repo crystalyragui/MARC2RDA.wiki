@@ -25,7 +25,8 @@ i.e. for
 We do: 
 `[work] has subject [https://id.worldcat.org/fast/01583751]`
 
-The question is, **when a subject heading field indicates there is an entity as the subject, do we also mint an IRI for that entity?** 
+The question is:
+### when a subject heading field indicates there is an entity as the subject, do we also mint an IRI for that entity?** 
 So in the above example, do we also say: 
 `[work] has subject person [agentIRI]`
 
@@ -34,6 +35,8 @@ Options (based on [Gordon's response in Subject Heading discussion]](https://git
 2. If there are only name part subfields and subfield $0/$1 we can just add statements with the external IRI as subject, the RDA aap element, and the name part as a string (But see the information about FAST being an 'authority' from Adam. This thwarts our potential approach because the RDA relationship element for aap entails that the FAST IRI is for a person, not a document)
 3. Other? 
 
+### Can/Should we ignore $0s and $1s in field 653 - Index Term -- Uncontrolled?
+They contradict the semantics of the field. 
 
 ## Wrap-up (10)
 ### Action items
