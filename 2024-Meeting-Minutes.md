@@ -6,12 +6,13 @@
 **Time:**<br>
 **Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
-## Updates (10)
+## Updates (5)
 * Transform meeting [notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes) and [recording](https://drive.google.com/drive/u/0/folders/1IrWwuiqRolhVVpMP6Xte-_mg-JZ8ydiW) are available
 * Cypress ran a [single record](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240812) through the transform to show progress and get feedback. [Discussion is here](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10318218)
 * Cypress has made a lot of progress on subject headings and WEMI-to-WEMI relationships in the transform code. More output to review is on the way!
+* SWIB accepted Crystal, Junghae and Cypress's conference proposal
  
-## Subject Heading Questions - $0s and $1s
+## Subject Heading Questions - $0s and $1s (20)
 $1s and $0s (that can be converted to IRIs) are used as the object of "has subject" properties, instead of minting a concept. These IRIs represent the entire subject. 
 i.e. for 
 ```
@@ -35,13 +36,22 @@ Options (based on [Gordon's response in Subject Heading discussion]](https://git
 2. If there are only name part subfields and subfield $0/$1 we can just add statements with the external IRI as subject, the RDA aap element, and the name part as a string (But see the information about FAST being an 'authority' from Adam. This thwarts our potential approach because the RDA relationship element for aap entails that the FAST IRI is for a person, not a document)
 3. Other? 
 
-### Can/Should we ignore $0s and $1s in field 653 - Index Term -- Uncontrolled?
-They contradict the semantics of the field. 
+### $0 and $1 in 1XX, 6XX, and 7XX
+1. Should we use $0 or $1 from any source, or do we need to approve specific sources? <br>
+2. If there are multiple $0 or $1 subfields, do we select one, or do we include all of them in the statement? <br>
 
-## Wrap-up (10)
+## Deborah Updates (50)
+### Aggregate Markers
+#### Aggregate Marker Questions [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/459)
+#### Aggregate Marker [Project](https://docs.google.com/document/d/1EZqHzlHXy9S0evkH-iwua8HvBs0RPpj0/edit) (Deborah and Ying-Hsiang) 
+#### Aggregate Markers [Spreadsheet](https://docs.google.com/spreadsheets/d/1T6dFUlBGYFy_gTERaPTGwIXp4aav3ASE/edit?pli=1&gid=1754870069#gid=1754870069)
+### Access Points [Spreadsheet](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=610540737#gid=610540737) Updates
+* Added single work AP, Manif. AP, and Item AP tabs
+* It would be very helpful if someone could go over what has been added before Deborah leaves on August 20
+
+## Wrap-up (5)
 ### Action items
 ### Backburner
-
 
 # August 7, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
