@@ -11,6 +11,30 @@
 * Cypress ran a [single record](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240812) through the transform to show progress and get feedback. [Discussion is here](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10318218)
 * Cypress has made a lot of progress on subject headings and WEMI-to-WEMI relationships in the transform code. More output to review is on the way!
  
+## Subject Heading Questions - $0s and $1s
+$1s and $0s (that can be converted to IRIs) are used as the object of "has subject" properties, instead of minting a concept. These IRIs represent the entire subject. 
+i.e. for 
+```
+       <marc:datafield tag="600" ind1="1" ind2="7">
+            <marc:subfield code="a">Bickford, Sarah Gammon,</marc:subfield>
+            <marc:subfield code="d">1855-1931</marc:subfield>
+            <marc:subfield code="2">fast</marc:subfield>
+            <marc:subfield code="0">(OCoLC)fst01583751</marc:subfield>
+       </marc:datafield> 
+```
+We do: 
+`[work] has subject [https://id.worldcat.org/fast/01583751]`
+
+The question is, when a subject heading field indicates there is an entity as the subject, do we also mint an IRI for that entity? 
+So in the above example, do we also say: 
+`[work] has subject person [agentIRI]`
+
+[Options](https://github.com/uwlib-cams/MARC2RDA/discussions/447#discussioncomment-10336733) (based on Gordon's response in Subject Heading discussion: 
+1. Stay consistent with what we do when there is no subfield $0/$1, and mint the appropriate entity from the name and title parts subfields, with the appropriate RDA relationship element, in addition to using $0/$1
+2. If there are only name part subfields and subfield $0/$1 we can just add statements with the external IRI as subject, the RDA aap element, and the name part as a string (But see the information about FAST being an 'authority' from Adam. This thwarts our potential approach because the RDA relationship element for aap entails that the FAST IRI is for a person, not a document)
+3. Other? 
+
+
 ## Wrap-up (10)
 ### Action items
 ### Backburner
