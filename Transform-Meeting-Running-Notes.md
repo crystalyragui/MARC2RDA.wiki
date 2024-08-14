@@ -1,3 +1,11 @@
+## 2024-08-15
+**Present:**<br>
+**Notes:**<br> 
+### Check-in
+### 
+
+### Aggregate markers
+
 ## 2024-08-08
 **Present:Cypress, Doreen, Deborah, Ying-Hsiang, Gordon, Sita, Penny**<br>
 **Notes:Penny**<br> 
