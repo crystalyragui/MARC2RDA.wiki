@@ -1,11 +1,56 @@
 ## 2024-08-15
-**Present:**<br>
-**Notes:**<br> 
+**Present: Cypress, Deborah, Ying-Hsiang, Sita, Gordon, Crystal, Doreen, Penny**<br>
+**Notes:Crystal**<br> 
 ### Check-in
+* Cypress almost done with subject headings, been working on relationships, Crystal just gave her sample records with 7XX fields and she should be able to run those through today
+* Ying-Hsiang just submitted latest code on XSLT extension. Not running smoothly in Oxygen XML editor yet. We can postpone this part for now and look at another part of the code, the XML version for now
+* Doreen's work is going well
+* Penny hasn't started working on the transform, has outstanding questions on her mapping work that need to be resolved
 
 ### Documentation 
+* Multiple people are working on the same code.
+* Let's create a Google Drive folder that we can all access
+* We can move current slides into this folder easily
+* Cypress will do this
+* Comments in code are established practice. Keep doing this! 
+
+### Access point question
+* Multiple languages in access point: what language tag?
+* ISBD has an example in manifestations: you can just insert a plus sign. 
+* Nothing in RDA about construction of access points--communities decide 
+
+### 008 language tags: have they been coded?
+* They've been mapped, not coded.
+* Will need to look at 041 $a as well, and remember that $a is repeatable and can also include multiple language codes strung together
+* [MARC Code List for Languages](https://www.loc.gov/marc/languages/)
+* Also might be taken from ISO list
 
 ### Aggregate markers
+* Aggregate Marker Project-DRAFT 
+    * Split file of MARC records into collection aggregates, parallel aggregates, augmentation aggregates, and single expression manifestations
+* Writing code now for single expressions
+* Once we do start running aggregates, we will need a way to tell the code "hey this is an aggregate"
+    * Split into separate files?
+    * Code has different modes: look for all the work properties, expression properties, etc. With aggregates, we're going to have multiple of these classes. The transform needs to know when to run the modes for each class. They're going to be separate functions. 
+* Category of work/category of manifestation could be applied to aggregates to tip off the transform
+* Could use extensions or another program aside from XSLT so we could handle this situation from a different file
+    * Currently, we are regulated by XSLT. We could use Java extension to do whatever we want with aggregates
+    * We will explore this further
+* AggregateMarkers-DRAFT
+    * Very complex pattern matching that XSLT probably can't handle
+    * First step: split out collection works: done
+    * Second step: split out diachronic works: done
+    * Deborah proposes that we use MARC Report to split input files prior to transform
+    * Run, save review, until what you have left is "single expression manifestations" then look at your results 
+    * Conventional collective titles and 6xx $a genre/form terms need to be examined: what determines that something is definitely an aggregate? It would be useful for someone besides Deborah to take a look at these.
+* It makes sense to do review in order, check details in a particular order by type. You can sort review by type and names they are given.
+* Questions about processing speed and ease of implementation: can we do this in XSLT and add this to the code? Will it add to the code? Can we add it to a Javascript extension? Ying-Hsiang can write an extension and will re-prioritize his workload to make sure it happens by the end of phase I.
+### URIs in MARC
+* Turning table Adam had into something usable in XML. 
+* Involve research: can these convert into IRIs?
+* If we can extract multiple types from the target, that shouldn't be an issue: does one of those types map to an RDA entity type? We should be able to dereference and determine what type is declared
+* We would like to be able to do that with an extension. We haven't been able to do that yet. So right now we need a table
+* Penny can take this on, Cypress can show her how to do this
 
 ## 2024-08-08
 **Present:Cypress, Doreen, Deborah, Ying-Hsiang, Gordon, Sita, Penny**<br>
