@@ -1,10 +1,10 @@
 # August 14, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Present: Crystal, Adam, Cypress, Doreen, Deborah, Ying-Hsiang, Laura, Ebe, Gordon, Jian, Penny, Sita**<br>
+**Absent: Junghae**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Penny**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
 * Transform meeting [notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes) and [recording](https://drive.google.com/drive/u/0/folders/1IrWwuiqRolhVVpMP6Xte-_mg-JZ8ydiW) are available
@@ -36,9 +36,32 @@ Options (based on [Gordon's response in Subject Heading discussion]](https://git
 2. If there are only name part subfields and subfield $0/$1 we can just add statements with the external IRI as subject, the RDA aap element, and the name part as a string (But see the information about FAST being an 'authority' from Adam. This thwarts our potential approach because the RDA relationship element for aap entails that the FAST IRI is for a person, not a document)
 3. Other? 
 
-### $0 and $1 in 1XX, 6XX, and 7XX
-1. Should we use $0 or $1 from any source, or do we need to approve specific sources? <br>
-2. If there are multiple $0 or $1 subfields, do we select one, or do we include all of them in the statement? <br>
+- Name portion in a name/title heading is the subject of the work
+  - Sofia: Name part alone is not the subject of the work, not the subject person. For a name/title heading, the subject is about the work, not the person.
+  - Adam: For name/title heading, if it is about the work, it is still about the person
+  - Gordon: Name in a name/title heading is definitely the subject of the work.
+
+- For biography and autobiography
+  - Sofia: If it is a biography, it will only be the name of the person and it’s ok. If it is an autobiography, take x or v 
+  - Adam: There wouldn't be any subdivisions for any kind of biography or autobiography.
+
+ - For discovery system
+   - Laura: Primo and other discovery layers are going to have the person pages, only using works by and about. When name is part of the subject, how do we surface that? Can’t understand the skos:concept for the whole string. Do we break out the parts of the subject heading so the name gets referenced in the concept.
+
+   - Deborah: xyz are just narrower about this person. Searching the name is going to find him and then a list of the narrower things. If we give every single one of these as a subject. It may be overwhelming. For example, how do you find the biography only?
+
+   - Adam: Subject person/family/corporate body will all be categorized as subject in the discovery system. Why not use the subject person directly?
+
+ - Gordon
+   - Cypress’ real question is do we throw away $a and $d for the name only heading
+    - To be consistent with decisions made when there is no $1 or $0, for name only heading in 600
+      - has subject person <$1>
+      - <$1> has AAP “heading string”
+   - There is little point in minting an al iri for the same thing.
+   - For name/title heading 
+      - Mint subject person, add AAP
+      - Mint subject work, add AAP
+   - Transform $0 into $1 should be discussed. Fast is intended to be authorities, not rwo, which makes putting converted fast uri as object questionable.
 
 ## Deborah Updates (50)
 ### Aggregate Markers
@@ -49,6 +72,25 @@ Options (based on [Gordon's response in Subject Heading discussion]](https://git
 * Added single work AP, Manif. AP, and Item AP tabs
 * It would be very helpful if someone could go over what has been added before Deborah leaves on August 20
 
+ - Went over the access point table, which provides access point for minted entities.
+   - Single work AP-exclude expression subfields 
+   - Order to take single work AP
+     - 130
+     - 1xx+240
+     - 1xx+245
+   - 630, 730 take all subfields (not $h, include $t)
+   - 830: take all subfields (not $h, no $v). $v should be revisited later. $x is not part of title
+   - Adam: A work has text in multiple languages normally only has one language coded.
+   - Single manifestation AP–save to Phrase II
+   - If there is multiple 264, take the first
+   - Crystal: we need AP for people to interact with our data.
+   - Gordon: title proper and title of manifestation satisfy the minimum requirement for a manifestation entity in RDA 
+   - No item AP
+
+Aggregate Marker Project
+ - Went over the project document quickly.
+
+
 ## Wrap-up (5)
 ### Action items
 ### Backburner
@@ -56,7 +98,7 @@ Options (based on [Gordon's response in Subject Heading discussion]](https://git
 # August 7, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Crystal, Cypress, Penny, Doreen, Deborah, Ying-Hsiang, Laura, Ebe, Gordon, Jian**<br>
+**Present: Crystal, Cypress, Penny, Doreen, Deborah, Ying-Hsiang, Laura, Ebe, Gordon, Jian, Sita**<br>
 **Absent: Adam, Junghae**<br>
 **Time: Ying-Hsiang**<br>
 **Notes: Penny**<br> 
