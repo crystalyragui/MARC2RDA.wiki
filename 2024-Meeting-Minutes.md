@@ -11,7 +11,7 @@
 * [transformation meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes#2024-08-15)
 ## Aggregates update (20)
 ## Reproduction Condition Mappings - Summary of Discussions and General Plan (50)
-### Summary of Discussions (40)
+### [Summary of Discussions](https://docs.google.com/document/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing) (40)
 ### General Plan (10)
 * Laura and Doreen team up to complete work
 * More mappings are completed/reviewed and then analyzed:
