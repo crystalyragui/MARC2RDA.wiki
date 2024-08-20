@@ -7,6 +7,15 @@
 **Notes: **<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
+* Laura, Adam, Crystal, Doreen, and Cypress met about Reproductions
+* [transformation meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes#2024-08-15)
+## Aggregates update (20)
+## Reproduction Condition Mappings - Summary of Discussions and General Plan (50)
+### Summary of Discussions (40)
+### General Plan (10)
+* Laura and Doreen team up to complete work
+* More mappings are completed/reviewed and then analyzed:
+    * Which ones are most relevant?
 ## Wrap-up (5)
 ### Action items
 ### Backburner
