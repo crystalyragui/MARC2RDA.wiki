@@ -1,25 +1,67 @@
 # August 21, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Laura, Cypress, Ebe, Doreen, Ying-Hsiang, Junghae (left early), Sita, Jian, Gordon, Penny**<br>
 **Absent: Adam**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ying-Hsiang**<br>
+**Notes: Cypress**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
 * Laura, Adam, Crystal, Doreen, and Cypress met about Reproductions
 * [transformation meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes#2024-08-15)
 * Crystal asked WMDE about the 400 character limit on Wikibase, and the hard limit is actually 2500 characters.
+    * We will need to check, maybe with OCLC, about the length of strings present in MARC fields
+    * We may need to write into the transform a character count and address it
+    * WMDE is available for any other questions
+    * It should be possible to test a small dataset with a local Wikibase instance
 ## Aggregates update (20)
+* Ying-Hsiang has converted the patterns up to row 12 (which Deborah has verified) into XSLT
+* Using XSLT, but a Java extension could be used if needed
+* Ying-Hsiang and Deborah are on track :) 
+* Deborah has shared a dataset that can be used for testing
 ## Reproduction Condition Mappings - Summary of Discussions and General Plan (50)
 ### [Summary of Discussions](https://docs.google.com/document/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing) (40)
+* Reviewed summary document together
+* Mappings skipped over 4XX
+* Some coordination with coders will be needed, some code will need to be updated
+* Someday we can reconcile these manifestations
+* Original manifestation IRIs
+    * Cypress - we can indicate in the IRI that this is an original manifestation to make reconciliation easier
+    * Gordon - I don't think it's necessary to worry about who holds the records
+* Reproductions have to be the same content, no reproductions in part in RDA
+* What about scale? Scale is an expression attribute, a reproduction is only for a manifestation in RDA. 
+    * For a map, the scale may differ but it is a reproduction of the manifestation if all of the details are still there in the reproduction
+* Original plan was the spreadsheets with proposed conditional mappings, but it would be a lot of work. Would like to suggest codifying these conditions somewhere else and refer to them in a link. Each field can just link there and in transformation column can specify what to do if conditions are met.
+* Ebe - was there a change in PCC practice between AACR2 records and original RDA records? There are communities that never followed these during AACR2 times who may have continued that into original RDA. These are potential wrinkles in handling reproductions. 
+* All we can do is try this and see what the results are. 
 ### General Plan (10)
 * Laura and Doreen team up to complete work
+* Doreen, Laura, and Crystal are going to have a meeting to discuss work as needed next week. 
 * More mappings are completed/reviewed and then analyzed:
     * Which ones are most relevant?
+* Comments/questions can be posted in the reproductions discussion
+* Doreen will spend time helping Laura determine which tags need to be examined and marked for reproductions and putting conditions into the spreadsheets
+* Laura would like examples of 533 records, provider-neutral records, microforms, online electronic, print-on-demand etc. Laura will look and let Crystal know what else she needs. 
+
+## Nomen IRIs
+Problem summary
+
+* No way of programmatically detecting when a period is part of the subject heading or added in MARC21 records
+* It's possible this issue may apply to headings as a whole, but it seems to be parts of headings
+* We need to decide which decisions to stick with. 
+* We want to see more examples in test records
+* Crystal will get more records and Cypress will run them
+* The current format of RDF, NT, and TTL and lexical aliases is working for everybody 
+
 ## Wrap-up (5)
 ### Action items
+* Doreen, Laura, and Crystal will have a reproductions meeting this week
+* Any questions/comments related to reproductions should be posted in the [reproductions discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/385)
+* Laura will look at currently available 533 test records and request any additional needed from Crystal
+* Crystal will work on getting more test records for Cypress and Laura
+* Cypress will run test records through the transform and output results
 ### Backburner
+* Revisiting decisions around punctuation for access points and how this affects Nomen IRIs 
 
 # August 14, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
