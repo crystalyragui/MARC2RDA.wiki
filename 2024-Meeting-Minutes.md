@@ -3,12 +3,13 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent: Adam**<br>
-**Time: **<br>
-**Notes: **<br> 
+**Time:**<br>
+**Notes:**<br> 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (5)
 * Laura, Adam, Crystal, Doreen, and Cypress met about Reproductions
 * [transformation meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/Transform-Meeting-Running-Notes#2024-08-15)
+* Crystal asked WMDE about the 400 character limit on Wikibase, and the hard limit is actually 2500 characters.
 ## Aggregates update (20)
 ## Reproduction Condition Mappings - Summary of Discussions and General Plan (50)
 ### [Summary of Discussions](https://docs.google.com/document/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing) (40)
