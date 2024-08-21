@@ -44,8 +44,8 @@
 * Laura would like examples of 533 records, provider-neutral records, microforms, online electronic, print-on-demand etc. Laura will look and let Crystal know what else she needs. 
 
 ## Nomen IRIs
-Problem summary
-
+[Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10318218)
+* De-duplicating nomen IRIs is proving complicated due to punctuation in access points
 * No way of programmatically detecting when a period is part of the subject heading or added in MARC21 records
 * It's possible this issue may apply to headings as a whole, but it seems to be parts of headings
 * We need to decide which decisions to stick with. 
