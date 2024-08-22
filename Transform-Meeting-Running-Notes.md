@@ -1,13 +1,17 @@
 ## 2024-08-21
-**Present:**<br>
-**Notes:**<br>
+**Present: Cypress, Doreen, Sita, Ying-Hsiang, Penny**<br>
+**Notes: Cypress**<br>
 ### Updates
 * More [test data output available](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240821), any comments on it can go in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10413649)
 * [Transform documentation folder](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) is set up in the Google Drive
 * Reminder that Cypress is gone until Tuesday
+* Cypress and Ying-Hsiang met to discuss the aggregate code shortly before this meeting
 
 ### Check-in
 * Cypress has been working with Gordon and Penny on subject heading fields. Also has 245 to work on amongst other things. 
+* Penny is comparing entity types with RDA entity types and is determining whether they are supertypes, subtypes, or equivalent. She showed us the Google Sheet she is working from, everything looks great! Hopefully Gordon and Adam can review these comparisons. 
+* Ying-Hsiang is working on aggregates code!
+* Doreen had a reproduction meeting with Laura. This is at the beginning stage but is in the works! She finished coding 521 and has assigned herself to 520. Is mostly focused on vocabularies for 006-008. 
 
 
 ## 2024-08-15
