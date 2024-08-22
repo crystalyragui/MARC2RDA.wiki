@@ -6,6 +6,7 @@
 * [Transform documentation folder](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) is set up in the Google Drive
 
 ### Check-in
+* Cypress has been working with Gordon and Penny on subject heading fields. 
 
 ### Nomen IRIs
 
