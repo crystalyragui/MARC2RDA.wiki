@@ -2,7 +2,7 @@
 **Present:**<br>
 **Notes:**<br>
 ### Updates
-* More [test data output available](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240821), any comments on in can go in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10413649)
+* More [test data output available](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240821), any comments on it can go in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10413649)
 * [Transform documentation folder](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) is set up in the Google Drive
 
 ### Check-in
