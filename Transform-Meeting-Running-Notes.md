@@ -7,7 +7,7 @@
 * Reminder that Cypress is gone until Tuesday
 
 ### Check-in
-* Cypress has been working with Gordon and Penny on subject heading fields. 
+* Cypress has been working with Gordon and Penny on subject heading fields. Also has 245 to work on amongst other things. 
 
 
 ## 2024-08-15
