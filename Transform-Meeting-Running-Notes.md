@@ -9,7 +9,7 @@
 
 ### Nomen IRIs
 
-Nomens are created for access points for minted entities. 
+Nomens are created as access points for minted entities. 
 Nomens are only created when a source is provided in @ind2 or in a subfield $2. 
 
 De-duplicating nomens automatically is proving complex because punctuation can vary.
