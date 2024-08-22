@@ -8,11 +8,18 @@
 ### Check-in
 
 ### Nomen IRIs
+
+Nomens are created for access points for minted entities. 
+Nomens are only created when a source is provided in @ind2 or in a subfield $2. 
+
+De-duplicating nomens automatically is proving complex because punctuation can vary.
+i.e. "United States" and "United States." are both used as access points in MARC records with the source LCSH. 
+
 Options: 
 1. Revisit handling punctuation in subject heading and *always* remove ending punctuation
 2. Do not mint entities from $y and $z, we would lose these values
 3. Retain punctuation in Nomen IRIs, may result in multiple nomens for the same RDA entity where punctuation in AP varies.
-4. Use opaque nomen IRIs for entities minted from headings fields, resulting in many repeat nomens that need to be manually merged
+4. Use opaque nomen IRIs for access points for entities minted from headings fields, resulting in many repeat nomens that need to be manually merged
 
 Where does this leave us with entity access points versus authorized access points?
 Also, do our minted nomens need to have an inverse property going from nomen -> entity? See minimum description of a nomen. 
