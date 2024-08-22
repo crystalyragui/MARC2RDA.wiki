@@ -4,26 +4,11 @@
 ### Updates
 * More [test data output available](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240821), any comments on it can go in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/461#discussioncomment-10413649)
 * [Transform documentation folder](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) is set up in the Google Drive
+* Reminder that Cypress is gone until Tuesday
 
 ### Check-in
 * Cypress has been working with Gordon and Penny on subject heading fields. 
 
-### Nomen IRIs
-
-Nomens are created as access points for minted entities. 
-Nomens are only created when a source is provided in @ind2 or in a subfield $2. 
-
-De-duplicating nomens automatically is proving complex because punctuation can vary.
-i.e. "United States" and "United States." are both used as access points in MARC records with the source LCSH. 
-
-Options: 
-1. Revisit handling punctuation in subject heading and *always* remove ending punctuation
-2. Do not mint entities from $y and $z, we would lose these values
-3. Retain punctuation in Nomen IRIs, may result in multiple nomens for the same RDA entity where punctuation in AP varies.
-4. Use opaque nomen IRIs for access points for entities minted from headings fields, resulting in many repeat nomens that need to be manually merged
-
-Where does this leave us with entity access points versus authorized access points?
-Also, do our minted nomens need to have an inverse property going from nomen -> entity? See minimum description of a nomen. 
 
 ## 2024-08-15
 **Present: Cypress, Deborah, Ying-Hsiang, Sita, Gordon, Crystal, Doreen, Penny**<br>
