@@ -1,10 +1,10 @@
 # August 28, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Adam, Laura, Cypress, Ebe, Doreen, Ying-Hsiang, Junghae, Sita, Gordon, Penny**<br>
 **Absent: Jian**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Ying-Hsiang**<br>
+**Notes: Doreen**<br> 
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -16,8 +16,29 @@
 
 ## Aggregates Update (5)
 
+* Ying-Hsiang finished coding rows, which are fully implemented. Some rows are marked on hold because there is a mismatch of record numbers in MARC records (will be investigated).
+* XSLT code is performing well, and will not be using java unless there is a need in the future.
+* Ying-Hsiang and Deborah requested more records.  
+
 ## Transformation Code Review
 ### Small dataset group review :doughnut:
+**Periods: To Keep or Not To Keep?** 
+* Should publicationStatement.en include a period at the end? 
+* Does it hurt to leave it in? 
+* Code cannot interpret whether something is an abbreviation unless we come up with a list (extremely difficult to account for all cases). 
+* Conclusion: Do not strip ending periods.  
+
+**Compound Subject: To Split or Not To Split?**
+* Case: 610 is parsed intwo two different statements: 
+* United States is both corporate body and place?  
+* Not right to parse?
+* Gordon: According to RDA, juristictions are corporate bodies. RDA defines juristictions as a place and use the word government to make distinction between corporate bodies. A juristiction in legacy data is both place and corporate body. 
+
+
+
+**Misc.**
+
+
 
 ## Wrap-up (5)
 ### Action items
