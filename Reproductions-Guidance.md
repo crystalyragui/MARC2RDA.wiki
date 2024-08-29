@@ -9,7 +9,7 @@
 - If value is "o" (letter o lowercase, online), use property [ReproM] http://rdaregistry.info/Elements/m/P30136 //"is electronic reproduction of manifestation of"// [OriginalM]
 - If value is not "o", use property [ReproM] http://rdaregistry.info/Elements/m/P30043 //"is reproduction of manifestation of"// [OriginalM] 
 - Relate the OriginalM to the Expression which has been minted for the ReproM, using property http://rdaregistry.info/Elements/m/P30139 //"Has expression manifested"//
---
+
 
 ## Conditions for Mapping
 **Condition 1 (provider-neutral online electronic records):**
