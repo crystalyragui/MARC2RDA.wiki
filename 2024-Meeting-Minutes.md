@@ -34,7 +34,7 @@
 * Mindset of a cataloger(Crystal): don't split, because if the need arise, the cataloger will assign the subject heading accordingly. There is no need to split it afterward. 
 * Gordon: Split. According to RDA, jurisdictions are corporate bodies. RDA defines jurisdictions as a place and use the word government to make distinction with corporate bodies. A recent RDA update clarifies jurisdiction with "governed by." A jurisdiction in legacy data is both place and corporate body. Therefore, the transform output 610 treats it as a corporate body and 651 treats it as a place. 
 * Adam: Convinced to split but doesn't want it to say it's from LCSH because LCSH doesn't have corporate body authority. Maybe in accordance (?). 
-* Mindset of a cataloger argument -> Gordon: not dealing with standard cataloging. -> Adam: Catalogers might look at it and we need to defend and explain -> Ebe: Cataloger shouldn't be seeing the coding and only work with the data unlike us. -> Crystal: but because our dream is sharing entities -> Catalogers seeing and recycling the work and won't be cataloging corporate body. 
+* Mindset of a cataloger argument -> Gordon: not dealing with standard cataloging. -> Adam: Catalogers might look at it and we need to defend and explain -> Ebe: Cataloger shouldn't be seeing the coding and only work with the data unlike us. -> Crystal: but because our dream is sharing entities, catalogers seeing and recycling the work and won't be cataloging corporate body. 
 * No agreement on not splitting it. 
 
 ## Wrap-up (5)
