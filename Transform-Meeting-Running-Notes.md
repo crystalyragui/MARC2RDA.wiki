@@ -1,3 +1,10 @@
+## 2024-08-28
+**Present:**<br>
+**Notes:**<br>
+### Check-in
+
+### Reproductions
+
 ## 2024-08-21
 **Present: Cypress, Doreen, Sita, Ying-Hsiang, Penny**<br>
 **Notes: Cypress**<br>
