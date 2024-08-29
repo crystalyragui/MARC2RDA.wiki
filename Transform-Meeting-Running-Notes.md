@@ -1,11 +1,32 @@
 ## 2024-08-28
-**Present:**<br>
-**Notes:**<br>
+**Present: Cypress, Doreen, Ying-Hsiang, Penny, Sita, Laura, Crystal**<br>
+**Notes: Crystal**<br>
+
 ### Check-in
+* Cypress has been working on 245, resolving code on hold issues, related discussions
+* Doreen has been finishing up 008 vocabularies project and working on reproductions
+* Ying-Hsiang has been working on aggregates code performance, 3xx code, waiting on big dataset from Crystal
 
 ### Things that cause the transform to fail
+* Multiple $2's (generally multiple non-repeatable fields that are repeated)
+    * decision: take the first occurrence and don't assume that non-repeatable fields won't be repeated in error
+* when external lookup documents are renamed, moved, no longer exist, xslt doesn't have a graceful way to fail. a java extension could be useful here to prevent the code from failing in the middle of a big transformation
 
 ### Reproductions
+* see [reproductions guidelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Reproductions-Guidance) area of Wiki (reviewed during meeting)
+* feedback from coders: this is easy to follow and will be easy to implement for coders (yay!)
+* if any tags are changed that have already been closed, re-open them and add the "code re-check" label once they have been moved back to the "ready for transform" workflow phase. 
+* if tags have already been coded or partially coded, add the "code re-check" label when moving them to the "ready for transform" workflow phase
+* Demo of what the spreadsheets will look like with reproductions conditions implemented
+* serials are out of scope
+
+### classification numbers
+* are they ready to transform?
+* yes, they haven't been updated since february so if they need to be updated again let's do it
+
+### Wikibase
+* NLG emailed Crystal and Cypress their code. we need official permission to use it. crystal will ask them to also email it to Ying-Hsiang
+* we will set up a wikibase cloud test instance 
 
 ## 2024-08-21
 **Present: Cypress, Doreen, Sita, Ying-Hsiang, Penny**<br>
