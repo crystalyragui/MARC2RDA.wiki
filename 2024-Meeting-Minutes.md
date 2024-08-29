@@ -29,16 +29,12 @@
 * Conclusion: Do not strip ending periods.  
 
 **Compound Subject: To Split or Not To Split?**
-* Case: 610 is parsed intwo two different statements: 
-* United States is both corporate body and place?  
+* Case: 610 is parsed into two different statements: seperating agent and work 
+* United States is both corporate body and place. 
 * Not right to parse?
-* Gordon: According to RDA, juristictions are corporate bodies. RDA defines juristictions as a place and use the word government to make distinction between corporate bodies. A juristiction in legacy data is both place and corporate body. 
-
-
-
-**Misc.**
-
-
+* Gordon: According to RDA, jurisdictions are corporate bodies. RDA defines jurisdictions as a place and use the word government to make distinction between corporate bodies. A jurisdiction in legacy data is both place and corporate body. 
+* Mindset of a cataloger: don't split, because if the need arise, the cataloger will assign the subject heading accordingly. There is no need to split it afterward.
+* weak Consensus: Split it. 
 
 ## Wrap-up (5)
 ### Action items
