@@ -2,7 +2,7 @@
 * See [Working Google Folder (internal)](https://drive.google.com/drive/folders/1SRoFlZnNAppKATzJB8QrlO5xhYaQrnFn?usp=drive_link)
 * See [Summary Google Doc](https://docs.google.com/document/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing)
 ## Minting Entities
-- First, evaluate whether Condition 1 or Condition 2 under Conditions for Mapping below, is present in the record.
+- First, evaluate whether Condition 1 or Condition 2 under Conditions for Mapping below, is present in the record.  These are the markers of a reproduction record that has used a combined original and reproduction descriptive practice which we need to separate out.
 - If either Condition is present, mint an IRI for the Original Manifestation (OriginalM)
 - To relate the OriginalM to the IRI for the manifestation being described (ReproM):
 --Check the value for Form of Item in 008 (008/23 for format Books, Computer Files, Continuing Resources, Music, and Mixed Materials; 008/29 Cartographic Materials or Visual Materials, which use 008/29).  
