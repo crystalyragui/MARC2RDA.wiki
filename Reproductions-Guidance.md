@@ -14,11 +14,11 @@
 ## Conditions for Mapping
 **Condition 1 (provider-neutral online electronic records):**
 
-588 (Source of description note) if a 588 tag is present for which $a contains the text string "version record."
+- 588 (Source of description note) if a 588 tag is present in which $a contains the text string "version record."
 
 **Condition 2 ((microforms, online electronic access, POD and photocopy):**
 
-533 (Reproduction note) if a 533 tag is present for which $a does not contain the text string "also available as."
+- 533 (Reproduction note) if a 533 tag is present for which $a does not contain the text string "also available as."
 
 _**Check for condition one, if not present, check for condition 2.**_
 
