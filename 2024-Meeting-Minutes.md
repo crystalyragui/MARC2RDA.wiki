@@ -21,7 +21,7 @@
 * Ying-Hsiang and Deborah requested more records.  
 
 ## Transformation Code Review
-### Small dataset group review :doughnut:
+### [Small dataset](https://github.com/uwlib-cams/MARC2RDA/blob/f38aa8450b323e1f3c0fb4dc76b95f39c3e98816/Working%20Documents/transformationCode/outputDataForReview/20240821/smalldataset/smalldataset-RDA-20240821-lexicalaliases.rdf) group review :doughnut:
 **Periods: To Keep or Not To Keep?** 
 * Should publicationStatement.en include a period at the end? 
 * Does it hurt to leave it in? 
@@ -34,8 +34,8 @@
 * Not right to parse?
 * Mindset of a cataloger(Crystal): don't split, because if the need arise, the cataloger will assign the subject heading accordingly. There is no need to split it afterward.
 * Gordon: According to RDA, jurisdictions are corporate bodies. RDA defines jurisdictions as a place and use the word government to make distinction with corporate bodies. A recent RDA update clarifies jurisdiction with "governed by." A jurisdiction in legacy data is both place and corporate body. Therefore, the transform output 610 treats it as a corporate body and 651 treats it as a place. 
-* Adam: Convinced to split but doesn't want it to correspond to LCSH. 
-* weak Consensus: Split it. 
+* Adam: Convinced to split but doesn't want it to say it's from LCSH because LCSH doesn't have corporate body authority. Maybe in accordance (?). 
+* Decision: Split it. 
 
 ## Wrap-up (5)
 ### Action items
