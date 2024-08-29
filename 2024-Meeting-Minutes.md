@@ -29,11 +29,12 @@
 * Conclusion: Do not strip ending periods.  
 
 **Compound Subject: To Split or Not To Split?**
-* Case: 610 is parsed into two different statements: seperating agent and work 
-* United States is both corporate body and place. 
+* Case: 610 is parsed into two different statements: separating agent and work 
+* United States is both corporate body and work. 
 * Not right to parse?
-* Gordon: According to RDA, jurisdictions are corporate bodies. RDA defines jurisdictions as a place and use the word government to make distinction between corporate bodies. A jurisdiction in legacy data is both place and corporate body. 
-* Mindset of a cataloger: don't split, because if the need arise, the cataloger will assign the subject heading accordingly. There is no need to split it afterward.
+* Mindset of a cataloger(Crystal): don't split, because if the need arise, the cataloger will assign the subject heading accordingly. There is no need to split it afterward.
+* Gordon: According to RDA, jurisdictions are corporate bodies. RDA defines jurisdictions as a place and use the word government to make distinction with corporate bodies. A recent RDA update clarifies jurisdiction with "governed by." A jurisdiction in legacy data is both place and corporate body. Therefore, the transform output 610 treats it as a corporate body and 651 treats it as a place. 
+* Adam: Convinced to split but doesn't want it to correspond to LCSH. 
 * weak Consensus: Split it. 
 
 ## Wrap-up (5)
