@@ -37,7 +37,7 @@ For 245, the instruction will be:
 
 - ... apply mapping/transformation to both OriginalM and ReproM."  //this is because both Manifestations need to have a title //
 
-For tag 300, the Condition column needs to say "Check for Reproduction Condition 1 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM"
+For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describew the reproduction in 300, but other instructions do not.  
 
 # Strategic Planning
 * See [Google Doc](https://docs.google.com/document/d/1OX1v6jOzSLXOSpYUhNd_XYBZQK_zIw428V12e_iQfVg/edit?usp=sharing)
