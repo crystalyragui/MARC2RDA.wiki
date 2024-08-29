@@ -26,12 +26,18 @@ _**Check for condition one, if not present, check for condition 2.**_
 
 In the mapping spreadsheet, under Conditions, the phrase "Check for Reproduction Conditions 1 and 2" will be added for all mapping rows that need to be checked, (different for tag 300).
 A short phrase will be inserted into the Transformation Instructions beginning "If a Reproduction condition is present..."
-- For most tags in 008, 250, 260, 264, 300, and 8xx series fields, the instruction will be:
-* ... apply mapping and transformation to OriginalM, not ReproM."
-- for 008, Form of Item (008/23 or 29) there will be special instructions conditional on the value present.
-- for 245, the instruction will be
-* ... apply mapping/transformation to both OriginalM and ReproM."  //this is because both Manifestations need to have a title //
-- For tag 300, the Condition column needs to say "Check for Reproduction Condition 1 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM"
+
+For most tags in 008, 250, 260, 264, 300, and 8xx series fields, the instruction will be:
+
+- ... apply mapping and transformation to OriginalM, not ReproM."
+
+For 008, Form of Item (008/23 or 29) there will be special instructions conditional on the value present.
+
+For 245, the instruction will be:
+
+- ... apply mapping/transformation to both OriginalM and ReproM."  //this is because both Manifestations need to have a title //
+
+For tag 300, the Condition column needs to say "Check for Reproduction Condition 1 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM"
 
 # Strategic Planning
 * See [Google Doc](https://docs.google.com/document/d/1OX1v6jOzSLXOSpYUhNd_XYBZQK_zIw428V12e_iQfVg/edit?usp=sharing)
