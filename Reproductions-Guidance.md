@@ -18,7 +18,7 @@
 
 **Condition 2 ((microforms, online electronic access, POD and photocopy):**
 
-- 533 (Reproduction note) if a 533 tag is present for which $a does not contain the text string "also available as."
+- 533 (Reproduction note) if a 533 tag is present in which $a does not contain the text string "also available as."
 
 _**Check for condition one, if not present, check for condition 2.**_
 
