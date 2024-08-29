@@ -36,10 +36,10 @@
 * Adam: Convinced to split but doesn't want it to say it's from LCSH because LCSH doesn't have corporate body authority. Maybe in accordance (?). 
 * Mindset of a cataloger argument -> Gordon: not dealing with standard cataloging. -> Adam: Catalogers might look at it and we need to defend and explain -> Ebe: Cataloger shouldn't be seeing the coding and only work with the data unlike us. -> Crystal: but because our dream is sharing entities -> Catalogers seeing and recycling the work and won't be cataloging corporate body. 
 * No agreement on not splitting it. 
-* More discussion on datasets next week. 
 
 ## Wrap-up (5)
 ### Action items
+* More discussion on datasets next week. 
 ### Backburner
 
 # August 21, 2024
