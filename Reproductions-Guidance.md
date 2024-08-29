@@ -2,6 +2,15 @@
 * See [Working Google Folder (internal)](https://drive.google.com/drive/folders/1SRoFlZnNAppKATzJB8QrlO5xhYaQrnFn?usp=drive_link)
 * See [Summary Google Doc](https://docs.google.com/document/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing)
 ## Minting Entities
+- First, evaluate whether Condition 1 or Condition 2 under Conditions for Mapping below, is present in the record.
+- If either Condition is present, mint an IRI for the Original Manifestation (OriginalM)
+- To relate the OriginalM to the IRI for the manifestation being described (ReproM):
+--Check the value for Form of Item in 008 (008/23 for format Books, Computer Files, Continuing Resources, Music, and Mixed Materials; 008/29 Cartographic Materials or Visual Materials, which use 008/29).  
+-- If value is "o" (letter o lowercase, online), use property [ReproM] http://rdaregistry.info/Elements/m/P30043 //"is electronic reproduction of manifestation of"// [OriginalM]
+-- If value is not "o", use property [ReproM] http://rdaregistry.info/Elements/m/P30043 //"is reproduction of manifestation of"// [OriginalM] 
+- Relate the OriginalM to the Expression which has been minted for the ReproM, using property http://rdaregistry.info/Elements/m/P30136 //"Has expression manifested"//
+--
+
 ## Conditions for Mapping
 **Condition 1 (provider-neutral online electronic records):**
 
