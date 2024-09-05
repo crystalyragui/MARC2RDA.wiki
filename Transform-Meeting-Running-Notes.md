@@ -1,3 +1,9 @@
+## 2024-09-05
+**Present: **<br>
+**Notes: **<br>
+
+### Check-in
+
 ## 2024-08-28
 **Present: Cypress, Doreen, Ying-Hsiang, Penny, Sita, Laura, Crystal**<br>
 **Notes: Crystal**<br>
