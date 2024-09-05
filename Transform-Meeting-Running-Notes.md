@@ -1,8 +1,20 @@
 ## 2024-09-05
-**Present: **<br>
-**Notes: **<br>
+**Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
+**Notes: Cypress**<br>
 
 ### Check-in
+* Cypress - Cypress has been working on field 245. She has also finished up some code re-check/code on hold issues and is transforming classification fields. 
+* Doreen - 008 vocabs done, replacing old links. Laura added comments to fields that will need reproduction conditions. They will work on 264 together this afternoon. 
+* Penny - Still working on entity types, hoping to finish this week and continue with 1XX and 7XX indicator and subfield rows. We looked at the 100 Google Sheet that Penny is updating.
+* Ying-Hsiang - Mapped 334. Working and communicating with Deborah and has converted patterns that Deborah has verified. For performance testing - start with the largest file in the Google Drive Test Data folder. Will return to code for 518. 
+* Laura - Laura dropped in! Laura is working on reproduction conditions.  
+
+* We updated the 518 mappinng together! 
+
+### Action items
+* Cypress is going to shorten the meeting time since we do not usually take 1.5 hours. The meeting will be schedule for 1 hour.
+* Penny will let Cypress know when attributes for agents have been mapped and added to the Google Sheets.
+* Cypress will let Laura know when 245 is ready for reproduction conditions. 
 
 ## 2024-08-28
 **Present: Cypress, Doreen, Ying-Hsiang, Penny, Sita, Laura, Crystal**<br>
