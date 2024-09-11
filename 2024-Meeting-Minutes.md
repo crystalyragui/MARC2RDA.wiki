@@ -16,7 +16,9 @@
 
 ## Single Record Transformation Review (40)
 * See [Code Output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240903)
-### 502 Dissertation Note
+### 502
+* Changes: Subfield g was added to subfield a. Subfield o changed to "has identifier for work."
+* Cypress marked the issue for code recheck.  
 ### 100 
 ### 650
 
