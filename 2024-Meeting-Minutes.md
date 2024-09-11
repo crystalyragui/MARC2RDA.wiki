@@ -10,12 +10,17 @@
 
 ## Updates (5)
 * SWIB is in a couple of months: Crystal, Cypress, and Junghae should start drafting something soon(ish)
+* Transform meetings have been shortened to 1 hour, since we have not needed the whole 1.5 initially scheduled. If anyone has agenda items for transform meetings, please email Cypress. 
 
 ## Single Record Transformation Review (40)
 * See [Code Output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview/20240903)
 
 ## 245 Discussion (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115)
+
+* Retaining brackets
+* Ending punctuation (specifically for 245)
+* $n, $p, $s after $b
 
 ## IRIs for Classification Scheme Datatypes (10)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465)
