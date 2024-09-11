@@ -1,30 +1,36 @@
 # September 11, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240911T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101&p7=241&p8=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Adam, Laura, Cypress, Ebe, Doreen, Ying-Hsiang, Junghae, Sita, Gordon, Penny, Jian, Sofia**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br> 
+**Time: Sofia**<br>
+**Notes: Doreen**<br> 
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
 * SWIB is in a couple of months: Crystal, Cypress, and Junghae should start drafting something soon(ish)
 * Transform meetings have been shortened to 1 hour, since we have not needed the whole 1.5 initially scheduled. If anyone has agenda items for transform meetings, please email Cypress. 
+* Ebe welcomes any feedback or comment on the [NLNZ Materials](https://drive.google.com/drive/folders/1JiFadzcl3y3QaxN--rxoZrj0YIs79drQ?usp=drive_link) in Drive.
+* Reproduction condition has been coded and tested for 264. Laura and Doreen will work on 008 conditions and will need more eyeballs after it is done to check the output.  
 
 ## Single Record Transformation Review (40)
 * See [Code Output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240903)
+### 502 Dissertation Note
+### 100 
+### 650
 
 ## 245 Discussion (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932), [Test data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/2xx/245Test-RDA.xml)
 
 * Retaining brackets - `F245 00 $k Letter, $f 1901 March 6, $b Dublin, to Henrik Ibsen, Kristiana [Oslo].`
-* Ending punctuation (specifically for 245) - As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field.
+* Ending punctuation (specifically for 245) - As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field. (Discussion skipped)
 * $n, $p, $s after $b - `F245 00 $a Love from Joy : $b letters from a farmer’s wife. $n Part III, $p 1987-1995, At the bungalow.`
 
-## IRIs for Classification Scheme Datatypes (10)
+## IRIs for Classification Scheme Datatypes (10) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465)
 * What exactly is needed and why? Who will do it?
+* Did not discuss due to lack of time. 
 
 ## Wrap-up (5)
 ### Action items
