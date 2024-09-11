@@ -16,11 +16,11 @@
 * See [Code Output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview/20240903)
 
 ## 245 Discussion (25)
-* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115)
+* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932), [Test data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/2xx/245Test-RDA.xml)
 
-* Retaining brackets
-* Ending punctuation (specifically for 245)
-* $n, $p, $s after $b
+* Retaining brackets - `F245 00 $k Letter, $f 1901 March 6, $b Dublin, to Henrik Ibsen, Kristiana [Oslo].`
+* Ending punctuation (specifically for 245) - As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field.
+* $n, $p, $s after $b - `F245 00 $a Love from Joy : $b letters from a farmer’s wife. $n Part III, $p 1987-1995, At the bungalow.`
 
 ## IRIs for Classification Scheme Datatypes (10)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465)
