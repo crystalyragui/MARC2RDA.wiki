@@ -20,14 +20,32 @@
 * Changes: Subfield g was added to subfield a. Subfield o changed to "has identifier for work."
 * Cypress marked the issue for code recheck.  
 ### 100 
+* We supplied additional information on export during transform. 
+* Additional information can be done on this field. 
 ### 650
+* Problem: Two subject headings added due to how it is parsed. Neither comply with lcsh nor added by the cataloger. 
+* Crystal: Decontextualize from subfield a is too far. 
+* Subfield x, y, z should map to seperate subfields but not combined (i.e. $x and $z without $a)
+* X, y, z maps to seperate elements. 
+* **Need more example test codes. Revisit next week and/or discuss asynchronously.** 
 
 ## 245 Discussion (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932), [Test data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/2xx/245Test-RDA.xml)
 
-* Retaining brackets - `F245 00 $k Letter, $f 1901 March 6, $b Dublin, to Henrik Ibsen, Kristiana [Oslo].`
-* Ending punctuation (specifically for 245) - As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field. (Discussion skipped)
-* $n, $p, $s after $b - `F245 00 $a Love from Joy : $b letters from a farmer’s wife. $n Part III, $p 1987-1995, At the bungalow.`
+### Retaining brackets or not?
+ `F245 00 $k Letter, $f 1901 March 6, $b Dublin, to Henrik Ibsen, Kristiana [Oslo].`
+* Cypress's question: We strip brackets when it surrounds the whole thing but what about part of it?
+* Suggestion: ISBD punctuation reserved and replace square brackets with parentehsis when we can tell it is supplied by the cataloging agency. 
+* Suggestion: Retain brackets and let people do manual review (Laura: safer to retain brackets as other libraries can deal with it if they want)
+* **Need more examples.**
+### Ending punctuation (specifically for 245) 
+* As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field. (Discussion skipped)
+
+### $n, $p, $s after $b 
+`F245 00 $a Love from Joy : $b letters from a farmer’s wife. $n Part III, $p 1987-1995, At the bungalow.`
+* Are we recording this as title proper or other title information? 
+* Ebe: Want to see more examples
+* Gordon: In ISBD, the title proper is $a and $n and $p (compound title).  $b should get mapped into other title information. 
 
 ## IRIs for Classification Scheme Datatypes (10) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465)
