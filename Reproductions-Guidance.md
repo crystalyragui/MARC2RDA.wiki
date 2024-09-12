@@ -35,7 +35,7 @@ For 008, Form of Item (008/23 or 29), special instructions conditional on the va
 Condition column:  "Check for Reproduction Conditions 1 and 2"
 Transformation:  ""If a Reproduction condition is present, AND if value /= a, b, c, o, or r, apply mapping and transformation to OriginalM, not ReproM"
 
-Only a, b, c, o, or r are specified (valid) in PCC instructions for this byte for microforms, electronic reproductions or provider neutral records.  Other values might appear if the record is "cloned" and the byte is not updated from what was in the original manifestation record.  
+Only a, b, c, o, or r are specified (valid) in PCC instructions for this byte for microforms, electronic reproductions or provider neutral records.  These values describe the reproduction.  Other values might appear if the record is "cloned" and the byte is not updated from what was in the original manifestation record.  
 
 For 245, the instruction will be:
 
