@@ -1,3 +1,12 @@
+## 2024-09-11
+**Present: **<br>
+**Notes: **<br>
+
+### Check-in
+
+### Validation scenarios in Oxygen
+
+
 ## 2024-09-05
 **Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
 **Notes: Cypress**<br>
