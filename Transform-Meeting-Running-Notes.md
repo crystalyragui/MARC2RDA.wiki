@@ -14,7 +14,7 @@ Doreen:
 
 Ying-Hsiang: 
 * Working on aggregates with Deborah. Deborah has been making some changes so he will commit these changes in code along the way. 
-* Finished transform for 580. 
+* Finished transform for 518. 
 
 Penny:
 * Finished the table for entity type. Waiting on Gordon to review. 
