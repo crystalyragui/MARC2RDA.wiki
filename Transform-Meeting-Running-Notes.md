@@ -1,11 +1,22 @@
 ## 2024-09-11
-**Present: **<br>
-**Notes: **<br>
+**Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
+**Notes: Doreen**<br>
 
 ### Check-in
+* Cypress: Coded reproduction conditions for 264 and test data are now available to view. Worked on Misc. fields. Set up input parameter in m2r for base IRI. Working on 245. 
+
+* Doreen: Reproduction conditions added for 264, 250, 260. Currently working on adding conditions to 008. Finished transform for 520 and started on 505. 
+
+* Ying-Hsiang: Working on aggregates with Deborah. Deborah has been making some changes so he will commit these changes in code along the way. Finished transform for 580. 
+
+* Penny: Finished the table for entity type. Waiting on Gordon to review. Cypress- once Gordon is done reviewing, we can put it in xml format. 
+Ying-Hsiang- Working on documentation for java extension to determine IRI type.  
+
+* Laura: dropped in! to explain special reproduction conditions for 008. Doreen will add that to the spreadsheet. 
 
 ### Validation scenarios in Oxygen
-
+* Purpose: Let other institutions use their own IRI. 
+* Yellow warnings might still occur, but generally fine unless there is a loop. 
 
 ## 2024-09-05
 **Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
