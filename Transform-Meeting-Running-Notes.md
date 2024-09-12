@@ -4,13 +4,17 @@
 
 ### Check-in
 Cypress: 
-* Coded reproduction conditions for 264 and test data are now available to view. Worked on Misc. fields. Set up input parameter in m2r for base IRI. Working on 245. 
+* Coded reproduction conditions for 264 and test data are now available to view. 
+* Worked on Misc. fields. Working on 245
+* Set up input parameter in m2r for base IRI.  
 
 Doreen:
-* Reproduction conditions added for 264, 250, 260. Currently working on adding conditions to 008. Finished transform for 520 and started on 505. 
+* Reproduction conditions added for 264, 250, 260. Currently working on adding conditions to 008. 
+* Finished transform for 520 and started on 505. 
 
 Ying-Hsiang: 
-* Working on aggregates with Deborah. Deborah has been making some changes so he will commit these changes in code along the way. Finished transform for 580. 
+* Working on aggregates with Deborah. Deborah has been making some changes so he will commit these changes in code along the way. 
+* Finished transform for 580. 
 
 Penny:
 * Finished the table for entity type. Waiting on Gordon to review. 
