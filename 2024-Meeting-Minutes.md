@@ -42,9 +42,12 @@
 ### Retaining brackets or not?
  `F245 00 $k Letter, $f 1901 March 6, $b Dublin, to Henrik Ibsen, Kristiana [Oslo].`
 * Cypress's question: We strip brackets when it surrounds the whole thing but what about part of it?
-* Suggestion: ISBD punctuation reserved and replace square brackets with parentehsis when we can tell it is supplied by the cataloging agency. 
-* Suggestion: Retain brackets and let people do manual review (Laura: safer to retain brackets as other libraries can deal with it if they want)
+* Because there is no $a, the output will include a note that says supplied by cataloging agency.
+* Suggestion: ISBD punctuation reserved and replace square brackets with parenthesis when we can tell it is supplied by the cataloging agency. 
+* Suggestion: Retain brackets and let people do manual review (Laura: safer to retain brackets and other libraries can change them if they want)
+* Ebe, Gordon: Removed; Adam, Laura, Crystal, Cypress: Retained. 
 * **Need more examples.**
+
 ### Ending punctuation (specifically for 245) 
 * As we discussed in the last meeting, there is no simple, fool-proof way to remove ending periods that were added while retaining those that are a part of the title statement. We need to decide whether it is better to keep them or remove them. If we remove them, we need to decide if we are removing periods at the end of all subfields or only the final ending period in the field. (Discussion skipped)
 
