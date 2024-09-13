@@ -17,16 +17,23 @@
 ## Single Record Transformation Review (40)
 * See [Code Output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20240903)
 ### 502
+* Adam: not punctuating in accordance with ISBD. Can we separate academic degree with "-" and "," after degree institution? 
+* Can we spell them out? Or retain ISBD punctuation? 
+* Gordon: not hearing a compelling reason. Adam: For legibility and consistency with other notes that have it. Gordon: no discussion on adopting ISBD as standard. Impose unnecessary for transform. Semicolons are used because commas might be used in institution names.  
 * Changes: Subfield g was added to subfield a. Subfield o changed to "has identifier for work."
 * Cypress marked the issue for code recheck.  
 ### 100 
-* We supplied additional information on export during transform. 
-* Additional information can be done on this field. 
+* Are we looking up rwo agent in id.loc? We can generate it in id.loc. 
+* We should supply additional information on export during transform. 
+* Additional information can be done on this field (Personal names and people). 
 ### 650
-* Problem: Two subject headings added due to how it is parsed. Neither comply with lcsh nor added by the cataloger. 
-* Crystal: Decontextualize from subfield a is too far. 
-* Subfield x, y, z should map to seperate subfields but not combined (i.e. $x and $z without $a)
-* X, y, z maps to seperate elements. 
+* Problem: Because we are taking out subfield x and z, two subject headings added due to how it is itemized. Neither comply with lcsh nor added by the cataloger. 
+* Adam: Should not take out subfield x, should be a single concept. 
+* Crystal: Decontextualize from subfield a is too far. "Effect of fires on" relies on subfield a to have meaning. 
+* Gordon: X, y, z maps to separate elements is fine. This should be universal. Cannot use one test example to justifiy changes on the whole.  
+* Document has y, z seperated; x, y, z concatenated.
+* Crystal: Maintaining parts is fine but should not concatenate. 
+* Gordon: Whole thing should be done as the document says. 
 * **Need more example test codes. Revisit next week and/or discuss asynchronously.** 
 
 ## 245 Discussion (25)
@@ -55,6 +62,7 @@
 ## Wrap-up (5)
 ### Action items
 * More discussion on datasets next week. 
+* More discussion on subject concatenation subfield topic. 
 ### Backburner
 
 # August 28, 2024
