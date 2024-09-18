@@ -17,9 +17,17 @@
 * Ebe saw a BF in Europe presentation yesterday by Gwenny Vlaemynck and Hannelore Baudewyn at Cultuurconnect, and they are using the LRM data model and referenced the MARC to RDA mapping in their talk. She got their contact information and Crystal emailed them yesterday about possible collaboration
 
 ## 245 Discussion (25)
-* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932), [Test data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/2xx/245Test-RDA.xml)
+* See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932)
+* [245's with brackets](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/245tests/245TestwithBrackets-RDA-lexicalaliases.ttl)
+* [245's with $n, $p, $s](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/245tests/245Testwithnps-RDA-lexicalaliases.ttl)
 
+Discussion questions: 
+* Do we remove [sic] entirely from the transformed value?
+* If the brackets are not presented as separate words, surrounded by spaces, then can the bracketed value just be removed? (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
+ 
 ## Subject Heading Examples (25)
+* [example 1](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/6XXtests/6xxtest1-RDA-lexicalaliases.ttl)
+* [example 2](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/6XXtests/6xxtest2-RDA-lexicalaliases.ttl)
 
 ## IRIs for Classification Scheme Datatypes (10) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465) 
