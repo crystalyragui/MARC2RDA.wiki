@@ -8,11 +8,17 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates (5)
+## Updates (10)
 * Crystal created a [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8) to help with project management. It would be awesome if everyone would fill out this brief survey in the next few days. Crystal will email stragglers with reminders!
+* Crystal exported over 7 million records for testing and put them in Google drive (too big for GitHub) [here](https://drive.google.com/file/d/19zU02Lmc1SpWaf4v39Ofhh0b4CNCOcCn/view?usp=drive_link). It's the University of Washington catalog limited to records for things published on or after 2020
+* Crystal created a Wiki page for our Wikibase Cloud documentation--this has communication information from WMDE and some documentation links so far
+* Two more students (10 hours-ish per week each) are joining us next week, Crystal is working on onboarding plans for them
+* The National Library of Greece shared their code with us for Wikibase (and plans to generously make it open source through Open Knowledge Greece), and Ying-Hsiang will work on a Directed Fieldwork to make use of it for our project
 
 ## 245 Discussion (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932), [Test data](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/2xx/245Test-RDA.xml)
+
+## Subject Heading Examples (25)
 
 ## IRIs for Classification Scheme Datatypes (10) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465) 
