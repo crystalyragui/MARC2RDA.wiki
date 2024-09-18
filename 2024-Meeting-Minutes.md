@@ -71,7 +71,7 @@ Discussion questions:
 
 ## Wrap-up (5)
 ### Action items
-* Fill out work distribution survey
+* Fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8)
 * Asynchronous discussion on 245
 * Asynchronous discussion on subject headings
 * Laura, Adam, and Cypress work on 008 
