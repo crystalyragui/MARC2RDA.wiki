@@ -1,12 +1,14 @@
+
 # September 18, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240918T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101&p7=241&p8=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Laura, Cypress, Ebe, Sita, Penny, Doreen, Jian, Junghae (left early), Ying-Hsiang, Adam, Gordon**<br>
+**Absent: Deborah**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br>
 
-## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+* BF in Europe presentations that Ebe recommends: Axiell, Flemish library (Cultuurconnect), Tiziana Possemato, Renate Behrens
 
 ## Updates (10)
 * Crystal created a [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8) to help with project management. It would be awesome if everyone would fill out this brief survey in the next few days. Crystal will email stragglers with reminders!
@@ -15,6 +17,7 @@
 * Two more students (10 hours-ish per week each) are joining us next week, Crystal is working on onboarding plans for them
 * The National Library of Greece shared their code with us for Wikibase (and plans to generously make it open source through Open Knowledge Greece), and Ying-Hsiang will work on a Directed Fieldwork to make use of it for our project
 * Ebe saw a BF in Europe presentation yesterday by Gwenny Vlaemynck and Hannelore Baudewyn at Cultuurconnect, and they are using the LRM data model and referenced the MARC to RDA mapping in their talk. She got their contact information and Crystal emailed them yesterday about possible collaboration
+* Reproductions: Laura would like Adam's and Cypress' eyes on some things, she will email them. 
 
 ## 245 Discussion (25)
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/115), [Google sheet](https://docs.google.com/spreadsheets/d/1XVXAOGK14sw6PJ6tcB5kdZEyAVcghYUGqo0Bhd6g6fg/edit?gid=727612932#gid=727612932)
@@ -24,18 +27,59 @@
 Discussion questions: 
 * Do we remove [sic] entirely from the transformed value?
 * If the brackets are not presented as separate words, surrounded by spaces, then can the bracketed value just be removed? (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
+
+### Discussion
+* Crystal - we need to abandon taking these values out completely. We can push this issue downstream (Laura gave a thumbs up)
+* Cypress will replace the brackets in the "...assigned by cataloging agency" notes with quotations
+* Gordon disagrees with Crystal, this is not user friendly
+* Is replacing brackets with parentheses mutually acceptable? Doesn't seem like it at this point
+* Brackets are being used both for provenance and for clarification, removing them does not provide a legible result
+* Gordon - corrections to the title proper can be retained but the brackets are not necessary in RDA
+* Laura - this should be a phase 2 problem
+* Gordon - there are more simple bracket situations than complex, let's focus on and treat those. 
+* Ran out of time. Asynchronous discussion needed for brackets and for $n, $p, and $s. We will do an asynchronous poll to try and come to a decision next week. 
  
 ## Subject Heading Examples (25)
 * [example 1](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/6XXtests/6xxtest1-RDA-lexicalaliases.ttl)
 * [example 2](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/6XXtests/6xxtest2-RDA-lexicalaliases.ttl)
 
-## IRIs for Classification Scheme Datatypes (10) 
+### Punctuation
+* Gordon - the vast majority of cases should have the period removed
+* Crystal - we've been okay with duplication/redundancy since the beginning of this project. Removing the ending period in things like U.S.S.R. would be problematic
+* Cypress - then we should retain periods in IRIs 
+* Is this still a problem if we don't break out $x, $y, and $z in subject headings? Yes. 
+* Ebe agrees with Gordon, we can live without ending punctuation. Let's use a lookup table for the common ones and fix others later, we'll be forgiven :)
+* Gordon - AACR2 and original RDA may have appendices with abbreviations. Wikipedia will also have lists.
+* This may be a good job for a student
+* DECISION: we remove periods from subject headings unless the word/abbreviation is part of a list we compile. This will utilize a function and lookup table in the transform. 
+
+
+### $x, $y, and $z
+* Crystal - $x does not make sense when separated out
+* Gordon - this is a precision and recall discussion. What is the principal subject and what is refinement? It can go both ways
+* Laura - If there was a way to break these up inside the skos:Concept, that could be useful
+* We need to continue discussion this asynchronously to come to a decision
+
+## IRIs for Classification Scheme Datatypes (5) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465) 
+
+* Create them for all LC classification schemes
+* Use for skos:notation for our skos:Concepts
+* Wikidata seems like a good place to do this
+* Wikidata already has datatypes
+* This is following a recommendation from skos to have a datatype for skos:notation 
+* Crystal says this will be easy! :) 
 
 ## Wrap-up (5)
 ### Action items
 * Fill out work distribution survey
+* Asynchronous discussion on 245
+* Asynchronous discussion on subject headings
+* Laura, Adam, and Cypress work on 008 
+
 ### Backburner
+* 245 decisions on brackets and $n, $p, $s
+* What to do with subject heading $x, $y, and $z
 
 
 # September 11, 2024
