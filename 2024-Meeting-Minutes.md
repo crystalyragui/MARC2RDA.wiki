@@ -62,7 +62,6 @@ Discussion questions:
 
 ## IRIs for Classification Scheme Datatypes (5) 
 * See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/465) 
-
 * Create them for all LC classification schemes
 * Use for skos:notation for our skos:Concepts
 * Wikidata seems like a good place to do this
