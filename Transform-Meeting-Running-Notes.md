@@ -3,7 +3,7 @@
 **Notes:**<br>
 
 ### Check-in
-* Cypress: 
+* Cypress: Still working on 245, classification fields with Gordon and Penny. Finished coding fields in RFT and reviewed some more fields.  
 * Doreen: Laura and Doreen almost done with reproductions for 008! Also working on reviewing fields and coding. 
 * Penny: Created new URI table for approved URI and have asked Adam and Gordon to review. Created a heading field attribute mapping table. We can review and revise as we code. 
 * Ying-Hsiang: Majority of working time has been aggregate code, which is on track. Working on parallel aggregates with Deborah. 
@@ -18,15 +18,15 @@
 * looks for rdf:type element that matches a list in an XML file (this is where Penny comes in!)
 
 #### How to use: 
-* READ.me for extension 
+* [README for extension](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/extension/README.md)
 * RdfPredicateExtractor extension requires JDK and Maven
-* Follow instructions for setting up in CMD
+* Follow instructions for setting up in command line
 * Run through Java, there is a Java file to run
-* Next step would be updating XML lists of approved IRIs
+* Next step would be updating/creating XML lists of approved IRIs
 * Oxygen HE is not an option for extensions if we want this to be open source - not able to run a Java extension
 
 #### Questions:
-* Can we run the Java extension in Oxygen? No. Command line 
+* Can we run the Java extension in Oxygen for testing? No. Command line 
 * Penny created a Google Sheet with just URIs
 * What happens if an IRI does not return an XML file? We will have a default case
 * Is this a reasonable ask for users to run XSLT through Java? 
