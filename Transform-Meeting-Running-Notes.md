@@ -1,6 +1,6 @@
 ## 2024-09-18
-**Present:**<br>
-**Notes:**<br>
+**Present: Cypress, Doreen, Ying-Hsiang, Penny, Crystal**<br>
+**Notes: Cypress**<br>
 
 ### Check-in
 * Cypress: Still working on 245, classification fields with Gordon and Penny. Finished coding fields in RFT and reviewed some more fields.  
