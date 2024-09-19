@@ -4,7 +4,7 @@
 
 ### Check-in
 
-### Extensions
+### Extension demonstration
 
 ## 2024-09-11
 **Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
