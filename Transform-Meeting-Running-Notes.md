@@ -3,8 +3,40 @@
 **Notes:**<br>
 
 ### Check-in
+* Cypress: 
+* Doreen: Laura and Doreen almost done with reproductions for 008! Also working on reviewing fields and coding. 
+* Penny: Created new URI table for approved URI and have asked Adam and Gordon to review. Created a heading field attribute mapping table. We can review and revise as we code. 
+* Ying-Hsiang: Majority of working time has been aggregate code, which is on track. Working on parallel aggregates with Deborah. 
+* Crystal: Working on datatype URIs in Wikidata
 
 ### Extension demonstration
+
+* In some cases, XSLT is not efficient, so we have extensions
+* Determining IRI type is one useful case
+#### How it works:
+* code dereferences IRI and downloads XML format
+* looks for rdf:type element that matches a list in an XML file (this is where Penny comes in!)
+
+#### How to use: 
+* READ.me for extension 
+* RdfPredicateExtractor extension requires JDK and Maven
+* Follow instructions for setting up in CMD
+* Run through Java, there is a Java file to run
+* Next step would be updating XML lists of approved IRIs
+* Oxygen HE is not an option for extensions if we want this to be open source - not able to run a Java extension
+
+#### Questions:
+* Can we run the Java extension in Oxygen? No. Command line 
+* Penny created a Google Sheet with just URIs
+* What happens if an IRI does not return an XML file? We will have a default case
+* Is this a reasonable ask for users to run XSLT through Java? 
+  By the end of phase 1, we want some code that executes 'all the things'. Let's do whatever it takes to make it work. 
+  Users will need to install Java runtime etc. This is a reasonable ask. We will provide a list of dependencies. 
+  Checking to see what is behind an IRI is amazing :) 
+* Is this something we need to currently add into the workflow?
+   We need to make sure the XML lists are ready before implementing. 
+Reach out to Ying-Hsiang if we have additional questions.
+
 
 ## 2024-09-11
 **Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
