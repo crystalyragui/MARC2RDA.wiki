@@ -1,3 +1,13 @@
+## 2024-09-18
+**Present:**<br>
+**Notes:**<br>
+
+### Check-in
+
+### 533, 006, and 008
+
+### Extensions
+
 ## 2024-09-11
 **Present: Cypress, Doreen, Penny, Ying-Hsiang**<br>
 **Notes: Doreen**<br>
