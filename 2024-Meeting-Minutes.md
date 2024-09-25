@@ -15,8 +15,17 @@
 * Ying-Hsiang is doing a Directed Fieldwork (DFW) with Crystal through the Information School this quarter, focusing his energy on standing up a Wikibase Cloud instance where we can put our output RDA/RDF data. That starts this week. His work hours will be significantly reduced/paused on other aspects of the project until the break between quarters
 * Please fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8) if you haven't yet so Crystal can manage the project and distribute work appropriately to the new students
 
-## [Approved URI Table](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=drive_link) and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
-* Laura: 1) Have a list of issues to bring up to RDA Steering Committee 2)There should be ways to indicate relationships concerning animals/non-person entities and imaginery entities. 
+## Approved URI Table and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
+* See [Approved URI Table](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=drive_link) for details. I.e. RDA Person are only alive and collective agencies. Some resources are not safe because they don't have clear structure or are supertypes (include ficitional person). 
+* See [here](https://github.com/uwlib-cams/MARC2RDA/discussions/464#discussioncomment-10749491) for Determining URI Flow Chart. 
+* Question from Adam: Can we do this from MARC tagging? 
+* Cypress and Laura: We have run into issue where we are not sure what the iri is referring to. Or when we can't differentiate which RDA property it is when there are two.
+* Question from Laura: What do we do when there is no match? 
+* Ying-Hsiang: We won't do anything. The extension only determine uri and it's type. 
+* Question from Adam: We are going to continue using access points outside of RDA. Such as fictional entities or non-person entities as person, but we will run into problems if we can't use, for example, VIAF. What do we do? 
+* Adam: In the real world of cataloging, we have to work with non-person or fictional agent. They are covered in Wikidata but outside of RDA. I.e. Sherlock Holmes writing books. 
+* Adam: PCC gets around that by creating new codes. Crystal: Outside of our scope but will address it. Good argument to make RDA a bit less rigid in the future. 
+* Laura: 1) Have a list of issues to bring up to RDA Steering Committee 2)There should be ways to indicate relationships concerning animals/non-person entities and imaginary entities. 
 ## 008 questions (Cypress) (20)
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372) [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 * Some transform notes are confusing. Some unknown/other values are mapped. Some are not for other types. Inconsistent? 
