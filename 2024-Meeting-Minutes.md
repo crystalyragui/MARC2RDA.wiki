@@ -1,7 +1,7 @@
 # September 25, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:Crystal, Adam, Cypress, Laura, Ebe, Jian, Junghae, Penny, Sita, Tynan, Ying-Hsiang, Doreen**<br>
+**Present: Crystal, Adam, Cypress, Laura, Ebe, Jian, Junghae, Penny, Sita, Tynan, Ying-Hsiang, Doreen**<br>
 **Absent: Deborah, Sara, Gordon**<br>
 **Time: Ying-Hsiang**<br>
 **Notes: Doreen**<br>
@@ -26,17 +26,17 @@
 ##### We generally agree that we can:
 * Remove square brackets if they are around the entire string
 ##### There has been disagreement about:
-* Removing square brackets around the word [sic]
+Removing square brackets around the word [sic]
 * **Suggestion/General Consensus:** Remove [sic] and add a note that indicate the title is transcribed from the original. 
-* Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
-* **Suggestion: **Remove brackets, retain information inside, and add a note that says titled supplied by the cataloger.
-* Removing square brackets anywhere else
+Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
+* **Suggestion:** Remove brackets, retain information inside, and add a note that says titled supplied by the cataloger.
+Removing square brackets anywhere else
 * Counter-examples from Adam: [edited by] in $c. Brackets generally have a special meaning. Crystal: Does it make a big difference to the users though?
 * Still no consensus._ POLL NEEDED._
 * Any other exceptions Crystal is forgetting?
 * Cypress: Questions about ending punctuation._ POLL NEEDED. _
 ### What to do with 245 $n $p $s
-* **Question: **$n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+* **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
 * Add to next week's discussion for further discussion. 
 ### Subjects: What to do with $x $y $z
 * **Question:** Should we break them into smaller pieces? How to facet our subjects? 
