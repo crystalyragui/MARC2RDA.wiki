@@ -1,3 +1,41 @@
+# September 25, 2024 
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Deborah**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+
+## Introductions (5)
+* UW Libraries hired two new student employees who may or may not be able to make it to the meeting this morning, Sara Hruska and Tynan Challenor
+
+## Updates (10)
+* Ying-Hsiang is doing a Directed Fieldwork (DFW) with Crystal through the Information School this quarter, focusing his energy on standing up a Wikibase Cloud instance where we can put our output RDA/RDF data. That starts this week. His work hours will be significantly reduced/paused on other aspects of the project until the break between quarters
+* Please fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8) if you haven't yet so Crystal can manage the project and distribute work appropriately to the new students
+
+## Approved URI Table and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
+
+## 008 questions (Cypress) (20)
+
+## Decisionmaking Time! Can we reach agreement on some of these things? (20)
+### Punctuation: To Retain, or Not to Retain?
+#### Sometimes, strings have funny punctuation added by catalogers that could be removed in some cases to make the string look better. Other times, it makes it look worse. We have been discussing this at length particularly with 245. 
+##### We generally agree that we can:
+* Remove square brackets if they are around the entire string
+##### There has been disagreement about:
+* Removing square brackets around the word [sic]
+* Removing square brackets anywhere else
+* Any other exceptions Crystal is forgetting?
+### What to do with 245 $n $p $s
+### Subjects: What to do with $x $y $z
+
+## Wrap-up (5)
+### Action items
+* Fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8)
+### Backburner
+
 
 # September 18, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240918T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101&p7=241&p8=1314)**<br>
