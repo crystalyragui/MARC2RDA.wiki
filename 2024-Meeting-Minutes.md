@@ -21,13 +21,17 @@
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372) [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 
 ## Decisionmaking Time! Can we reach agreement on some of these things? (20)
+Decisionmaking Poll suggestions:
+* Conensus not reachable during meetings. 
+* Who gets to vote? Anyone who feels comfortable or have the knowledge to vote. Make that an option for every question or the entire poll. Let people enter their reasoning using a comment section. 
+* Possible tool: Microsoft or google form. 
 ### 245 Punctuation: To Retain, or Not to Retain?
 #### Sometimes, strings have funny punctuation added by catalogers that could be removed in some cases to make the string look better. Other times, it makes it look worse. We have been discussing this at length particularly with 245. 
 ##### We generally agree that we can:
 * Remove square brackets if they are around the entire string
 ##### There has been disagreement about:
 1. Removing square brackets around the word [sic]
-* **Suggestion/General Consensus:** Remove [sic] and add a note that indicate the title is transcribed from the original. 
+* **General Consensus:** Remove [sic] and add a note that indicate the title is transcribed from the original. 
 2. Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
 * **Suggestion:** Remove brackets, retain information inside, and add a note that says titled supplied by the cataloger.
 3. Removing square brackets anywhere else<br>
