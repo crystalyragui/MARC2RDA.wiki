@@ -15,10 +15,12 @@
 * Ying-Hsiang is doing a Directed Fieldwork (DFW) with Crystal through the Information School this quarter, focusing his energy on standing up a Wikibase Cloud instance where we can put our output RDA/RDF data. That starts this week. His work hours will be significantly reduced/paused on other aspects of the project until the break between quarters
 * Please fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8) if you haven't yet so Crystal can manage the project and distribute work appropriately to the new students
 
-## Approved URI Table and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
-
+## [Approved URI Table](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=drive_link) and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
+* Laura: 1) Have a list of issues to bring up to RDA Steering Committee 2)There should be ways to indicate relationships concerning animals/non-person entities and imaginery entities. 
 ## 008 questions (Cypress) (20)
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372) [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
+* Some transform notes are confusing. Some unknown/other values are mapped. Some are not for other types. Inconsistent? 
+* More specific questions in [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372). 
 
 ## Decisionmaking Time! Can we reach agreement on some of these things? (20)
 Decisionmaking Poll suggestions:
