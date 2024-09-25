@@ -18,6 +18,7 @@
 ## Approved URI Table and Accompanying Java Extension URI Checker (Penny and Ying-Hsiang) (15)
 
 ## 008 questions (Cypress) (20)
+* [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372) [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 
 ## Decisionmaking Time! Can we reach agreement on some of these things? (20)
 ### Punctuation: To Retain, or Not to Retain?
