@@ -27,6 +27,7 @@
 * Remove square brackets if they are around the entire string
 ##### There has been disagreement about:
 * Removing square brackets around the word [sic]
+* Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
 * Removing square brackets anywhere else
 * Any other exceptions Crystal is forgetting?
 ### What to do with 245 $n $p $s
