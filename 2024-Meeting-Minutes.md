@@ -1,10 +1,10 @@
 # September 25, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Deborah**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present:Crystal, Adam, Cypress, Laura, Ebe, Jian, Junghae, Penny, Sita, Tynan, Ying-Hsiang, Doreen**<br>
+**Absent: Deborah, Sara, Gordon**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 
@@ -21,21 +21,34 @@
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2361419372) [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 
 ## Decisionmaking Time! Can we reach agreement on some of these things? (20)
-### Punctuation: To Retain, or Not to Retain?
+### 245 Punctuation: To Retain, or Not to Retain?
 #### Sometimes, strings have funny punctuation added by catalogers that could be removed in some cases to make the string look better. Other times, it makes it look worse. We have been discussing this at length particularly with 245. 
 ##### We generally agree that we can:
 * Remove square brackets if they are around the entire string
 ##### There has been disagreement about:
 * Removing square brackets around the word [sic]
+* **Suggestion/General Consensus:** Remove [sic] and add a note that indicate the title is transcribed from the original. 
 * Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
+* **Suggestion: **Remove brackets, retain information inside, and add a note that says titled supplied by the cataloger.
 * Removing square brackets anywhere else
+* Counter-examples from Adam: [edited by] in $c. Brackets generally have a special meaning. Crystal: Does it make a big difference to the users though?
+* Still no consensus._ POLL NEEDED._
 * Any other exceptions Crystal is forgetting?
+* Cypress: Questions about ending punctuation._ POLL NEEDED. _
 ### What to do with 245 $n $p $s
+* **Question: **$n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+* Add to next week's discussion for further discussion. 
 ### Subjects: What to do with $x $y $z
+* **Question:** Should we break them into smaller pieces? How to facet our subjects? 
+* Crystal: want to break them the least, Adam in the middle, Gordon wants to break them the most. 
+* Laura's suggestion on polls: Mock up potential results? What do they look like if we have to mint a skos concept? Etc etc. 
+* Crystal: Bring sample polls to next week's discussion. 
 
 ## Wrap-up (5)
 ### Action items
 * Fill out [work distribution survey](https://forms.gle/RiReA39m2M5QTqUN8)
+* Further discussion on 245 $n, $p, $s. 
+* Sample polls to review for next week. 
 ### Backburner
 
 
@@ -125,7 +138,7 @@ Discussion questions:
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240911T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101&p7=241&p8=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Adam, Laura, Cypress, Ebe, Doreen, Ying-Hsiang, Junghae, Sita, Gordon, Penny, Jian, Sofia**<br>
-**Absent:**<br>
+**Absent:Deborah**<br>
 **Time: Sofia**<br>
 **Notes: Doreen**<br> 
 
@@ -195,7 +208,7 @@ Discussion questions:
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240731T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=101)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Adam, Laura, Cypress, Ebe, Doreen, Ying-Hsiang, Junghae, Sita, Gordon, Penny**<br>
-**Absent: Jian**<br>
+**Absent: Deborah, Jian**<br>
 **Time: Ying-Hsiang**<br>
 **Notes: Doreen**<br> 
 
