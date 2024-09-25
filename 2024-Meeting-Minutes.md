@@ -26,11 +26,11 @@
 ##### We generally agree that we can:
 * Remove square brackets if they are around the entire string
 ##### There has been disagreement about:
-##### Removing square brackets around the word [sic]
+1. Removing square brackets around the word [sic]
 * **Suggestion/General Consensus:** Remove [sic] and add a note that indicate the title is transcribed from the original. 
-##### Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
+2. Removing brackets that are not presented as separate words (accom[m]odation, Shinkansen[star]rs Metal Macbeth)
 * **Suggestion:** Remove brackets, retain information inside, and add a note that says titled supplied by the cataloger.
-##### Removing square brackets anywhere else<br>
+3. Removing square brackets anywhere else<br>
 * Counter-examples from Adam: [edited by] in $c. Brackets generally have a special meaning. Crystal: Does it make a big difference to the users though?
 * Still no consensus. _POLL NEEDED._
 ##### Any other exceptions Crystal is forgetting?
@@ -39,7 +39,7 @@
 * **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
 * Add to next week's discussion for further discussion. 
 ### Subjects: What to do with $x $y $z
-* **Question:** Should we break them into smaller pieces? How to facet our subjects? 
+* **Question:** Should we break them into smaller pieces? How to facet our subjects? _POLL NEEDED._
 * Crystal: want to break them the least, Adam in the middle, Gordon wants to break them the most. 
 * Laura's suggestion on polls: Mock up potential results? What do they look like if we have to mint a skos concept? Etc etc. 
 * Crystal: Bring sample polls to next week's discussion. 
