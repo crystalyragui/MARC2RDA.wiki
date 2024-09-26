@@ -1,3 +1,19 @@
+## 2024-09-26
+**Present: **<br>
+**Notes: Cypress**<br>
+
+### Check-in
+* Cypress: almost finished coding 008 save the questions in the issue. This should make reviewing and coding 006 easier. 
+* Penny: Penny has finished 1XX, 7XX, and 8XX Google sheets and can take on more work. 
+* Ying-Hsiang: Aggregate code, Java extension for determining URI types. 
+* Doreen: 008 reproduction conditions are done! Trying to follow up on 300 to see if it is ready. Reviewing and transforming fields. 
+
+#### Discussion
+* Issues with determining URI types:
+    * We need to discuss what to do with URIs that cannot be determined to map to an RDA entity
+    * Maybe if there's an 040 e = RDA can we use VIAF etc. - we should bring this to the group
+    * What about original RDA vs official RDA? Is this a problem?
+
 ## 2024-09-18
 **Present: Cypress, Doreen, Ying-Hsiang, Penny, Crystal**<br>
 **Notes: Cypress**<br>
