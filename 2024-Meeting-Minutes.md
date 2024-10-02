@@ -19,6 +19,7 @@
 
 ## 008 Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
+* Serials that are mapped should have a wait for phase II label. 
 * Sita willing to be assigned to help Cypress finish up coding?
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
