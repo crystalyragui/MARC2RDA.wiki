@@ -1,10 +1,10 @@
 # October 2, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Adam, Cypress, Laura, Ebe, Jian, Junghae, Penny, Sita, Tynan, Ying-Hsiang, Doreen, Sara, Sophia**<br>
+**Absent: Deborah, Gordon**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 
@@ -14,6 +14,7 @@
 ## Test Poll (15)
 * See [Google Form](https://forms.gle/hnZ5bnfnUk99Axkg9)
 * Workable? Questions acceptable?
+* Send it as soon as possible, with a deadline before next meeting and give people time to review. 
 
 ## 008 Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
