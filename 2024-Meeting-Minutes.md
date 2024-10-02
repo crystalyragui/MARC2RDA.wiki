@@ -10,6 +10,7 @@
 
 ## Updates (5)
 * Cypress has implemented a draft function that does not remove periods from strings when they end in certain values (Dr., U.S.A., etc.). Now all we need is a full list! 
+* Videos for BIBFRAME in EUROPE are up. 
 
 ## Test Poll (15)
 * See [Google Form](https://forms.gle/hnZ5bnfnUk99Axkg9)
