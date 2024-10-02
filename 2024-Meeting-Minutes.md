@@ -1,3 +1,28 @@
+# October 1, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (10)
+
+## Test Poll (15)
+* See [Google Form](https://forms.gle/hnZ5bnfnUk99Axkg9)
+* Workable? Questions acceptable?
+
+## 008 Questions from Cypress (20)
+* Sita willing to be assigned to help Cypress finish up coding?
+
+## Remaining open 245 question for discussion (aside from poll) (30)
+### What to do with 245 $n $p $s
+* **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
 # September 25, 2024 
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
