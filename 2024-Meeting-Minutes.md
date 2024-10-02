@@ -14,7 +14,7 @@
 ## Test Poll (15)
 * See [Google Form](https://forms.gle/hnZ5bnfnUk99Axkg9)
 * Workable? Questions acceptable?
-* Send it as soon as possible, with a deadline before next meeting and give people time to review. 
+* Send it as soon as possible, submit before next meeting and give people time to review, read, and change their response.
 
 ## 008 Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
