@@ -18,9 +18,10 @@
 * Send it as soon as possible, submit before next meeting and give people time to review, read, and change their response.
 * A spreadsheet will be available for everyone to see their answers and can also be used as documentation. 
 
-## 008 Questions from Cypress (20)
+## [008](https://github.com/uwlib-cams/MARC2RDA/issues/50) Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
-* Serials that are mapped should have a wait for phase II label. 
+* Transform note [date]/.. means if diachronic work the date date 1, end date is not determined (Not EDTF); u=blank means uuuu. 
+* Serials that are mapped should have a "wait for phase II" label or shouldn't be coded at this point. 
 * Sita willing to be assigned to help Cypress finish up coding? YES!
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
