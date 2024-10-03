@@ -1,5 +1,18 @@
 ## 2024-09-26
-**Present: **<br>
+**Present: Cypress, Ying-Hsiang, Doreen, Penny, Tynan, Sara, Crystal**<br>
+**Notes: Cypress**<br>
+
+### Check-in
+* Cypress - still working on 008 :) 006 is reviewed and she will start on that next if it doesn't need reproduction conditions. Tested punctuation function that accounts for abbreviations. 
+* Ying-Hsiang - Waiting on Deborah for aggregates work, which is paused for now. Working on setting up Wikibase instances.
+* Doreen - Reproduction conditions mostly done! 245 will be added today. Working on updating code for some fields. 
+* Penny - Learning coding and transformation! Has time for other tasks. 
+
+### Discussion
+
+
+## 2024-09-26
+**Present:**<br>
 **Notes: Cypress**<br>
 
 ### Check-in
