@@ -9,13 +9,14 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (10)
 
 ## Updates (5)
-* Cypress has implemented a draft function that does not remove periods from strings when they end in certain values (Dr., U.S.A., etc.). Now all we need is a full list! 
+* Cypress has implemented a draft function that does not remove periods from strings when they end in certain values (Dr., U.S.A., etc.). Now all we need is a full list! Need to assign someone to do research or find sources that have a list. 
 * Videos for BIBFRAME in EUROPE are up. 
 
 ## Test Poll (15)
 * See [Google Form](https://forms.gle/hnZ5bnfnUk99Axkg9)
 * Workable? Questions acceptable?
 * Send it as soon as possible, submit before next meeting and give people time to review, read, and change their response.
+* A spreadsheet will be available for everyone to see their answers and can also be used as documentation. 
 
 ## 008 Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
