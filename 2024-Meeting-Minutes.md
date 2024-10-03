@@ -22,6 +22,8 @@
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 * Transform note [date]/.. means if diachronic work the date date 1, end date is not determined (Not EDTF); u=blank means uuuu. 
 * Serials that are mapped should have a "wait for phase II" label or shouldn't be coded at this point. 
+* Visual Material 008/23-27 "Accompanying Matter [Obsolete]" mapped -> became obsolete in 1980; decided to not map.
+* Other, unknown, etc values: Continuing resources are for Phase II, no relief shwon is information and should be mapped to note on expression, projection "other" should not be ignored, prime meridian not specified should be mapped to note on expresion, format of music "other" should be ignored, Visual Materials "Technique" "Other" ignored.        
 * Sita willing to be assigned to help Cypress finish up coding? YES!
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
