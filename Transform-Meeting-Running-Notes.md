@@ -8,8 +8,6 @@
 * Doreen - Reproduction conditions mostly done! 245 will be added today. Working on updating code for some fields. 
 * Penny - Learning coding and transformation! Has time for other tasks. 
 
-### Discussion
-
 
 ## 2024-09-26
 **Present:**<br>
