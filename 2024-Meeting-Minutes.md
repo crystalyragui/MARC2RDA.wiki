@@ -20,14 +20,16 @@
 ## 008 Questions from Cypress (20)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 * Serials that are mapped should have a wait for phase II label. 
-* Sita willing to be assigned to help Cypress finish up coding?
+* Sita willing to be assigned to help Cypress finish up coding? YES!
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
 ### What to do with 245 $n $p $s
 * **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+* Did not have time to discuss. 
 
 ## Wrap-up (5)
 ### Action items
+* Discuss 245 question next week. 
 ### Backburner
 
 # September 25, 2024 
