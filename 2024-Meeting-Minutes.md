@@ -9,12 +9,21 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Crystal is reaching out to project participants who indicated openness to new work/being assigned tasks about ... being assigned tasks. Thanks for filling out the work distribution survey! This doesn't mean you can't continue self-assigning work as usual. Please keep doing that.
+* New status: Phase II
+* Tynan and Sara onboarded to project yesterday, still need transformation and mapping onboarding and training but they're on their way!
+* No meetings next week due to NACO training by Adam at UW, UW participants will be attending
 
 ## [MARC2RDA Tiebreaker Survey 0.0 Results](https://forms.gle/sbjdUtaGVPHogGVJ7) (5)
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
 ### What to do with 245 $n $p $s
 * **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+
+## What transformation data do we want to review? (20)
+* Crystal can put together a dataset for Cypress to run through the transformation for us to start reviewing as a group week after next. What would the group like to see included?
+
+## [20 extra minutes: any more items?]
 
 ## Wrap-up (5)
 ### Action items
