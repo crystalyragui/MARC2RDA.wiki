@@ -1,10 +1,10 @@
 # October 9, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Sita, Ebe, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang, Sofia**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Tynan**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -15,19 +15,60 @@
 * No meetings next week due to NACO training by Adam at UW, UW participants will be attending
 
 ## [MARC2RDA Tiebreaker Survey 0.0 Results](https://forms.gle/sbjdUtaGVPHogGVJ7) (5)
+* We had a tie for what to do with square brackets
+* Subject headings - break out fields for FAST and not other sources
+* Strip ending punctuation for 245 and entity labels - this will be the punctuation at the end of the field. We can talk more details later.
 
 ## Remaining open 245 question for discussion (aside from poll) (30)
 ### What to do with 245 $n $p $s
 * **Question:** $n, $p, $s are included in title proper if they follow $a. But what about when there is $b between them. There are examples in test output data for review. 
+* When $n, $p, or $s follow other title information, does it get added to the title proper or the other title information? 
+
+* Ebe in chat: There is a section in [Manifestation: title proper](https://access.rdatoolkit.org/en-US_ala-4b9291c5-f525-37fd-b661-c469e763ce8a/div_u52_fl2_wgb) called - Titles proper of manifestations of parts and iterations
+
+* Lots of discussion on what the title proper is vs the title of the series.
+
+* Seem to be in agreement that $n and $p following $b with no parallel title should be part of the title proper not other title information
+
+* What about $s? Currently it's treated the same as $n and $p, as part of title proper.
+
+`245ﾠ 10 $aDirector's report of the Association of Insurance Adjusters. $sMember release.`
+
+* Adam - seems like expression information, should it be a note on expression? Edition statement? 
+
+* Gordon - this is a title field, we should be focusing on whether it maps to title proper or other title information not anything else. 
+
+* DECISION: $n, $p, and $s following $b other title information should be part of the title proper not other title information
 
 ## What transformation data do we want to review? (20)
 * Crystal can put together a dataset for Cypress to run through the transformation for us to start reviewing as a group week after next. What would the group like to see included?
 
+* Would like variety, variety of quality and type of record, just not diachronic and aggregates
+* other types, e.g. speech, map, electronic material (to see 347 mapping)
+
+* Reviewers can ignore diachronic and aggregate records in output
+
+* For a random sample, do a keyword search on a common term and grab the first few hundred records. 
+
 ## [20 extra minutes: any more items?]
+
+* Assigned review work
+* Don't forget to add 'code re-check' label if mapping is changed during review
 
 ## Wrap-up (5)
 ### Action items
+
+* Need mapping reviewers 
+* Crystal and Junghae will get sample data out
+* Jian will review 1XX, 7XX and agent attributes
+* Sofia will review subject headings
+* Ebe will review identifiers and 856, 
+* Laura will review 250, 240, 246
+* Junghae will review 753
+* Sita will review 005 (not mapped)
+
 ### Backburner
+
 
 # October 2, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
