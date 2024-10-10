@@ -15,7 +15,7 @@
 * No meetings next week due to NACO training by Adam at UW, UW participants will be attending
 
 ## [MARC2RDA Tiebreaker Survey 0.0 Results](https://forms.gle/sbjdUtaGVPHogGVJ7) (5)
-* We had a tie for what to do with square brackets
+* We had a tie for what to do with square brackets, decided to only strip surrounding brackets and [sic]
 * Subject headings - break out fields for FAST and not other sources
 * Strip ending punctuation for 245 and entity labels - this will be the punctuation at the end of the field. We can talk more details later.
 
