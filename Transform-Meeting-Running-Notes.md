@@ -1,3 +1,15 @@
+## 2024-10-10
+**Present: **<br>
+**Notes: Cypress**<br>
+### Announcement:
+We will be changing meetings from weekly to as needed. 
+
+### Check-in
+* Doreen: still working on digesting the code for 6xx and going through the aggregates document in order start coding for 800, also working on the code for 342
+* Cypress: Finished 008 aside from outstanding questions, also finished 006. Onboarded Sara, will onboard Tynan tomorrow
+* Ying-Hsiang: Working on setting up Wikibase cloud. Running Wikibase cloud instance and tool from NLG Greece. Troubleshooting this. Reaching out to Wikibase cloud team, hoping Crystal can contact project manager to get some more help. 
+
+
 ## 2024-09-26
 **Present: Cypress, Ying-Hsiang, Doreen, Penny, Tynan, Sara, Crystal**<br>
 **Notes: Cypress**<br>
@@ -10,7 +22,6 @@
 
 
 ## 2024-09-26
-**Present:**<br>
 **Notes: Cypress**<br>
 
 ### Check-in
