@@ -1,5 +1,5 @@
 ## 2024-10-10
-**Present: **<br>
+**Present: Cypress, Ying-Hsiang, Sara, Tynan**<br>
 **Notes: Cypress**<br>
 ### Announcement:
 We will be changing meetings from weekly to as needed. 
