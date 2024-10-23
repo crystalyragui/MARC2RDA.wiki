@@ -34,7 +34,7 @@
 * Gordon: Let transform team run the aggpull first and then proceed with the transformation. 
 * Both Crystal and Gordon against using AI (ChatGpt) to translate Pascal to java. 
 * Cypress: It is easier to translate into xslt rather than get xslt to run pascal. 
-* Ying-Hsiang: Have been working on translation. Would like to see Rchiard’s AggPull output. Tynan could help Ying-Hsiang on aggregate code and Ying-Hsiang could demonstrate. 
+* Ying-Hsiang: Have been working on translation and is half way done. Would like to see Richard’s AggPull output. Tynan could help Ying-Hsiang on aggregate code and Ying-Hsiang could demonstrate. 
 * Laura: wants the output to indicate whether something is an aggregate or not.
 * Set up meeting to discuss aggregate transform. 
 
