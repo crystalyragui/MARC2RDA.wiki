@@ -10,6 +10,10 @@
 
 ## Updates (10)
 * Present Phase I results at [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/)?
+* Ebe thinks this is the right forum to showcase our work. 
+* Talk about it soon since proposal deadline is November 29
+* Gordon: Focus on the problems we have faced in the transform-> Explain why BIBFRAME exist. Rather than focus on MARC21 because 80% of the audience doesn’t use MARC21. Show evidence: i.e. expression is impossible to extract without human intervention. Other puzzling things to point out. 
+* Laura: Agrees with Gordon. RDA Steering Committee Event (Public Event) One of the sections is bibframe and RDA. 
 * Tynan and Sara got mapping training yesterday from Crystal
 * Sara started working on revising/condensing our project plan (thanks Sara!)
 
