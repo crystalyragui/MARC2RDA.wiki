@@ -2,25 +2,33 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
-**Absent:**<br>
+**Absent:Sofia**<br>
 **Time:**<br>
 **Notes:**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates (5)
+## Updates (10)
 * Present Phase I results at [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/)?
 * Tynan and Sara got mapping training yesterday from Crystal
 * Sara started working on revising/condensing our project plan (thanks Sara!)
 
-## Aggregates Review
+## Aggregates Review (10)
 * Crystal sent out an email: recap the email and the ask!
 * Crystal reviewed files numbered 1-31 in the [3rd NEW 2_AMTest MReview results file](https://drive.google.com/drive/folders/15OojlylYprkw1hK2tq4v2xmmvhRDvTsg?usp=drive_link) yesterday. We need to review the rest
 * Feedback goes in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/466)
 * Refer to [Aggregate markers documentation](https:/docs.google.com/document/d/1-_In4GmurSXbn-V4f8g6P4PGTMkFj8t7/edit) and [Aggregate markers spreadsheet](https:/docs.google.com/spreadsheets/d/1T6dFUlBGYFy_gTERaPTGwIXp4aav3ASE/edit?gid=641731177*gid=641731177) for reference as needed
-* Once we have given Deborah the feedback she needs, she can incorporate it and we can write the aggregates code into our transformation. Important.
+* Once we have given Deborah the feedback she needs, she can incorporate it and we can write the aggregates code into our transformation. Important. 
+* Who can review which files by next week?
 
-## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20241022)
+## Aggregates code: AggPulls (15)
+* Richard has coded Deborah's aggregate markers into a program that can split MARC files according to aggregate types. Yay! It's coded in a language called Pascal. Hmm.
+* At this point, we can either translate the code into something that can be plugged into our transform as an extension/figure out whether this can happen with Pascal, or we can run it as a separate program in preprocessing. Transformation team needs to consult on this.
+
+## 656 & 657/658 Mapping Review (15)
+* Start with [657 issue](https://github.com/uwlib-cams/MARC2RDA/issues/252)
+
+## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20241022) (25)
 
 ## Wrap-up (5)
 ### Action items
