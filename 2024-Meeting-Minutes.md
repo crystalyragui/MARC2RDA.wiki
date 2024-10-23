@@ -23,25 +23,34 @@
 * Feedback goes in [this discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/466)
 * Refer to [Aggregate markers documentation](https:/docs.google.com/document/d/1-_In4GmurSXbn-V4f8g6P4PGTMkFj8t7/edit) and [Aggregate markers spreadsheet](https:/docs.google.com/spreadsheets/d/1T6dFUlBGYFy_gTERaPTGwIXp4aav3ASE/edit?gid=641731177*gid=641731177) for reference as needed
 * Once we have given Deborah the feedback she needs, she can incorporate it and we can write the aggregates code into our transformation. Important. 
+* Gordon: Look at output; check if they are indeed aggregates; not necessary to go through the spreadsheet.
 * Who can review which files by next week?
+* Currently, Crystal, Junghae and Laura will look at a number of them. 
+
 
 ## Aggregates code: AggPulls (15)
 * Richard has coded Deborah's aggregate markers into a program that can split MARC files according to aggregate types. Yay! It's coded in a language called Pascal. Hmm.
 * At this point, we can either translate the code into something that can be plugged into our transform as an extension/figure out whether this can happen with Pascal, or we can run it as a separate program in preprocessing. Transformation team needs to consult on this.
-* Gordon: Let transform team run the aggpull first and then proceed with then transformation. 
+* Gordon: Let transform team run the aggpull first and then proceed with the transformation. 
 * Both Crystal and Gordon against using AI (ChatGpt) to translate Pascal to java. 
 * Cypress: It is easier to translate into xslt rather than get xslt to run pascal. 
-* Ying-Hsiang: Have been workign on translation..Would like to see Rchiard’s AggPull output. Tynan could help Ying-Hsiang on aggregate code and Ying-Hsiang could demonstrate. 
+* Ying-Hsiang: Have been working on translation. Would like to see Rchiard’s AggPull output. Tynan could help Ying-Hsiang on aggregate code and Ying-Hsiang could demonstrate. 
 * Laura: wants the output to indicate whether something is an aggregate or not.
 * Set up meeting to discuss aggregate transform. 
 
 ## 656 & 657/658 Mapping Review (15)
 * Start with [657 issue](https://github.com/uwlib-cams/MARC2RDA/issues/252)
-* Map to note on work.
+* Gordon would drop it and the whole thing is subjective.
+* Adam and Crystal agree. Laura disagree. 
+* Ebe: Agree cannot map. 
+* Adam: Simply doesn’t map to any existing element. 
+* Agreement: If we want to preserve this, we should map them to note on work.
+
 
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20241022) (25)
 * Fast lookup for Phase II. 
 * Adam and Crystal: For consistency's sake, we should not have spaces around hyphens. 
+* Output looks good. 
 
 ## Wrap-up (5)
 ### Action items
