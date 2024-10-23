@@ -28,7 +28,12 @@
 ## Aggregates code: AggPulls (15)
 * Richard has coded Deborah's aggregate markers into a program that can split MARC files according to aggregate types. Yay! It's coded in a language called Pascal. Hmm.
 * At this point, we can either translate the code into something that can be plugged into our transform as an extension/figure out whether this can happen with Pascal, or we can run it as a separate program in preprocessing. Transformation team needs to consult on this.
-
+* Gordon: Let transform team run the aggpull first and then proceed with then transformation. 
+* Both Crystal and Gordon against using AI (ChatGpt) to translate Pascal to java. 
+* Cypress: It is easier to translate into xslt rather than get xslt to run pascal. 
+* Ying-Hsiang: Have been workign on translation..Would like to see Rchiard’s AggPull output. Tynan could help Ying-Hsiang on aggregate code and Ying-Hsiang could demonstrate. 
+* Laura: wants the output to indicate whether something is an aggregate or not.
+* Set up meeting to discuss aggregate transform. 
 
 ## 656 & 657/658 Mapping Review (15)
 * Start with [657 issue](https://github.com/uwlib-cams/MARC2RDA/issues/252)
