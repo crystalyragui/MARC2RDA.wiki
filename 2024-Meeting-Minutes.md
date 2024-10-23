@@ -1,10 +1,10 @@
 # October 23, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:Crystal, Sita, Ebe, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang**<br>
 **Absent:Sofia**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:Sara**<br>
+**Notes:Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -27,6 +27,7 @@
 
 ## 656 & 657/658 Mapping Review (15)
 * Start with [657 issue](https://github.com/uwlib-cams/MARC2RDA/issues/252)
+* Map to note on work.
 
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20241022) (25)
 
