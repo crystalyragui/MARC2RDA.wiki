@@ -1,10 +1,10 @@
 # October 23, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:Crystal, Sita, Ebe, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang**<br>
-**Absent:Sofia**<br>
-**Time:Sara**<br>
-**Notes:Doreen**<br>
+**Present: Crystal, Sita, Ebe, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang**<br>
+**Absent: Sofia**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -25,11 +25,14 @@
 * Richard has coded Deborah's aggregate markers into a program that can split MARC files according to aggregate types. Yay! It's coded in a language called Pascal. Hmm.
 * At this point, we can either translate the code into something that can be plugged into our transform as an extension/figure out whether this can happen with Pascal, or we can run it as a separate program in preprocessing. Transformation team needs to consult on this.
 
+
 ## 656 & 657/658 Mapping Review (15)
 * Start with [657 issue](https://github.com/uwlib-cams/MARC2RDA/issues/252)
 * Map to note on work.
 
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/20241022) (25)
+* Fast lookup for Phase II. 
+* Adam and Crystal: For consistency's sake, we should not have spaces around hyphens. 
 
 ## Wrap-up (5)
 ### Action items
