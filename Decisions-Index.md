@@ -398,6 +398,8 @@ MARC records are using Original RDA, so we will map Original RDA Labels that hav
 
 **III.A.3.h.** If a reviewer makes changes to the mapping and the mapping has a tag indicating a transformer is writing code for that mapping, ("coding-ar", "coded-ar", "coding-rip", "coded-rip", "coding-rft", or "coded-rft"), the reviewer should add the "code re-check" label to the issue to indicate that transformers need to update the code. _2024-06-12_
 
+**III.A.3.i.** Once Transformers have re-checked issues with the "code re-check" label and made any needed updates to the code, remove the re-check label when done. _2024-10-29_
+
 
 ## III.B Google Sheets
 
