@@ -37,17 +37,17 @@
 * Deborah will share Richard's code
 * Ying-Hsiang walked coders through what he's started so can be transitioned over to Tynan
 
-* **Reminder to finish output review ASAP** - working against 2-month timeline
+* **Reminder to finish output review ASAP** - working against 2-month timeline<br>
 * Ask for help sooner than later if cannot finish by next week
 * Deborah will review the feedback and integrate into pattern logic, then Tynan will write into code for the transform
 
-* **Questions**
+* **Questions**<br>
 * Discussed [48_CAM_AMTest_MReview.txt](https://drive.google.com/file/d/14IzEuS5ME7Klc92zvgxIDtzgpLvY9z7E/view?usp=drive_link) in [Review of Aggregates Review Records](https://github.com/uwlib-cams/MARC2RDA/discussions/466#discussioncomment-11034240) at length
 * Decision that $x is not a safe place to apply this list. Only 655 is safe. Things that are aggregates whether they are singular or not should be kept. Things that are not consistently, overwhelmingly aggregates when they are applied to singular exemplars need to be removed from the list.
 * $v is up for discussion, though not in today's meeting
 * Gordon asked if the plan is to produce a list of terms. Confirmed this is what Deborah has done; however, it needs to be pared down.
 * In the interest of time, accept Deborah and Gordon's definitions of aggregates. If there is an instance on the list, you're not sure whether it's an aggregate, providing feedback on the list is sufficient. No expectation that download or preview every example
-* Recollection of a presentation on collections, however, couldn't recall whether this was NARDAC ([A Collections Model in RDA, April 25, 2002](https://www-rdatoolkit-org.offcampus.lib.washington.edu/sites/default/files/rsc/NARDACForum2022-05-25CollectionsModel.pdf)) or PCC RDA training Phase 1 ([Webinar 10 - Recording, Module 16: Aggregates, May 15, 2004](https://loc.zoomgov.com/rec/share/qmfYdLBgkR07V_inAzBfyS6iZMmuDf7X6u2eml6elqVSzwcqkq0LTh592Vu7tAkU.Omb4klBtBVF-xxCQ)) or ([Slides - Module 16, Aggregates, May 15, 2004](https://www-loc-gov.offcampus.lib.washington.edu/catworkshop/rda/PCC%20Introductory%20RDA%20Training/16%20-%20Aggregates.pptx))
+* Recollection of a presentation on collections, however, couldn't recall whether this was NARDAC ([A Collections Model in RDA, April 25, 2002](https://www-rdatoolkit-org.offcampus.lib.washington.edu/sites/default/files/rsc/NARDACForum2022-05-25CollectionsModel.pdf)) or PCC RDA training Phase 1 (([Webinar 10 - Recording, Module 16: Aggregates, May 15, 2004](https://loc.zoomgov.com/rec/share/qmfYdLBgkR07V_inAzBfyS6iZMmuDf7X6u2eml6elqVSzwcqkq0LTh592Vu7tAkU.Omb4klBtBVF-xxCQ)) or ([Slides - Module 16, Aggregates, May 15, 2004](https://www-loc-gov.offcampus.lib.washington.edu/catworkshop/rda/PCC%20Introductory%20RDA%20Training/16%20-%20Aggregates.pptx)))
 
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/)
 * Reviewed [32examples-RDA-lexicalaliases.rdf](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20241022/32examples-RDA-lexicalaliases.rdf)
