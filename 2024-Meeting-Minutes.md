@@ -28,7 +28,7 @@
 * Decision to treat the same; they're like 7xx except with presence of numbering at the end
 
 ## Aggregate Review and Aggregates Coding Update (30)
-* **Meeting Recap**
+* **Meeting Recap**<br>
 * Meeting on Friday, October 25 with Deborah, Richard, and Transformation team
 * Deborah showed mapping that is being worked on
 * Richard showed his code
@@ -47,7 +47,7 @@
 * $v is up for discussion, though not in today's meeting
 * Gordon asked if the plan is to produce a list of terms. Confirmed this is what Deborah has done; however, it needs to be pared down.
 * In the interest of time, accept Deborah and Gordon's definitions of aggregates. If there is an instance on the list, you're not sure whether it's an aggregate, providing feedback on the list is sufficient. No expectation that download or preview every example
-* Recollection of a presentation on collections, however, couldn't recall whether this was NARDAC ([A Collections Model in RDA, April 25, 2002](https://www-rdatoolkit-org.offcampus.lib.washington.edu/sites/default/files/rsc/NARDACForum2022-05-25CollectionsModel.pdf)) or PCC RDA training Phase 1 ([Webinar 10 - Recording, Module 16: Aggregates, May 15, 2004](https://loc.zoomgov.com/rec/share/qmfYdLBgkR07V_inAzBfyS6iZMmuDf7X6u2eml6elqVSzwcqkq0LTh592Vu7tAkU.Omb4klBtBVF-xxCQ) or ([Slides - Module 16, Aggregates, May 15, 2004](https://www-loc-gov.offcampus.lib.washington.edu/catworkshop/rda/PCC%20Introductory%20RDA%20Training/16%20-%20Aggregates.pptx)
+* Recollection of a presentation on collections, however, couldn't recall whether this was NARDAC ([A Collections Model in RDA, April 25, 2002](https://www-rdatoolkit-org.offcampus.lib.washington.edu/sites/default/files/rsc/NARDACForum2022-05-25CollectionsModel.pdf)) or PCC RDA training Phase 1 ([Webinar 10 - Recording, Module 16: Aggregates, May 15, 2004](https://loc.zoomgov.com/rec/share/qmfYdLBgkR07V_inAzBfyS6iZMmuDf7X6u2eml6elqVSzwcqkq0LTh592Vu7tAkU.Omb4klBtBVF-xxCQ)) or ([Slides - Module 16, Aggregates, May 15, 2004](https://www-loc-gov.offcampus.lib.washington.edu/catworkshop/rda/PCC%20Introductory%20RDA%20Training/16%20-%20Aggregates.pptx))
 
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/)
 * Reviewed [32examples-RDA-lexicalaliases.rdf](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20241022/32examples-RDA-lexicalaliases.rdf)
