@@ -17,13 +17,13 @@
 * Crystal took some vacation time last week and is going to finish up aggregate review today
 
 ## 300 Review Question (10)
-* [300 physical description Issue] (https://github.com/uwlib-cams/MARC2RDA/issues/132)
-* [Current mapping] (https://docs.google.com/spreadsheets/d/1cD5CUmAk6bJoBLQm9U3gK7zOvt2yhxsGw8ZTD7c8b-Q/edit?gid=1147044814#gid=1147044814)
+* [300 physical description Issue](https://github.com/uwlib-cams/MARC2RDA/issues/132)
+* [Current mapping](https://docs.google.com/spreadsheets/d/1cD5CUmAk6bJoBLQm9U3gK7zOvt2yhxsGw8ZTD7c8b-Q/edit?gid=1147044814#gid=1147044814)
 * Decision to leave text as is and map as extent of manifestation
 * Extent working group's work on extent will improve this for the future
 
 ## 8XX Treatment Question (5)
-* [800 series added entry--personal name Issue] (https://github.com/uwlib-cams/MARC2RDA/issues/16)
+* [800 series added entry--personal name Issue](https://github.com/uwlib-cams/MARC2RDA/issues/16)
 * What to do if no source provided? Previously had thorough discussions on 1xx and 7xx
 * Decision to treat the same; they're like 7xx except with presence of numbering at the end
 
