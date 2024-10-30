@@ -9,7 +9,7 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* Crystal & Sofia are going to do a proposal for [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/)
+* Crystal & Sofia are going to do a proposal for [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/) (Are Ebe/Laura also interested? Crystal thought she remembered but checked notes and couldn't verify)
 * SWIB presentation is in progress
 * Ying-Hsiang and Crystal are going to ask for a meeting with WMDE about integrating Bootstrap program with Wikibase Cloud to import RDA ontology into a Wikibase Cloud instance for us
 * Crystal took some vacation time last week and is going to finish up aggregate review today
