@@ -1,33 +1,71 @@
 # October 30, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Sita, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang**<br>
 **Absent: Ebe**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Crystal & Sofia are going to do a proposal for [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/) (Are Ebe/Laura also interested? Crystal thought she remembered but checked notes and couldn't verify)
+* Laura willing to work on proposal/content, especially given past work on BIBFRAME with ExLibris. Unlikely to get funded to attend
+* Crystal will email Ebe to confirm interest, and to her leadership regarding funding to attend
 * SWIB presentation is in progress
 * Ying-Hsiang and Crystal are going to ask for a meeting with WMDE about integrating Bootstrap program with Wikibase Cloud to import RDA ontology into a Wikibase Cloud instance for us
 * Crystal took some vacation time last week and is going to finish up aggregate review today
 
 ## 300 Review Question (10)
+* [300 physical description Issue] (https://github.com/uwlib-cams/MARC2RDA/issues/132)
+* [Current mapping] (https://docs.google.com/spreadsheets/d/1cD5CUmAk6bJoBLQm9U3gK7zOvt2yhxsGw8ZTD7c8b-Q/edit?gid=1147044814#gid=1147044814)
+* Decision to leave text as is and map as extent of manifestation
+* Extent working group's work on extent will improve this for the future
 
 ## 8XX Treatment Question (5)
+* [800 series added entry--personal name Issue] (https://github.com/uwlib-cams/MARC2RDA/issues/16)
+* What to do if no source provided? Previously had thorough discussions on 1xx and 7xx
+* Decision to treat the same; they're like 7xx except with presence of numbering at the end
 
 ## Aggregate Review and Aggregates Coding Update (30)
-* Meeting Recap
-* Reminder to finish output review
+* **Meeting Recap**
+* Meeting on Friday, October 25 with Deborah, Richard, and Transformation team
+* Deborah showed mapping that is being worked on
+* Richard showed his code
+* Decision for back-up plan to run Richard's code and then transform
+* Decision to integrate as XSLT, especially since Ying-Hsiang already working on it
+* Deborah will share Richard's code
+* Ying-Hsiang walked coders through what he's started so can be transitioned over to Tynan
+
+* **Reminder to finish output review ASAP** - working against 2-month timeline
+* Ask for help sooner than later if cannot finish by next week
 * Deborah will review the feedback and integrate into pattern logic, then Tynan will write into code for the transform
 
+* **Questions**
+* Discussed [48_CAM_AMTest_MReview.txt](https://drive.google.com/file/d/14IzEuS5ME7Klc92zvgxIDtzgpLvY9z7E/view?usp=drive_link) in [Review of Aggregates Review Records](https://github.com/uwlib-cams/MARC2RDA/discussions/466#discussioncomment-11034240) at length
+* Decision that $x is not a safe place to apply this list. Only 655 is safe. Things that are aggregates whether they are singular or not should be kept. Things that are not consistently, overwhelmingly aggregates when they are applied to singular exemplars need to be removed from the list.
+* $v is up for discussion, though not in today's meeting
+* Gordon asked if the plan is to produce a list of terms. Confirmed this is what Deborah has done; however, it needs to be pared down.
+* In the interest of time, accept Deborah and Gordon's definitions of aggregates. If there is an instance on the list, you're not sure whether it's an aggregate, providing feedback on the list is sufficient. No expectation that download or preview every example
+* Recollection of a presentation on collections, however, couldn't recall whether this was NARDAC ([A Collections Model in RDA, April 25, 2002](https://www-rdatoolkit-org.offcampus.lib.washington.edu/sites/default/files/rsc/NARDACForum2022-05-25CollectionsModel.pdf)) or PCC RDA training Phase 1 ([Webinar 10 - Recording, Module 16: Aggregates, May 15, 2004](https://loc.zoomgov.com/rec/share/qmfYdLBgkR07V_inAzBfyS6iZMmuDf7X6u2eml6elqVSzwcqkq0LTh592Vu7tAkU.Omb4klBtBVF-xxCQ) or ([Slides - Module 16, Aggregates, May 15, 2004](https://www-loc-gov.offcampus.lib.washington.edu/catworkshop/rda/PCC%20Introductory%20RDA%20Training/16%20-%20Aggregates.pptx)
+
 ## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/)
+* Reviewed [32examples-RDA-lexicalaliases.rdf](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20241022/32examples-RDA-lexicalaliases.rdf)
+* RDA entities as rdam; once SKOS has a decision could potentially add o at that time
+* Discussed Arbor Day example (starting at line 5037)
+* Square brackets should be removed in noteOnManifestation. Decision made to remove when around entire field, and should apply decision here as well
+* Decision to add pretext label of Notes or General Notes on 500 field for consistency to evaluate it
+* In placeofManifestation there is a missing s in Bethesda (line 5083). Cypress is investigating why this is happening
+* Discussed bidirectional linking. RDA specifies these are part of minimum description. Gordon is part of the working group, and advised emailing regarding the topic will fail given the clarity in RDA. Concerns regarding weight/clutter of adding all additional triples going from manifestations to expressions to items. Decision to take further discussion to the wiki.
 
 ## Wrap-up (5)
 ### Action items
+* Crystal will email Ebe to confirm interest in IFLA presentation
+* Crystal will email her leadership regarding funding to attend IFLA
+* All to finish Aggregate Review of output ASAP
+
 ### Backburner
+* $v is up for discussion in aggregates
 
 # October 23, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
