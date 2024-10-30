@@ -1,6 +1,33 @@
 # October 23, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Ebe**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Crystal & Sofia are going to do a proposal for [IFLA](https://www.ifla.org/news/call-for-presentation-proposals-2025-metadata-standards-symposium/)
+* SWIB presentation is in progress
+* Ying-Hsiang and Crystal are going to ask for a meeting with WMDE about integrating Bootstrap program with Wikibase Cloud to import RDA ontology into a Wikibase Cloud instance for us
+* Crystal took some vacation time last week and is going to finish up aggregate review today
+
+## Aggregate Review and Aggregates Coding Update (20)
+* Meeting Recap
+* Reminder to finish output review
+* Deborah will review the feedback and integrate into pattern logic, then Tynan will write into code for the transform
+
+## [Output Review](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/)
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
+# October 23, 2024
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Sita, Ebe, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang**<br>
 **Absent: Sofia**<br>
 **Time: Sara**<br>
