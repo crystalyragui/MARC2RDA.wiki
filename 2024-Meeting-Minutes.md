@@ -14,7 +14,9 @@
 * Ying-Hsiang and Crystal are going to ask for a meeting with WMDE about integrating Bootstrap program with Wikibase Cloud to import RDA ontology into a Wikibase Cloud instance for us
 * Crystal took some vacation time last week and is going to finish up aggregate review today
 
-## Aggregate Review and Aggregates Coding Update (20)
+## 300 Review Question (10)
+
+## Aggregate Review and Aggregates Coding Update (30)
 * Meeting Recap
 * Reminder to finish output review
 * Deborah will review the feedback and integrate into pattern logic, then Tynan will write into code for the transform
