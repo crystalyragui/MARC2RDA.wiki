@@ -42,6 +42,7 @@
 * Cypress: Favors using Penny's list first. Either way, hard coding is the answer. 
 * Adam: According to PCC, ficticious character will be marked as extension RDA and not official RDA. 
 * Cypress: If we have a local copy of name authority, we can differentiate. But that is not in Phase I and will slow down the transform. 
+* Survey needed. 
 * (Crystal: should publish approved list as part of the project output)
 
 ## Preferred vs. Alt Labels for concepts for 880 fields
@@ -53,7 +54,7 @@
 
 ## Wrap-up (5)
 ### Action items
-* Survey for RDF:Type Lookups. 
+* Survey for RDF:Type Lookups. Cypress can help and will looping in Gordon. 
 ### Backburner
 
 # October 30, 2024
