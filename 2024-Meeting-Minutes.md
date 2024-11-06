@@ -35,13 +35,16 @@
 ## RDF:Type Lookups: Push to Phase II?
 * Due to limitations in XSLT extension processing, we may need to use our list of approved types to identify URIs approved for use in Phase I for RDA entities, and push active lookups to Phase II
 * **Background information/conflict:** Gordon: AACR2 said person included fictitious entities. ORC to everyone who was using original RDA said that there will be a change. Therefore, application using original RDA should avoid treating personas as persons, which was ignored by the PCC, LOC, and NACO. We have decided to map MARC21 to RDA. If we use IRI in viaf that reference fictitious as real person, we are violating rules. If we use relationship element that says the range is person and IRI, the element is a person. We’ll end up with Zeus is a person, Kardashian is a person, Mickey Mouse is a person -> All false statements. Therefore, we should stick to the model we have and not accept $1 at face value. 
-* In addition, because we cannot dereference, we have to use bibliographic record and there is no way in telling. The best method is look at the source (it's ontology uses).  
+* In addition, because we cannot de-reference, we have to use bibliographic record and there is no way in telling whether something is a real world object/person or not. The best method is look at the source (it's type/ontology uses).  
+* Cypress rephrase: When we were using existing iri, the ficitional entity is a person. If we are minting a person, we are saying this actual person has a label that is the name of the fictional person.
 * **Choices:** Crystal: Do we want to use [Penny’s list](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=sharing) of approved types? Because they are modeled correctly? Hard code them into XSLT for Phase I? And push active lookups (check for external websites) to phase II? **OR** Accept $1 values at face value based on the MARC coding? 
 * Gordon: Accept $1 at face value is not safe and will lead to corrupted data.
-* Crystal: Ficticious character is a problem but we shouldn't throw out the uri. 
+* Crystal: Fictitious character is a problem but we shouldn't throw out the uri. 
 * Cypress: Favors using Penny's list first. Either way, hard coding is the answer. 
-* Adam: According to PCC, ficticious character will be marked as extension RDA and not official RDA. 
+* Adam: According to PCC, fictitious character will be marked as extension RDA and not official RDA. 
 * Cypress: If we have a local copy of name authority, we can differentiate. But that is not in Phase I and will slow down the transform. 
+If we are not using unsafe iri, we are treating all of them as nomens. 
+* Gordon: Better to exclude iri in Phase I. And adjust if needed later. 
 * Survey needed. 
 * (Crystal: should publish approved list as part of the project output)
 
