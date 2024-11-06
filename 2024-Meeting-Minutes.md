@@ -17,8 +17,8 @@
 * Gordon confirms that RDA Toolkit says that inverses of 'primary' or 'resource' elements that ensure the integrity of a resource description are mandatory, so the transform should output 'has work expressed' and 'has manifestation of expression' for each minted expression, as inverses of 'has expression of work' (for work) and 'has expression manifested' (for manifestation), etc.
 
 ## Aggregate Review
-* Please finish what review you have left from what's been assigned
-* Once review is finished, Deborah can implement feedback, then finalize
+* Please finish what review you have left from what's been assigned. There are 17 new files there: who has time to review a few more in the next few days?
+* Once review is finished, Deborah can implement feedback, then finalize. Deborah has been working as we go.
 * Then, Tynan will write XSLT and implement in transform
 * It would be very good if this happened while Cypress was still here :)
 
