@@ -19,7 +19,7 @@
 
 ## Aggregate Review
 * Please finish what review you have left from what's been assigned. There are 17 new files there: who has time to review a few more in the next few days?
-* Ebe can do some during the weekend. Crystal will asign some new ones to Jian and maybe Junghae. Laura will tell Crystal to reassign what. 
+* Ebe can do some during the weekend. Crystal will assign some new ones to Jian and Junghae can take 3. Laura will tell Crystal to reassign what. 
 * Crystal: Aside from scores, which are unclear whether they are aggregates or not, the large bulk of single expression manifestation is looking very good. 
 * Once review is finished, Deborah can implement feedback, then finalize. Deborah has been working as we go.
 * Then, Tynan will write XSLT and implement in transform
@@ -36,7 +36,7 @@
 * Due to limitations in XSLT extension processing, we may need to use our list of approved types to identify URIs approved for use in Phase I for RDA entities, and push active lookups to Phase II
 * **Background information/conflict:** Gordon: AACR2 said person included fictitious entities. ORC to everyone who was using original RDA said that there will be a change. Therefore, application using original RDA should avoid treating personas as persons, which was ignored by the PCC, LOC, and NACO. We have decided to map MARC21 to RDA. If we use IRI in viaf that reference fictitious as real person, we are violating rules. If we use relationship element that says the range is person and IRI, the element is a person. We’ll end up with Zeus is a person, Kardashian is a person, Mickey Mouse is a person -> All false statements. Therefore, we should stick to the model we have and not accept $1 at face value. 
 * In addition, because we cannot de-reference, we have to use bibliographic record and there is no way in telling whether something is a real world object/person or not. The best method is look at the source (it's type/ontology uses).  
-* Cypress rephrase: When we were using existing iri, the ficitional entity is a person. If we are minting a person, we are saying this actual person has a label that is the name of the fictional person.
+* Cypress rephrase: When we were using existing iri, the fictional entity is a person. If we are minting a person, we are saying this actual person has a label that is the name of the fictional person.
 * **Choices:** Crystal: Do we want to use [Penny’s list](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=sharing) of approved types? Because they are modeled correctly? Hard code them into XSLT for Phase I? And push active lookups (check for external websites) to phase II? **OR** Accept $1 values at face value based on the MARC coding? 
 * Gordon: Accept $1 at face value is not safe and will lead to corrupted data.
 * Crystal: Fictitious character is a problem but we shouldn't throw out the uri. 
@@ -45,6 +45,7 @@
 * Cypress: If we have a local copy of name authority, we can differentiate. But that is not in Phase I and will slow down the transform. 
 If we are not using unsafe iri, we are treating all of them as nomens. 
 * Gordon: Better to exclude iri in Phase I. And adjust if needed later. 
+* Gordon: Only talking about 1xx when no source is given. 
 * Survey needed. 
 * (Crystal: should publish approved list as part of the project output)
 
