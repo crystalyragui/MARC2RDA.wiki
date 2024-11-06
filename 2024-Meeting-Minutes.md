@@ -35,8 +35,12 @@
 ## RDF:Type Lookups: Push to Phase II?
 * Due to limitations in XSLT extension processing, we may need to use our list of approved types to identify URIs approved for use in Phase I for RDA entities, and push active lookups to Phase II
 * **Background information/conflict:** Gordon: AACR2 said person included fictitious entities. ORC to everyone who was using original RDA said that there will be a change. Therefore, application using original RDA should avoid treating personas as persons, which was ignored by the PCC, LOC, and NACO. We have decided to map MARC21 to RDA. If we use IRI in viaf that reference fictitious as real person, we are violating rules. If we use relationship element that says the range is person and IRI, the element is a person. We’ll end up with Zeus is a person, Kardashian is a person, Mickey Mouse is a person -> All false statements. Therefore, we should stick to the model we have and not accept $1 at face value. 
-* **Decision: **Crystal: Do we want to use Penny’s list of approved types? Because they are modeled correctly? Hard code them into XSLT for Phase I? And push active lookups (check for external websites) to phase II? **OR** Accept $1 values at face value based on the MARC coding? (Gordon: Accept $1 at face value is not safe)
-
+* **Decision: ** Crystal: Do we want to use [Penny’s list](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?usp=sharing) of approved types? Because they are modeled correctly? Hard code them into XSLT for Phase I? And push active lookups (check for external websites) to phase II? **OR** Accept $1 values at face value based on the MARC coding? 
+* Gordon: Accept $1 at face value is not safe and will lead to corrupted data.
+* Crystal: Ficticious character is a problem but we shouldn't throw out the uri. 
+* Cypress: Favors using Penny's list first. Either way, hard coding is the answer. 
+* Adam: According to PCC, ficticious character will be marked as extension RDA and not official RDA. 
+* (Crystal: should publish approved list as part of the project output)
 
 ## Preferred vs. Alt Labels for concepts for 880 fields
 * Neither can be used because they won't have language labels. Crystal proposes that in these cases we use rdfs:label
