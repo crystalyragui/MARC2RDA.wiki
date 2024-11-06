@@ -13,6 +13,8 @@
 * Cypress and Penny are leaving UW by mid-December
 * Crystal will have funding to go to IFLA, we should proceed with the proposal as soon as we can
 * SWIB presentation is coming along
+* Gordon confirmed with RSC that all attribute elements that accommodate the IRI recording method are assumed to have a range of skos:Concept. This covers RDA value vocabularies which are based on SKOS, and other vocabulary encoding schemes which the transform bases on SKOS. The object versions of such attribute elements will be added to the RDA Registry real soon now, and the RSC Technical Working Group confirms that it is safe for the transform to use them. The Registry has a [map from RDA elements to their recording methods](http://www.rdaregistry.info/Maps/mapRDA2Path.html); this can be used to identify those that accommodate IRIs (rdapath:1004) and to update the transform to output the object versions of the elements if the transformed value is an IRI. Note that the object version of the element accommodates external value vocabulary IRIs even if they are based on a local ontology, because all local concepts are considered to be a subtype of skos:Concept.
+* Gordon confirms that RDA Toolkit says that inverses of 'primary' or 'resource' elements that ensure the integrity of a resource description are mandatory, so the transform should output 'has work expressed' and 'has manifestation of expression' for each minted expression, as inverses of 'has expression of work' (for work) and 'has expression manifested' (for manifestation), etc.
 
 ## Aggregate Review
 * Please finish what review you have left from what's been assigned
