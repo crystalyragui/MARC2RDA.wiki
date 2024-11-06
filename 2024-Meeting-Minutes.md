@@ -1,29 +1,33 @@
 # November 6, 2025
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Sita, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang, Ebe, Sofia**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Crystal and Ying-Hsiang are waiting to hear back from WMDE about using OKG code for Wikibase Cloud. They said they would get back to us about scheduling early this week
 * Cypress and Penny are leaving UW by mid-December
-* Crystal will have funding to go to IFLA, we should proceed with the proposal as soon as we can
-* SWIB presentation is coming along
+* Crystal will have funding to go to IFLA, we should proceed with the proposal as soon as we can. If proposal accepted, Crystal will going to Athens with Sofia!
+* SWIB presentation is coming along. Presentation at end of the month. 
 * Gordon confirmed with RSC that all attribute elements that accommodate the IRI recording method are assumed to have a range of skos:Concept. This covers RDA value vocabularies which are based on SKOS, and other vocabulary encoding schemes which the transform bases on SKOS. The object versions of such attribute elements will be added to the RDA Registry real soon now, and the RSC Technical Working Group confirms that it is safe for the transform to use them. The Registry has a [map from RDA elements to their recording methods](http://www.rdaregistry.info/Maps/mapRDA2Path.html); this can be used to identify those that accommodate IRIs (rdapath:1004) and to update the transform to output the object versions of the elements if the transformed value is an IRI. Note that the object version of the element accommodates external value vocabulary IRIs even if they are based on a local ontology, because all local concepts are considered to be a subtype of skos:Concept.
+* Will be good for Cypress to explain it to the transform team. 
 * Gordon confirms that RDA Toolkit says that inverses of 'primary' or 'resource' elements that ensure the integrity of a resource description are mandatory, so the transform should output 'has work expressed' and 'has manifestation of expression' for each minted expression, as inverses of 'has expression of work' (for work) and 'has expression manifested' (for manifestation), etc.
 
 ## Aggregate Review
 * Please finish what review you have left from what's been assigned. There are 17 new files there: who has time to review a few more in the next few days?
+* Ebe can do some during the weekend. Crystal will asign some new ones to Jian and maybe Junghae. Laura will tell Crystal to reassign what. 
+* Crystal: Aside from scores, which are unclear whether they are aggregates or not, the large bulk of single expression manifestation is looking very good. 
 * Once review is finished, Deborah can implement feedback, then finalize. Deborah has been working as we go.
 * Then, Tynan will write XSLT and implement in transform
 * It would be very good if this happened while Cypress was still here :)
 
 ## [Attributes table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?usp=sharing)
 * Cypress would like to implement this before she leaves in December. Has it been reviewed? If not, would anyone be willing to volunteer?
+* Sofia can help review. 
 
 ## $0/$1 Decisions: Same Question
 * @GordonDunsire @AdamSchiff?
@@ -36,10 +40,11 @@
 
 ## Relator Authorized Access Points
 * Not authorized based on $2, just $0/$1 LOC ? Is this OK with others? We need to implement decisions soon. For instance, $2 ORCID points to the URI, not the label in a 7XX/1XX fields
+* Need asyncronous discussion. 
 
 ## Wrap-up (5)
 ### Action items
-
+* Survey for RDF:Type Lookups. 
 ### Backburner
 
 # October 30, 2024
