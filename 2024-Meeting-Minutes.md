@@ -1,3 +1,45 @@
+# November 6, 2025
+**[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Crystal and Ying-Hsiang are waiting to hear back from WMDE about using OKG code for Wikibase Cloud. They said they would get back to us about scheduling early this week
+* Cypress and Penny are leaving UW by mid-December
+* Crystal will have funding to go to IFLA, we should proceed with the proposal as soon as we can
+* SWIB presentation is coming along
+
+## Aggregate Review
+* Please finish what review you have left from what's been assigned
+* Once review is finished, Deborah can implement feedback, then finalize
+* Then, Tynan will write XSLT and implement in transform
+* It would be very good if this happened while Cypress was still here :)
+
+## Attributes table
+* Cypress would like to implement this before she leaves in December. Has it been reviewed? If not, would anyone be willing to volunteer?
+
+## $0/$1 Decisions: Same Question
+* @GordonDunsire @AdamSchiff?
+
+## RDF:Type Lookups: Push to Phase II?
+* Due to limitations in XSLT extension processing, we may need to use our list of approved types to identify URIs approved for use in Phase I for RDA entities, and push active lookups to Phase II
+
+## Preferred vs. Alt Labels for concepts for 880 fields
+* Neither can be used because they won't have language labels. Crystal proposes that in these cases we use rdfs:label
+
+## Relator Authorized Access Points
+* Not authorized based on $2, just $0/$1 LOC ? Is this OK with others? We need to implement decisions soon. For instance, $2 ORCID points to the URI, not the label in a 7XX/1XX fields
+
+## Wrap-up (5)
+### Action items
+
+### Backburner
+
 # October 30, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20240925T150000&p1=234&p2=25&p3=304&p4=26&p5=264&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
