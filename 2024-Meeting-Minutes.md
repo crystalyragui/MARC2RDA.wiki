@@ -22,7 +22,7 @@
 * Then, Tynan will write XSLT and implement in transform
 * It would be very good if this happened while Cypress was still here :)
 
-## Attributes table
+## [Attributes table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?usp=sharing)
 * Cypress would like to implement this before she leaves in December. Has it been reviewed? If not, would anyone be willing to volunteer?
 
 ## $0/$1 Decisions: Same Question
