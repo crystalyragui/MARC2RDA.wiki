@@ -34,13 +34,16 @@
 
 ## RDF:Type Lookups: Push to Phase II?
 * Due to limitations in XSLT extension processing, we may need to use our list of approved types to identify URIs approved for use in Phase I for RDA entities, and push active lookups to Phase II
+* **Background information/conflict:** Gordon: AACR2 said person included ficticious entities. ORC to everyone who was using original RDA said that there will be a change. Therefore, application using original RDA should avoid treating personas as persons, which was ignored by the PCC, LOC, and NACO. We have decided to map MARC21 to RDA entities. If we use IRI in viaf that reference ficitiouc as real person, we are violating rules. If we use relationship element that says the range is person and IRI, the element is a person. We’ll end up with Zeus is a person, Kardashian is a person, Mickey Mouse is a person -> All false statements. Therefore, we should stick to the model we have and not accept $1 at face value. 
+* **Decision: **Crystal: Do we want to use Penny’s list of approved types? Because they are modeled correctly? Hard code them into XSLT for Phase I? And push active lookups (check for external websites) to phase II? **OR** Accept $1 values at face value based on the MARC coding? (Gordon: Accept $1 at face value is not safe)
+
 
 ## Preferred vs. Alt Labels for concepts for 880 fields
 * Neither can be used because they won't have language labels. Crystal proposes that in these cases we use rdfs:label
 
 ## Relator Authorized Access Points
 * Not authorized based on $2, just $0/$1 LOC ? Is this OK with others? We need to implement decisions soon. For instance, $2 ORCID points to the URI, not the label in a 7XX/1XX fields
-* Need asyncronous discussion. 
+* Need asynchronous discussion. 
 
 ## Wrap-up (5)
 ### Action items
