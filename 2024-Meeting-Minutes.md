@@ -1,10 +1,10 @@
 # November 13, 2024
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Sita, Junghae, Laura, Adam (left early), Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang, Ebe (left early), Sofia**<br>
+**Absent: Tynan**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,25 +12,49 @@
 * Please finish review by the end of this week so that Tynan can start coding! Anyone need to redistribute work?
 * If time, can we discuss [attributes table](https://github.com/uwlib-cams/MARC2RDA/issues/471)?
 * Also [IFLA Proposal](https://github.com/uwlib-cams/MARC2RDA/issues/469)
+* Ying-Hsiang and Crystal got in touch with Wikimedia Deutschland folks and are going to meet with them to talk about wikibase cloud next week. 
+
 
 ## $0's and $1's for RDA Entities: Let's Discuss and Decide on Phase I Approach (45)
 * [Presentation (thanks Cypress and Gordon)](https://docs.google.com/presentation/d/1__rXZZkZpqZ-IeNXlY47XiTVQGVnYhyGy9feKrbdMns/edit?usp=sharing)
 * Option 1 or Option 2?
+* See slides for details, examples, for and against statements. 
+* **Additional Notes and Q&A on Cypress' slides**: 
+* MARC said nothing about $2 being IRI. ORCHID itself when we dereference will have nothing to say at all. Even if it is bad data, we are giving what it is provided. 
+* Laura: Can we just use the uri? 
+* Adam: To tell the souce of the uri, we can do that by looking at the uri. 
+* Crystal: We can only call it aap when it comes from NAF.  
+* Gordon: If there is a valid approved $2, the heading field representing an AAP, we will add AAP element to them. $1 has nothing to do with it. 
+* **Additional Notes and Q&A on Gordon’s slides**: 
+* Topic: Headings for RDA Entities and Subfields $0 and $1
+* Laura: Why stringified takes place at IRI? Why not use IRI in $1? (Gordon: It’s unapproved.) 
+* Laura: Can we associate it with the person? 
+* Gordon: How to associate the unapproved iri with the minted person? We can’t do it because it will lead to a cascade of problems. 
+* Cypress: Clarification on unapproved sources? (Gordon: see attribute table)
+* Cypress: $1? Gordon: Source is embedded in approved $1. If it is approved, there will $1. 
+* **Crystal's Summary**: $1 cannot be used a source for AP and just AAP. We are using **Option 2**. 
 
 ## Preferred vs. Alt Labels for concepts for 880 fields (10)
 * Neither can be used twice because they won't have language labels. Crystal proposes that in these cases we use rdfs:label. 
 * Gordon proposes we use Preferred label for first and Alt label for second to remain consistent in use of Skos. Which?
+* Gordon: We don’t have to supply language for pref labels. If there are more than 2 pref labels, we can assume there are more than 1 language. We can have 2 pref labels without specifying the language and it will not cause any problem. 
 
 ## 008 date 1 & 2 when 008/06 = 'm' (15)
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2453586065)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 * How to map? 
+* See Gordon’s comment 
+* Still need mapping when neither of them is blank… Sita will do it!!
 
 ## Meetings mapped as corporate body (5)
 * Sofia has proposed adding a P50237 category of corporate body = meeting
+* Crystal: Do we have context? 111, 611, 711 where we have meetings -> add category of corporate body as a meeting? What is type? Meeting is a subclass of event (Gordon: Not a nomen or corporate body) Are meeings corporate bodies? (Gordon: RDA doesn’t categorize it.)
 
 ## Wrap-up (5)
+* Cypress will be pushing updates and would like the transform team to tell her when they finish pushing changes today. 
 ### Action items
+* Discuss Sofia's question about the attribute table next week.
+* Laura might need to set up a time with Ebe and Sofia to dicuss IFLA proposal. 
 ### Backburner
 
 # November 6, 2024
