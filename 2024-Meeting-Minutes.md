@@ -43,18 +43,18 @@
 * [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2453586065)
 * [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
 * How to map? 
-* See Gordon’s comment 
-* Still need mapping when neither of them is blank… Sita will do it!!
+* See [Gordon’s comment](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2462107568) 
+* Still need mapping when neither of them is blank… Sita will do it!
 
 ## Meetings mapped as corporate body (5)
 * Sofia has proposed adding a P50237 category of corporate body = meeting
-* Crystal: Do we have context? 111, 611, 711 where we have meetings -> add category of corporate body as a meeting? What is type? Meeting is a subclass of event (Gordon: Not a nomen or corporate body) Are meeings corporate bodies? (Gordon: RDA doesn’t categorize it.)
+* Crystal: Do we have context? 111, 611, 711 where we have meetings -> add category of corporate body as a meeting? What is type? Meeting is a subclass of event (Gordon: Not a nomen or corporate body) Are meetings corporate bodies? (Gordon: RDA doesn’t categorize it.)
 
 ## Wrap-up (5)
 * Cypress will be pushing updates and would like the transform team to tell her when they finish pushing changes today. 
 ### Action items
 * Discuss Sofia's question about the attribute table next week.
-* Laura might need to set up a time with Ebe and Sofia to dicuss IFLA proposal. 
+* Laura might need to set up a time to meet  with Ebe and Sofia to discuss IFLA proposal. 
 ### Backburner
 
 # November 6, 2024
