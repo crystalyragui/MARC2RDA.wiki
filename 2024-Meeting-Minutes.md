@@ -19,6 +19,14 @@
 * Neither can be used twice because they won't have language labels. Crystal proposes that in these cases we use rdfs:label. 
 * Gordon proposes we use Preferred label for first and Alt label for second to remain consistent in use of Skos. Which?
 
+## 008 date 1 & 2 when 008/06 = 'm' (15)
+* [issue](https://github.com/uwlib-cams/MARC2RDA/issues/50#issuecomment-2453586065)
+* [Google sheet](https://docs.google.com/spreadsheets/d/14GtYCqPEDPx34FEcy0qxsJ5ItRPXUutPFRUiNsNW3WU/edit?usp=sharing)
+* How to map? 
+
+## Meetings mapped as corporate body (5)
+* Sofia has proposed adding a P50237 category of corporate body = meeting
+
 ## Wrap-up (5)
 ### Action items
 ### Backburner
