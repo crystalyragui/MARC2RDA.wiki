@@ -10,6 +10,7 @@
 
 ## Updates (5)
 * Please finish review by the end of this week so that Tynan can start coding! Anyone need to redistribute work?
+* If time, can we discuss [attributes table](https://github.com/uwlib-cams/MARC2RDA/issues/471)?
 
 ## $0's and $1's for RDA Entities: Let's Discuss and Decide on Phase I Approach (45)
 * [Presentation (thanks Cypress and Gordon)](https://docs.google.com/presentation/d/1__rXZZkZpqZ-IeNXlY47XiTVQGVnYhyGy9feKrbdMns/edit?usp=sharing)
