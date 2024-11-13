@@ -1,4 +1,29 @@
-# November 6, 2025
+# November 13, 2024
+**[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+* Please finish review by the end of this week so that Tynan can start coding! Anyone need to redistribute work?
+
+## $0's and $1's for RDA Entities: Let's Discuss and Decide on Phase I Approach (45)
+* [Presentation (thanks Cypress and Gordon)](https://docs.google.com/presentation/d/1__rXZZkZpqZ-IeNXlY47XiTVQGVnYhyGy9feKrbdMns/edit?usp=sharing)
+* Option 1 or Option 2?
+
+## Preferred vs. Alt Labels for concepts for 880 fields (10)
+* Neither can be used twice because they won't have language labels. Crystal proposes that in these cases we use rdfs:label. 
+* Gordon proposes we use Preferred label for first and Alt label for second to remain consistent in use of Skos. Which?
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
+# November 6, 2024
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Sita, Junghae, Laura, Adam, Gordon, Jian, Penny, Cypress, Tynan, Sara, Doreen, Ying-Hsiang, Ebe, Sofia**<br>
