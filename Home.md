@@ -2,6 +2,24 @@
 July 2021-TBD
 ## About
 This is a project of the Metadata and Cataloging Initiatives Unit of the Cataloging and Metadata Services Department at the University of Washington Libraries initiated in 2021 to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
+### Problem Statement
+Traditional library data is siloed, with creation differing across communities of practice and use of uncontrolled text strings, limited connections to and reuse by outside online resources and groups, and highly dependent on vendor systems with little control by libraries over its quality.
+### Goals
+* Primary:
+  * Create an open source, robust mapping between MARC21 Bibliographic and LRM/RDA/RDF
+  * Create a corresponding open-source transformation tool using XSLT
+  * Create a large sample dataset of transformed legacy MARC21 which is openly accessible for testing
+* Secondary:
+  * Provide feedback to the RSC on the documentation available through the Official RDA Toolkit and RDA Registry
+  * Maintain mapping and transformation tool as both standards evolve
+  * Maintain clear documentation to facilitate wide adoption of LRM/RDA/RDF
+### Impact
+* Proof of concept towards reducing dependency and investment in vendor systems, with increased data quality
+* Demonstrate continued commitment to open data with increase in open data
+* Demonstrate thought leadership within the library linked data community
+* Community adoption of LRM/RDA/RDF resulting in increased interoperability of data
+* RSC improvements to Official RDA Toolkit and RDA Registry documentation
+
 ## Contributing
 [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)<br>
 [Working documents folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents)<br>
@@ -103,3 +121,5 @@ _Benjamin Riesenberg (they/them) is a Metadata Librarian at the University of Wa
 **-Melissa Morgan [mcm104](https://github.com/mcm104), Mapping Contributor, Metadata Consultant**<br>
 _Melissa Morgan (she/her) is the Cataloging & Metadata Specialist at Pacific Lutheran University. She holds an MLIS from the University of Washington (2022), and was formerly a Linked Data Specialist and Library Technician at the University of Washington Libraries from 2019 to 2022. During her time at UW, she participated in several linked data projects, including LD4P2, an RDA-to-BIBFRAME mapping, and the creation of RDA/RDF metadata application profiles. Her current work at PLU primarily involves cataloging in MARC and metadata clean-up._ <br><br>
 **-Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor**<br>
+
+***
