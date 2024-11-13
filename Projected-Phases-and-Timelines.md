@@ -26,3 +26,29 @@
 * Wikibase Cloud server
 * Java extension
 * RSC Feedback
+# Post-Phase I Close-out
+## Scope
+* Phase I
+## Timeline
+* January 2, 2025 - February 28, 2025
+## Deliverables
+* White paper
+* Grant applications
+# Phase II (Tentative)
+## Scope (Tentative)
+* To Be Confirmed
+* Phase II will include MARC21 fields considered core and recommended in the PCC Bibliographic Standard Record (BSR)
+* Phase II will include MARC21 fields considered core in the CONSER Standard Record (CSR)
+* Phase II will exclude diachronic works (continuing resources)
+* Phase II will include entity reconciliation or deduplication
+* Phase II will feature more advanced treatments of aggregates and reproductions
+    * Distinguish Group 1 resources (non-aggregates, parallel aggregates, and augmentation aggregates) from Group 2 resources (collection aggregates)
+    * Process Group 1 resources
+    * Process Group 2 resources
+## Timeline (Tentative)
+* March 1, 2025 - June 30, 2026
+## Deliverables (Tentative)
+* Github release of Marc-to-RDA Mapping Project, Phase II resources
+* Transformation output on Wikibase Cloud server
+* Machine-readable mapping
+* Guidelines for pre-and-post-processing
