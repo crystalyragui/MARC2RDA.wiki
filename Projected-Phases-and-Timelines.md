@@ -2,7 +2,7 @@
 ## Scope
 * Phase I will include MARC21 fields considered core in the PCC Bibliographic Standard Record (BSR)
 * Phase I will exclude diachronic works (continuing resources)
-* Phase I will feature rudimentary treatments of aggregates and reproductions, meant to be built upon in future phases
+* Phase I will feature rudimentary treatments of aggregates, meant to be built upon in future phases
     * Distinguish Group 1 resources (non-aggregates, parallel aggregates, and augmentation aggregates) from Group 2 resources (collection aggregates)
     * Process Group 1 resources
     * Group 2 resources can be treated in Phase II (Phase II pending confirmation)
