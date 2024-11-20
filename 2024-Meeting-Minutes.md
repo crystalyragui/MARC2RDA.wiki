@@ -1,3 +1,16 @@
+# November 19, 2024
+## Updates
+* SWIB is soon: it's not too late to register!
+* Crystal and Sofia met about the IFLA proposal and will send a draft to Laura/Ebe soon for review/collab
+* Crystal and Ying-Hsiang met with WMDE about Wikibase Cloud
+
+## Wikibase Cloud Update
+* Development/engineers let us know our dataset is too big for Cloud. 50,000 entities is the maximum
+* Can we identify a meaninful subset of this size and use Wikibase Cloud in this way? And then post the rest of the transformed data as raw data elsewhere and leave the problem of discovery and manipulation for Phase II?
+* Alternatives? 
+    * Open Knowledge Greece? National Library of Greece?
+
+
 # November 13, 2024
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
