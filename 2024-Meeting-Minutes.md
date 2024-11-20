@@ -1,31 +1,67 @@
-# November 19, 2024
+# November 20, 2024
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Sara, Sita, Cypress, Adam, Laura, Junghae, Doreen, Tynan, Gordon, Ebe, Ying-Hsiang, Jian, Sofia**<br>
+**Absent: Penny**<br>
+**Time: Doreen**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* SWIB is soon: it's not too late to register!
+* SWIB is soon: it's not too late to register! 
+    * [Crystal, Junghae, & Cypress](https://forum.swib.org/t/marc21-bibliographic-to-lrm-rda-rdf-mapping-and-conversion-project/122) and [Sofia](https://forum.swib.org/t/it-is-not-all-greek-anymore-use-of-lod-to-increase-the-interoperability-of-data-created-by-the-national-library-of-greece/120) are presenting
+    * [SWIB24 programme overview](https://forum.swib.org/t/swib24-programme-overview/147)
 * Crystal and Sofia met about the IFLA proposal and will send a draft to Laura/Ebe soon for review/collab
-* Crystal and Ying-Hsiang met with WMDE about Wikibase Cloud
+* Crystal and Ying-Hsiang met with WMDE about [Wikibase Cloud](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#wikibase-cloud-update-20)
 * Sara has brought our project milestones and issues up to date for tracking our progress on Phase I. Thank you Sara! As a reminder: Please check your [assigned issues](https://github.com/issues/assigned) and make sure that 1) the issue is still open and relevant 2) the status reflects the current progress and 3) the assigned team member(s) is correct
+* December meeting move
+    * Wednesday December 18 meeting moved to Tuesday December 17
+    * Crystal will be out of town but still wanted to have the meeting that week. We could try to reschedule to a different time on Tuesday, or cancel the meeting entirely (not ideal)
+* Sita question re: [046](https://docs.google.com/spreadsheets/d/1pSuSUcAIZ46f_tDtC7l30xX9etbPWtfHGWCU3UEWAkg/edit?gid=1099266674#gid=1099266674)
+    * Is it ok to enter [datatype](https://www.rdaregistry.info/Elements/m/datatype/#P30278) or [object](https://www.rdaregistry.info/Elements/m/object/#P30273) links into the "RDA Registry URI" column or must be [curie](http://rdaregistry.info/Elements/w/P10330) (as others are using)?
+    * Ok to leave datatype and object links, already being used in transform
 
-## Question about attribute table (20) - Sofia
+## Question about [attribute table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1796318524#gid=1796318524) (20) - Sofia
+* Decided to merge lines 17, 18, 19 into line 20 and note If only $k, $n, or $p exists, proceed with mapping
+* Lines 21, 22, and 29 are mapping to expression. Since only minting works in phase 1, delete and leave for consideration in phase 2 where mint expressions
+* Decided to delete line 24. Since won't be clear if title is a musical title, it will be difficult to know whether it will have a thematic index number. Has to be part of the authorized access point and not mapped separately.
+    * The Music Library Association has a list of [thematic indexes](https://cmc.wp.musiclibraryassoc.org/thematic-indexes-used-in-library-of-congress-naco-authority-files/). Could evaluate integrating a look up for phase 2, though still would run into issue of how to select the property if don't know whether the title is a musical title.
+* Line 26 - if 4-digit year in parentheses used as a qualifier
+* Line 30 - delete. Need Cate to explain when $s is used in music
+* Line 31 - do not map to attribute; will map to the heading be part of authorized access point. Ebe is investigating as part of 88x; check in with her if she's found anything relevant next meeting
+    * In RDA glossary: numbering within series, see: numbering within sequence 
+    * manifestation attribute - i.e., there's nowhere to put in, therefore delete
+    * Definition: A nomen that is a designation that is assigned to a manifestation to identify its position in a sequence of individual parts of a larger manifestation or parts or issues of a larger work.
+Numbering may include dates or other timespans, alphanumeric or other characters, and an accompanying caption.
 
 ## Wikibase Cloud Update (20)
+* [Agenda and Notes](https://docs.google.com/document/d/1KHdh5f0cSpz2_smXMOHwv4b1_8ObVgIMVsK9BxUdqk8/edit?tab=t.0#heading=h.yvp6b8v7r195)
+* Extension support is not going to be possible - not by design for individuals, and proposing an extension for all users is unlikely to be approved unless extension is designed for general purpose
+* Alternative of writing a script to get the properties will take time but is still possible
 * Development/engineers let us know our dataset is too big for Cloud. 50,000 entities is the maximum
-* Can we identify a meaninful subset of this size and use Wikibase Cloud in this way? And then post the rest of the transformed data as raw data elsewhere and leave the problem of discovery and manipulation for Phase II?
+    * Laura noted that 50,000 entities doesn't mean 50,000 records
+* Can we identify a meaningful subset of this size and use Wikibase Cloud in this way? And then post the rest of the transformed data as raw data elsewhere and leave the problem of discovery and manipulation for Phase II?
+    * Divide data into subset - perhaps by year and use that for testing and creating prototype?
+    * Ebe highlighted the question of what are we hoping the outcome is based on showing people? Just to show as an example on Wikibase Cloud and then libraries will have to decide what they want to do, or as a dataset to be used more broadly
+    * Laura noted that in Alma there is a tag for BIBFRAME, and maybe something similar could be done for RDF; this is unlikely to be accomplished in phase 1 and would require working with ExLibris vendor and only available to their users, which doesn't align with open data
 * Alternatives? 
     * Open Knowledge Greece? National Library of Greece?
+    * Sofia will bring up with National Library of Greece next week, though probably don't have capacity to hold TBs of data
 
 ## Phase I Timeline (20)
 * Work Phase/Sprint = December 20
 * Publication = sometime after, realistically. January/February 2025
 * Concurrently with publication, outlining and justification white paper for Phase II
+* We are currently 52% finished with the issues in [Phase I of BSR](https://github.com/uwlib-cams/MARC2RDA/milestone/6)
+    * Please reach out to Crystal (and/or Sara) if you have capacity to take issues to help us move more to Done and aren't sure where to help!
+* There are 140+ issues tagged for (unconfirmed) [Phase II of BSR](https://github.com/uwlib-cams/MARC2RDA/milestone/10) until full mapping of BSR is complete
+* Current breakdown of issue status for the December 20 date:<br>
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7eaf5ac6-0773-4aff-ba1b-874ac94fb170"><br>
+* Same breakdown with grouping by issues labels:<br>
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/3b432d8f-be30-456d-9960-4a93f644ac21"><br>
+
+
 
 ## Wrap-up (5)
 ### Action items
