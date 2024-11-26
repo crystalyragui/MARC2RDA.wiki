@@ -10,7 +10,7 @@
 
 ## Updates (10)
 
-## Nomens! (30)
+## Nomens! (15)
 * RDA minimum description of a nomen requires the inverse property
 * A Nomen is an appellation of one and only one entity, we must mint unique IRIs, no de-duplication.
 
