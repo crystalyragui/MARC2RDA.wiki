@@ -164,11 +164,22 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 ### II.C.1 $0's and $1's for RDA Entities
 
-**II.C.1.a** We will record an external IRI in a subfield $1 from a headings field as the object of a triple with a relationship property. _2024-07-03_
+**II.C.1.a** We will use a developed list of approved sources for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform.
+* When $1 is approved: $1 value is used as the entity IRI
+* When $1 is unapproved or not present: an IRI is minted for the entity
+     * When $1 is present: it is stringified as an identifier for the entity
+* When $2 is present: a nomen is minted for the access point with the scheme of nomen from $2
+     * When $2 is approved: the access point is authorized (AAP)
+     * When $2 is unapproved: the access point is not authorized (AP)
+* When $2 is not present: The access point is not authorized (AP) and is a string value with a datatype property _2024-11-13_
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.i._** We will not make statements about the IRI in subfield $1 except for adding an authorized access point triple with the heading as the object. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted, we will make statements about the nomen that include the nomen string and the scheme/source of the nomen. _2024-07-03_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.i._** We will not make statements about the IRI in subfield $1 except for adding an access point triple and any identifiers stringified from $0 or $1 values. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted, we will make statements about the nomen that include the nomen string and the scheme/source of the nomen. _2024-07-03, 2024-11-06_
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.ii._** We will develop a preference list of subfield $1 sources if the field contains multiple $1 values. _2024-07-03_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.ii._** When the field contains multiple $1 values, we will accept the first approved value provided. _2024-11-06_
+
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iii._** In phase 1, we will recognized and process $0 values as $1 values for RDA Entities only when they are FAST identifiers that can be transformed into RWO IRIs. _2024-11-27_
+
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iii._** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity. _2024-11-13_
 
 ### II.C.2 $0's and $1's for 3XX fields
 
