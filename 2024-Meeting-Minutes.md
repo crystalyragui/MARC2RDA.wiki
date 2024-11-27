@@ -1,5 +1,5 @@
 # November 27, 2024
-**[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
@@ -10,9 +10,13 @@
 
 ## Updates (10)
 
+## Wikibase (20)
+
 ## Nomens! (15)
 * RDA minimum description of a nomen requires the inverse property
 * A Nomen is an appellation of one and only one entity, we must mint unique IRIs, no de-duplication.
+
+## Aggregates (Deborah) (30)
 
 ## Wrap-up (5)
 ### Action items
