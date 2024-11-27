@@ -18,8 +18,12 @@
 
 ## Aggregates (Deborah) (30)
 
+## 246 $5 (10)
+
 ## Wrap-up (5)
 ### Action items
+* Anyone willing to map 758? Gordon has done a lot of the intellectual work, but we need someone to fill out the Google Sheet. 
+
 ### Backburner
 
 # November 20, 2024
