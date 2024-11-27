@@ -1,10 +1,10 @@
 # November 27, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Crystal, Cypress, Junghae, Sara, Adam, Jian, Sita, Doreen, Gordon, Tynan, Ying-Hsiang, Ebe**<br>
+**Absent: Penny**<br>
+**Time: Ying-Hsiang**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,22 +12,63 @@
 * SWIB happened, look out for recordings!
 * IFLA proposal is due very soon
 * Sofia is looking into Wikibase hosting solutions at OKG/NLG
+* Penny is travelling for the holidays! She'll be back in a few weeks. 
 
 ## Wikibase (20)
+* Wikibase cloud cannot host the amount of data we want to produce
+* Want to divide data into a subset on Wikibase Cloud for demonstration, and keep the rest of the data in a downloadable file for phase 1
+* OR find a host for a Wikibase Suite that can hold more data
+* Sofia is checking with OKG/NLG about Wikibase hosting
+* Laura - In Alma, catalogers can see MARC records as BIBFRAME in the BIBFRAME tab, can we think about how we could set up the transform output to work in a similar way? 
+     * Likely not in scope, not what Crystal was thinking to provide Alma. Don't want to provide extra furnishings/free work for Alma.
+     * Ebe - we need to take caution in going with a company, we want this open source. We are also trying to create linked open data - triples - not just another record to display. 
+     * Crystal - we can offer them what we have, not work with them to develop anything proprietary. 
 
 ## Nomens! (15)
 * RDA minimum description of a nomen requires the inverse property
+    * Gordon confirms we should be doing this. 
+    * Other inverse properties can be added in post-processing if people would like to, to avoid not generating unnecessary properties 
 * A Nomen is an appellation of one and only one entity, we must mint unique IRIs, no de-duplication.
 
 ## Aggregates (Deborah) (30)
+* How's the coding going?
+    * Tynan - coding patterns has been slow, but he is working away on it. Meeting with Cypress next week. Still learning XSLT logic. 
+    * Deborah - want to confirm that new code testing is pattern by pattern, not iterative.
+    * Tynan will re-check code with this knowledge
+    * Cypress - code for checking aggregates is written and implemented. Just pattern writing and testing is left. 
+    * May not be done by the 20th
+* Can stop reviewing files in review section, can refine at a later date
+* Using collection terms in subject headings - Deborah has been able to narrow it down considerably into something more dependable.
+* Augmentations - are we including these in the first pass?
+    * Difference is that 7XX agents will need to be mapped as contributors to aggregate not based on any relator terms
+    * Subject headings may be about the aggregating work
+    * Treating it as a single expression, subject headings may be wrongly applied to the main work
+
+## Sidebar: Phase 1 and 2
+* Can we meet our deadline? (remember our deadlines are set by us)
+* What will phase 2 look like? Who would want to work on phase 2?
+* Does looking at the output factor in to our timeline? 
+* Transformation will take time, both coding and running it. 
+    * What data are we runninng through it? What size? 
+    * LC? University of Washington? National Bibliography of New Zealand?
 
 ## 246 $5 (10)
+* Deborah has examples
+    * Binder's titles - yes, these are item specific
+    * Spine titles - why is there a $5 here? Maybe it was re-bound, maybe an error. 
+
+* Should be variant title of item for $5 
+* Additionally, a note on item with $i and title
+* Laura will take another look and work on this (after holidays)
 
 ## Wrap-up (5)
 ### Action items
-* Anyone willing to map 758? Gordon has done a lot of the intellectual work, but we need someone to fill out the Google Sheet. 
+* Anyone willing to map 758? Gordon has done a lot of the intellectual work, but we need someone to fill out the Google Sheet.
+    * Ebe will! 
+* Meeting to discuss phase 1 and phase 2.
 
 ### Backburner
+* Discuss augmentations next week (and asynchronously)
 
 # November 20, 2024
 **[See time zone conversion: Remember: several of us have just experienced daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
