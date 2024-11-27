@@ -8,7 +8,7 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates (10)
+## Updates (5)
 * SWIB happened, look out for recordings!
 * IFLA proposal is due very soon
 * Sofia is looking into Wikibase hosting solutions at OKG/NLG
