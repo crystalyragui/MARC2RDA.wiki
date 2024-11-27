@@ -164,7 +164,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 ### II.C.1 $0's and $1's for RDA Entities
 
-**II.C.1.a** We will use a developed list of approved sources for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform.
+**II.C.1.a** We will use a developed list of approved sources for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)). 
 * When $1 is approved: $1 value is used as the entity IRI
 * When $1 is unapproved or not present: an IRI is minted for the entity
      * When $1 is present: it is stringified as an identifier for the entity
