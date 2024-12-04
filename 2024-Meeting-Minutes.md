@@ -1,10 +1,10 @@
 # December 4, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Crystal, Cypress, Junghae, Sara, Adam, Jian, Sita, Doreen, Gordon, Tynan, Ying-Hsiang, Ebe**<br>
+**Absent: Penny**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -30,7 +30,9 @@
 
 ## Wrap-up (5)
 ### Action items
-
+* Finish assigning issues in BSR.
+* Continue augmentation discussion.
+* Obsolete issues might need new milestone. 
 ### Backburner
 
 # November 27, 2024
