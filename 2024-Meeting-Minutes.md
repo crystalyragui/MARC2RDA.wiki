@@ -1,3 +1,38 @@
+# December 4, 2024
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+* IFLA proposal submitted; we should hear back by next meeting
+* [Strategy meeting notes](https://docs.google.com/document/d/1omyjB6s4oqeBtAgQyGuvcjTHdc8-0wIP8XF6KQ-cPZM/edit?usp=sharing): 
+
+    * Output data: most recent LC dataset we can get our hands on, plus UW-authored data for recentness as an additional file. Other layers? NLNZ? NLG? Is this Phase II? Wikibase will hold a very small subset of probably-UW data given time constraints and the fact that it is a showcase only. Decided to discuss details once the mapping and transformation work is behind us.
+    * Transformation will output data in several files to make it easier to download, separated by entity type
+    * Adjusted phase timelines
+    * Did not get to Phase II planning, but we do have the go-ahead to plan a phase II
+
+## Revised Project Timeline and Review of Deliverables (25)
+* Timeline: Phase I: March 3, 2021 - February 28, 2025 (?)
+    * Lots of unassigned unmapped BSR things
+* Post-Phase I Close-out: March 1, 2025 - July 31, 2025
+* Phase II: August 1, 2025 - July 31, 2027
+* Deliverables still require some work: review notes from strategy meeting and gauge interest from group and feasibility of timeline
+
+## Outstanding BSR Tasks: What do we attempt to do, who will do it, and what do we push to Phase II? (25)
+
+## Augmentations (25)
+
+## Wrap-up (5)
+### Action items
+
+### Backburner
+
 # November 27, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
