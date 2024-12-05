@@ -1,8 +1,8 @@
 # December 4, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Deborah, Crystal, Cypress, Junghae, Sara, Adam, Jian, Sita, Doreen, Gordon, Tynan, Ying-Hsiang, Ebe**<br>
-**Absent: Penny**<br>
+**Present: Deborah, Crystal, Cypress, Junghae, Sara, Adam, Sita, Doreen, Gordon, Tynan, Ying-Hsiang, Ebe, Laura**<br>
+**Absent: Penny, Sofia, Jian**<br>
 **Time: Sara**<br>
 **Notes: Doreen**<br>
 
@@ -31,7 +31,7 @@
 * Tags are moved to Phase II because they are diachronic work, including 222 and 210. 
 * Obsolete Tags - Ebe: Do we need mapping for that in case they are in old record? Crystal: Move to the very end (maybe Phase 4) if we still have the energy. 
 * Obsolete tags need new milestone. 
-* 841, 844, xsw, 853, 854, 855 are all related to holdings format. There is currently no milestone for that. 
+* 841, 844, 852, 853, 854, 855 are all related to holdings format. There is currently no milestone for that. 
 * Ebe will look at 587. 
 * 883 - New field for data provenance (mostly used by German cataloging community), moved to Phase II. 
 * 886 - related to interMARC, moved to CSR
