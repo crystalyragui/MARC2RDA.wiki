@@ -13,9 +13,11 @@
 * [Strategy meeting notes](https://docs.google.com/document/d/1omyjB6s4oqeBtAgQyGuvcjTHdc8-0wIP8XF6KQ-cPZM/edit?usp=sharing): 
 
     * Output data: most recent LC dataset we can get our hands on, plus UW-authored data for recentness as an additional file. Other layers? NLNZ? NLG? Is this Phase II? Wikibase will hold a very small subset of probably-UW data given time constraints and the fact that it is a showcase only. Decided to discuss details once the mapping and transformation work is behind us.
+    * Ebe: Why do we use LC data? Crystal: Because it is inpublic domain and many libraries  use their data as base data.
     * Transformation will output data in several files to make it easier to download, separated by entity type
-    * Adjusted phase timelines
+    * Adjusted phase timelines. Post-Phase I has a long time becausewe have a significant  amount of work to do, including  creating the accompanying documentation, etc. 
     * Did not get to Phase II planning, but we do have the go-ahead to plan a phase II
+    * See document for details on who is assigned to what. 
 
 ## Revised Project Timeline and Review of Deliverables (25)
 * Timeline: Phase I: March 3, 2021 - February 28, 2025 (?)
@@ -25,14 +27,30 @@
 * Deliverables still require some work: review notes from strategy meeting and gauge interest from group and feasibility of timeline
 
 ## Outstanding BSR Tasks: What do we attempt to do, who will do it, and what do we push to Phase II? (25)
+* 1xx issue is redundant and deleted/closed. 
+* Tags are moved to Phase II because they are diachronic work, including 222 and 210. 
+* Obsolete Tags - Ebe: Do we need mapping for that in case they are in old record? Crystal: Move to the very end (maybe Phase 4) if we still have the energy. 
+* Obsolete tags need new milestone. 
+* 841, 844, xsw, 853, 854, 855 are all related to holdings format. There is currently no milestone for that. 
+* Ebe will look at 587. 
+* 883 - New field for data provenance (mostly used by German cataloging community), moved to Phase II. 
+* 886 - related to interMARC, moved to CSR
+* 780, 785, 787 are all linking field entry. Ebe will take a look at them. 
+* 355 - Might be important to military libraries. Ebe will take a look at it. 
+* 720 - Deborah: it is a nightmare. Laura will take a look at it. 
+* Assigning work is not finished. Keep doing it next week. 
 
 ## Augmentations (25)
+* In response to Deborah's work on augmentations, Crystal - this introduces more complexity to the transformation late in the game with Cypress leaving. 
+* Cypress - they can be implemented but needs more time, experiment, and experience. 
+* Alternative solution: Add category of manifestation, augmentation manifestation, augmented work. Cypress can do that. 
+* Need more discussion on augmentation next week. 
 
 ## Wrap-up (5)
 ### Action items
-* Finish assigning issues in BSR.
+* Continue assigning issues in BSR.
 * Continue augmentation discussion.
-* Obsolete issues might need new milestone. 
+* Obsolete tags might need new milestone. 
 ### Backburner
 
 # November 27, 2024
