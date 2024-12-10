@@ -386,6 +386,10 @@ When the relationship between an Agent and a WEMI Entity cannot be determined fr
 
 MARC records are using Original RDA, so we will map Original RDA Labels that have changed or become deprecated alongside our mapping of Official RDA labels. _2024-06-28_
 
+## II.P 656, 657, 658
+
+### II.P.1 We will map to note on work. See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
+
 # III. Workflow
 
 ## III.A GitHub
