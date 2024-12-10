@@ -396,9 +396,9 @@ See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-
 
 ### II.Q.1 800 series added entry--personal name
 
-Treat the same as 1xx and 7xx; they're like 7xx except with presence of numbering at the end
-See [2024-10-30 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5)
-See related [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/16).
+Treat the same as 1xx and 7xx; they're like 7xx except with presence of numbering at the end.
+See [2024-10-30 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5).
+See related [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/16). _2024-10-30_
 
 ### II.Q.2 841-88X
 
