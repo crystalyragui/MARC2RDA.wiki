@@ -392,6 +392,11 @@ MARC records are using Original RDA, so we will map Original RDA Labels that hav
 
 For square brackets, decided to only strip surrounding brackets and [sic]. Strip ending punctuation for 245. See [2024-10-9 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5). _2024-10-9_
 
+### II.P.2 $n $p $s
+
+$n, $p, and $s following $b other title information should be part of the title proper not other title information.
+See [2024-10-9 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30). _2024-10-9_
+
 ## II.Q 656, 657, 658
 
 ### II.Q.1 We will map to note on work. 
