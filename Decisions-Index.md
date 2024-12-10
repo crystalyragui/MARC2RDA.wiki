@@ -392,6 +392,12 @@ MARC records are using Original RDA, so we will map Original RDA Labels that hav
 
 See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
 
+## II.Q 8XX
+
+### II.Q.1 841-88X
+
+Everything after 83X we will not complete. Exceptions are: 843, 856, 857, 880, 881 (stay in Phase I) and 883, 886 (stay in Phase II). See [2024-12-4 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#outstanding-bsr-tasks-what-do-we-attempt-to-do-who-will-do-it-and-what-do-we-push-to-phase-ii-25). _2024-12-4_
+
 # III. Workflow
 
 ## III.A GitHub
