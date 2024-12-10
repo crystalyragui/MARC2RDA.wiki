@@ -388,7 +388,9 @@ MARC records are using Original RDA, so we will map Original RDA Labels that hav
 
 ## II.P 656, 657, 658
 
-### II.P.1 We will map to note on work. See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
+### II.P.1 We will map to note on work. 
+
+See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
 
 # III. Workflow
 
