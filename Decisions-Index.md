@@ -386,21 +386,27 @@ When the relationship between an Agent and a WEMI Entity cannot be determined fr
 
 MARC records are using Original RDA, so we will map Original RDA Labels that have changed or become deprecated alongside our mapping of Official RDA labels. _2024-06-28_
 
-## II.P 656, 657, 658
+## II.P 245
 
-### II.P.1 We will map to note on work. 
+### II.P.1 Punctuation
+
+For square brackets, decided to only strip surrounding brackets and [sic]. Strip ending punctuation for 245. See [2024-10-9 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5). _2024-10-9_
+
+## II.Q 656, 657, 658
+
+### II.Q.1 We will map to note on work. 
 
 See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
 
-## II.Q 8XX
+## II.R 8XX
 
-### II.Q.1 800 series added entry--personal name
+### II.R.1 800 series added entry--personal name
 
 Treat the same as 1xx and 7xx; they're like 7xx except with presence of numbering at the end.
 See [2024-10-30 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5).
 See related [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/16). _2024-10-30_
 
-### II.Q.2 841-88X
+### II.R.2 841-88X
 
 Everything after 83X we will not complete. Exceptions are: 843, 856, 857, 880, 881 (stay in Phase I) and 883, 886 (stay in Phase II). See [2024-12-4 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#outstanding-bsr-tasks-what-do-we-attempt-to-do-who-will-do-it-and-what-do-we-push-to-phase-ii-25). _2024-12-4_
 
