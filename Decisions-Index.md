@@ -401,7 +401,7 @@ See [2024-10-9 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-M
 
 ## II.Q 264 $c Dates
 
-Use date in 008 as publication date, if it has one. If we can’t get a date from a more reliable field, pick the 1st date in 264 $c.
+Use date in 008 as publication date, if it has one. If we can’t get a date from a more reliable field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15) _2024-8-7_
 
 ## II.R 656, 657, 658
 
