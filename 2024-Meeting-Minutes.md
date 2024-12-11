@@ -1,3 +1,30 @@
+# December 11, 2024
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Cypress is not leaving! We will have more information about her start date for a temporary staff UW position soon. Thank you for sticking around, Cypress :)
+* IFLA should be getting back to us today
+* More publication? Update messaging on new timeline?
+* Penny's work on the project is finished, she is heading to UC Davis to start a new job :) Congrats, Penny!
+
+## Outstanding BSR Tasks: What do we attempt to do, who will do it, and what do we push to Phase II? (30)
+
+## Augmentations - Deborah (35)
+
+## Wrap-up (5)
+### Action items
+* Continue assigning issues in BSR.
+* Continue augmentation discussion.
+* Obsolete tags might need new milestone. 
+### Backburner
+
+
 # December 4, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
