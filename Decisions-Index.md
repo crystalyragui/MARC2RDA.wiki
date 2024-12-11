@@ -404,23 +404,27 @@ See [2024-10-9 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-M
 
 ## II.Q 264 $c Dates
 
-Use date in 008 as publication date, if it has one. If we can’t get a date from a more reliable field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15) _2024-8-7_
+Use date in 008 as publication date, if it has one. If we can’t get a date from a more reliable field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15). _2024-8-7_
 
-## II.R 656, 657, 658
+## II.R 3XX with $3 Present
 
-### II.R.1 We will map to note on work. 
+The 3XX fields that map to a manifestation property (34Xs, 337, 338), $3 can be mapped to a note that states something like "[value] applies to: [$3]". See [2024-7-10 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#3xx-with-3-present-25). _2024-7-10_
+
+## II.S 656, 657, 658
+
+### II.S.1 We will map to note on work. 
 
 See [2024-10-23 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision. _2024-10-23_
 
-## II.S 8XX
+## II.T 8XX
 
-### II.S.1 800 series added entry--personal name
+### II.T.1 800 series added entry--personal name
 
 Treat the same as 1xx and 7xx; they're like 7xx except with presence of numbering at the end.
 See [2024-10-30 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5).
 See related [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/16). _2024-10-30_
 
-### II.S.2 841-88X
+### II.T.2 841-88X
 
 Everything after 83X we will not complete. Exceptions are: 843, 856, 857, 880, 881 (stay in Phase I) and 883, 886 (stay in Phase II). See [2024-12-4 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#outstanding-bsr-tasks-what-do-we-attempt-to-do-who-will-do-it-and-what-do-we-push-to-phase-ii-25). _2024-12-4_
 
