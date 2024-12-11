@@ -1,27 +1,67 @@
 # December 11, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Deborah, Cypress, Adam, Ying-Hsiang, Ebe, Gordon, Tynan, Sofia, Junghae, Sita, Jian, Doreen, Laura, Sara**<br>
+**Absent: Penny**<br>
+**Time: Ebe**<br>
+**Notes: Sara**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Cypress is not leaving! We will have more information about her start date for a temporary staff UW position soon. Thank you for sticking around, Cypress :)
 * IFLA should be getting back to us today
+     * Received ~24 proposals, and mostly in technical, so it is competitive. Some may be lightning talks.
 * More publication? Update messaging on new timeline?
+     * Think about ways to share results
+     * Crystal: RSC working group update?
+     * Ebe: code4lib article describing phase 1? Reuse what have already put together for SWIB, etc.? Yes.
+     * Deborah: Project plan needs updating. Deborah has started, but hard to find all decisions. Likely spread across everyone's memory. Can be used for reviewing to cross-reference what decided.
 * Penny's work on the project is finished, she is heading to UC Davis to start a new job :) Congrats, Penny!
 
 ## Outstanding BSR Tasks: What do we attempt to do, who will do it, and what do we push to Phase II? (30)
+* 042 - authentication code; can't be mapped to RDA unless start to map whole of RDA output that comes from MARC record. Part of BSR and part of minimum requirements; we use to identify PCC records. Laura work with Ebe to discuss, in New Year. Move to asynchronous issue discussion.
+* Appendix J / $7 - Ebe will take a look and confirm anything related to provenance needed
+* 775, 776, 760, 762 - 76x-78x discussion needed to discuss how to handle; in the meantime, assign to Ebe to review with series/other 78x is reviewing
+* 751 - Sita will take. Germans mostly use
+* 400, 411 - obsolete, Ebe will look at; 440 is done
+* 388 - Laura will review, work along with 045
+* 386 - not in current BSR, move to Phase II. Doesn't likely map; In the past UW mapped to local element in Sinopia, extension to BIBFRAME. Go in as a concept? It could, but there's no relationship in RDA.
+* 377 - will not be completed (information is already coded in other places)
+* 370 - not in BSR, move to Phase II. Defined as both expression and work information
+* 365, 366 - not in BSR; 363, 310, 321 - diachronic. All move to Phase II
+* 341, 345, 348 - not in BSR, move to Phase II. Junghae: 348 $a $c are pcc core elements.
+* 270 - move to Phase II
+* 263 (CIP) - if no 264 then map 263; but may not published around those dates, may also indicate that title changed or incomplete data. Should be looked at and thought about - Cypress will take
+* 261, 262 - obsolete, pre-AACR; not in BSR, move to Phase II
+* 251, 254, 256, 258 - not in BSR, move to Phase II
+* 242, 242, 247 - not in BSR, move to Phase II
+* 091 - local, obsolete in MARC, will not be completed
+* 061, 071, 072 - not in BSR, move to Phase II; would map to subject
+* 066 - will be present in millions of records; not in BSR, will not be completed/not applicable
+* 040 - Ebe will take to review along with data provenance
+* 441 - Ebe will review with other series statements
 
 ## Augmentations - Deborah (35)
+* Work is made up of aggregate work and primary work (augmented work)
+* 1XX + 245 identifies primary/augmented work. Some other fields (e.g., subject headings) are better to apply to aggregate work
+* Create aggregate work in addition to primary work and assign all subject headings to that. Users will first get to manifested work, then work their way up to primary work if need to find it or more
+* Needs documenting for project plan
+* Deborah is working on list of fields that apply to aggregating work rather than primary work
+* Cypress: won't be a problem to transform; will be similar in the transform to how reproductions handle minting of entities 
+
+## 1XX/7XX - Cypress
+* Jian is mostly done with 1xx, still working on 7XX
 
 ## Wrap-up (5)
+* Next week's meeting is moved to Tuesday, December 17, 10am PST / 1pm EST / 6pm GMT / 7pm CET / 8pm EET / Wed., Dec. 18, 7am NZDR 
+* No meeting on Christmas Day or New Year's Day PST.
+
 ### Action items
 * Continue assigning issues in BSR.
-* Continue augmentation discussion.
-* Obsolete tags might need new milestone. 
+* Reassign Penny's open issues.
+* Project plan review and update in meeting. 
+* Review issues with status:'Almost done - waiting for decision' in meeting
+
 ### Backburner
 
 
