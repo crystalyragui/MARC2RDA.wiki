@@ -144,6 +144,8 @@ Not mapped unless unique (code not redefined, for instance) and believed to be u
 
 **II.B.1.** We will map 500 notes as ["has note on manifestation"](http://rdaregistry.info/Elements/m/P30137) for now, with status "?". Revisit later. _2022-03-23_
 
+**I.B.1.a. 535**: Note on manifestation: note with boilerplate describing what the field and subfields mean in context of indicators. -Meeting choice, _2023-12-13_ See [issue discussion](https://github.com/uwlib-cams/MARC2RDA/issues/209) and [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#december-13-2023)
+
 **II.B.2.** When subfields are collated into one unstructured description, we will separate subfields with a '; ' _2024-07-02_
 
 **II.B.3** When a field or subfield is private, the field or subfield is reified as a metadata work with category of work "private" _2024-07-23_
