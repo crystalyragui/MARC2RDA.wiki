@@ -282,6 +282,8 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 
 **II.H.1.b** For now, the code will retain all ending punctuation apart from commas for agent access points. When we take a look at output data from the transform, we will be able to see if there are other punctuation we would like to handle differently. _2024-06-12_
 
+**II.H.1.c** We remove periods from subject headings unless the word/abbreviation is part of a list we compile. This will utilize a function and lookup table in the transform. _2024-09-18_
+
 ### II.H.2  Map all valid name subfields from a heading for an Agent entity access point, even if some of those subfields are not typically used _2024-06-12_
 
 ### II.H.3 We will not try to fix data when creating access points, and will just map the data as we find it _2024-06-12_
