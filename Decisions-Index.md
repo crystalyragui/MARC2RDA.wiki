@@ -381,10 +381,13 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 ## II.O WEMI-to-Agent and WEMI-to-WEMI Relationships
 
-### II.O.1 We will default to related agent of manifestation
+### II.O.1 WEMI-to-Agent: We will default to related agent of manifestation
 When the relationship between an Agent and a WEMI Entity cannot be determined from the MARC field and relator subfields, the default will be a relationship with the manifestation. _2024-06-28_
 
-### II.O.2 We will map original RDA labels
+### II.O.2 WEMI-to-WEMI: We will default to related work of manifestation
+When the relationship between a described WEMI and an associated WEMI cannot be determined, the default will be a related work of manifestation. See [2024-7-17 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#july-17-2024). _2024-7-17_
+
+### II.O.3 We will map original RDA labels
 
 MARC records are using Original RDA, so we will map Original RDA Labels that have changed or become deprecated alongside our mapping of Official RDA labels. _2024-06-28_
 
