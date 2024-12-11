@@ -292,7 +292,9 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 
 ### II.I.1. Milestones
 
-**II.I.1.a.** Current milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once we have MVP done]. _2022-07-27_
+**II.I.1.a.** Current milestone: BSR. MVP for Transform has been collapsed into BSR. Mapping Review has been abandoned. Publication has been collapsed into BSR or CSR as appropriate. Priority order for subsequent milestones: Post-Phase I Close-out, CSR [Phase II]. See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/462#issuecomment-2433399837). _2024-10-23_
+
+**II.I.1.b.** Old milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once we have MVP done]. _2022-07-27_
 
 ### II.I.2. Entity Types and Structures
 
