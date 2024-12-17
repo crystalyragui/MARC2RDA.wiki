@@ -15,6 +15,7 @@
     * The subject headings fields are coded, although there may still be some adjustments needed as we continue reviewing output.
     * 100, 110, 111, 700 and 710 mappings are all updated and ready to review. I didn't have time to get to 130, 711, or 730 this week but I can pick that up once I'm back.
     * I just re-ran the random sample dataset through the transform in case you all want to do any review in the next week or so, [which can be found here](https:/github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview/20241213).
+* The [Decision Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) has been updated for meetings post-June 26 - primarily II Mappings section. Let Sara know if you see anything missing. Thoughts on rearranging II Mappings to more closely mirror order of MARC21 Table of Contents?
 ## Task assignment (35)
 * Remaining BSR Tasks
 * Reassign Penny's open issues
