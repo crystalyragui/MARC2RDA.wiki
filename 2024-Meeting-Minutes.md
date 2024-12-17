@@ -1,8 +1,34 @@
+# December 17, 2024
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241217T180000&p1=234&p2=25&p3=304&p4=26&p5=1314&p6=22)
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:Cypress**<br>
+**Time:**<br>
+**Notes:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Updates (10)
+* Our talk was accepted at IFLA!
+* Crystal is on leave starting tomorrow, through January 2
+* No meeting on Christmas Day or New Year's Day PST
+* Project plan review and update in meeting in new year
+* Cypress updates:
+    * The subject headings fields are coded, although there may still be some adjustments needed as we continue reviewing output.
+    * 100, 110, 111, 700 and 710 mappings are all updated and ready to review. I didn't have time to get to 130, 711, or 730 this week but I can pick that up once I'm back.
+    * I just re-ran the random sample dataset through the transform in case you all want to do any review in the next week or so, [which can be found here](https:/github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview/20241213).
+## Task assignment (35)
+* Remaining BSR Tasks
+* Reassign Penny's open issues
+* Review issues with status:'Almost done - waiting for decision'
+## Transformation review (30)
+## Wrap-up (5)
+### Action items
+### Backburner
+
 # December 11, 2024
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20241106T160000&p1=234&p2=304&p3=264&p4=26&p5=25&p6=1314)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Deborah, Cypress, Adam, Ying-Hsiang, Ebe, Gordon, Tynan, Sofia, Junghae, Sita, Jian, Doreen, Laura, Sara**<br>
-**Absent: Penny**<br>
+**Absent:**<br>
 **Time: Ebe**<br>
 **Notes: Sara**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
