@@ -52,7 +52,7 @@
     * Do we need a "reproduced as" relationship? If we mint two manifestations, we can do the inverse of each of them. However, we are running into issues with the size of the graph. So in order to cut down on the amount we need to store, we might not want to create triples out of inverses 
 ## Wrap-up (5)
 ### Action items
-    * Look at the output in our own time; if you notice something conspicuously missing, search the issue and check if the status is ready for transform, this will let you know whether we are just waiting on some work 
+* Look at the output in our own time; if you notice something conspicuously missing, search the issue and check if the status is ready for transform, this will let you know whether we are just waiting on some work 
 ### Backburner
 
 # December 11, 2024
