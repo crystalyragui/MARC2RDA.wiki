@@ -1,28 +1,57 @@
 # December 17, 2024
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20241217T180000&p1=234&p2=25&p3=304&p4=26&p5=1314&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:*Crystal, Ebe, Laura, Doreen, Jian, Sara, Junghae, Tynan, Adam*<br>
 **Absent: Cypress**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:*Ebe*<br>
+**Notes:*Tynan*<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
-* Our talk was accepted at IFLA!
+* Our talk was accepted at IFLA! YAY!
 * Crystal is on leave starting tomorrow, through January 2
 * No meeting on Christmas Day or New Year's Day PST
 * Project plan review and update in meeting in new year
+    * Also reviewing the project plan that Deborah had created 
+    * Would be helpful to know what is still missing 
 * Cypress updates:
     * The subject headings fields are coded, although there may still be some adjustments needed as we continue reviewing output.
     * 100, 110, 111, 700 and 710 mappings are all updated and ready to review. I didn't have time to get to 130, 711, or 730 this week but I can pick that up once I'm back.
     * I just re-ran the random sample dataset through the transform in case you all want to do any review in the next week or so, [which can be found here](https:/github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview/20241213).
 * The [Decision Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) has been updated for meetings post-June 26 - primarily II Mappings section. Let Sara know if you see anything missing. Thoughts on rearranging II Mappings to more closely mirror order of MARC21 Table of Contents?
+    * We discussed whether we should rearrange the decisions index to be in the order that MARC table of contents is (100, 200, 300 etc.) -- decided no, but we can do this before publishing to the world 
 ## Task assignment (35)
 * Remaining BSR Tasks
+    * 035 system control number, may go in identifier for metadata set; provenance for the data would be the MARC record; Assigning to Ebe
+    * 010 - also giving to Ebe
+    * 00-02 - in the leader director, we do not need
+    * 22, 21, 20-23, 20, 44546, 11, 10, 9, 5 -- talk about the record itself, not what the record is describing, we don't map
+    * 18, 17, 8 are in provenance -- also giving to Ebe
+    * 6 - for Laura
+    * 19, 7 - for Ebe
+    * 353 - for Ebe
 * Reassign Penny's open issues
+    * Linking fields for Ebe
+    * 335 - we have to dig this out of the other data that are provided, assigning to Cypress for coding
 * Review issues with status:'Almost done - waiting for decision'
+    * Issue 439 - done
+    * 007 - moving to review in progress
+    * 534 - Laura 
+    * $6 - value of subfield of no use to RDA 
+    * 452 standardizing note punctuation - Sara will document and then close this, moved to in-progress
+    * 534 - update google sheet, move to ready for transform, assigned to Laura, moving back to "in progess"
+    * $0 - can be closed 
+    * 335 - moving to "awaiting review"
+    * 336 - stays, we need to discuss it
+    * 380 form of work - asking Cypress and Laura to check whether this is ready for transform
+    * 382 medium of performance - moved to "awaiting review"; no open questions
 ## Transformation review (30)
+    * $a and $b -- at 1 hr in the video for discussion; result is a problem in the cataloguing, not in the transformation
+    * Subject -- people want this in the display 
+    * 533$e -- extent of manifestation, we would need to write some code that looks for the carriers; we have mapped this to note on manifestation, not to physical description; discussion: we can refine this potentially; decision: in a further phase we can potentially refine this, need to track it as an issue 
+    * Do we need a "reproduced as" relationship? If we mint two manifestations, we can do the inverse of each of them. However, we are running into issues with the size of the graph. So in order to cut down on the amount we need to store, we might not want to create triples out of inverses 
 ## Wrap-up (5)
 ### Action items
+    * Look at the output in our own time; if you notice something conspicuously missing, search the issue and check if the status is ready for transform, this will let you know whether we are just waiting on some work 
 ### Backburner
 
 # December 11, 2024
