@@ -8,7 +8,7 @@
     * Group 2 resources can be treated in Phase II (Phase II pending confirmation)
 * Phase I will not include entity reconciliation or deduplication
 ## Timeline
-* March 3, 2021 - December 20, 2024
+* March 3, 2021 - February 28, 2025
 ## Deliverables
 * An official GitHub release of Marc-to-RDA Mapping Project, Phase 1 resources, featuring:
     * README files at multiple levels of a GitHub release to guide use and interpretation
@@ -30,7 +30,7 @@
 ## Scope
 * Phase I
 ## Timeline
-* January 2, 2025 - February 28, 2025
+* March 1, 2025 - July 31, 2025
 ## Deliverables
 * White paper
 * Grant applications
@@ -46,7 +46,7 @@
     * Process Group 1 resources
     * Process Group 2 resources
 ## Timeline (Tentative)
-* March 1, 2025 - June 30, 2026
+* August 1, 2025 - July 31, 2027
 ## Deliverables (Tentative)
 * Github release of Marc-to-RDA Mapping Project, Phase II resources
 * Transformation output on Wikibase Cloud server
