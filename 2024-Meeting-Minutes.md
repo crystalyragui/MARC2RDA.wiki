@@ -45,6 +45,7 @@
     * 380 form of work - asking Cypress and Laura to check whether this is ready for transform
     * 382 medium of performance - moved to "awaiting review"; no open questions
 ## Transformation review (30)
+* Review notes
     * $a and $b -- at 1 hr in the video for discussion; result is a problem in the cataloguing, not in the transformation
     * Subject -- people want this in the display 
     * 533$e -- extent of manifestation, we would need to write some code that looks for the carriers; we have mapped this to note on manifestation, not to physical description; discussion: we can refine this potentially; decision: in a further phase we can potentially refine this, need to track it as an issue 
