@@ -166,7 +166,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 ### II.C.1 $0's and $1's for RDA Entities
 
-**II.C.1.a** We will use a developed list of approved sources for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true)). 
+**II.C.1.a** We will use a developed list of approved sources for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) - “Approved” refers to [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list, which is used alongside [URIs in MARC](https://urldefense.com/v3/__https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC__;!!K-Hz7m0Vt54!mp419bC4XElozU53dru1CyfR8tB8vmhnMVAwgt6cPJxwm0e9MKB9wXYNSvteNfFg2V_-w_P4jRLRsg$) list). 
 * When $1 is approved: $1 value is used as the entity IRI
 * When $1 is unapproved or not present: an IRI is minted for the entity
      * When $1 is present: it is stringified as an identifier for the entity
@@ -174,6 +174,8 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
      * When $2 is approved: the access point is authorized (AAP)
      * When $2 is unapproved: the access point is not authorized (AP)
 * When $2 is not present: The access point is not authorized (AP) and is a string value with a datatype property _2024-11-13_
+
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.i._** We will not make statements about the IRI in subfield $1 except for adding an access point triple and any identifiers stringified from $0 or $1 values. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted, we will make statements about the nomen that include the nomen string and the scheme/source of the nomen. _2024-07-03, 2024-11-06_
 
@@ -190,6 +192,9 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.2.a.i._** We will recognize and use subfield $0 values as IRIs when they contain 'http'. _2024-07-16_
 
 [See discussion for more details](https://github.com/uwlib-cams/MARC2RDA/discussions/456)
+
+### II.C.3 $0's and $1's for skos:Concepts
+Any $1 value is used, and $0 is used if it is a FAST identifier and can be converted _or_ if it is identified as an IRI (containing http). We do not have an approved list for concepts like we do for RDA Entities.
 
 ## II.D. Properties and IRIs from Outside the RDA Registry
 
