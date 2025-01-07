@@ -181,9 +181,14 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.ii._** When the field contains multiple $1 values, we will accept the first approved value provided. _2024-11-06_
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iii._** In phase 1, we will recognized and process $0 values as $1 values for RDA Entities only when they are FAST identifiers that can be transformed into RWO IRIs. _2024-11-27_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iii._** In phase 1, we will recognize and process $0 values as $1 values for RDA Entities only when they are FAST identifiers that can be transformed into RWO IRIs. _2024-11-27_
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iii._** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity. _2024-11-13_
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iv._** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity. _2024-11-13_
+
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.v. How to mint the IRI_**
+ * Nomens always use opaque IRIs, i.e. are randomly generated.
+ * If an approved source is present, the IRI uses the source and access point to mint the IRI for the entity.
+ * If there is not an approved source, the IRI is an opaque running number.
 
 ### II.C.2 $0's and $1's for 3XX fields
 
