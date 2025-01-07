@@ -27,6 +27,9 @@ Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issu
 
 **I.A.4.d.** Added [table](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators. _2022-04-06_ 
 
+### I.A.5. Finished Spreadsheets
+Mapping Spreadsheets that are finished should move rows with final statuses other than "done" to new sheets in the workbook to reduce redundancy and improve readability. E.g., move deleted rows to a new “Deleted” sheet within the workbook. See [issue](https://github.com/uwlib-cams/MARC2RDA/issues/475). _2024-12-04_
+
 ## I.B. Versioning
 
 ### I.B.1. GitHub Version Control
