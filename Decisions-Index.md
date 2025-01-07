@@ -383,7 +383,9 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 **II.M.4.a.** We will model aggregates according to Official RDA structure, using aggregating works and aggregated expressions, where they can be detected. _2022-07-27_
 
 ## II.N. Identifiers
-### II.N.1. We will consistently mint Nomens for nomen strings for identifiers found in MARC data. _2023-06-07_ 
+### II.N.1. We will consistently mint Nomens for nomen strings for identifiers found in MARC data. See [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#identifiers-strings-or-things-45-minutes). _2023-06-07_ 
+
+**II.N.1.a** Aligned with approach to minting Nomens, if a source is not present the identifier cannot be treated as a minted nomen. See [discussion](https://github.com/uwlib-cams/MARC2RDA/issues/54) and [II.C.1.a](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic1-0s-and-1s-for-rda-entities). _2025-01-04_
 
 ### II.N.2. We will not use outside IRIs to identify these Nomens (although these could be mapped later), or link to these from the Nomens that we create at this time. _2023-06-07_
 
@@ -391,7 +393,11 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 ### II.N.4. Add a status for invalid identifiers (use n/P80168 'status of identification'...) _2023-06-07_
 
-### II.N.5. [II.G.4.b](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for nomens minted for identifiers. Paired 0XX fields are rarely used. _2024-06-25_
+### II.N.5. [II.G.4.b](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for Nomens minted for identifiers. Paired 0XX fields are rarely used. _2024-06-25_
+
+### II.N.6. The default entity for an identifier in a MARC21 record is Manifestation, in the absence of any fields indicating it is assigned to a different entity. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375). _2025-01-02_
+
+### II.N.7. Identifier subfields can be mapped to Nomen provenance properties, aligned with approach for 6xx. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375). _2025-01-02_
 
 ## II.O WEMI-to-Agent and WEMI-to-WEMI Relationships
 
