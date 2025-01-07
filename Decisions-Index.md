@@ -395,7 +395,9 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 ### II.N.5. [II.G.4.b](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for Nomens minted for identifiers. Paired 0XX fields are rarely used. _2024-06-25_
 
-### II.N.6. The default entity for an identifier in a MARC21 record is Manifestation, in the absence of any fields indicating it is assigned to a different entity. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375). _2025-01-02_
+### II.N.6. The control number for a bibliographic description maintained by an agency is treated as an identifier for the manifestation described by the record. 
+
+I.e., the default entity for an identifier in a MARC21 record is Manifestation, in the absence of any fields indicating it is assigned to a different entity. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375) and [issue](https://github.com/uwlib-cams/MARC2RDA/issues/54). _2025-01-02_
 
 ### II.N.7. Identifier subfields can be mapped to Nomen provenance properties, aligned with approach for 6xx. See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/375). _2025-01-02_
 
