@@ -19,12 +19,15 @@
 * Goals: 
     * Deborah: one of the things in the impact should be a description of the entities and their relationships -- this is the main new thing in RDA
     * Sofia: move from record-based cataloging to entity-based cataloging 
-* Impact:
+* Impact discussion
     * How much is a large pool? The available bulk download is from 2019; we can download records 10k at at time 
     * Laura: we can talk to Jeff at OCLC; where would we host the records -- National Library of Greece Wiki? 
         * Would give us a better picture to give people than just using LC's record; could also discover things about the transformation
         * Decision: add this to a discussion for next week 
         * Sofia: wikibase database has size limits, asking how to make the storage bigger
+    * Are we reducing dependency on vendor systems? 
+        * Laura: in order to demonstrate this reduced dependency, we have to use it in a system that is not a vendor system and provide library services off of it
+        * Rephrase to reinforce commitment to open-scholarship 
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
