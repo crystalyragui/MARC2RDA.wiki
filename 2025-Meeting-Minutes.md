@@ -12,6 +12,7 @@
 * We now have Cypress full time (not all on M2R, but more than before)
 * Crystal will miss the last meeting in January
 ## Project Plan Review and Update
+### [Project Overview](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing)
 ## Transformation Review (if time)
 ## Wrap-up (5)
 ### Action items
