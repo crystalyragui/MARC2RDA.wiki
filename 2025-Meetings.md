@@ -1,0 +1,18 @@
+# January 8, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Updates (10)
+* Ying-Hsiang cycling off project, arranging handoffs soon. Thank you for your incredible contributions, Ying-Hsiang!
+* Doreen is primarily working Fridays and in the mornings during the rest of the week now, and 15 hours per week rather than 19.5 this quarter
+* We now have Cypress full time (not all on M2R, but more than before)
+* Crystal will miss the last meeting in January
+## Project Plan Review and Update
+## Transformation Review (if time)
+## Wrap-up (5)
+### Action items
+### Backburner
