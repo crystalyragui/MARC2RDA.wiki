@@ -3,8 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Notes: Tynan**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Ying-Hsiang cycling off project, arranging handoffs soon. Thank you for your incredible contributions, Ying-Hsiang!
@@ -13,6 +12,8 @@
 * Crystal will miss the last meeting in January
 ## Project Plan Review and Update
 ### [Project Overview](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing)
+### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
 ## Wrap-up (5)
 ### Action items
