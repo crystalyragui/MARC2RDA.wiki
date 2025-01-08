@@ -50,6 +50,7 @@
         * You can have diachronic works that fall into a BSR (multipart monos/series)
         * Removing machine-readable mapping -- we don't have the capacity for that right now 
     * BSR
+    * Guidelines for pre and post processing -- part of our documentation in phase II, we have python scripts to serialize  
 * Timeline
     * Close-out is June-August of 2025
     * Start Phase II in August 
@@ -59,7 +60,7 @@
         * Transform code by April 30, 2025
         * Output review by May 30, 2025
     * This means starting phase II in September 
-    
+* Deliverables
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
