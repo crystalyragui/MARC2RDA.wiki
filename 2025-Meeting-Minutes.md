@@ -29,6 +29,8 @@
         * Laura: in order to demonstrate this reduced dependency, we have to use it in a system that is not a vendor system and provide library services off of it
         * Rephrase to reinforce commitment to open-scholarship 
         * Laura: main impact is to demonstrate that RDA can be implemented using RDF directly; there is a path for adopting it for libraries that have a large legacy store of MARC data
+        * Ebe: if someone doesn't want to use RDF, but wants to use something else -- should we be specific about the type of encoding? 
+        * Decision: we don't want to promise that we can help people encode another way 
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
