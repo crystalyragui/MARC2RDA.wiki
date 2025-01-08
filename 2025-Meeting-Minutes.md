@@ -45,6 +45,7 @@
 * Phase II 
     * Collection records
         * What will we do with collections? We are pulling them out of phase I; what does RDA need for collections? 
+    * Item-level mappings -- not part of phase I, will be part of phase II
     * CSR 
         * You can have diachronic works that fall into a BSR (multipart monos/series)
         * Removing machine-readable mapping -- we don't have the capacity for that right now 
