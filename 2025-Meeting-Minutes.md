@@ -15,7 +15,6 @@
 ### [Project Overview](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing)
 * Problem statement: adding a need to mention differing and non-interoperable ontologies
 * Goals: 
-* Impact:
     * Deborah: one of the things in the impact should be a description of the entities and their relationships -- this is the main new thing in RDA
     * Sofia: move from record-based cataloging to entity-based cataloging 
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
