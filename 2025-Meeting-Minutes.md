@@ -35,13 +35,15 @@
     * Java extension is not in phase I anymore
         * Instead for phase I we have moved on to having pre-approved iri sources
     * Ying-Hsiang, send documentation to Cypress and Tynan for scripts to feed Bibliographic into Wikibase Cloud
-* Post Phase I close-out
+* Post-Phase I close-out
     * We may not need to justify phase II, UW libraries approved 
-    * We can think about grant applications to support phase II
+    * We can think about grant applications to support phase II, 
     * We may also consider submitting to additional conferences
     * A composition that describes in a granular way what we did for Phase I, why we did it, what the results were; goal to get this published somewhere
         * Deborah's project plan is a good outline for this 
         * We may want to have an open-source version of this to make information more accessible 
+* Phase II CSR and BSR
+    * You can have diachronic works that all into a BSR (multipart monos/series)
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
