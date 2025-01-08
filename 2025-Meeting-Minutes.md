@@ -10,6 +10,7 @@
 * Doreen is primarily working Fridays and in the mornings during the rest of the week now, and 15 hours per week rather than 19.5 this quarter
 * We now have Cypress full time (not all on M2R, but more than before)
 * Crystal will miss the last meeting in January
+* We had a long follow up discussion regarding 773 (I'm sorry, I lost the notes in a conflicting edit), but we decided to discuss next week, so we can dive in further then
 ## Project Plan Review and Update
 ### [Project Overview](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing)
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
