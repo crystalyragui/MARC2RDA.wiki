@@ -10,7 +10,7 @@
 * Doreen is primarily working Fridays and in the mornings during the rest of the week now, and 15 hours per week rather than 19.5 this quarter
 * We now have Cypress full time (not all on M2R, but more than before)
 * Crystal will miss the last meeting in January
-* We had a long follow up discussion regarding 773 (I'm sorry, I lost the notes in a conflicting edit), but we decided to discuss next week, so we can dive in further then
+* We had a long follow up discussion regarding 773 (I'm sorry, I lost the notes in a conflicting edit, will go back to the recording to augment), but we decided to discuss next week, so we can dive in further then
 * Crystal heard back from Theo at LOC, catalog is not free unless you use an outdated version, not a lot of RDA in it; you can get 10,000 records at a time through the catalog; if we went to the catalog and did 10,000 records at a time we can get as much as we want, although they block bots from doing this; the system will slow you down if you try to automate it; this has to be done manually or by a slow program; they also have a way to purchase the catalog, but it's very expensive (e.g. $25,000!); Theo recommends downloading 10,000 at a time and compile a dataset of 100K should be enough
     * Deborah: download bulk from 2019 and use the 10k at a time approach for the rest; we would need to de-duplicate the records 
 ## Project Plan Review and Update
