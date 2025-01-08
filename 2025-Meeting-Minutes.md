@@ -50,6 +50,14 @@
         * You can have diachronic works that fall into a BSR (multipart monos/series)
         * Removing machine-readable mapping -- we don't have the capacity for that right now 
     * BSR
+* Timeline
+    * Through end of Feb
+    * Close-out is March-July of this year
+    * Start Phase II in August 
+    * How much time do we need for review and re-coding? We need to extend the deadline to April 30th
+        * Mapping done by end of February
+        * Coding done by end of March
+        * This leaves a month for review and code-revision 
     
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
