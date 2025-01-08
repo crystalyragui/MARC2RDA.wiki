@@ -123,6 +123,9 @@ All relationships for all 6XX fields map to ‘subject _____’ _2024-06-26_
 ### I.D.11. 085 SYNTHESIZED CLASSIFICATION NUMBER COMPONENTS
 This field duplicates the classification number recorded in fields 082 and 083, so it does not need to be transformed. _2024-04-02_ 
 
+### I.D.12. 042 "Authentication code"
+This is authenticating the MARC record as part of a workflow among specific agencies. Outside of scope of RDA as not treating MARC record as a metadata work that relates to an RDA data set. _2025-01-08_
+
 ## I.E. Values Not Mapped
 
 ### I.E.1. Values not considered useful:
