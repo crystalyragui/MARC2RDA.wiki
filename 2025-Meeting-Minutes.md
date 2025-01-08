@@ -51,10 +51,9 @@
         * Removing machine-readable mapping -- we don't have the capacity for that right now 
     * BSR
 * Timeline
-    * Through end of Feb
     * Close-out is March-July of this year
     * Start Phase II in August 
-    * How much time do we need for review and re-coding? We need to extend the deadline to April 30th
+    * How much time do we need for review and re-coding? We need to extend the deadline for ending phase I to April 30th
         * Mapping done by end of February
         * Coding done by end of March
         * This leaves a month for review and code-revision 
