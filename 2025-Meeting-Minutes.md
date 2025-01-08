@@ -35,6 +35,7 @@
     * Java extension is not in phase I anymore
         * Instead for phase I we have moved on to having pre-approved iri sources
     * Ying-Hsiang, send documentation to Cypress and Tynan for scripts to feed Bibliographic into Wikibase Cloud
+* Post Phase I close-out
     * We may not need to justify phase II, UW libraries approved 
     * We can think about grant applications to support phase II
     * We may also consider submitting to additional conferences
