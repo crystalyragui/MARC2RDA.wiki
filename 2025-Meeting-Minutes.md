@@ -11,12 +11,15 @@
 * We now have Cypress full time (not all on M2R, but more than before)
 * Crystal will miss the last meeting in January
 * We had a long follow up discussion regarding 773 (I'm sorry, I lost the notes in a conflicting edit), but we decided to discuss next week, so we can dive in further then
+* Crystal heard back from Theo at LOC, catalog is not free unless you use an out-dated version, not a lot of RDA in it; you can get 10,000 records at a time through the catalog; if we went to the catalog and did 10,000 records at a time we can get as much as we want, although they block bots from doing this; the system will slow you down if you try to automate it; this has to be done manually or by a slow program; they also have a way to purchase the catalog, but it's very expensive (e.g. $25,000!)
 ## Project Plan Review and Update
 ### [Project Overview](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing)
 * Problem statement: adding a need to mention differing and non-interoperable ontologies
 * Goals: 
     * Deborah: one of the things in the impact should be a description of the entities and their relationships -- this is the main new thing in RDA
     * Sofia: move from record-based cataloging to entity-based cataloging 
+* Impact:
+    * 
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
