@@ -42,9 +42,12 @@
     * A composition that describes in a granular way what we did for Phase I, why we did it, what the results were; goal to get this published somewhere
         * Deborah's project plan is a good outline for this 
         * We may want to have an open-source version of this to make information more accessible 
-* Phase II CSR and BSR
-    * You can have diachronic works that fall into a BSR (multipart monos/series)
-    * Removing machine-readable mapping -- we don't have the capacity for that right now 
+* Phase II 
+    * CSR 
+        * You can have diachronic works that fall into a BSR (multipart monos/series)
+        * Removing machine-readable mapping -- we don't have the capacity for that right now 
+    * BSR
+        * 
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ## Transformation Review (if time)
