@@ -18,3 +18,4 @@
 ## Wrap-up (5)
 ### Action items
 ### Backburner
+* [Linking fields discussion for next week](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
