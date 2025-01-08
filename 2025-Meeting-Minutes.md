@@ -51,12 +51,14 @@
         * Removing machine-readable mapping -- we don't have the capacity for that right now 
     * BSR
 * Timeline
-    * Close-out is March-July of this year
+    * Close-out is June-August of 2025
     * Start Phase II in August 
     * How much time do we need for review and re-coding? We need to extend the deadline for ending phase I to April 30th
-        * Mapping done by end of February
-        * Coding done by end of March
-        * This leaves a month for review and code-revision 
+        * Mapping done by Feb 28, 2025
+        * Mapping review by Mar 31, 2025
+        * Transform code by April 30, 2025
+        * Output review by May 30, 2025
+    * This means starting phase II in September 
     
 ### [Phase I](https://docs.google.com/document/d/1jq19j5BNcB3n7kJe9eN-dFarlJftru4r/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 ### [Deborah Project Plan (Simplified Incomplete)](https://docs.google.com/document/d/1r3QuezE5xBFdEaAuvvFObhUIICkQhEHm/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
