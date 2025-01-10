@@ -9,11 +9,10 @@
 ## Updates (10)
 ## Linking fields ()
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
-## WEM Access points ()
-* RIMMF Demo
 ## Wrap-up (5)
 ### Action items
 ### Backburner
+* WEM Access points, RIMMF Demo
 
 # January 8, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
