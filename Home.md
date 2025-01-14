@@ -7,18 +7,21 @@ Traditional library data is siloed, with variations across communities of practi
 ### Goals
 * Primary:
   * Create an open source, robust mapping between MARC21 Bibliographic and LRM/RDA/RDF
+  * Move from record-based cataloging to entity-based cataloging by identifying, relating, and describing appropriate RDA entities from legacy MARC21 bibliographic records
   * Create a corresponding open-source transformation tool using XSLT
   * Create a large sample dataset of transformed legacy MARC21 which is openly accessible for testing
 * Secondary:
   * Provide feedback to the RSC on the documentation available through the Official RDA Toolkit and RDA Registry
+  * Provide feedback to the PCC
   * Maintain mapping and transformation tool as both standards evolve
   * Maintain clear documentation to facilitate wide adoption of LRM/RDA/RDF
 ### Impact
-* Proof of concept towards reducing dependency and investment in vendor systems, with increased data quality
-* Demonstrate continued commitment to open data with increase in open data
+* Produce a large pool of RDA/RDF entity descriptions based on legacy MARC21 data
+* Demonstrate the feasibility for libraries of adopting the RDA in RDF data model for cataloging that best supports the full RDA standard, and planning to convert legacy MARC records
+* Proof of concept towards the sustainability of open collaborative linked data tools and systems for libraries
 * Demonstrate thought leadership within the library linked data community
 * Community adoption of LRM/RDA/RDF resulting in increased interoperability of data
-* RSC improvements to Official RDA Toolkit and RDA Registry documentation
+* Improvements to RSC's Official RDA Toolkit and RDA Registry, and PCC documentation
 
 ## Contributing
 [Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)<br>
