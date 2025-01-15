@@ -30,7 +30,7 @@
 * Examples: [Linking Entry Fields Examples](https://drive.google.com/drive/folders/194GR-5D_xCAfaP5a_vZh6IYfcScjGulh?usp=drive_linkh)
 
 ### Transforming Augmentation Aggregate Records (20)
-* Document is in Aggregates Main Folder > CW_DW_AM_Markers.20241113 folder: [Transforming Augmentations.20250108.docx](https:/docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit)
+* Document is in Aggregates Main Folder > CW_DW_AM_Markers.20241113 folder: [Transforming Augmentations.20250108.docx](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 
 ## Wrap-up (5)
 ### Action items
