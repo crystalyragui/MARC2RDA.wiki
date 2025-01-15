@@ -8,6 +8,18 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Release 5.2.0 of the RDA Registry downloads was published yesterday (14 Jan 2025). The release notes say 'This release supports the February 2025 issue of RDA Toolkit. This release contains several new object elements with a range of skos:Concept.' The object elements were added following a suggestion from this project to the RSC Technical Working Group, and should already be in use within the transform. We should check the object elements used by the transform against this release.
+## Transformation Dataset
+* Our initial transformation is happening soon
+* NLG and OKG need information about how many records, from which institutions, in order to make their proposal to the Ministry of Education for the Wikibase expansion we asked them to do
+* See: [RDA Wikibase Collaboration](https://drive.google.com/drive/folders/0AC9rwF_kemtjUk9PVA)
+* Which records from LC will we include? 
+    * Obtaining the "entire" catalog (or close enough): [2019 selected datasets](https://www.loc.gov/collections/selected-datasets/?all=True&fa=contributor:library+of+congress.+cataloging+distribution+service&st=list), plus downloading post-2019 records 10k at a time from catalog.loc.gov and deduplicating those that are just updated post-2019.
+    * Obtaining a certain number of records from catalog.loc.gov, 10k at a time, and downsizing our initial goal
+    * OCLC export? Crystal could ask them how they would feel about participation. Don't know about rights.
+    * NLG: 700k
+    * UW: count number of UW-authored records in Alma
+    * NLNZ:
+    * DNB: 
 ## Linking fields ()
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
 ## Wrap-up (5)
