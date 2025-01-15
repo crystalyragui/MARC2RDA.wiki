@@ -5,10 +5,11 @@
 **Absent: Cypress**<br>
 **Time:**<br>
 **Notes:**<br>
+
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Release 5.2.0 of the RDA Registry downloads was published yesterday (14 Jan 2025). The release notes say 'This release supports the February 2025 issue of RDA Toolkit. This release contains several new object elements with a range of skos:Concept.' The object elements were added following a suggestion from this project to the RSC Technical Working Group, and should already be in use within the transform. We should check the object elements used by the transform against this release.
-## Transformation Dataset
+## Transformation Dataset (15)
 * Our initial transformation is happening soon
 * NLG and OKG need information about how many records, from which institutions, in order to make their proposal to the Ministry of Education for the Wikibase expansion we asked them to do
 * See: [RDA Wikibase Collaboration](https://drive.google.com/drive/folders/0AC9rwF_kemtjUk9PVA)
@@ -20,8 +21,15 @@
     * UW: count number of UW-authored records in Alma
     * NLNZ:
     * DNB: 
-## Linking fields ()
+
+## Linking fields (30)
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
+* Deborah's table for these fields: [Linking Entry Fields.20250115](https:/docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit)
+* Examples: [Linking Entry Fields Examples](https:/drive.google.com/drive/folders/194GR-5D_xCAfaP5a_vZh6IYfcScjGulh)
+
+### Transforming Augmentation Aggregate Records (20)
+* Document is in Aggregates Main Folder > CW_DW_AM_Markers.20241113 folder: [Transforming Augmentations.20250108.docx](https:/docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit)
+
 ## Wrap-up (5)
 ### Action items
 ### Backburner
