@@ -16,11 +16,13 @@
 * Which records from LC will we include? 
     * Obtaining the "entire" catalog (or close enough): [2016 selected datasets](https://www.loc.gov/collections/selected-datasets/?all=True&fa=contributor:library+of+congress.+cataloging+distribution+service&st=list), plus downloading post-2016 records 10k at a time from catalog.loc.gov and deduplicating those that are just updated post-2016.
     * Obtaining a certain number of records from catalog.loc.gov, 10k at a time, and downsizing our initial goal
+        * Yes to this option. 500k random records.
     * OCLC export? Crystal could ask them how they would feel about participation. Don't know about rights.
     * NLG: 700k
-    * UW: count number of UW-authored records in Alma
-    * NLNZ:
-    * DNB: 
+    * UW: count number of UW-authored records in Alma (Junghae will check and share indication rule with Laura)
+    * NLNZ: 599923
+    * DNB: Sita will ask about willingness to participate
+    * Emory: Laura will check
 
 ## Linking fields (30)
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
