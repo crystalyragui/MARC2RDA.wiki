@@ -7,6 +7,7 @@
 **Notes:**<br>
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
+* Release 5.2.0 of the RDA Registry downloads was published yesterday (14 Jan 2025). The release notes say 'This release supports the February 2025 issue of RDA Toolkit. This release contains several new object elements with a range of skos:Concept.' The object elements were added following a suggestion from this project to the RSC Technical Working Group, and should already be in use within the transform. We should check the object elements used by the transform against this release.
 ## Linking fields ()
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
 ## Wrap-up (5)
