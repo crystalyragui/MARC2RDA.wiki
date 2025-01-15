@@ -14,7 +14,7 @@
 * NLG and OKG need information about how many records, from which institutions, in order to make their proposal to the Ministry of Education for the Wikibase expansion we asked them to do
 * See: [RDA Wikibase Collaboration](https://drive.google.com/drive/folders/0AC9rwF_kemtjUk9PVA)
 * Which records from LC will we include? 
-    * Obtaining the "entire" catalog (or close enough): [2019 selected datasets](https://www.loc.gov/collections/selected-datasets/?all=True&fa=contributor:library+of+congress.+cataloging+distribution+service&st=list), plus downloading post-2019 records 10k at a time from catalog.loc.gov and deduplicating those that are just updated post-2019.
+    * Obtaining the "entire" catalog (or close enough): [2016 selected datasets](https://www.loc.gov/collections/selected-datasets/?all=True&fa=contributor:library+of+congress.+cataloging+distribution+service&st=list), plus downloading post-2016 records 10k at a time from catalog.loc.gov and deduplicating those that are just updated post-2016.
     * Obtaining a certain number of records from catalog.loc.gov, 10k at a time, and downsizing our initial goal
     * OCLC export? Crystal could ask them how they would feel about participation. Don't know about rights.
     * NLG: 700k
