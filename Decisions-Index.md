@@ -365,11 +365,11 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 
 **II.K.4.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
 
-## II.L. Reproductions and 533
+## II.L. Reproductions
 
-### II.L.1. 533 fields will not prompt the minting of two separate manifestations (one for the original and one for the reproduction)
+### II.L.1. Minting of separate manifestations for original and reproduction
 
-Instead, this mapping and transform will mint a single manifestation. The project team realizes that in RDA, separate manifestations ought to be described in cases where one manifestation is reproduced as another. However, differentiating which MARC fields are "about" which of these manifestations is difficult due to inconsistent practices across cataloging communities over time. The group may revisit this at a later date, and welcomes contributions from the community in the form of transformation code that can reliably extract manifestation data for original and reproduction manifestations from a single MARC record. _2023-03-29_
+For records describing reproductions of originals that include details about the original, we attempt to distinguish the descriptive elements of the original manifestation. These elements will be associated with a minted URI for the original manifestation. This process relies on specific cues, such as the presence of tag 533 and other conditions. This approach aligns with PCC decisions and practices regarding reproductions, including microfilm, electronic (including "provider neutral"), and print-on-demand reproductions. However, this may not handle all cases where original dates or details appear in the main descriptive fields of reproductions, particularly when cataloging practices are inconsistent. See [Reproductions Guidance](https://github.com/uwlib-cams/MARC2RDA/wiki/Reproductions-Guidance) for more detail. _2024-08-15_
 
 
 ## II.M. LRM/RDA/RDF Data Structure
