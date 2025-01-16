@@ -34,6 +34,8 @@
 
 ## Wrap-up (5)
 ### Action items
+* Crystal will upload [meeting recordings to Drive](https://drive.google.com/drive/folders/1A-PlvjZDHeAqMuvX78KCg8HbjoYN1wgd); apologies for lagging behind on this! (This is done!)
+* Crystal will create a [discussion on transformation augmentations](https://github.com/uwlib-cams/MARC2RDA/discussions/477) (This is done!)
 ### Backburner
 * WEM Access points, RIMMF Demo
 
