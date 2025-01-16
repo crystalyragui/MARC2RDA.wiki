@@ -50,13 +50,16 @@
 
 ### Transforming Augmentation Aggregate Records (20)
 * Document is in Aggregates Main Folder > CW_DW_AM_Markers.20241113 folder: [Transforming Augmentations.20250108.docx](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Did not have time to address. Bring questions for Deborah after reviewing Deborah's document next week and Cypress will be here for the full discussion.
 
 ## Wrap-up (5)
 ### Action items
 * Crystal will upload [meeting recordings to Drive](https://drive.google.com/drive/folders/1A-PlvjZDHeAqMuvX78KCg8HbjoYN1wgd); apologies for lagging behind on this! (This is done!)
 * Crystal will create a [discussion on transformation augmentations](https://github.com/uwlib-cams/MARC2RDA/discussions/477) (This is done!)
+* Review Deborah's Transforming Augmentations document and bring questions to discuss. 
 ### Backburner
 * WEM Access points, RIMMF Demo
+
 
 # January 8, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
