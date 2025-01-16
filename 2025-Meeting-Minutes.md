@@ -21,7 +21,7 @@
         * Yes to this option. 500k random records.
     * OCLC export? Crystal could ask them how they would feel about participation. Don't know about rights.
     * NLG: 700k
-    * UW: count number of UW-authored records in Alma (Junghae will check and share indication rule with Laura) Crystal would like to know how many exist and want all of them. 
+    * UW: count number of UW-authored records in Alma (Junghae will check and share indication rule with Laura) Crystal would like to know how many exist and want all of them. Answer: 544,316 bib records in Alma for which the University of Washington (UW) is the original cataloging agency
     * NLNZ: 599923
     * DNB: Sita will ask about willingness to participate
     * Emory: Laura will check
