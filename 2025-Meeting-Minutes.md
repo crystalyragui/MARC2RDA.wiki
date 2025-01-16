@@ -1,14 +1,16 @@
 # January 15, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Adam, Deborah, Laura, Ebe, Gordon, Jian, Junghae, Sara, Sita, Doreen**<br>
 **Absent: Cypress**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Release 5.2.0 of the RDA Registry downloads was published yesterday (14 Jan 2025). The release notes say 'This release supports the February 2025 issue of RDA Toolkit. This release contains several new object elements with a range of skos:Concept.' The object elements were added following a suggestion from this project to the RSC Technical Working Group, and should already be in use within the transform. We should check the object elements used by the transform against this release.
+* Crystal: Will be gone on 1/29. Cypress will facilitate the meeting.
+* Crystal will get back on uploading meeting recordings. 
 ## Transformation Dataset (15)
 * Our initial transformation is happening soon
 * NLG and OKG need information about how many records, from which institutions, in order to make their proposal to the Ministry of Education for the Wikibase expansion we asked them to do
@@ -19,15 +21,32 @@
         * Yes to this option. 500k random records.
     * OCLC export? Crystal could ask them how they would feel about participation. Don't know about rights.
     * NLG: 700k
-    * UW: count number of UW-authored records in Alma (Junghae will check and share indication rule with Laura)
+    * UW: count number of UW-authored records in Alma (Junghae will check and share indication rule with Laura) Crystal would like to know how many exist and want all of them. 
     * NLNZ: 599923
     * DNB: Sita will ask about willingness to participate
     * Emory: Laura will check
+    * Would like to receive answers to these questions by next week so Crystal can get back to our partners. 
+* Additional Discourse: Adam: Can we make a list of records we want in the sample pool? If LC doesn't have them, we can add to it. 
+    * Crystal: Random sample is the safest way. We can establish criteria for what to include. This sample set is for Phase 1 and 2 (including aggregates and non-aggregates). 
+    * Can do this again at the end of Phase II but this is good now. 
 
 ## Linking fields (30)
 * [Linking fields discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/444)
 * Deborah's table for these fields: [Linking Entry Fields.20250115](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Examples: [Linking Entry Fields Examples](https://drive.google.com/drive/folders/194GR-5D_xCAfaP5a_vZh6IYfcScjGulh?usp=drive_linkh)
+* Gordon proposed: trying to do related entity --> Deborah whether we can do that?
+* WEM Entity column shows which WEM entity is this linking entry field suppose to carry information? 
+    * Even for ones that should be clear, examples are mixture of description of work and manifestation (Because there are no restrictions)
+    * I.e. 770 Could be expression? Could be work? 
+    * 765 – Should be expression but examples given are expression or work --> can’t tell whether linking entry is for expression, a single-part, or multi-part or aggregating part. 
+* Deborah’s research shows that similar to added entry fields where we came up with a default (related work of manifestation), the best Deborah can come up with is Manifestation related manifestation of manifestation. 
+    * We could trust folks and say it must be a series. Everything that’s not a series is an error
+    * Adam: Series can include multi-part monograph --> Deborah: would you put it in linking entry fields? --> Adam: If it can be done, someone has done it. Deborah: Similar to 830s we cannot tell, this we cannot tell. 
+* What is the purpose of linking entry fields??? --> Then what do they meant in RDA???
+    * Adam: Meant to link you from one bibliographic record to another bibliographic record --> Literally meant to provide links but never really used that way. No $w because there isn’t actually a bib record for the related work.
+* Adam: Multi-prolonged approach; if there’s more completed data, do one thing but for no information ones do a note. --> Takes fair bit of coding --> Crystal: Make more sense to do these as notes for Phase I and say in Phase II do something more granular 
+* **Majority votes map as notes**
+* Gordon: anything that is a note on manifestation MUST apply to all exemplars of the manifestation. 
 
 ### Transforming Augmentation Aggregate Records (20)
 * Document is in Aggregates Main Folder > CW_DW_AM_Markers.20241113 folder: [Transforming Augmentations.20250108.docx](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
