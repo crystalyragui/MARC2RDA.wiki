@@ -27,6 +27,7 @@
 * Any substantive objections?
 
 ## WEM Access points - Are we doing them? (30)
+* Currently meeting RDA minimum description requirements, with W and E having identifiers generated from 001, and M having a title.
 * 130 and 240?
 * [Access Point Mapping Table](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=610540737#gid=610540737)
 
