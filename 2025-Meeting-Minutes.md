@@ -21,6 +21,8 @@
 * DNB: 
 
 ## Transforming Augmentation Aggregate Records (25)
+* [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/477#discussioncomment-11916453)
+* [Deborah's Document](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?pli=1)
 * Is it possible to transform the way Deborah suggests in document?
 * Any substantive objections?
 
