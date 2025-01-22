@@ -1,32 +1,107 @@
 # January 22, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Jian, Sofia, Adam, Crystal, Cypress, Deborah, Sita, Tynan, Sara, Ebe, Junghae, Doreen, Laura**<br>
+**Absent: Gordon**<br>
+**Time: Tynan**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
-* Check-in on [deadlines](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing): Reminders to do mappings and reviews ASAP so transformation team can get work done
+* Check-in on [deadlines](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing): Reminders to do mappings and reviews ASAP so transformation team can get work done 
+    * Mapping: February 28, 2025
+    * Mapping review: March 31, 2025
 * IFLA coming up soon
+    * Crystal and Sofia presenting on project in March! Continued progress helps with what can put together to present.
 * Ying-Hsiang handing off Wikidata code to Cypress and Tynan on Friday
+* Laura shared Harvard is publishing Alama data CC0 via Dataverse
+    * Fairly recent - February 2022
+    * https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/I8L0ZZ
+    * Crystal will reach out to Christine Eslao and ask about reuse, re-publication, mixing & matching, whether can follow suit (e.g., if they're doing this from OCLC, can we?)
 
 ## Dataset Numbers: Crystal needs to send to OKG/NLG this week (10)
-* LC: 500K random records (Crystal emailed Theo for tips on how to download)
-* UW: 545k records
+* LC: 500K random records (Crystal emailed Theo for tips on how to download; once hear back from Theo will reach out to OCLC)
+* UW: 545k records (original UW-authored records; same provided to LD4)
 * NLG: 700k records
 * NLNZ: 600k
-* Emory:
-* DNB: 
+* Emory: TBD (Laura has reached out and is waiting to hear back; Crystal meeting on Homosaurus topic and can ask then)
+* DNB: TBD (Sita and Crystal have been emailing; Sita will update when knows more)
+* How will be used: 
+    * Making a proposal to the Ministry of Education in Greece to try to secure a grant to expand Wikibase to meet our space needs
+    * Proposing ideal amount of space needed - a conservative estimate of all space will eventually need
+    * Estimate will be based on a rough estimate of entities per MARC record (rather than triples) - this is the pressure point and balloons fast
+    * To explore more, read the meeting notes available in the [Side-Meeting and Conference-Report Back Notes folder](https://drive.google.com/drive/folders/1xhLhgWMccwyhePabPY_Ub9AyiAF-f5K_?usp=drive_link)
+        * [2024-07-10 WMDE UW Meeting: Wikibase](https://docs.google.com/document/d/1GaxMfmPitJA-WwWWX4L6SISJdnsresn2TxevVITjJdY/edit?usp=drive_link)
+        * [2024-07-17 CY Meeting with Jason Evans National Library of Wales](https://docs.google.com/document/d/1xK0JZOaos5HU-KnogHeo0iJoz00B9IachK8b-vmGIJE/edit?usp=drive_link)
+        * [2024-07-30 Meeting with Enslaved.org/Matrix](https://docs.google.com/document/d/1vHNvG2_VtNzt0OdSBODMAnPQKe2UxsMm-67xgJjU2kM/edit?usp=drive_link)
 
 ## Transforming Augmentation Aggregate Records (25)
 * [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/477#discussioncomment-11916453)
 * [Deborah's Document](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?pli=1)
+    * Deborah added most updates in the Recommendations section, added examples at the end of the Appendices, and added logic for identifying Augmentation aggregate manifestations under AggPulls.
+    * Outstanding questions section is for future consideration and discussion by wider community
+    * Also added additional material in the [UW M2R Transforming Augmentation Aggregate Records](https://docs.google.com/presentation/d/1MWVJbhw6Db7koUa1YguOtf059MwQauOp/edit#slide=id.p1) file linked under Diagrams.
+    * Initial thinking on SES (string encoding scheme):
+        * CToRE = Content type of representative expression
+        * LoEoRE = Language of expression of representative expression
+
+    > The SES for an augmented single work should be the same as for a stand-alone single work, taken from (in order of preference):
+    > * 130
+    > * 1XX + 240
+    > * 1XX + 245
+    > * 245 + 1st 7XX (name portion only)
+
+    > What should the SES be for an aggregating work plan?
+    > * 130 + Aggregating work + 1st 7XX + CToRE + LoEoRE 
+    > * 1XX + Aggregating work + 240 (if 1XX is aggregator) + 1st 7XX + CToRE + LoEoRE 
+    > * 1XX + Aggregating work + 245 (if 1XX is aggregator) + 1st 7XX + CToRE + LoEoRE 
+    > * 245 + Aggregating work + 1XX + 1st 7XX + CToRE + LoEoRE 
+    > * 245 + Aggregating work + 1st 7XX (name only) + 1st 7XX + CToRE + LoEoRE 
+
+    * Need to make a decision again on whether or not are making access points to make it clear - add this to next week's schedule and then also make time to implement it
+        * Cypress noted from 2024 meeting notes that the discussion was we already have identifiers, so don't need access points
+        * Crystal noted identifiers count as an appellation
+        * Crystal's opinion, in advance of being out next week, is that we should have access points, though doesn't have an opinion on the SES
+    * Deborah's preference is that creator is always linked to aggregate, and then also creator with aggregated work if described
+    * Laura notes: "For the “augmented work” - bear in mind, the Work data may describe many expressions and adding this content type (Primary augmented work, or augmented work) to that Work entity is therefore questionable.  It might be just an aggregated work in another manifestation, and standalone in another one."
+        * Added to [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/477#discussioncomment-11919086) to continue discussing
+    * Ebe notes: "Personally I would like a string encoding scheme where we put the title first and use the creator as the qualifier." e.g. Animalia (Graeme Base)
+        * Noted that RDA doesn't require us to do this, historical practice rather has
+        * Deborah sees what saying, but still prefers to keep the entire string
+        * Laura thinks access points are useful, but qualifiers make them more useful
+    * Cypress will add in property numbers alongside "Label (Toolkit)" to make it easier for the transform
+    * Category: only add Aggregating work (not Augmented, since won't always be true, therefore not safe)
+        * Laura worries might be confusing to user as part of access point
+        * Adam notes since we're discussing access points, and not authorized access points, they can be undifferentiated
+        * Crystal notes we need a SES if we want to include access points
+    * IFLA did manifestation and work access points
+        * [Manifestation SES](https://www.iflastandards.info/ISBDM/docs/ves/ISBDMSESMan.html)
+        * [Work SES](https://www.iflastandards.info/ISBDM/docs/ves/ISBDMSESWor.html)
+        * Crystal thinks should use this for SES
+        * Deborah notes they don't have one for Aggregating; Crystal wonders whether unique access points are needed; RDA does have instructions for qualifying access points
+        * Definitely can qualify - but question of whether to do it in the same order. Need a survey
 * Is it possible to transform the way Deborah suggests in document?
+    * Transform perspective is just concern on time needed to implement. Cypress would like to start by February to make sure it's working properly
 * Any substantive objections?
 
-## WEM Access points - Are we doing them? (30)
+## [Attribute mapping questions](https://github.com/uwlib-cams/MARC2RDA/issues/471)
+* Row 2: person is 0 or 1; 2 included in code just in case it occurs, which should be unlikely; if not 3, then know it's a person
+* Row 5: series of different mappings for dates; if have a mapping for some of them, should they also map as related timespan of person? e.g., use date of birth and timespan as same?
+    * Not minting timespans; this isn't a note, just a value
+    * Jin shi (進士) and ju ren (舉人) dates need to be added somewhere; closest it maps to is period of activity (see: [CJK NACO Best Practices](https://www.loc.gov/aba/pcc/naco/CJKNACOBestPractices.html))
+        * Adam shared a jin shi example: 100 1 Bao, Rong, ǂd jin shi 809
+        * Jian shared a ju ren example: Chen, Denglong, $d ju ren 1774
+    * What if there's a date with no hyphen, how to handle? Deborah suggests related time period; may need to keep for dates with errors and no qualifier
+    * Sofia asked does date of birth accept values like 'circa 1500'? Still needs to be taken into account. What to map to? They should still include hyphens
+        * Adam shared examples, noting a hyphen in front means it's a death date
+            * Aaron, ǂc of Zhitomir, ǂd -approximately 1817
+            * Aaron, W. F., ǂd active approximately 1860
+            * Abate, Nicolò dell', ǂd approximately 1509-1571
+            * ʻAbbās ibn ʻAbd al-Muṭṭalib, ǂd approximately 566-approximately 653
+            * ʻAbd al-ʻAzīz Muḥammad, ǂd 1866 or 1867-approximately 1948
+    * ALL: post examples in the [issue](https://github.com/uwlib-cams/MARC2RDA/issues/471)
+
+## WEM Access points - Are we doing them? (30) - Decided to move this discussion to next week
 * Currently meeting RDA minimum description requirements, with W and E having identifiers generated from 001, and M having a title.
 * 130 and 240?
 * [Access Point Mapping Table](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=610540737#gid=610540737)
@@ -34,7 +109,13 @@
 ## Wrap-up (5)
 
 ### Action items
+* Crystal will reach out to Christine Eslao at Harvard regarding their published [Bibliographic Metadata](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/I8L0ZZ)
+* Cypress will add in property numbers alongside "Label (Toolkit)" in [Deborah's Document](https://docs.google.com/document/d/1tIGBUjSe4l3XZn88Naael-vUX4Aw2Hcc/edit?pli=1)
+* Crystal will create a survey on handling/qualifying access points and add Cypress as an editor to see results
+* All to post examples in [Attributes table issue](https://github.com/uwlib-cams/MARC2RDA/issues/471)
+
 ### Backburner
+* WEM Access points: Next week
 * RIMMF Demo: Next week?
 
 # January 15, 2025
