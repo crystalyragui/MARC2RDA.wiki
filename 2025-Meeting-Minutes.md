@@ -8,16 +8,31 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
-## Wrap-up (5)
+* Check-in on deadlines: Reminders to do mappings and reviews ASAP so transformation team can get work done
+* IFLA coming up soon
+* Ying-Hsiang handing off Wikidata code to Cypress and Tynan on Friday
 
-## Transforming Augmentation Aggregate Records ()
-## WEM Access points - Are we doing them? ()
+## Dataset Numbers: Crystal needs to send to OKG/NLG this week (10)
+* LC: 500K random records (Crystal emailed Theo for tips on how to download)
+* UW: 545k records
+* NLG: 700k records
+* NLNZ: 600k
+* Emory:
+* DNB: 
+
+## Transforming Augmentation Aggregate Records (25)
+* Is it possible to transform the way Deborah suggests in document?
+* Any substantive objections?
+
+## WEM Access points - Are we doing them? (30)
 * 130 and 240?
 * [Access Point Mapping Table](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=610540737#gid=610540737)
-* RIMMF demo? 
+
+## Wrap-up (5)
 
 ### Action items
 ### Backburner
+* RIMMF Demo: Next week?
 
 # January 15, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
