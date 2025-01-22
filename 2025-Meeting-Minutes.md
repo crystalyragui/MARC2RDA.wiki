@@ -8,7 +8,7 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
-* Check-in on deadlines: Reminders to do mappings and reviews ASAP so transformation team can get work done
+* Check-in on [deadlines](https://docs.google.com/document/d/1PFRb6vjB1BKJHSwprGTm7iQPL7013sHsIFuJOyNArO0/edit?usp=sharing): Reminders to do mappings and reviews ASAP so transformation team can get work done
 * IFLA coming up soon
 * Ying-Hsiang handing off Wikidata code to Cypress and Tynan on Friday
 
