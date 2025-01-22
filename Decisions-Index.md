@@ -5,6 +5,9 @@
 ### I.A.1. "Delete" status
 Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2022-03-23_
 
+**I.A.1.a. "Not Mapped" status**
+Like "Delete" status, "Not Mapped" reasons for not mapping a row should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column. _2025-01-22_
+
 ### I.A.2. Transformation notes
 Add transformation notes whenever possible. _2022-03-23_
 
