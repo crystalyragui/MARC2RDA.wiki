@@ -12,7 +12,7 @@
 ## WEM Access Points (45)
 * RIMMF Demo?
 
-## Nomens for Approved Entities (15)
+## Nomens for Entities with Sources (15)
 
 ## Wrap-up (5)
 
