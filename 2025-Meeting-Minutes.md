@@ -8,9 +8,13 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
+* Cypress is leaving UW and the project. Her last day is February 13th.
+* [Transform documentation in progress](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
 
-## WEM Access Points (45)
-* RIMMF Demo?
+## IRIs (25)
+
+## WEM Access Points (25)
+* Jane Austen records in RIMMF
 
 ## Nomens for Entities with Sources (15)
 
