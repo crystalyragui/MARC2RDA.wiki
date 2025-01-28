@@ -9,7 +9,7 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Cypress' last day is February 13th.
-* [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ)(and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
+* [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) (and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
 
 ## IRIs (25)
 
