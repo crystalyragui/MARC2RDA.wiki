@@ -119,6 +119,7 @@ Deborah and Cypress met to discuss what the transform is currently doing, we nee
 ## Wrap-up (5)
 
 ### Action items
+* A survey asking about the important decisions from today?
 ### Backburner
 
 
