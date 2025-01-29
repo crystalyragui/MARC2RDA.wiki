@@ -10,6 +10,7 @@
 ## Updates (10)
 * Cypress' last day is February 13th.
 * [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) (and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
+* BIBFRAME Update Forum - might be interested in the "Modern MARC" section which LC's back- converted BIBFRAME will follow.  https://www.loc.gov/bibframe/news/bibframe-update-jan2025.html 
 
 ## IRIs (25)
 - [IRI transformation documentation](https://docs.google.com/document/d/11q6hd2eluzxyaXcmeqz9gia6n8pGKSS7pfC30S8BRtU/edit?tab=t.0#heading=h.qaitkdjzb3fu)
