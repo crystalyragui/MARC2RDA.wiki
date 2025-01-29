@@ -12,6 +12,7 @@
     * Priority is getting documentation out so that others can pick up
     * See google drive folder below: 
 * [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) (and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
+    * Also available as a Read.me in the folder for the transform
 * BIBFRAME Update Forum - might be interested in the "Modern MARC" section which LC's back- converted BIBFRAME will follow.  https://www.loc.gov/bibframe/news/bibframe-update-jan2025.html 
 
 
@@ -19,6 +20,13 @@
 - [IRI transformation documentation](https://docs.google.com/document/d/11q6hd2eluzxyaXcmeqz9gia6n8pGKSS7pfC30S8BRtU/edit?tab=t.0#heading=h.qaitkdjzb3fu)
 - [Discussion - Minting IRIs](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
 - [Discussion - Designing our IRIs](https://github.com/uwlib-cams/MARC2RDA/discussions/472)
+Deborah and Cypress met to discuss what the transform is currently doing, we need to decide what we want it to do
+	- Minting IRI’s versus using external IRI’s
+- MAIN WEMI
+	- At present the IRI is constructed as the base IRI + control number for 001 + type of entity
+	- When we are sharing records from a variety of sources, we want to prevent having the same IRI applied to a different entity from a different source
+	- This wouldn’t happen internally because our control numbers are unique to our system
+	- We should be applying the same instructions from related entities to the main entities
 
 ## WEM Access Points (25)
 * Jane Austen records in RIMMF
