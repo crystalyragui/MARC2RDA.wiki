@@ -61,6 +61,38 @@ Deborah and Cypress met to discuss what the transform is currently doing, we nee
 
 ## WEM Access Points (25)
 * Jane Austen records in RIMMF
+* [Access points table](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=812387425#gid=812387425)
+	* Are we creating access points for the main work and expression? Gordon said that the identifiers are sufficient
+	* Last week, however, we thought it might be important to have access points displayed for human readable purposes 
+	* Agents have been done (100, 600, 700)
+	* When mapping over person-entities from authority file, what did you do at NLG about presence of fictitious characters? 
+		* If fictitious characters used as pseudonym, treat as nomen (e.g. related nomen or work)
+		* If it is a subject: treat as skos:concept
+		* We need some list of texts 
+		* If we only provide as an access point for the person, corporate body, or family, then we aren’t doing something against RDA, can be processed with human manual intervention
+		* For 100’s and 700’s, then we understand it is a nomen used by a person
+		* We can understand it as a related nomen – at NLG they used related nomen as the element instead of creating an access point to the person you’ve created the entity for
+		* This may need to be a phase II problem 
+	* Single works: names + titles if they are in a 600 or 700 
+		* If a person is a subject in a 600, it is still the same person
+		* Source is subject heading, but person is same entity – a person 
+	* Cypress: should we map from the 130
+		* The table is written in order of priority – if the 130 is there, use it, if not, move on and use 100 + 240 etc. up until using the 245
+* We get the access point being described by the record from the fields and subfields in the left-hand column
+* We are putting together an online poll to hear from those who couldn’t make it today
+* General consensus from the group present today is that this is ok 
+	* Must retain the order of the sufields given; we strip all of the punctuation for this purpose and decide what to use between subfields later
+	* LC is stripping out ISBD punctuation 
+	* For expressions (single expression in this manifestation) the access point for the expression will by the work plus the RDA element for the expression 
+		* If we only have 245s to rely on, they will never contain expression elements from the heading
+		* We have to find them from the body of the record
+		* We can find this in the spreadsheet mapping 
+	* Manifestation: 
+		* No access point in ACR thinking
+		* We do what ISBDM is using in the same order and not worry about punctuation at this point
+	* We need to make a decision on this before Cypress leaves!
+	* If we are in agreement, Cypress can work on it and then add it into the code when we get final approval 
+
 
 ## Nomens for Entities with Sources (15)
 * "A nomen must be an appellation of one and only one RDA entity", when we are saying that one Entity exists (i.e. http://marc2rda.edu/fake/lcsh/place#england) should we not also be able to say that there is only one nomen for a place from lcsh with the nomen string "england"? 
