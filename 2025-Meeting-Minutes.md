@@ -27,6 +27,37 @@ Deborah and Cypress met to discuss what the transform is currently doing, we nee
 	- When we are sharing records from a variety of sources, we want to prevent having the same IRI applied to a different entity from a different source
 	- This wouldn’t happen internally because our control numbers are unique to our system
 	- We should be applying the same instructions from related entities to the main entities
+- Related RDA entities
+	- e.g. Creator of work, or a work that another work is based on
+	- Unreliable to map these related works and expressions (agents are fine)
+	- We only map every work-added entry as a work
+	- We don’t have many approved IRI sources
+	- In NACO authority file, for example, we have only approved for corporate bodies, families, and places
+	- The sources need to be improved so that they can be approved
+	- When using $1 with an approved source: the only thing we would add to an external IRI is a relationship to an access point
+		- We add a triple with “has access point” or “authorized access point” along with the string or the nomen
+		- This is important for related entities because we can’t trust what’s in the MARC data
+		- For the main entry: the attribute information we have may not be available in the related IRI description set
+	- Brief detour to Jane Austen and RIMMF:
+		- We have duplicates – these should all be a single entity for that work
+		- The duplicates are coming from related work added entries
+		- We are giving bib control number, no meaning in a display
+		- We have many records with Jane Austen as the title when you bring the records into RMMF and try to show them in an index form
+	- $2 is similar to $1, but we have a source for the literal in the MARC record
+		- The source is approved – same list
+		- We don’t have an external IRI
+		- Pattern for minting our own is in the document
+		- Authorized access points have to mapped so that they can be used as concatenated, normalized string 
+		- Purpose is to do some automatic deduplication: if the entire RDA triple is the same, it automatically de-dupes 
+	- Worse case/most common: neither $1 or $2 are present:
+		- We mint a non-meaningful IRI that appends a running count at the end
+		- We are ending up with many duplicates 
+	- Sofia: If two records describe the same work, but with different information, in the future it might be hard to map them
+		- Deborah: We’ll either be mapping the two description as separate work entities
+		- Or we’ll have found a way to make them match using the local part of the IRI (instead of using the 001 and entity label); we may instead use the authorized access point for example
+		- Taking the mapped work from two different records will have the same IRI from subject – if a triple-source is absolutely identical, only one is kept automatically 
+	- Laura: if the source library has been doing authority maintenance, then the access points will be the same
+
 
 ## WEM Access Points (25)
 * Jane Austen records in RIMMF
