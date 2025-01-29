@@ -12,11 +12,15 @@
 * [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) (and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
 
 ## IRIs (25)
+- [IRI transformation documentation](https://docs.google.com/document/d/11q6hd2eluzxyaXcmeqz9gia6n8pGKSS7pfC30S8BRtU/edit?tab=t.0#heading=h.qaitkdjzb3fu)
+- [Discussion - Minting IRIs](https://github.com/uwlib-cams/MARC2RDA/discussions/450)
+- [Discussion - Designing our IRIs](https://github.com/uwlib-cams/MARC2RDA/discussions/472)
 
 ## WEM Access Points (25)
 * Jane Austen records in RIMMF
 
 ## Nomens for Entities with Sources (15)
+* "A nomen must be an appellation of one and only one RDA entity", when we are saying that one Entity exists (i.e. http://marc2rda.edu/fake/lcsh/place#england) should we not also be able to say that there is only one nomen for a place from lcsh with the nomen string "england"? 
 
 ## Wrap-up (5)
 
