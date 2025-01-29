@@ -96,6 +96,25 @@ Deborah and Cypress met to discuss what the transform is currently doing, we nee
 
 ## Nomens for Entities with Sources (15)
 * "A nomen must be an appellation of one and only one RDA entity", when we are saying that one Entity exists (i.e. http://marc2rda.edu/fake/lcsh/place#england) should we not also be able to say that there is only one nomen for a place from lcsh with the nomen string "england"? 
+* From RDA: a nomen is an appellation of 1 and only 1 RDA entity 
+	* But “England” has 100s of unique nomen entities 
+	* Nomens have IRIs, but no IRI as identifier 
+	* We have a place and many authorized access points for place, “England” from lcsh
+	* Instead of this list, we would have one de-duplicated one that has an authorized source
+* e.g. a place nomen for an approved place entity 
+* i.e. use the nomen string as the local part of the created IRI along with the source
+* Only sources where we know the authorized access point is unique and has an identifier that is the same, then we can use it as a unique identifier 
+* This applies to any unique nomen string 
+* For our approved sources, can we say the access point will be unique?
+ * Looking at the LC NACO, we have approved LC’s authority file for place names, but not for persons 
+* Place names go through the subject path, not the name path
+	* i.e. goes through SACO, not NACO
+* Even if in bibliographic record we see a jurisdictional place, it has a different indicator, so we can create a corporate body
+* Comes down to the principle of having only created one entity
+* In principle, each of the authorized sources has a uniqueness in the strings that are used
+* Conclusion: we are okay implementing this, but if we run into issues, it can be undone because we can edit the one function in which the process is implemented 
+	* But we should also bring it up with Gordon 
+
 
 ## Wrap-up (5)
 
