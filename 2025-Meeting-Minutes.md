@@ -2,15 +2,18 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
-**Absent: Crystal**<br>
+**Absent: Crystal, Gordon, Adam**<br>
 **Time:**<br>
 **Notes:**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 ## Updates (10)
 * Cypress' last day is February 13th.
+    * Priority is getting documentation out so that others can pick up
+    * See google drive folder below: 
 * [Transform documentation is here](https://drive.google.com/drive/u/0/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ) (and in progress). This includes how certain aspects within the transform work, as well as broad overviews, a transformation intro for onboarding, and instructions on running the transform.
 * BIBFRAME Update Forum - might be interested in the "Modern MARC" section which LC's back- converted BIBFRAME will follow.  https://www.loc.gov/bibframe/news/bibframe-update-jan2025.html 
+
 
 ## IRIs (25)
 - [IRI transformation documentation](https://docs.google.com/document/d/11q6hd2eluzxyaXcmeqz9gia6n8pGKSS7pfC30S8BRtU/edit?tab=t.0#heading=h.qaitkdjzb3fu)
