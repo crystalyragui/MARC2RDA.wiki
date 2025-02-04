@@ -364,9 +364,12 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 
 ### II.K.2. If we expect the source vocabulary to have an IRI somewhere (for example, a "Source Vocabulary" at id.loc.gov, or an RDA vocabulary at the RDA Registry), enter that information in the spreadsheet in the "Transformation Notes" column.
 
-**II.K.4.a.** The transform will have to perform look-ups for the source IRIs. This should be easier than searching all the specific source vocabularies for specific string values, which will be done later in the transformation pipeline.
+**II.K.2.a.** The transform will have to perform look-ups for the source IRIs. This should be easier than searching all the specific source vocabularies for specific string values, which will be done later in the transformation pipeline.
 
-**II.K.4.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
+A bulk download of files for these vocabularies at the start of the transform and performing local lookups to those files during the transform. 
+For 3XX: the terms can often be looked up and an IRI retrieved to be used as the object of the attribute property. If we cannot do this, mint a skos:concept and [II.K.1.a.](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iik1-when-there-is-no-accompanying-iri-retain-the-source-in-2-or-65x-indicator-2) applies
+
+**II.K.2.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
 
 ## II.L. Reproductions
 
