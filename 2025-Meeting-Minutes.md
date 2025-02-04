@@ -1,3 +1,29 @@
+# February 5, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* UW Libraries decided not to fill Cypress's position: if any other institutions can hire an XSLT coder for Phase II that would be helpful
+* Written feedback can be emailed to Crystal
+
+## Mapping Check-in
+* To-do vs. In Progress vs. Done
+* Timelines
+
+## IRIs for entities
+* Identifying manifestations reliably
+
+## Wrap-up (5)
+
+### Action items
+* A survey asking about the important decisions from today?
+### Backburner
+
 # January 29, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
