@@ -13,7 +13,12 @@
 
 ## Mapping Check-in
 * To-do vs. In Progress vs. Done
-* Timelines
+    * [Issue Board](https://github.com/orgs/uwlib-cams/projects/12/views/1?groupedBy%5BcolumnId%5D=Milestone)
+* [Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
+    * Mapping: February 28, 2025
+    * Mapping review: March 31, 2025
+    * Transform code: April 30, 2025
+    * Output review: May 30, 2025
 
 ## IRIs for entities
 * Identifying manifestations reliably
