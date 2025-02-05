@@ -1,19 +1,31 @@
 # February 5, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Cypress, Ebe, Doreen, Gordon, Laura, Sara, Crystal, Junghae, Sita, Jian, Tynan, Trina**<br>
+**Absent: Sofia, Adam**<br>
+**Time: Ebe**<br>
+**Notes: Sara**<br>
+
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Crystal is sending dataset numbers to OKG/NLG today
+    * Emory and DNB will not share records currently; unclear whether rights restricted
+    * Have not heard back from Harvard yet
 * UW Libraries decided not to fill Cypress's position: if any other institutions can hire an XSLT coder for Phase II that would be helpful
-* Written feedback can be emailed to Crystal
+    * Written feedback can be emailed to Crystal
+    * In the meantime, Doreen, Tynan, Sara will pick up where Cypress is leaving off
 
 ## Mapping Check-in (15)
 * To-do vs. In Progress vs. Done
     * [Issue Board](https://github.com/orgs/uwlib-cams/projects/12/views/1?groupedBy%5BcolumnId%5D=Milestone)
+    * Ebe has some to look at and will start today; will let the group know if help is needed
+    * Linking data will all be mapped as notes in Phase I. Will be revisited in Phase II
+    * Laura has 3-4 issues that need some discussion
+    * ALL: Use labels when discussion is needed: "asynchronous discussion needed" or "meeting discussion is needed"
+    * Adding "asynchronous discussion needed" to 720 regarding $7
+    * Watch for issues with status:"Almost done - waiting for decision/answers to questions" - Cypress moves issue here if questions while coding
+    * Try to get what can to "Ready for Transform" this week for Cypress
 * [Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
     * Mapping: February 28, 2025
     * Mapping review: March 31, 2025
@@ -22,13 +34,51 @@
 
 ## IRIs for entities
 * Identifying manifestations reliably
+* Documents reviewed:
+    * [2025-01-30 & 2-4 Strategy Meetings](https://docs.google.com/document/d/1nbt80KWQ-KwxNVMsWJKzLVK5cycuq7IiBLea4qkBuQc/edit?tab=t.0#heading=h.tr5gvb752pou)
+    * [Access point mapping table](https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=812387425#gid=812387425)
+    * [m2r iris and identifiers documentation](https://urldefense.com/v3/__https:/docs.google.com/document/d/11q6hd2eluzxyaXcmeqz9gia6n8pGKSS7pfC30S8BRtU/edit?pli=1&tab=t.0__;!!K-Hz7m0Vt54!honkMTItVGCzmKvzyLrgLkYMf3r3V59wAD3OmLteUDdHEYCyJmvd2GtqtflGphFE1GQFQmbmAC4XtYLNWFEl$)
+* Initial thinking was that transform would be one run; has evolved throughout project to run iteratively
+* Want to reduce duplicates on re-runs, while also acknowledging that full deduplication is out of scope for Phase I and will be tackled more comprehensively in Phase II
+* Deborah created Access point mapping table that works really well. Manifestations are complicated.
+* Discussed and reviewed proposal to use 016, 035, 010, then AAP approach as a last resort towards unique IRIs
+* Examples: from m2r iris and identifiers documentation; will add source string in the IRI to reduce instance of using the same identifier from different sources
+    * `http://marc2rda.edu/fake/transform/man#00037837 `
+    * `http://marc2rda.edu/fake/transform/man#ocolc1544994`
+    * `http://marc2rda.edu/fake/transform/man#speakingofjaneausten1980universitymicrofilms`
+* Deborah proposed adding normalized AAP string to lessen number of hits deduping
+* Gordon agrees this is the best solution - suggestion to add control numbers more likely makes it unique
+* Switch thinking a bit and decide which components AAP-bit should be, then translate from ISBDM to MARC codes. Will get alarmingly large IRIs, but they will be more likely unique
+* New Manifestation IRI Proposal:
+    * AAP + Control Number approach:
+    * normalised({has title proper})|[supplied title] + " (" + {has date of creation of manifestation}|{has date of copyright of manifestation} + "; " + {has creator agent of manifestation} + "; " + {has category of carrier} + ")" + (“+ {BNB#####}|{OCLC#####}|{LCCN####})
+    * Find carrier type in the mappings* 
+* For items, want a unique IRI every time transform runs
+* With XSLT the generated ID is unique during the run, but on reruns will get the number being used again - so danger of getting incorrect merges
+* Currently use manifestation ap when minting IRI to help prevent duplicates on re-runs
+    * {BASE}{RECORD}ite#{manifestation ap}{generated_id}
+    * e.g.  http://marc2rda.edu/fake/transform/ite#00514962d22e1607 
+    * http://marc2rda.edu/fake/transform/ite#cassandra%27ssister2006walkerd22e163598
+* Cypress proposes using date instead of manifestation ap to better ensure unique
+* Cypress will implement, and team can review output
 
 ## If time, look at [Jane Austen data](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/jane-austen) more fully
+* Reviewed jane-austen_NA.ttl
+* Can tell deduped to works when see multiple 008s and 245s - indicates there were multiple records
+* Looked at line 72961, marc2rda.edu/fake/transform/exp#aikenjoan1924-2004eliza%27sdaughterenglish, and how to trace what's there through the files
+* Cypress will create a discussion for this review
+* Cypress will update the lexicalalias files today
+* There is no limit on the length of the title in 245
 
 ## Wrap-up (5)
 
 ### Action items
 * A survey asking about the important decisions from today?
+* Crystal will send dataset numbers to OKG/NLG today
+* Cypress will implement using date instead of manifestation ap in item IRI
+* Cypress will create a discussion for this review of the Jane Austen data
+* Cypress will update the Jane Austen lexicalalias files today
+
 ### Backburner
 
 # January 29, 2025
