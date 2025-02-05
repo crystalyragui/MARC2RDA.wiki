@@ -20,6 +20,9 @@
     * Transform code: April 30, 2025
     * Output review: May 30, 2025
 
+## MARC21 Breadcrumbs (10)
+* [Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/367)
+
 ## IRIs for entities
 * Identifying manifestations reliably
 
