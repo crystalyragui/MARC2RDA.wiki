@@ -23,7 +23,7 @@
 ## IRIs for entities
 * Identifying manifestations reliably
 
-## If time, look at Jane Austen data more fully
+## If time, look at [Jane Austen data](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/jane-austen) more fully
 
 ## Wrap-up (5)
 
