@@ -11,7 +11,7 @@
 * UW Libraries decided not to fill Cypress's position: if any other institutions can hire an XSLT coder for Phase II that would be helpful
 * Written feedback can be emailed to Crystal
 
-## Mapping Check-in
+## Mapping Check-in (15)
 * To-do vs. In Progress vs. Done
     * [Issue Board](https://github.com/orgs/uwlib-cams/projects/12/views/1?groupedBy%5BcolumnId%5D=Milestone)
 * [Timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines)
@@ -22,6 +22,8 @@
 
 ## IRIs for entities
 * Identifying manifestations reliably
+
+## If time, look at Jane Austen data more fully
 
 ## Wrap-up (5)
 
