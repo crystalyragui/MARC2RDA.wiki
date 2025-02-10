@@ -27,7 +27,7 @@ _**Check for condition one, if not present, check for condition 2.**_
 In the mapping spreadsheet, under Conditions, the phrase "Check for Reproduction Conditions 1 and 2" will be added for all mapping rows that need to be checked, (different for tag 300).
 A short phrase will be inserted into the Transformation Instructions beginning "If a Reproduction condition is present..."
 
-For most tags in 008, 250, 260, 264, 300, and 8xx series fields, the instruction will be:
+For most data in 008, 250, 260, 264, and 300, the instruction will be:
 
 - ... apply mapping and transformation to OriginalM, not ReproM."
 
@@ -35,13 +35,16 @@ For 008, Form of Item (008/23 or 29), special instructions conditional on the va
 - Condition column:  "Check for Reproduction Conditions 1 and 2"
 - Transformation:  ""If a Reproduction condition is present, AND if value != a, b, c, o, or r, apply mapping and transformation to OriginalM, not ReproM"
 
-Only a, b, c, o, or r are specified (valid) in PCC instructions for this byte for microforms, electronic reproductions or provider neutral records.  These values describe the reproduction.  Other values might appear if the record is "cloned" and the byte is not updated from what was in the original manifestation record.  
+Only a, b, c, o, or r are specified (valid) in PCC instructions for this byte for microforms, electronic reproductions or provider neutral records.  These values describe the reproduction.  Other values might appear if the record is "cloned" and the byte is not updated from what was in the original manifestation record. 
+ 
 
 For 245, the instruction will be:
 
 - ... apply mapping/transformation to both OriginalM and ReproM."  //this is because both Manifestations need to have a title //
 
-For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describe the reproduction in 300, but other instructions do not.  
+For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describe the reproduction in 300, but other instructions do not.
+
+Upon examination, there did not seem to be no value in trying to apply conditional mapping to the 8xx fields.  From experience with MARC records, these may reflect both reproduction series and/or series within which the original was published.    
 
 # Strategic Planning
 * See [Google Doc](https://docs.google.com/document/d/1OX1v6jOzSLXOSpYUhNd_XYBZQK_zIw428V12e_iQfVg/edit?usp=sharing)
