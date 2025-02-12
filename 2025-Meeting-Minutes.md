@@ -1,3 +1,29 @@
+# February 12, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: **<br>
+**Absent: **<br>
+**Time: **<br>
+**Notes: **<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+
+## IRIs (10)
+* ITSDS could redirect web requests from https://domain-to-be-defined.lib.uw.edu/ to a web site of your choosing. The way this would work is, any request for that domain name would be redirected a web site of your choosing. As a specific example, if you used GitHub pages, a URL like https://rdf-metadata.lib.uw.edu/xyz could be redirected to [http://uwlib-mig.github.io/rdf-metadata/xyz](http:/uwlib-mig.github.io/rdf-metadata/xyz)
+* Anyone interested in meeting with ITSDS at UW about the IRIs with Crystal? Need to figure out how they will work
+
+## Review output data
+* IRIs coming out as expected?
+
+## Wrap-up (5)
+
+### Action items
+
+### Backburner
+
+
 # February 5, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
