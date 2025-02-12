@@ -1,19 +1,34 @@
 # February 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: **<br>
-**Absent: **<br>
-**Time: **<br>
-**Notes: **<br>
+**Present: Deborah, Cypress, Ebe, Doreen, Gordon, Laura, Sara, Crystal, Junghae, Sita, Jian, Tynan, Trina, Adam, Sofia**<br>
+**Absent:**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Cypress: Code for augmented aggregates most finished and metadata for MARC record finished. 
+    * Deborah can show what it looks like in RIMMF. 
 
 ## IRIs (10)
 * ITSDS could redirect web requests from https://domain-to-be-defined.lib.uw.edu/ to a web site of your choosing. The way this would work is, any request for that domain name would be redirected a web site of your choosing. As a specific example, if you used GitHub pages, a URL like https://rdf-metadata.lib.uw.edu/xyz could be redirected to [http://uwlib-mig.github.io/rdf-metadata/xyz](http:/uwlib-mig.github.io/rdf-metadata/xyz)
+* Five-Star Decision: Crystal and Laura discussed whether to pursue five-star status now or later.
+* Data Storage Concerns:
+    * Laura: Where will data reside if pulling from GitHub? Concerned about large records..
+    * Crystal: Agreed—bulk storage needed, not per-entity.
+    * Deborah: Need a web domain, data storage (triples/RDA registry), and domain maintenance (~maybe $300/year, possibly via donations).
+    * Laura: Concerned about minted IRI. Triple store? 
+    * Crystal: Thinking about one web page, UW won't pay for triple store. 
+* GitHub Limitations:
+    * Sara: GitHub limits files to 100 MiB; repositories should be <1 GB, ideally <5 GB.
+    * Crystal: GitHub isn’t viable; will explore institutional repository options (ask ITS, Denise, or Preservation via Adam).
+* Next Steps:
+    * Decide where to store and manage data. Crystal to inquire about UW’s institutional repository.
+    
 * Anyone interested in meeting with ITSDS at UW about the IRIs with Crystal? Need to figure out how they will work
-
+* Reminder from Crystal: Complete data mapping before the deadline.
 ## Review output data
 * IRIs coming out as expected?
 * [AAM tests](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/jane-austen/AAM)
@@ -21,7 +36,8 @@
 ## Wrap-up (5)
 
 ### Action items
-* Crystal will ask where and if we can store datasets in institutional repository at UW. (Adam: Ask maybe Denise or Preservation?)
+* Crystal will figure out if we can store datasets in institutional repository at UW. (Adam: Ask maybe Denise or Preservation?)
+* Discuss the timing of reconciliation and de-duplication next week. 
 ### Backburner
 
 
