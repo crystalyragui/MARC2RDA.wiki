@@ -34,8 +34,18 @@
 * [AAM tests](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/jane-austen/AAM)
 
 * On De-duplication Challenges
-    * De-tangling complex issues is more difficult than deduplicating data. 
-    * Crystal: Current deduplication approach is rushed and requires a more thoughtful method in Phase II. 
+    * Crystal: Current deduplication approach is rushed and requires a more thoughtful method in Phase II. Mushing things together is worse than duplicated data.
+    * Deborah: De-duping is extremely important to show the importance of RDA (Entity-relationship). This is just a test dataset. 
+    * Ebe: Is it feasible that we split the files and run de-duping them differently? I.e. De-dup ebooks only and not videos because of mentioned issues with a particular media? — Compromise? 
+    * Adam: Not deduping incorrectly. Ebe's good idea where we can more reliably deduping if we can figure out what those are. 
+    * Ebe: Even if it's bad merge, worth doing deduping. Agree with Deborah. Make it less Error-prone in Phase I, especially because it is a test database. 
+    * Avoid premature deduplication may be preferable to ensure accuracy. Continue discussion next week or maybe a poll. 
+
+* On MARC Metadata Storage
+    * MARC records are being stored as literals in RDF (note on manifestation), but it's difficult to read. 
+    * Options discussed include storing raw MARC record, converting it to more readable format as turtle has linebreaks, or linking to an external host. 
+    * Note on manifestation is what we have discussed before and did. 
+    * Cypress: For review, looking at field-by-field is more helping and they are still in the comments for each field-by-field templates. 
 ## Wrap-up (5)
 
 ### Action items
