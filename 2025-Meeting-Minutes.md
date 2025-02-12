@@ -33,6 +33,9 @@
 * IRIs coming out as expected?
 * [AAM tests](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview/jane-austen/AAM)
 
+* On De-duplication Challenges
+    * De-tangling complex issues is more difficult than deduplicating data. 
+    * Crystal: Current deduplication approach is rushed and requires a more thoughtful method in Phase II. 
 ## Wrap-up (5)
 
 ### Action items
