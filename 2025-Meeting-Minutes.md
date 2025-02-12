@@ -21,7 +21,7 @@
 ## Wrap-up (5)
 
 ### Action items
-
+* Crystal will ask where and if we can store datasets in institutional repository at UW. (Adam: Ask maybe Denise or Preservation?)
 ### Backburner
 
 
