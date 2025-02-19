@@ -1,4 +1,4 @@
-# February 12, 2025
+# February 19, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Deborah, Adam, Crystal, Jian, Laura, Junghae, Doreen, Trina, Sita, Ebe, Sara**<br>
@@ -68,8 +68,8 @@
 ## Wrap-up (5)
 
 ### Action items
-* All - Review own issues with "asynchronous discussion needed" tags to confirm tag is needed/accurate
-* All - Respond to "asynchronous discussion needed" tags
+* All - Review own issues with ["asynchronous discussion needed" tags](https://github.com/orgs/uwlib-cams/projects/12/views/1?filterQuery=label%3A%22asynchronous+discussion+needed%22) to confirm tag is needed/accurate
+* All - Respond to ["asynchronous discussion needed" tags](https://github.com/orgs/uwlib-cams/projects/12/views/1?filterQuery=label%3A%22asynchronous+discussion+needed%22)
 * All - Discuss [output data parking](https://github.com/uwlib-cams/MARC2RDA/discussions/484) chunking strategy
 * Crystal, Deborah, Tynan to meet for status update on aggpulls
 * Sara will update Decisions Index with 
