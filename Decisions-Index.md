@@ -51,6 +51,9 @@ Draft versioning will rely on Google Sheets, with frequent semi-automated pushes
 
 **I.C.2.a.** Inconsistent application of punctuation and MARC subfielding rules create messy data here. The transformation has been written to accommodate a majority of cases. Manual review is suggested where manifestation titles include ISBD punctuation such as " = " or " ; ". _2023-05-31_
 
+### I.C.3. Reconciliation and Deduplication Approach
+**I.C.3.a.** In Phase I, URIs are using an approach that mimics access point and appends to the end of a stub URI and attempts to dedupe Manifestation, Work, Expression that way. However, the approach currently creates some merges of things that are not the same (e.g., some video recordings), while also not reconciling some that are the same (e.g., APs constructed with variation due to cataloging practices). The project group is aware and acknowledges this. In conclusion of Phase I, some example scenarios will be outlined for illustrative purposes with recommendations. See [meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#reconciliation-and-deduplication-timing-30). _2025-02-19_
+
 ## I.D. MARC21 Fields & Subfields Not Mapped 
 
 ### I.D.1. When we decide to exclude a MARC field or subfield and mark it "not mapped", we ought to provide a reason. This section provides a list of unmapped fields/subfields and justification where not self-explanatory. Undefined or redefined subfields and character positions are excluded. _2023-06-13_
