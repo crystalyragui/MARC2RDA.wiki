@@ -1,20 +1,30 @@
 # February 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Gordon, Sofia**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Adam, Crystal, Jian, Laura, Junghae, Doreen, Trina, Sita, Ebe, Sara**<br>
+**Absent: Gordon, Sofia, Tynan**<br>
+**Time: Ebe**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Respond to "asynchronous discussion needed" tags!
-* See project roster updates - is everyone's job description current? Would Trina like to be added?
+* See [project roster](https://github.com/uwlib-cams/MARC2RDA/wiki#project-roster) updates - is everyone's job description current? Would Trina like to be added?
+    * Trina would like to be added and will send something over.
+    * Email Crystal if anything needs adjustment.
 * We can use UW's Dryad for [output data parking](https://github.com/uwlib-cams/MARC2RDA/discussions/484)
+    * Crystal has ORCHID ID can use
+    * Appears simple, open, stable spot for initial parking
+    * Not editable directly, but can download, manipulate, re-version, and update it
+    * Size limit is per file. Will need to chunk, which is common (LC, Harvard, likely convenient for users)
+    * Chunking strategy needs discussion. Aggregate types, then WEM?
 * Crystal spoke with Christine E from Harvard about Dataverse data and emailed Jeff M from OCLC again about using OCLC data rather than downloading from LC
+    * Harvard does have an agreement with OCLC - Crystal seeing if can make the same deal
+    * Policy looks like something UW could do too
 * Sara and Doreen are graduating in June. If another institution can hire XML coders, now is the time.
 * Deborah not available next week after Wednesday: back on 4th of March: finish aggpulls prior to 28th?
+    * Crystal, Deborah, Tynan to meet for status update
 
 ## Reconciliation and Deduplication Timing (30)
 * Phase I or Phase II
@@ -24,15 +34,48 @@
 * Reproductions? 
 * Subset?
 
+* URIs are using approach that mimics access point and appends to the end of a stub URI and attempts to dedupe Manifestation, Work, Expression that way
+* Some are creating merges that aren't the same things
+* Deborah showed an example of what is happening in RIMMF that is an issue with a video recording
+    * Two-dimensional moving image has additions to its soundtracks (e.g., music, speech, subtitles, closed captioning, special features, etc.) - but actual film is the same for all
+    * Simplest way to handle could be exclude for handling in Phase I, as have done for sound recordings
+    * Historically, tell if it is silent, otherwise assume there's speech. RDA hasn't raised with movie community - and whether should be one for spoken word or two-dimensional moving image. If add performed music now have moved into aggregating
+* Laura agrees this needs to be sorted out if trying to be perfect, but we're not trying to be. Stumbled on AV issues, which is just one of many dealing with
+    * Changed position to ok with Phase I duplicate IRIs, but tell people why we're doing it, that ultimately don't think this method is final, and is a work in progress. The substantive conversation about reconciliation after conversion should come in Phase II. It's great work, and also don't want to oversell it.
+* Adam agrees probably good to show bad data, explain it, call attention to it. Well aware in Phase I creating dupes that can't be deduped or incorrectly merging, and suggest what can be done to improve results
+    * What write up can be series of case studies of different transformations of what went wrong and why
+* Laura asks if it's possible to have code with version that has both options so if want to do their own reconciliation/deduping can try
+    * Depends on whether Cypress had coded and commented out coding that used opaque IRIs or not
+* Decision: Go with Laura's suggestion with disclaimer
+
 ## Mapping Issue Check-In (15)
 * Redistribution Needed? Reports needed?
+* Ebe is doing an intensive review on hers this weekend. Will update early next week if need any redistributed. Has been doing work offline
+* Update mapping sheets for augmentation aggregate changes #483 - Crystal taking over from Cypress, will likely need assistance from Deborah
+* 751 - Sita working on, close to done
+* Mapping Syntax Spec - was intended to be machine-readable, but that is now out of scope for this phase, so instructions/decisions is fine
+* 765/767 - those are notes - Ebe should be able to knock those all out in a batch
+* Mapping Spreadsheet for X00's - Jian reviewing mappings for 100; will investigate this issue
+* 130/240 - Laura and Sita connect on what's needed/who take lead
 
 ## [Issues: meeting discussion needed](https://github.com/uwlib-cams/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22meeting%20discussion%20needed%22) (25)
+* 770 - can be supplement to monograph or monograph except - Ebe looking at as part of her batch
+* 525, 041 - discussion not needed, removed label
+* 336 - question on handling $3. Will use [3xx with $3 present decision](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iir-3xx-with-3-present). Sara will update Decisions Index to explicitly say it is a note on manifestation
+* 245 - Junghae will review
+* Things to report to RSC - Laura looking for records of naturally occurring objects. Herbarium specimens in OCLC or Smithsonian? Or Harvard?
 
 ## Wrap-up (5)
 
 ### Action items
-
+* All - Review own issues with "asynchronous discussion needed" tags to confirm tag is needed/accurate
+* All - Respond to "asynchronous discussion needed" tags
+* All - Discuss [output data parking](https://github.com/uwlib-cams/MARC2RDA/discussions/484) chunking strategy
+* Crystal, Deborah, Tynan to meet for status update on aggpulls
+* Sara will update Decisions Index with 
+    * Reconciliation and Deduplication approach decision and 
+    * Updated 3XX with $3 decision to explicitly say note on manifestation
+* Doreen/Sara - run a small sample set of records for group data review? If don't have many issue discussions/decisions to make
 ### Backburner
 
 # February 12, 2025
