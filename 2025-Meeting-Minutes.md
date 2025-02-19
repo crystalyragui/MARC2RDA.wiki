@@ -9,10 +9,12 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Respond to "asynchronous discussion needed" tags!
 * See project roster updates - is everyone's job description current? Would Trina like to be added?
 * We can use UW's Dryad for [output data parking](https://github.com/uwlib-cams/MARC2RDA/discussions/484)
 * Crystal spoke with Christine E from Harvard about Dataverse data and emailed Jeff M from OCLC again about using OCLC data rather than downloading from LC
 * Sara and Doreen are graduating in June. If another institution can hire XML coders, now is the time.
+* Deborah not available next week after Wednesday: back on 4th of March: finish aggpulls prior to 28th?
 
 ## Reconciliation and Deduplication Timing
 * Phase I or Phase II
@@ -21,6 +23,9 @@
 * Aggregates?
 * Reproductions? 
 * Subset?
+
+## Mapping Issue Check-In
+* Redistribution Needed? Reports needed?
 
 ## [Issues: meeting discussion needed](https://github.com/uwlib-cams/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22meeting%20discussion%20needed%22)
 
