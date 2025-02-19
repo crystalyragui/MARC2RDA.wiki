@@ -16,7 +16,7 @@
 * Sara and Doreen are graduating in June. If another institution can hire XML coders, now is the time.
 * Deborah not available next week after Wednesday: back on 4th of March: finish aggpulls prior to 28th?
 
-## Reconciliation and Deduplication Timing
+## Reconciliation and Deduplication Timing (30)
 * Phase I or Phase II
 * Works, expressions?
 * Manifestations?
@@ -24,10 +24,10 @@
 * Reproductions? 
 * Subset?
 
-## Mapping Issue Check-In
+## Mapping Issue Check-In (15)
 * Redistribution Needed? Reports needed?
 
-## [Issues: meeting discussion needed](https://github.com/uwlib-cams/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22meeting%20discussion%20needed%22)
+## [Issues: meeting discussion needed](https://github.com/uwlib-cams/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22meeting%20discussion%20needed%22) (25)
 
 ## Wrap-up (5)
 
