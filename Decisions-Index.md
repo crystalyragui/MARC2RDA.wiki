@@ -445,7 +445,7 @@ Use date in 008 as publication date, if it has one. If we can’t get a date fro
 
 ## II.R 3XX with $3 Present
 
-The 3XX fields that map to a manifestation property (34Xs, 337, 338), $3 can be mapped to a note that states something like "[value] applies to: [$3]". See [2024-7-10 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#3xx-with-3-present-25). _2024-7-10_
+The 3XX fields that map to a manifestation property (34Xs, 336-338), $3 can be mapped to a note on manifestation that states something like "[value] applies to: [$3]". See [2024-07-10](https://github.com/uwlib-cams/MARC2RDA/wiki/2024-Meeting-Minutes#3xx-with-3-present-25) and [2025-02-19](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#issues-meeting-discussion-needed-25) meeting notes. _2024-07-10_, _2025-02-19_
 
 ## II.S 656, 657, 658
 
