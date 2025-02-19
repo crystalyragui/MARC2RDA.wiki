@@ -1,6 +1,36 @@
 # February 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:Gordon**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* See project roster updates - is everyone's job description current? Would Trina like to be added?
+* We can use UW's Dryad for [output data parking](https://github.com/uwlib-cams/MARC2RDA/discussions/484)
+* Crystal spoke with Christine E from Harvard about Dataverse data and emailed Jeff M from OCLC again about using OCLC data rather than downloading from LC
+* Sara and Doreen are graduating in June. If another institution can hire XML coders, now is the time.
+
+## Reconciliation and Deduplication Timing
+* Phase I or Phase II
+* Works, expressions?
+* Manifestations?
+* Aggregates?
+* Reproductions? 
+* Subset?
+
+## Wrap-up (5)
+
+### Action items
+
+### Backburner
+
+# February 12, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Deborah, Cypress, Ebe, Doreen, Gordon, Laura, Sara, Crystal, Junghae, Sita, Jian, Tynan, Trina, Adam, Sofia**<br>
 **Absent:**<br>
 **Time: Sara**<br>
