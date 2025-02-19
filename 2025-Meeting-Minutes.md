@@ -2,7 +2,7 @@
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
-**Absent:Gordon**<br>
+**Absent: Gordon, Sofia**<br>
 **Time:**<br>
 **Notes:**<br>
 
@@ -21,6 +21,8 @@
 * Aggregates?
 * Reproductions? 
 * Subset?
+
+## [Issues: meeting discussion needed](https://github.com/uwlib-cams/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22meeting%20discussion%20needed%22)
 
 ## Wrap-up (5)
 
