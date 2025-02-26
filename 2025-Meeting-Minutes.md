@@ -1,10 +1,10 @@
 # February 26, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Sara, Junghae, Doreen, Laura, Sita, Ebe, Adam, Jian**<br>
 **Absent: Gordon, Deborah, Tynan**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,19 +12,56 @@
 * Deborah is out of town until March 4
 * Crystal is in touch with OCLC about permissions for using metadata exported from there rather than downloading from LC. They're checking
 * Next week: data review in RIMMF
+    * Install own instance for ease of following along and testing on own - [RIMMF 6](https://rimmf.com/w/doku.php?id=rimmf6:start)
+    * Crystal will try to install and import. Will capture and share instructions if they're not already available
+    * Ebe recommended the help content's usefulness
 * Sofia and Crystal are drafting the IFLA presentation
+    * They will share with Laura and Ebe for review
+    * Ebe and Laura are on the program as presenters; however, they are co-authors but will not be present. Crystal will clarify with IFLA.
+* Laure: Question on gathering content for RSC Review
+    * Use RSC Question label on the issue.
+    * Make sure context and question are clear in the issue (or be prepared to get an email asking about it :) )
 
 ## Google Drive Space (15)
+* Within 18% of space limit left
 * 300MB per recorded meeting
 * Need to start a meeting recording archiving process: Crystal can start moving things to UW OneDrive 
 * Start with 2023-August 2024? Then every 6 months do another 6 month chunk?
+* Ebe: thought the plan was to keep records for ~3-6 months and then delete?
+* Yes, retain for 2-3 months unless something is especially interesting ([meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2023-Meeting-Minutes#record-meetings-5-minutes))
+* Option to save only the transcript instead? Yes, some have, some older do not.
+* Could then save meetings for a year
+* Everyone - share any reactions in the next 1-2 weeks before moving ahead with implementing.
 
 ## Mapping check-in (45)
 * Meeting discussion/Asynchronous discussion needed on mappings
+    * 535: Laura will confirm status is accurate
+    * 240: Laura's been working on this. Jian is doing a review on 130. [Attributes table](https://github.com/uwlib-cams/MARC2RDA/issues/471) needs more work first. Deborah will work on it when she returns. Put any related issues on hold and make a note in the issue for tracking.
+    * 070: Crystal will ask Amanda Xu at the National Agricultural Library (NAL)
+    * 018: Laura notes it's an identifier for articles, relevant for making photocopies, but difficult to find information on its use. Adam and Ebe agree that it's not RDA, is administrative metadata - doubts about usefulness of recording the data in RDA, but no big concerns. Decision to map using a text string.
+    * 843: Holdings format tag that can be used in a bibliographic record. Complicates reproduction picture (isn't in any PCC documentation), but indicates a specific copy is a reproduction. Potentially useful in a scenario where a library's original is destroyed and a copy of a copy is required; though without holdings information can't say. Agreement to move this to Phase II with other 8xx tags.
+    * 773: Crystal wanted Cate's input on whether there's consistent usage that would allow mapping to anything other than note on manifestation. Deborah noted that previously [the group decided](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#linking-fields-30) that (for Phase I) we should map all values from the 76x-78x fields as Manifestation: note on manifestation. Ebe did 760 with Deborah as a test run. Laura can use what is in the Amended worksheet as a template. For display prefix, decided to use MARC's display constant "Main series: " - main series means something to a user, but note on manifestation doesn't to anyone unfamiliar with RDA. Updated 760 transformation notes to reflect the same. If look at in Phase II could choose to be more granular. 
+    * 720: Why are the $0, $1, $7 subfields here? It's a standard number, but not an authority record. Why no 2? Adam thinks it was originally in the proposal but taken out for more consideration. Could be because the source is indicated within (e.g., imdb, discogs)
+		* $0 - source that has URI that represents the name but isn't modeled as a RWO (`720 ##$aKevin Gray(discogs)a312098`; `720 2#$aThe Other Baby$4prn(imdb)co0776444`)
+		* $1 - uncontrolled name in it and wikidata uri for person/corporate body (`##$aLiliana Essi$1http://www.wikidata.org/entity/Q19760388`; `##$aTshul khrims rin chen$1http://viaf.org/viaf/22550486`)
+		* $7 - just the provenance information
 * Anyone need help? Anyone available to give help?
+    * Ebe thinks she can get the rest of hers done; most are linking fields; 410/411 can probably be copied over from the 700s; may be down to the wire
+    * Laura working on 045. Time periods expressed in different ways, with a variety of subfield combinations. Crystal asked whether Orbis Cascades standing group have something for this already? Adam noted that the field is pretty much obsolete at this point, and that EDTF is used in 046. Sita noted is like 008, and use MARC table and link it with code? Adam noted coverage of content has no range. Group will continue the discussion in the issue.
+    * 765 assignment updated to reflect that is Ebe is working on it.
+    * Appendix J: if OCLC haven't defined it yet and it's not being used, is it possible to postpone to Phase II? Adam says put $7 off to Phase II - no one's using it, Ebe hasn't implemented it. Yes, move to Phase II.
 
 ## Wrap-up (10)
+* Share thoughts on Google Drive storage
+* Mapping deadline is in 2 days - February 28
+* Mapping review deadline is in 1 month - March 31
+* Download RIMMF 6
+
 ### Action Items
+* All - finish mappings
+* All - download RIMMF
+* All - start working on mapping reviews
+* Crystal - contact Amanda Xu
 ### Backburner
 
 # February 19, 2025
