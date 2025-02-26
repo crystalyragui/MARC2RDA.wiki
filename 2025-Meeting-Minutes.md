@@ -1,3 +1,32 @@
+# February 26, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Gordon, Deborah**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Deborah is out of town until March 4
+* Crystal is in touch with OCLC about permissions for using metadata exported from there rather than downloading from LC. They're checking
+* Next week: data review in RIMMF
+* Sofia and Crystal are drafting the IFLA presentation
+
+## Google Drive Space (15)
+* 300MB per recorded meeting
+* Need to start a meeting recording archiving process: Crystal can start moving things to UW OneDrive 
+* Start with 2023-August 2024? Then every 6 months do another 6 month chunk?
+
+## Mapping check-in (45)
+* Meeting discussion/Asynchronous discussion needed on mappings
+* Anyone need help? Anyone available to give help?
+
+## Wrap-up (10)
+### Action Items
+### Backburner
+
 # February 19, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
