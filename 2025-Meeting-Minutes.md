@@ -14,6 +14,9 @@
 * Next week: data review in RIMMF
     * Install own instance for ease of following along and testing on own - [RIMMF 6](https://rimmf.com/w/doku.php?id=rimmf6:start)
     * Crystal will try to install and import. Will capture and share instructions if they're not already available
+		* [Installing](https://www.rimmf.com/w/doku.php?id=download)
+		* [Set Record Prefix](https://www.rimmf.com/w/doku.php?id=menu:setrecordprefix)
+		* [First Time](https://www.rimmf.com/w/doku.php?id=firsttime)
     * Ebe recommended the help content's usefulness
 * Sofia and Crystal are drafting the IFLA presentation
     * They will share with Laura and Ebe for review
