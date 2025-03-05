@@ -21,9 +21,9 @@
 ## Wrap-up (10)
 
 ### Action Items
-
+* Put thoughts into [discussion on output datasets for review](https://github.com/uwlib-cams/MARC2RDA/discussions/486)
 ### Backburner
-
+* We should probably have the transform team walk the rest of the team through the transformation code. How to run it, where the functions are, etc., so that everyone knows how to look things up and is capable of running it independently/can help Tynan onboard new students in future
 # February 26, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
