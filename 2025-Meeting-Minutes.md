@@ -9,10 +9,13 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Crystal still talking to OCLC about record reuse
+* IFLA presentation still in progress
+* LD4 conference dates were announced for summer: we should make a proposal
 
-## Mapping Check-In
+## Mapping Check-In (20)
 
-## RIMMF Output Data Review
+## RIMMF Output Data Review (the rest)
 
 ## Wrap-up (10)
 
