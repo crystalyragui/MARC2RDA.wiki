@@ -46,17 +46,75 @@
         * Only thing we can do is put it in its category
         * An integrating resource is a work
         * As we do aggregating work, category of work is “collection work”
-
-
-
-
-
-
-
+            * Doesn’t need a subunit because we would show that is has a parent
+        * Adam: do we have to use RDA vocabulary? Maybe we map to the MARC vocabularies 
+        * Laura: for 006 and 7, these are values that we are using to determine certain conditions; in MARC they are valuable
+            * If we ever have to map back to MARC we need these
+            * Adam: impossible to map back to MARC
+        * We could create wiki-data items, have a table that indicates the URI’s
+            * Ebe is interested, but would like some guidance 
+* To-do category
+    * 400, 411: should be doable because we’ve already done the 490
 
 ## RIMMF Output Data Review (the rest)
+* For full overview, see Deborah and Sara’s documentation: 
+* Deborah working on a document to post if we want to use RIMMF for reviewing
+* Install/update RIMMF
+    * Help → check for updates
+    * To install RIMMF: 
+        * Go to the site (https://rimmf.com/w/doku.php?id=rimmf6:start), click download
+* Run the .exe
+* Import the file for review
+    * You can find review files here: https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview
+    * Set up files to test the aspect that we are looking for – makes reviewing simpler
+    * Work with .nt file for RIMMF
+    * Download the file – make sure to click on the folder (left-hand side) rather than the commit information (center)
+    * Go to Tools → import entity records → make sure the External data button is checked
+    * Then drag and drop the file onto the interface 
+    * Go to tools, load entity index
+    * Can sort indices by entity
+        * Start with the manifestation and work up
+        * Suggestion: filter and only look at manifestations in the index
+        * Sort alphabetically 
+* Click on a manifestation to take a look at it
+    * Comes in the same order as the triples
+    * Options → sort by element label
+    * Open MARC record so that you can compare
+        * “Manifestation described with metadata by” takes you to the metadata work, the MARC record is a Note on manifestation 
+    * With the records side-by-side, you can compare the fields , which will depend on what as been mapped
+    * When reviewing, only looking for things that came over unexpectedly, not looking for cataloger error 
+    * For example: do you need publication statement? 
+    * 2 works and 1 expression is augmentation aggregate 
+    * Normally go from manifestation to expression
+        * Not much there
+        * All we have in augmented work is appellation data
+        * We have link back to manifestation and link up to work
+        * This is the augmented work, not the aggregating work
+        * The identifier is the local part of the IRI
+    * Title of expression did not come over because it has not been mapped yet
+    * Related person of work is in here, but this is an error; we were not supposed to map any agents or related works to the primary work because we do not know whether they are actually related to the primary work 
+    * We need to set up a review process where we can give the IRI or the access point (within RIMMF we can give the RIMMF identifier) 
+        * That’s the best thing to put down as a header
+    * Go back to the manifestation and click on work 
+* Review: how to open RIMMF record
+    * Tools → entity index → double click 
+    * File → close all records 
+        * This closes the open-records, but leaves the program open for you to look at new records 
+* RIMMF will show any appellation, need to know the RIMMF id
+* Cypress put mapping from access point table into the code – we have to edit this to make any changes
+* Crystal: we should explore data we’d like to explore in RIMMF next time
+    * Let’s put the import instructions in GitHub
+    * Put the RIMMF instructions on the project WIKI
+    * Identify which kinds of datasets will be most helpful to review 
+    * The large chunks are too overwhelming for review – we can’t take in 25K entries!
+    * Need an asynchronous discussion about output review – output the data from ALMA or OCLC and experiment with it 
 
 ## Wrap-up (10)
+* We might do a demo of how to run the transform during a working meeting 
+* We have mapping work assigned and asynchronous discussions that need to be had
+* Mapping review deadlines 
+* On Fridays we can update a new transformed dataset, decide during Wednesday meeting which files we want uploaded 
+
 
 ### Action Items
 * Put thoughts into [discussion on output datasets for review](https://github.com/uwlib-cams/MARC2RDA/discussions/486)
