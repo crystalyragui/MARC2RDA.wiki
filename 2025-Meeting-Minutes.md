@@ -15,6 +15,7 @@
 
 ## Mapping Check-In (20)
 * 045: the questions on the issue page are relatively new (from Jan) 
+ 
  *Requires a translation table that we don’t have
  *Laura will do her best to make her own judgements 
 
