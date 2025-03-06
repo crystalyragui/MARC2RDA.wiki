@@ -14,6 +14,9 @@
 * LD4 conference dates were announced for summer: we should make a proposal
 
 ## Mapping Check-In (20)
+* 045: the questions on the issue page are relatively new (from Jan) 
+ *Requires a translation table that we don’t have
+ *Laura will do her best to make her own judgements 
 
 
 ## RIMMF Output Data Review (the rest)
