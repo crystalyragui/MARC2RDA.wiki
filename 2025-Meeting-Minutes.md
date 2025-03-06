@@ -17,6 +17,41 @@
 * 045: the questions on the issue page are relatively new (from Jan) 
     * Requires a translation table that we don’t have
     * Laura will do her best to make her own judgements 
+* 758: Gordon has given good advice on this, Ebe is nearly there, overcoming some hurdles putting everything in the spreadsheet
+* Mapping spreadsheet X00: with thee fields we have access points and attributes
+    * We need mapping spreadsheets that put the attributes together with the entities that show how we are mapping the X00’s in the transformation
+    * This is separate from the access points
+    * How is this different from the spreadsheets for the X00’s
+    * We are going to replace the old X00 spreadsheets; although some of them have been actively maintained
+    * E.g. Cypress and Penny maintained the 100
+    * Laura: suggests that we do individual tag spreadsheets for 600, 700 etc. because they are meaningfully different enough from each other
+    * Decision: it is ok to map these individually. Jian is reviewing the individual spreadsheets and making sure they have been mapped once. Then we will close this. 
+* 857: Ebe is continuing working on this – moving forward after feedback
+* Updating mapping sheets for augmentation aggregates:
+    * Crystal and Deborah meeting about this, it’s a big task
+* Compile list of abbreviations
+    * Sara is on this
+* $7: Ebe is suggesting we postpone this to phase II
+    * Adam: we can use it, but unaware of anyone who has used it. PCC doesn’t have any policy/guidelines or training about it. Doubts LC has implemented it
+        * Suggests putting this off to phase 2
+        * Crystal uses it to determine open-access 
+        * We haven’t dipped out toes into data provenance at all, so we need to leave this for phase II
+* Attributes table
+    * Almost done, waiting for decision
+    * Sofia is working on this 
+* Almost done work: 
+    * 7 bibliographic level: code ‘m’ mixes static and diachronic works
+        * Leader 7 is a mess, it does not translate cleanly into RDA
+        * We use it in order to do things with it
+        * Only thing we can do is put it in its category
+        * An integrating resource is a work
+        * As we do aggregating work, category of work is “collection work”
+
+
+
+
+
+
 
 
 ## RIMMF Output Data Review (the rest)
