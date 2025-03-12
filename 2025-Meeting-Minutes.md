@@ -21,7 +21,11 @@
 * 130 & 240 are the problems
 
 ## Mapping Review Check-In (25)
-* Linking fields: RDA Registry labels vs. MARC21 labels: Deborah's chart and review of those fields
+* Linking fields: RDA Registry labels vs. MARC21 labels: [Deborah's chart](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) and review of those fields
+    * Option: Using MARC21 Label or Print Constant Label or Column C in Deborah’s Table
+    * Option: Using column D RDA Registry Label in Deborah’s Table
+    * Option: Using column E in Deborah’s Table
+
 * Assigning review for "awaiting review"
 * Review assignments for "review in progress"
 * Any fields yet to be mapped in BSR?
@@ -30,7 +34,7 @@
 ## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (25)
 
 ## Wrap-up (5)
-### Action items
+### Action items: Crystal will create discussion/poll and we will vote on which label to use in Deborah's table for linking entry fields. 
 ### Backburner
 
 # March 5, 2025
