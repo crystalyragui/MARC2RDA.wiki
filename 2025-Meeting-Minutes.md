@@ -22,7 +22,7 @@
 * Any fields yet to be mapped in BSR?
 * Revisit deadline (end of month)
 
-* Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (30)
+## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (30)
 
 ## Wrap-up (10)
 ### Action items
