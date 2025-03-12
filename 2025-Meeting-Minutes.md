@@ -15,16 +15,21 @@
 * Crystal and Sofia have IFLA next week: meeting canceled
 * Aggregates transformation code: Are any snippets ready for prime-time? We'd like to include some in our slides for IFLA. Slides are due today, so if not we will scrap the slide.
 
-## Mapping Review Check-In (30)
+## Uniform titles (20)
+* 130, 240, series (830)
+* 6XX, 7XX, 8XX is handled.
+* 130 & 240 are the problems
+
+## Mapping Review Check-In (25)
 * Linking fields: RDA Registry labels vs. MARC21 labels: Deborah's chart and review of those fields
 * Assigning review for "awaiting review"
 * Review assignments for "review in progress"
 * Any fields yet to be mapped in BSR?
 * Revisit deadline (end of month)
 
-## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (30)
+## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (25)
 
-## Wrap-up (10)
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
