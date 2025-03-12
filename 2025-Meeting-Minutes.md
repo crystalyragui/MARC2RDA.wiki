@@ -36,7 +36,7 @@
 
 ## Wrap-up (5)
 ### Action items: 
-    * Crystal will create discussion/poll and we will vote on which label to use in Deborah's table for linking entry fields. 
+* Crystal will create discussion/poll and we will vote on which label to use in Deborah's table for linking entry fields. 
 ### Backburner
 
 # March 5, 2025
