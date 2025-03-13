@@ -1,10 +1,10 @@
 # March 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:Crystal, Adam, Ebe, Sita, Tynan, Laura, Sara, Deborah, Junghae, Doreen**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -18,7 +18,8 @@
 ## Uniform titles (20)
 * 130, 240, series (830)
 * 6XX, 7XX, 8XX is handled.
-* 130 & 240 are the problems
+* 130 & 240 are the problems. Sita did the mapping, and Laura is doing the mapping review. During the early stages, AP is not in consideration. Will work on it asynchronously. 
+* Attributes table need more work. AP Mapping Table tells the field and combination. 
 
 ## Mapping Review Check-In (25)
 * Linking fields: RDA Registry labels vs. MARC21 labels: [Deborah's chart](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) and review of those fields
@@ -33,6 +34,8 @@
 * Revisit deadline (end of month)
 
 ## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (25)
+* Once aync is resolved, async label should be removed. The only ones left in issues with "async" label is attributes and 240 uniform title. 
+* Go through discussion to see if async discussion is needed. If you put the label on, you should put questions you have in and tag people directly. 
 
 ## Wrap-up (5)
 ### Action items: 
