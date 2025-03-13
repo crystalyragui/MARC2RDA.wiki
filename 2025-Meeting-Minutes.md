@@ -16,9 +16,9 @@
 * Aggregates transformation code: Are any snippets ready for prime-time? We'd like to include some in our slides for IFLA. Slides are due today, so if not we will scrap the slide.
 
 ## Uniform titles (20)
-* 130, 240, series (830)
+* 130, 240, series (830): Deborah - Assume single expression unless it's aggregating where date is treated at the work level. 
 * 6XX, 7XX, 8XX is handled.
-* 130 & 240 are the problems. Sita did the mapping, and Laura is doing the mapping review. During the early stages, AP is not in consideration. Will work on it asynchronously. 
+* 130 & 240 are the problems. Preferred title creates AP but how to match AP in authority files. Sita did the mapping, and Laura is doing the mapping review. During the early stages, AP is not in consideration. Will work on it asynchronously. 
 * Attributes table need more work. AP Mapping Table tells the field and combination. 
 
 ## Mapping Review Check-In (25)
@@ -27,8 +27,9 @@
     * Option: Using MARC21 Label or Print Constant Label or Column C in Deborah’s Table
     * Option: Using column D RDA Registry Label in Deborah’s Table
     * Option: Using column E in Deborah’s Table
-
+    * Note: [PCC labels](https://www.loc.gov/aba/rda/mgd/relationshipLabels/) not an option because they are incomplete. 
 * Assigning review for "awaiting review"
+    * 7xx will be reviewed once we decide what to do with the labels and replace them. 
 * Review assignments for "review in progress"
 * Any fields yet to be mapped in BSR?
 * Revisit deadline (end of month)
