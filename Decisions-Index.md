@@ -473,6 +473,11 @@ Everything after 83X we will not complete. Exceptions are: 856, 857, 880, 881 (s
 ### II.U.1 $7 postponed to Phase II. 
 It is not yet implemented and in use. See [2025-02-26 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45). _2025-02-26_
 
+## II. V Linking Entry Fields
+
+### II.V.1 Labels
+In Phase I, we will label our RDA-RDF note on manifestation mappings of MARC21 Bibliographic linking fields in 760-787 using amended RDA Registry Element Labels. These are labels Deborah has created which amend labels from the RDA Registry based on what elements the linking fields might be mapped to, if entities rather than notes had been created to make them more user-friendly. See [table](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?gid=673960371#gid=673960371) under "Field labels" tab, Column D. _Poll, 2025-03-19_
+
 # III. Workflow
 
 ## III.A GitHub
