@@ -1,42 +1,69 @@
 # March 26, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Ebe, Crystal, Jian, Sita, Adam, Deborah, Laura**<br>
+**Absent: Sofia, Junghae, Sara, Doreen, Tynan**<br>
+**Time: Ebe**<br>
+**Notes: Jian**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* OCLC said no to record reuse at the scale we requested
+* OCLC said no to record reuse at the scale we requested, which is 500k records. Need to figure out how to get it from LC. Probably will need to download from LC directly.
 * LD4 conference dates were announced for summer: we should make a proposal
-* IFLA presentation went great
-* Crystal is posting two new student positions next week. Students: tell your friends.
+* IFLA presentation went great. Slides will be available on the IFLA site. Not clear if the presentation was recorded or not. Can do a similar presentation for LD4 with updates for transformation progress.
+    * Got a lot of interest and questions. There are people using RDA/RDF in European libraries. People approached afterward expressing how impressed they were. Crystal reached out to ask if anyone would like to join the project. Will wait and see.
+* Crystal is posting two new student positions next week. Students: tell your friends. Prioritizing XSLT skills.
 
 ## [Transform Test Datasets for Fridays](https://github.com/uwlib-cams/MARC2RDA/discussions/486) (15)
+* Deborah created a feedback template/form
 * Request template
-* Who will assemble input
+    * Have not yet decided on a request template
+    * Deborah suggested to create a spreadsheet for all of the MARC fields with the coding status, such as the coded date, reviewed date, etc.
+    * Crystal started a Google Sheet named Transform Output Review in project shared drive and linked from Test Datasets Discussion
+* Who will assemble input?
+    * Crystal, Adam, and Deborah agree to assemble DLC/WAU records alternately
+    * Will complete the Google Sheet for Transform Output Review first and then decide about the input records
 * Output location
+    * Students will figure out
 * Dataset sizes
+    * 10 records each week (not hard and fast rule--will adjust depending on what we need to demonstrate)
+    * Start with fields that are already coded
+* More discussion needed--will revisit this topic next week
 
 ## Downloading records from LC (15)
 * Which records? What does the dataset need to look like?
 * How do we go about downloading the set? 
+   * How to download from the website is tricky. For example, how to search if you want records with 100s with different indicators?
+   * Maybe start with searching in OCLC for a list and then download them from a different source?
 * Where will we store it (and other datasets) prior to uploading to Dryad? 
+   * Deborah has (limited) storage for this. More than UW
+* Questions about the estimated output size were unanswered. We really don't know how big our output dataset will be in the end.
 
 ## Mapping Review Check-In (25)
 * Linking fields: we decided to use amended Toolkit labels from [Deborah's chart](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true). Reviewer should also update according to that decision, if this hasn't already been done. Update?
-* Assigning review for "awaiting review"
+* Assigning review for "awaiting review": remaining tags assigned to group members
 * Review assignments for "review in progress"
 * Revisit deadline (end of month)
 
+
 ## Uniform titles/Attributes table check-in (15)
 * 130/240
+* Deborah updated the attribute table, including attributes for 130/240
+* Has name of person vs. has preferred name of person for 
+100/600/700
+   * Subfield c is part of the preferred name not just subfield a, therefore, using subfield a only would not be accurate as a value of preferred name of person. We need to use name of person
+* For corporate bodies, has name of corporate body is better than has preferred name of corporate body because subfield a could contain a parenthetical qualifier that is not part of a preferred name
+   * Same with uniform titles 130/240. Uniform titles may also contain supplied qualifiers
+* Deborah noticed $0 and $1 have not been mapped consistently. The decisions index is not very clear. More instructions are needed for different types of work.
+* The attribute table is still missing a lot of things
 
 ## Wrap-up (5)
 ### Action items
+* A separate meeting is needed for more discussion on the attributes table topic (Crystal scheduled for 1pm Pacific Daylight time Thursday. If you want an invitation but didn't get one please email Crystal ASAP)
+* Next week students will do a walk-through of the transformation for the team 
 ### Backburner
+* What is a ballpark estimate of the size of our output data for the initial transformation?
 
 # March 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
