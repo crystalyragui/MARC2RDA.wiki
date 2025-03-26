@@ -1,3 +1,32 @@
+# March 26, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* OCLC said no to record reuse at the scale we requested
+* LD4 conference dates were announced for summer: we should make a proposal
+* IFLA presentation went great
+* Crystal is posting two new student positions next week. Students: tell your friends.
+
+## Mapping Review Check-In (25)
+* Linking fields: we decided to use amended Toolkit labels from [Deborah's chart](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true). Reviewer should also update according to that decision, if this hasn't already been done. Update?
+ 
+* Assigning review for "awaiting review"
+* Review assignments for "review in progress"
+* Revisit deadline (end of month)
+
+## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (25)
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
 # March 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
