@@ -31,7 +31,8 @@
 * Review assignments for "review in progress"
 * Revisit deadline (end of month)
 
-## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (15)
+## Uniform titles/Attributes table check-in (15)
+* 130/240
 
 ## Wrap-up (5)
 ### Action items
