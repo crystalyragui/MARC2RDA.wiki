@@ -14,14 +14,24 @@
 * IFLA presentation went great
 * Crystal is posting two new student positions next week. Students: tell your friends.
 
+## [Transform Test Datasets for Fridays](https://github.com/uwlib-cams/MARC2RDA/discussions/486) (15)
+* Request template
+* Who will assemble input
+* Output location
+* Dataset sizes
+
+## Downloading records from LC (15)
+* Which records? What does the dataset need to look like?
+* How do we go about downloading the set? 
+* Where will we store it (and other datasets) prior to uploading to Dryad? 
+
 ## Mapping Review Check-In (25)
 * Linking fields: we decided to use amended Toolkit labels from [Deborah's chart](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true). Reviewer should also update according to that decision, if this hasn't already been done. Update?
- 
 * Assigning review for "awaiting review"
 * Review assignments for "review in progress"
 * Revisit deadline (end of month)
 
-## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (25)
+## Review "asynchronous discussion needed"/"meeting discussion needed" label use and go through tags with those labels (15)
 
 ## Wrap-up (5)
 ### Action items
