@@ -10,7 +10,19 @@
 
 ## Updates (10)
 * OCLC says we can export 50K records from WorldCat which should fix our DLC record shortage :)
-
+    * Can SZ and EK (potentially SB?) send 50-100 records to DF with $0/$1 and or $2 in headings fields? So our testing pool can be rounded out?
+* Crystal is posting two new student positions--they should be up and accepting applications any day now
+* A new draft version of the [Heading Fields Attribute Mapping](https:/docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1796318524*gid=1796318524) has been added to the Google sheet, and an explanation is provided in the Attributes table #471 page [here](https:/github.com/uwlib-cams/MARC2RDA/issues/471*issuecomment-2770881660). 
+   * The next concurrent steps are to:
+      * find out whether the coders can code using this format
+        * Some examples of how it might be done are already available in the coding
+            * [mode=”augWor”](https:/github.com/uwlib-cams/MARC2RDA/blob/f55273315da933d1cf192739b968c33078d7ea39/Working*20Documents/transformationCode/m2r-1xx7xx.xsl*L80)
+            * [mode="age"](https:/github.com/uwlib-cams/MARC2RDA/blob/f55273315da933d1cf192739b968c33078d7ea39/Working*20Documents/transformationCode/m2r-1xx7xx.xsl*L364)
+     * review the content of the table looking for errors, e.g.:
+      * $f instead of $n in a copied instruction
+      * missing fields or subfields
+      * comments on decisions made
+  
 ## Student Presentation: Transformation Walk-Through
 * [Running the transform documentation](https://docs.google.com/document/d/1fw8fe6mtO2TKjQlB1qU7QGGHLEamoDHFKP_DQEMgAQo/edit?tab=t.0)
 * [Transform Demo Slide deck](https://docs.google.com/presentation/d/1rQRARlyQT9GO3_VB4V8S435q9v4Bw7o81F2pjI8qN-4/edit?usp=sharing)
