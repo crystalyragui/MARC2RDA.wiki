@@ -13,6 +13,7 @@
 
 ## Student Presentation: Transformation Walk-Through
 * [Running the transform documentation](https://docs.google.com/document/d/1fw8fe6mtO2TKjQlB1qU7QGGHLEamoDHFKP_DQEMgAQo/edit?tab=t.0)
+* [Transform Demo Slide deck](https://docs.google.com/presentation/d/1rQRARlyQT9GO3_VB4V8S435q9v4Bw7o81F2pjI8qN-4/edit?usp=sharing)
 
 ## Wrap-up (5)
 ### Action items
