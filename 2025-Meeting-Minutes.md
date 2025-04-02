@@ -12,6 +12,7 @@
 * OCLC says we can export 50K records from WorldCat which should fix our DLC record shortage :)
 
 ## Student Presentation: Transformation Walk-Through
+[Running the transform documentation](https://docs.google.com/document/d/1fw8fe6mtO2TKjQlB1qU7QGGHLEamoDHFKP_DQEMgAQo/edit?tab=t.0)
 
 ## Wrap-up (5)
 ### Action items
