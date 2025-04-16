@@ -12,8 +12,9 @@
 * Transformation Deadline update: End of May -- work has slowed without Cypress or a replacement for her
 * Review needs to happen simultaneously and then in June
 * Crystal reviewing resumes and starting interview process for two new students today
+* [NARDAC meeting recording](https://www.youtube.com/watch?v=ZK_4EdUW5k8)
 
-## Field 357 Question (10)
+## [Field 357 Question](https://github.com/uwlib-cams/MARC2RDA/issues/161#issuecomment-2807117634) (10)
 
 ## Transformation Testing (20)
 
