@@ -1,10 +1,10 @@
 # April 16, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Adam, Jian, Tynan, Doreen, Sita, Deborah, Sara, Ebe, Laura**<br>
+**Absent: Junghae, Sofia, Gordon**<br>
+**Time: Tynan**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,21 +12,117 @@
 * Transformation Deadline update: End of May -- work has slowed without Cypress or a replacement for her
 * Review needs to happen simultaneously and then in June
 * Crystal reviewing resumes and starting interview process for two new students today
-* [NARDAC meeting recording](https://www.youtube.com/watch?v=ZK_4EdUW5k8)
+* Matthew Hill at The British Library will be joining the project. Could have time to offer support and setting up patterns for coding that the coders take forward. Deborah hopes to introduce him next week.
+* [NARDAC meeting recording](https://www.youtube.com/watch?v=ZK_4EdUW5k8) for the Spring 2025 Update with presentation on NLNZ's implementation of Official RDA. Deborah encourages everyone to view; it was very encouraging!
+* Laura shared the Ex Libris Users of North America (ELUNA) 2025 Conference is scheduled for June 16-20 in Atlanta. The Linked Open Data Community of Practice Working Group (which Laura and Ebe are members of) will be co-moderating session organized by Ex Libris. Questions Laura submitted:
+    * Conversion from MARC to RDA/RDF leaves out serials/aggregating works; how do they envision providing a conversion process, even if partial
+    * UW created templates for entry for RDA in Sinopia, but they haven't been updated recently. What kind of assistance would be needed to have to create those tables?
 
 ## [Field 357 Question](https://github.com/uwlib-cams/MARC2RDA/issues/161#issuecomment-2807117634) (10)
+* Was originally mapped by Theo and reviewed by Sita
+* Question on how to format transform output for repeating fields (e.g., subfield c)
+* Mapping is using labels based on the subfield code
+* Decision: use semi-colon space ("; ") to separate repeating fields (e.g., `<rdamd:P30137>The originating agency, ITAC, denotes their control of dissemination using the term ORCON to the authorized recipients, CIA; DIA; UKIA</rdamd:P30137`>)
+    * This avoids that subfields may include colons (,)
 
 ## Transformation Testing (20)
+* Dataset Selection & Review Planning
+    * Need to decide on methodology for selecting datasets.
+    * Once decided, begin processing and reviewing datasets.
+    * Assign someone to finalize the [Transform Output Review spreadsheet](https://docs.google.com/spreadsheets/d/1fpgkaqfUBk1nezEb_vM7K2TVOX9cyTqfVVWjuqbZ7NQ/edit?gid=0#gid=0) and another to volunteer as the first to test.
+* Sources of Records
+    * Depends on who is pulling the records.
+    * UW: Alma, authorized records, OCLC (permission to download 50k DLC-authorized random records from 2023–2025)
+    * Deborah has her own set
+* Storage & Format
+    * Clarify where records will be stored and in what format.
+    * Past practice: Cypress stored them in “MARC Datasets” folder for field-by-field testing.
+    * Records should be transformed to XML:
+      * MARCEdit can be used.
+      * Alma exports XML directly.
+        * If not running a job, the last record published has an OAI wrapper around it, which can be dropped.
+      * OCLC requires transformation via MARCEdit.
+* Record Batch Size
+    * Decision: approx. 10 records per batch/file.
+    * Prefer one file with 10 records rather than multiple files for efficiency.
+    * Use MARC collection wrapper for 10-record XML batches.
+    * Deborah exported records from LC, which go one-by-one.
+* Review Process & Criteria
+    * What exactly are we testing for?
+    * How to organize the review (by field, concept, etc.)?
+    * Coding is organized by fields.
+    * Possibly group fields by pattern (e.g., descriptive, subjects, concepts).
+    * Start with fields like 600–630 or simpler ones like 245?
+    * Use a column to indicate patterns represented by a field.
+    * Avoid color-coding due to field overlap, that could be used to sort?
+    * Include only mapped and reviewed items.
+    * Laura: Difficult to review until coding is finalized.
+      * Go through every element and comment or review in groups (e.g., subjects, 008)?
+      * Avoid going through individual tags; too time-consuming.
+    * Goal: to view how complete records are transformed. General and field-specific review can happen simultaneously.
+    * OCLC used to provide a record with every MARC tag.
+      * If not available, consider creating one.
+      * May require a side meeting to discuss.
+* Ownership, First Run, & Next Steps
+    * Crystal will take ownership of the process and next steps.
+    * Crystal will be the first to go through the process.
+    * She will walk the group through the GitHub-based workflow in a follow-up meeting.
+    * She will send coders a set of materials for review.
+    * Will include records Deborah shared last week.
 
 ## Review Check-In (15)
+* LDR 7 - Ebe mapped, Laura reviewing. Deborah sent a table had made. Laura had questions, will review this week.
+* 007 - needs review - Jian will take
+* 245 - was reviewed, and moved to Transform
+* 751 - Crystal needs to look at
+* 100 - unsure how table relates to Attributes table, on hold for that
+* Mapping Spreadsheets & Attributes Table
+    * Do mapping spreadsheets need to be updated to conform to the attributes/heading tables?
+    * Yes, but doesn't need to happen as coding & review happen; it does need to happen as part of deliverables to make sure spreadsheets are accurate and/or point to documentation
+    * Reviewers: Identify which issues are on hold due to the attributes table; move to "Almost done - waiting for decision"; make a note in the issue
+* 856 - Sita will take to review
+* 710 - Laura reviewing
+* 700, 111, 110 - Jian reviewing
+* LDR 8 - Ebe reviewing, Laura has a question that needs answering. Believe it's marked as not mapped. Laura will double check the spreadsheet.
+* Crystal will go through remaining "Review in Progress" issues separately and make sure it's clear who's responsible
+* Moving issues to "Almost done - waiting for decision" will help the team visualize what needs discussion
 
 ## [Attributes table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?usp=sharing) (25)
+* Deborah oriented the group to the spreadsheet to help with understanding it and reviewing the table asynchronously
+* Use term “Singleton expression” for a single-expression work.
+* Manifestation: Leave as-is (do not use non-aggregating approach).
+* Relationships: if can find in table use it, otherwise default is Manifestation
+* Title of work: 130/240 have things added which aren't Preferred Title. But only using anp
+* Work AAP is 100+240, not 240
+    * Double-check subfield coding for combined fields to prevent copy/paste errors.
+    * Follow if/else logic through subsequent table rows.
+* Title of expression: same as Title of work; useful to put in transform, since used to build AP
+* Subfield b Discussion
+    * Helps differentiate between generic titles in subfield $a.
+    * Decision: do not add a third title of expression with b to transform
+* Expression AP/AAP
+    * Similar to Work; derived from the same plus Expression-specific elements
+    * 700/710/711 - Deborah will double check
+* Date of work: sometimes year as parenthetical in title (historic, scientific, technical works)
+    * Deborah will pull some examples
+    * Laura: don't think need to pull dates from uniform title fields, even if in date fields
+* Next steps:
+    * Everyone review table asynchronously
+    * Add feedback as comments directly in the spreadsheet where issues are seen.
 
 ## Wrap-up (5)
 ### Action items
+* Crystal will be the first to go through Transform Output Review process.
+* Crystal will walk the group through the GitHub-based workflow in a follow-up meeting.
+* Crystal will send coders a set of materials for review, including records Deborah shared last week.
+* Crystal, Ebe, Jian, Laura, Sita will continue "Review in Progress" issues
+* Crystal will go through remaining "Review in Progress" issues separately and make sure it's clear who's responsible
+* Deborah will double check use of 700/710/711 for Expression AP/AAP
+* Deborah will pull examples of titles with dates for “Date of Work” review.
+* Everyone review [Attributes Table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?usp=sharing) asynchronously and add feedback
 
 ### Backburner
-
+* Side meeting to discuss creating a record that includes all MARC tags
 
 # April 2, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
