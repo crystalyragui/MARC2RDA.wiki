@@ -13,11 +13,13 @@
 * Review needs to happen simultaneously and then in June
 * Crystal reviewing resumes and starting interview process for two new students today
 
+## Field 357 Question (10)
+
 ## Transformation Testing (20)
 
-## Review Check-In (25)
+## Review Check-In (15)
 
-## Attributes table (remaining time)
+## Attributes table (25)
 
 ## Wrap-up (5)
 ### Action items
