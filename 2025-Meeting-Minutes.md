@@ -23,7 +23,7 @@
 * Question on how to format transform output for repeating fields (e.g., subfield c)
 * Mapping is using labels based on the subfield code
 * Decision: use semi-colon space ("; ") to separate repeating fields (e.g., `<rdamd:P30137>The originating agency, ITAC, denotes their control of dissemination using the term ORCON to the authorized recipients, CIA; DIA; UKIA</rdamd:P30137`>)
-    * This avoids that subfields may include colons (,)
+    * This avoids that subfields may include commas (,)
 
 ## Transformation Testing (20)
 * Dataset Selection & Review Planning
