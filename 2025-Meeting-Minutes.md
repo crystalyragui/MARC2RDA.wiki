@@ -20,7 +20,7 @@
 
 ## Review Check-In (15)
 
-## Attributes table (25)
+## [Attributes table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?usp=sharing) (25)
 
 ## Wrap-up (5)
 ### Action items
