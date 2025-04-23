@@ -1,28 +1,68 @@
 # April 23, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Junghae, Gordon**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Jian, Sara, Deborah, Laura, Doreen, Crystal, Matthew, Ebe, Sita**<br>
+**Absent: Junghae, Gordon, Tynan, Sofia**<br>
+**Time: Ebe**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* Crystal is interviewing students for the rest of this week
+* Crystal is interviewing students for the rest of this week. Hoping they can start next week
 * Welcome guest Matthew Hill from British Library, considering providing coding support for project
 * Crystal neglected to assign a reviewer for 008 (a field we reviewed together but was initially mapped by Sita, which we need to review again to make sure we incorporate MARC vocabularies we published and to make sure we were consistent with the enormous mapping incorporating a lot of formats). Who will volunteer to do a cohesiveness-check?
+    * Sita will review 008
 
 ## Transformation Testing (20)
 * How to best accomplish systematic review?
 * Crystal made an attempt at [the spreadsheet](https://docs.google.com/spreadsheets/d/1fpgkaqfUBk1nezEb_vM7K2TVOX9cyTqfVVWjuqbZ7NQ/edit?usp=sharing)
-* Once we figure out what we want, Crystal can finalize the workflow and walk Adam and Deborah through the steps
+* Once we figure out what we want, Crystal can finalize the workflow, create a page one it, and walk Adam and Deborah through the steps of getting records and pushing/pulling in GitHub.
+* Serializations for the weekly review?
+    * Deborah requested N-Triples
+    * Laura shared converter to serialize: https://www.easyrdf.org/converter
+* Enter MARC field. Duplicate and specify patterns conditions want to see in each row
+* Coded-Phase I should reflect whatever the current coding label is
+* Date Coded will need to be updated if/whenever recoded
+* Input for review will be MARC XML of ~10 examples. File is placed in [marcDatasets folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/marcDatasets) and link entered in this column
+* Output for review will have the link in [outputDataForReview folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview) and link entered in this column by coders
+* Notes column to enter if find something unexpected
+* Upcoming meeting with Jeff Mixter, OCLC. Ask if can still provide a record with every MARC tag.
+    * If not available, consider creating one. Would likely take a day.
+* Crystal will put in MARC tags, and then as a group can put in all patterns
+    * Will only put in ones that have been coded
 
 ## Transformation Review (45)
 * [600 review](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf)
+* 2nd Record - John of Austria
+  * Scheme of nomen is LCNAF, not LCSH as linked
+  * [Line 197](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L197)
+  * Scheme of nomen for 600: can it be LCSH when person is not subdivided by subject?
+  * Review policy for person scheme of nomen, not a concept (breaking up person from the concept)
+  * Subfields in [Line 236](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L236)
+  * [Line 217](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L217)
+  * Thought were minting identifiers for agent differently? Thought were deduping for all entities? Need to confirm what decided.
+* 3rd Record - Thomas Edison
+  * [Line 362-371](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L362)
+  * Different scheme, different nomen even if same string
+      * Nomen is an entity, not a string - but should be about same entity
+      * Thomas Edison is an RDA person
+      * Thomas Edison is in LCNAF
+      * Thomas Edison is in CYAC
+      * Even though identical, identified in two separate schemes
+  * [Line 377-392](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L377) re: deduplication
+  * [Line 415](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf#L415)
+      * Decided not to pull out Geographic or Form sub-divisions; did do Genre
+      * Z & X would cause confusion, and were not safe to pull apart
+      * Gordon wanted to pull apart, and some wanted to keep together, and that's what vote went with
+* If review surfaces that a decision needs to be made, we'll do that
 
 ## Wrap-up (5)
 ### Action items
+* Sita will review 008
+* Revisit decision of minting IRIs for agent
+* Crystal - add example in [the spreadsheet](https://docs.google.com/spreadsheets/d/1fpgkaqfUBk1nezEb_vM7K2TVOX9cyTqfVVWjuqbZ7NQ/edit?usp=sharing)
+* All - asynchronous review of [600s](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf)
 
 ### Backburner
 
