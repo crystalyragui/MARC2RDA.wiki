@@ -135,6 +135,27 @@ This is authenticating the MARC record as part of a workflow among specific agen
 ### I.D.13. 025 "Overseas Acquisition Number"
 These numbers only apply for Library of Congress internal acquisitions. Will not map unless there's clear utility beyond LoC internally. _2025-01-04_
 
+### I.D.14. LDR Positions Not Mapped
+**I.D.14.a.** 00-04 Logical record length <br>
+**I.D.14.b.** 00-05 Record status <br>
+**I.D.14.c.** 00-08 Type of control <br>
+**I.D.14.d.** 00-09 Character coding scheme <br>
+**I.D.14.e.** 00-10 Indicator count <br>
+**I.D.14.f.** 00-11 Subfield code count <br>
+**I.D.14.g.** 12-16 Base address of data <br>
+**I.D.14.h.** 17 Encoding level <br>
+**I.D.14.i.** 18 Descriptive cataloging form <br>
+**I.D.14.j.** 20 Length of the length-of-field portion <br>
+**I.D.14.k.** 20-23 Entry map <br>
+**I.D.14.l.** 21 Length of the starting-character-position portion <br>
+**I.D.14.m.** 22 Length of the implementation-defined portion <br>
+**I.D.14.n.** 23 Undefined Entry map character position <br>
+
+### I.D.15 DIR Positions Not Mapped
+**I.D.15.a.** 00-02 Tag <br>
+**I.D.15.b.** 03-06 Field length <br>
+**I.D.15.c.** 07-11 Starting character position <br> 
+
 ## I.E. Values Not Mapped
 
 ### I.E.1. Values not considered useful:
