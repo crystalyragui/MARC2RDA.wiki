@@ -1,3 +1,31 @@
+# April 23, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: **<br>
+**Absent: Junghae, Gordon**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Crystal is interviewing students for the rest of this week
+* Welcome guest Matthew Hill from British Library, considering providing coding support for project
+
+## Transformation Testing (20)
+* How to best accomplish systematic review?
+* Crystal made an attempt at [the spreadsheet](https://docs.google.com/spreadsheets/d/1fpgkaqfUBk1nezEb_vM7K2TVOX9cyTqfVVWjuqbZ7NQ/edit?usp=sharing)
+* Once we figure out what we want, Crystal can finalize the workflow and walk Adam and Deborah through the steps
+
+## Transformation Review (45)
+* [600 review](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf)
+
+## Wrap-up (5)
+### Action items
+
+### Backburner
+
+
 # April 16, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -12,7 +40,7 @@
 * Transformation Deadline update: End of May -- work has slowed without Cypress or a replacement for her
 * Review needs to happen simultaneously and then in June
 * Crystal reviewing resumes and starting interview process for two new students today
-* Matthew Hill at The British Library will be joining the project. Could have time to offer support and setting up patterns for coding that the coders take forward. Deborah hopes to introduce him next week.
+* Matthew Hill at The British Library may be joining the project. Could have time to offer support and setting up patterns for coding that the coders take forward. Deborah hopes to introduce him next week.
 * [NARDAC meeting recording](https://www.youtube.com/watch?v=ZK_4EdUW5k8) for the Spring 2025 Update with presentation on NLNZ's implementation of Official RDA. Deborah encourages everyone to view; it was very encouraging!
 * Laura shared the Ex Libris Users of North America (ELUNA) 2025 Conference is scheduled for June 16-20 in Atlanta. The Linked Open Data Community of Practice Working Group (which Laura and Ebe are members of) will be co-moderating session organized by Ex Libris. Questions Laura submitted:
     * Conversion from MARC to RDA/RDF leaves out serials/aggregating works; how do they envision providing a conversion process, even if partial
