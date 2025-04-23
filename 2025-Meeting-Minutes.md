@@ -11,6 +11,7 @@
 ## Updates (10)
 * Crystal is interviewing students for the rest of this week
 * Welcome guest Matthew Hill from British Library, considering providing coding support for project
+* Crystal neglected to assign a reviewer for 008 (a field we reviewed together but was initially mapped by Sita, which we need to review again to make sure we incorporate MARC vocabularies we published and to make sure we were consistent with the enormous mapping incorporating a lot of formats). Who will volunteer to do a cohesiveness-check?
 
 ## Transformation Testing (20)
 * How to best accomplish systematic review?
