@@ -1,3 +1,31 @@
+# April 30, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Sofia, Ebe**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Cypress is returning to the project to help us with coding for a few hours per week! Thank you Cypress, and welcome back!
+* Matthew will provide a few hours per week of coding support for the project as well. Thank you Matthew, and welcome aboard!
+* Crystal has hired two iSchool students, Sarah Collins and Abhignya Rajapu, who will start in May once their paperwork is cleared. They will be able to train under Doreen and Sara before they leave.
+* Sofia needs to hand off her classification review tags due to unforeseen circumstances. Unless someone else can volunteer, Crystal can review them.
+* Crystal is working on putting a standing transformation team meeting on the calendar for May/June
+
+## Continue Reviewing 600 
+* Fill out spreadsheet for it--will the spreadsheet workflow work for the remainder of the tags? 
+* Do we need to build out something else for recording and following through with issues surfaced?
+
+## Co-working session
+* time to get work done
+
+## Wrap-up
+### Action Items
+### Backburner
+
 # April 23, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
