@@ -18,6 +18,28 @@
 ## Continue Reviewing 600 (35)
 * Fill out spreadsheet for it--will the spreadsheet workflow work for the remainder of the tags? 
 * Do we need to build out something else for recording and following through with issues surfaced?
+* Crystal has a link to the issues spreadsheet 
+* The spreadsheet also contains links to the github issues
+* Should we put feedback into the issue itself?
+* Feedback:
+    * 1) Questions about the decisions made by the group
+    * 2) Coding questions: issues that only pertain to the coding 
+    * Maybe the tabs could be used by the coders to monitor the feedback coming in
+    * How do we tell the reviewers what needs to be done – github is better at notifying people of needed changes
+    * We might need to add a workflow stage to the project
+    * Do we need fresh issues to deal with the review of coding? 
+    * We could create a new github issue for this review process because the old issues are over-saturated with the prior mapping discussions/assignments
+    * We need to create issues so that we can do the project management aspect of this – i.e. assignment people, marking statuses
+    * Crystal added new columns to the project workflow called “Transformation review to-do” and “Transformation review in progress” 
+        * Here, we can discuss issues with the transform that need to be fixed by the coding team
+        * Then we created a new issue “600 Transformation Review” 
+        * In the issue Cyrstal linked to the old issue discussing the mapping/transformation as well as the mapping spreadsheet and the attributes spreadsheet 
+        * Here’s how the issue looks: https://github.com/uwlib-cams/MARC2RDA/issues/487
+    * Recoding gets signaled in the original issue 
+    * Test this out on the 600 review: 
+        * We can try this with asynchronous review 
+        * We will do some test records for another field next week using the same process 
+
 
 ## Attributes Table Workflow & Approval (30)
 
