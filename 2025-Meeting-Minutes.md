@@ -42,6 +42,18 @@
 
 
 ## Attributes Table Workflow & Approval (30)
+* Has to be a workflow in which the coders can take the attributes table and code directly from that, rather than going back through the corpus of mapping spreadsheets and finding changes
+* How do we assess who is assigned to review? 
+* How do we get to, “this has been approved” 
+* The table is not finished, but there is consensus – it is being coded as it is being finished
+* We won’t review mapping tables against the attributes table 
+* The mapping tables won’t get notes that say where to refer to it
+* Mapping table true where attributes table doesn’t apply 
+* Attributes table will be one of our deliverables 
+* It’s ok for us to review as Deborah still works on the table 
+* There is time in the timeline to review the spreadsheets
+* We should figure out how to get google drive updates when the attributes table changes so that we can know when there is new material to review 
+
 
 
 ## Wrap-up (5)
