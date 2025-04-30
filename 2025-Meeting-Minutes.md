@@ -6,23 +6,23 @@
 **Time:**<br>
 **Notes:**<br>
 
-## Water Cooler/Agenda Review/Roles for Meeting (5)
+## Water Cooler/Agenda Review/Roles for Meeting (15)
 
-## Updates (10)
+## Updates (5)
 * Cypress is returning to the project to help us with coding for a few hours per week! Thank you Cypress, and welcome back!
 * Matthew will provide a few hours per week of coding support for the project as well. Thank you Matthew, and welcome aboard!
 * Crystal has hired two iSchool students, Sarah Collins and Abhignya Rajapu, who will start in May once their paperwork is cleared. They will be able to train under Doreen and Sara before they leave.
 * Sofia needs to hand off her classification review tags due to unforeseen circumstances. Unless someone else can volunteer, Crystal can review them.
 * Crystal is working on putting a standing transformation team meeting on the calendar for May/June
 
-## Continue Reviewing 600 
+## Continue Reviewing 600 (35)
 * Fill out spreadsheet for it--will the spreadsheet workflow work for the remainder of the tags? 
 * Do we need to build out something else for recording and following through with issues surfaced?
 
-## Attributes Table Workflow & Approval
+## Attributes Table Workflow & Approval (30)
 
 
-## Wrap-up
+## Wrap-up (5)
 ### Action Items
 ### Backburner
 
