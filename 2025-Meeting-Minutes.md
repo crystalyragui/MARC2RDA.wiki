@@ -19,8 +19,8 @@
 * Fill out spreadsheet for it--will the spreadsheet workflow work for the remainder of the tags? 
 * Do we need to build out something else for recording and following through with issues surfaced?
 
-## Co-working session
-* time to get work done
+## Attributes Table Workflow & Approval
+
 
 ## Wrap-up
 ### Action Items
