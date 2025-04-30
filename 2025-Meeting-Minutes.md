@@ -35,7 +35,7 @@
         * Then we created a new issue “600 Transformation Review” 
         * In the issue Cyrstal linked to the old issue discussing the mapping/transformation as well as the mapping spreadsheet and the attributes spreadsheet 
         * Here’s how the issue looks: https://github.com/uwlib-cams/MARC2RDA/issues/487
-    * Recoding gets signaled in the NEW
+    * Recoding gets signaled in the NEW issue
     * Test this out on the 600 review: 
         * We can try this with asynchronous review 
         * We will do some test records for another field next week using the same process 
