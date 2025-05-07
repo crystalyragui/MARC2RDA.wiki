@@ -15,8 +15,11 @@
 * LD4 Conference announced CFP, due May 30
 
 ## Headings Attributes Table Update (30)
-* Deborah has replaced the entire [Headings attributes for WE tab](https:/docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1632134046*gid=1632134046) with one  called “[Headings for WE](https:/docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206*gid=92335206). This is sufficiently complete and is ready for review by the group and then coding.
+* Deborah has replaced the entire Headings attributes for WE tab with one  called “Headings for WE". This is sufficiently complete and is ready for review by the group and then coding.
 * Discuss changes for review
+* Links: [Headings attributes for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1632134046#gid=1632134046)
+
+[Headings for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206)
 
 ## Transformation Code Review & Workflow Finalization (45))
 * [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) 
