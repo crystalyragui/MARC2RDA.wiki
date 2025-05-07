@@ -1,34 +1,77 @@
 # May 7, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Doreen, Sara H., Junghae, Sarah C., Sita, Adam, Mattew, Jian, Sofia, Crystal, Laura, Ebe, Tynan**<br>
+**Absent: Deborah, Gordon**<br>
+**Time: Junghae**<br>
+**Notes: Sara**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * We need to get moving on our review
-* Welcome Sarah Collins
-* Crystal needs brief bios for Sarah and Matthew for the project roster
-* LD4 Conference announced CFP, due May 30
+* Welcome Sarah Collins! Sarah is a new student coder that started this week with a few hours, and will begin a normal schedule next week.
+* Crystal needs brief bios for Sarah and Matthew for the [project roster](https://github.com/user-attachments/assets/9dc75b15-3b2c-4962-ab43-0b06e15fc7d5)
+* LD4 Conference announced CFP, due May 30. Would be a good fit for the project and is online so avoids current institution travel restrictions.
 
 ## Headings Attributes Table Update (30)
-* Deborah has replaced the entire Headings attributes for WE tab with one  called “Headings for WE". This is sufficiently complete and is ready for review by the group and then coding.
+* Deborah has replaced the entire Headings attributes for WE tab with one called “Headings for WE". This is sufficiently complete and is ready for review by the group and then coding.
 * Discuss changes for review
-* Links: [Headings attributes for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1632134046#gid=1632134046)
+* Links: 
+    * [Headings attributes for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1632134046#gid=1632134046)
+    * [Headings for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206)
+* The primary update involves removing repeated subfield codes from each individual cell in a row and instead placing them in a dedicated "subfield" column
+* This change reduces complexity, particularly when dealing with titles and access points (APs), where the codes can become lengthy and error-prone
+* The new structure aligns with existing XSLT coding practices and has been implemented as a function
+* A function table has been added at the end of the main table to support this logic
+* Rows in the table now share the same conditions for clarity and consistency
+* The table has been significantly expanded to accommodate slight variations and edge cases
+* It’s crucial to verify that the subfield codes listed are correct
+    * If a code is valid, it will be properly handled
+    * If a code is used incorrectly, it will result in an error due to cataloging practice, not the function logic
+* Some MARC records (including those from LC) have been found using subfield $t in the 100 field
+* Decision: Add 100 and 110 fields with title subfields (e.g., $t) to the table in a separate set of instructions related to titles and authorized access points
+* Deborah will investigate examples of 130 fields for review
+* Deborah confirmed with Cypress that multiple modes can be strung together (rather than having to repeatedly copy/paste)
+* Legend for color coding has been added
+### 6XX
+* Lengthy discussion on the 6xx and whether agents have a subject or related relationship and whether the relationship is to the work being described or a work identified in 6xx
+* Prior poll
+    * [Questions](https://docs.google.com/forms/d/e/1FAIpQLSer0JXl4ORxzkkNaXov4mut6Nf_VnE6viS7znzER1yc6GLPsQ/viewform)
+    * [Responses](https://docs.google.com/spreadsheets/d/1qLo9_RtyP04UuDdzf5ZHEWvMViU6wmz8v-rn0ueuxkw/edit?gid=886701096#gid=886701096)
+    * Would rely on FAST to break apart, and transform FAST headings as subjects
+    * Make separate entity for the person if doesn't already have, related to the work if there is one in 600 AP, but not relate the work to the person being described
+    * understood xyz doesn't create separate subject for each but keep all together. But for person can create subject person related to the subject work
+* Last week discussed if a person is broken up, the source should be the name authority file. The idea of breaking it up at all wasn't addressed
+* For 600s, don't think there's any place to indicate that NACO authority file is the authorizing source. It has a second indicator 0 that indicates that it's in the authority file. Implied it's in NACO/SACO
+* Sofia: If we have a 600 with a $t, I would not create a subject person relationship with the name portion.
+    * Related to the work that is related to the work being described, so related to the subject in the main heading (person not related to work in the main record, but to the one in the subject heading field)
+* agree to create a person related to the work (600$t) but not to relate as a subject the person with the work described in the record.
+* Voted on
+    1. Break out agents from 6xx fields and make "subject" relationship to main work - 2 votes
+    2. Break out agents from 6XX fields and make "related" relationship to main work - 0 votes
+    3. Do not break out agents from 6XX fields unless they are WE headings - 6 votes
+* Options 1 and 2 allow for agents to be related to WE entities produced by 6XX WE headings they are part of
+* When have agent with xyz at the highest level you still have a subject relationship to the person, in addition the more complex subject
+* Decision: Take an iterative approach. Option 3 is the best for now. In later phases can map the person as a subject, taking into consideration community feedback
+* Adam shared examples of sub-divisions:
+    * [Shakespeare, William, 1564-1616--Authorship--Marlowe theory](https://id.loc.gov/authorities/subjects/sh85120838.html)
+    * [Shakespeare, William, 1564-1616--Spurious and doubtful works](https://id.loc.gov/authorities/subjects/sh85121040.html)
 
-[Headings for WE](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206)
-
-## Transformation Code Review & Workflow Finalization (45))
+## Transformation Code Review & Workflow Finalization (45)) - ran out of time
 * [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) 
 * Does the GitHub workflow suit our needs? Did anyone test it out and have thoughts?
 * 610 & 611 for review (Crystal will do these today)
 
 ## Wrap-up (5)
+* Put WE breaking out from subject/concepts on the agenda for next week
+
 ### Action Items
-* Send email with new link to make sure everyone got it
+* Crystal: Send email with new meeting link to make sure everyone got it
+* Deborah will investigate examples of 130 fields for review
+* Everyone: [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487)
+* Everyone: send any feedback on the GitHub workflow for review to Crystal today
+
 ### Backburner
 
 # April 30, 2025
