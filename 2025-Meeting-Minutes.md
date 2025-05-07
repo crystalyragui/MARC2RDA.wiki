@@ -1,3 +1,32 @@
+# May 7, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* We need to get moving on our review
+* Welcome Sarah Collins
+* Crystal needs brief bios for Sarah and Matthew for the project roster
+* LD4 Conference announced CFP, due May 30
+
+## Headings Attributes Table Update (30)
+* Deborah has replaced the entire [Headings attributes for WE tab](https:/docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=1632134046*gid=1632134046) with one  called “[Headings for WE](https:/docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206*gid=92335206). This is sufficiently complete and is ready for review by the group and then coding.
+* Discuss changes for review
+
+## Transformation Code Review & Workflow Finalization (45))
+* [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) 
+* Does the GitHub workflow suit our needs? Did anyone test it out and have thoughts?
+* 610 & 611 for review (Crystal will do these today)
+
+## Wrap-up (5)
+### Action Items
+### Backburner
+
 # April 30, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
