@@ -31,7 +31,7 @@
     * If a code is used incorrectly, it will result in an error due to cataloging practice, not the function logic
 * Some MARC records (including those from LC) have been found using subfield $t in the 100 field
 * Decision: Add 100, 110, and 111 fields with title subfields (e.g., $t) to the table in a separate set of instructions related to titles and authorized access points--_DF: Same logic as for W: has AP|AAP for work for 700, 710,, 711 fields; so, added in that row_
-* Deborah will investigate examples of 130 fields for review
+* Deborah will investigate examples of 130 fields for review--_See: attached file at: [Attributes table](https://github.com/uwlib-cams/MARC2RDA/issues/471#issuecomment-2845947080)_
 * Deborah confirmed with Cypress that multiple modes can be strung together (rather than having to repeatedly copy/paste)
 * Legend for color coding has been added
 ### 6XX
@@ -68,7 +68,7 @@
 
 ### Action Items
 * Crystal: Send email with new meeting link to make sure everyone got it
-* Deborah will investigate examples of 130 fields for review
+* Deborah will investigate examples of 130 fields for review--_See: attached file at: [Attributes table](https://github.com/uwlib-cams/MARC2RDA/issues/471#issuecomment-2845947080)_
 * Everyone: [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487)
 * Everyone: send any feedback on the GitHub workflow for review to Crystal today
 
