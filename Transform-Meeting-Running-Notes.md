@@ -1,3 +1,19 @@
+## 2025-05-08
+**Present:**<br>
+**Notes:**<br>
+
+## Welcome Matthew and Sarah C.
+* Orientation document check-in
+* Best work to get started on? 
+
+## Check-in
+
+## Discussion: Workflows
+* Tracking work (what needs to be done, and when)
+* Self-assignment of tags and tasks
+* Current top priorities
+* Review workflow: where is feedback best for tags which are coded but haven't formally been included in the Transformation Review process yet?
+
 ## 2024-10-10
 **Present: Cypress, Ying-Hsiang, Sara, Tynan**<br>
 **Notes: Cypress**<br>
