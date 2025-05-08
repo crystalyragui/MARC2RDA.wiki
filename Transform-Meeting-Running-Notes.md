@@ -22,17 +22,17 @@
 
 * How to report coding errors to the coders found in:
     * Actual coding
-* Minting IRIs (m2r-iris.xsl)       [or $record/marc:datafield[@tag = '13']/marc:subfield[@code = 'r']](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/6203e7cd85820d1598bc982cd1dfff685e866285/Working*20Documents/transformationCode/m2r-iris.xsl*L296__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhChrRPT5$)        Typo: change '13' to '130'
+        * Minting IRIs (m2r-iris.xsl)       [or $record/marc:datafield[@tag = '13']/marc:subfield[@code = 'r']](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/6203e7cd85820d1598bc982cd1dfff685e866285/Working*20Documents/transformationCode/m2r-iris.xsl*L296__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhChrRPT5$)        Typo: change '13' to '130'
 
 * test_output
 [20250422-Test-600-withLabels.rdf](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/main/Working*20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf__;JQ!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhIHAszSu$)
-* [<rdawd:P10328>Strange powerLawton, Thomas C.</rdawd:P10328><!--rdawd:P10328 = has access point for work-->](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/a17778687e79eb1872055af9f5b3e57e7457027b/Working*20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf*L1018__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhBXo7NDY$)
+  * [<rdawd:P10328>Strange powerLawton, Thomas C.</rdawd:P10328><!--rdawd:P10328 = has access point for work-->](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/a17778687e79eb1872055af9f5b3e57e7457027b/Working*20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf*L1018__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhBXo7NDY$)
     * Title comes from 245 00 (Title main entry): 
 F245 00 $a Strange power 
-* Other records where title comes from an added entry, the AAP are formatted correctly
-F100 1# $a Weber, Jerome F., $d 1929-
-F245 10 $a Schubert's Great C major symphony, D. 944 : $b a discography / $c compiled by Jerome F. Weber.
-[<rdawd:P10328>Weber, Jerome F., 1929- Schubert's Great C major symphony, D. 944</rdawd:P10328><!--rdawd:P10328 = has access point for work-->](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/a17778687e79eb1872055af9f5b3e57e7457027b/Working*20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf*L1189C7-L1189C148__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhEeG7jT4$)
+  * Other records where title comes from an added entry, the AAP are formatted correctly
+    * F100 1# $a Weber, Jerome F., $d 1929-
+    * F245 10 $a Schubert's Great C major symphony, D. 944 : $b a discography / $c compiled by Jerome F. Weber.
+    * [<rdawd:P10328>Weber, Jerome F., 1929- Schubert's Great C major symphony, D. 944</rdawd:P10328><!--rdawd:P10328 = has access point for work-->](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/blob/a17778687e79eb1872055af9f5b3e57e7457027b/Working*20Documents/transformationCode/outputDataForReview/20250422-Test-600-withLabels.rdf*L1189C7-L1189C148__;JSM!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhEeG7jT4$)
 * [outputDataForReview](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/tree/main/Working*20Documents/transformationCode/outputDataForReview__;JQ!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhFW_Z8iF$)
     * E.g., [600 for review](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/issues/487__;!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhNDDxNyB$): [Switching to meaningful IRIs for Agents when there is no approved source for a heading](https://urldefense.com/v3/__https:/github.com/uwlib-cams/MARC2RDA/discussions/488*discussioncomment-12998838__;Iw!!K-Hz7m0Vt54!lNr8NosuypIKyR9wzFzZ8nsRqzIcaQarUnTZQnMXZaBhCD8to8OtmH9UkajqzCzFGfBp6C1Ax9kIhLQkyndT$)
 
