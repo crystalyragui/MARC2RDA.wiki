@@ -224,7 +224,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.v. How to mint the IRI_**
  * Nomens always use opaque IRIs, i.e. are randomly generated.
  * If an approved source is present, the IRI uses the source and access point to mint the IRI for the entity.
- * If there is not an approved source, the IRI is an opaque running number.
+ * If there is not an approved source, the IRI also uses the source and access point to mint the IRI for the entity.
 
 ### II.C.2 $0's and $1's for 3XX fields
 
