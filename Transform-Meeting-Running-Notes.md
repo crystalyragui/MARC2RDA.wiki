@@ -5,12 +5,15 @@
 ## Welcome Matthew and Sarah C.
 * Orientation document check-in
 * Best work to get started on? 
+* Matthew: 545, 773, checking into IRI minting for consistency and accuracy
 
 ## Check-in
+* Sara: willing to review a couple tags for Matthew or Sarah. Working on attribute rows from headings document, switched back to field-by-field. Going through 0XX's
+* Doreen: willing to review a couple tags for Matthew or Sarah. 0XX and 530. Plans to ping Cypress on a question about how to code manifestation (manifestation described by the MARC record), manifestataion2 (manifestation described by 530 note). What portions of 530 go into Nomen and in what order? They will have the same work and expression. Attribute table. 
 
 ## Discussion: Workflows
 * Tracking work (what needs to be done, and when)
-* Self-assignment of tags and tasks
+* Self-assignment of tags and tasks 
 * Current top priorities
 * Review workflow: where is feedback best for tags which are coded but haven't formally been included in the Transformation Review process yet?
 
