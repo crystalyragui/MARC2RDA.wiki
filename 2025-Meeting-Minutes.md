@@ -17,6 +17,7 @@
 * Doreen and Sara graduate in about a month
 
 ## Headings for Works and Expressions as Subjects (30)
+* [Attributes Table Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/544)
 * Revisit discussion from last week, wrap into a decision we can implement
 * Loose ends?
 
