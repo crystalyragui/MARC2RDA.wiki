@@ -1,6 +1,37 @@
 # May 7, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Welcome back Cypress!!
+* Crystal onboarded Sarah yesterday
+* OCLC DLC Records coming soon
+* LD4 Conference?
+* Transformation meeting is tomorrow
+* Doreen and Sara graduate in about a month
+
+## Headings for Works and Expressions as Subjects 
+* Revisit discussion from last week, wrap into a decision we can implement
+* Loose ends?
+
+## Transformation Code Review 
+* [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) : wrap up
+* 3XX for review (needs output code)
+* Does the GitHub workflow suit our needs? Did anyone test it out and have thoughts?
+
+## Wrap-up (5)
+### Action Items
+### Backburner
+
+# May 7, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Doreen, Sara H., Junghae, Sarah C., Sita, Adam, Mattew, Jian, Sofia, Crystal, Laura, Ebe, Tynan**<br>
 **Absent: Deborah, Gordon**<br>
 **Time: Junghae**<br>
