@@ -22,7 +22,7 @@
 
 ## Transformation Code Review 
 * [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) : wrap up
-* 3XX for review (needs output code)
+* [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 * Does the GitHub workflow suit our needs? Did anyone test it out and have thoughts?
 
 ## Wrap-up (5)
