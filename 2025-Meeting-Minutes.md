@@ -1,33 +1,89 @@
 # May 14, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Sara H., Sita, Deborah, Doreen, Junghae, Cypress, Jian, Sofia, Laura, Sarah C., Ebe, Tynan, Adam**<br>
+**Absent: Gordon, Matthew**<br>
+**Time: Ebe**<br>
+**Notes: Sara H.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Welcome back Cypress!!
 * Crystal onboarded Sarah yesterday
+* Sarah and Matthew started taking tags to code
 * OCLC DLC Records coming soon
-* LD4 Conference?
+    * Hoping for more non-book items. Expecting by end of May
+* [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home)? Deadline May 30 to submit. Conference end of July.
+    * Laura could help with some preparation.
+    * Ebe can help with materials preparation, won't likely be able to attend.
+    * Look at what Crystal/Sofia presented at IFLA Symposium. 
+    * Plus a little looking ahead to Phase II. Recent issues overcome.
+    * Crystal will email Laura and Ebe
 * Transformation meeting is tomorrow
+    * Cypress will begin attending next week
 * Doreen and Sara graduate in about a month
 
 ## Headings for Works and Expressions as Subjects (30)
 * [Attributes Table Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/544)
 * Revisit discussion from last week, wrap into a decision we can implement
 * Loose ends?
+* Laura found something with Agent she'd like to note. If it's simple, Deborah suggests adding as a comment in the [table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=580845826#gid=580845826).
+* Team reviewed slides from Deborah:
+
+![image](https://github.com/user-attachments/assets/bdb7d159-c495-4425-997c-d79d2a39db75)
+
+* Left side - get subject
+* Middle - get entity for work and for person; also subject heading relationship with work; example work is aggregating
+* Right side - get subject and subject for the whole string
+* Question of whether to link Shakespeare to all his works whether about him; only get to him in an index
+
+![image](https://github.com/user-attachments/assets/e06972de-14c0-4242-8402-48f139b2d66a)
+
+* Deborah: Have to find your way to an entity and then to related entities
+* Laura: Create concepts with SKOS, and SKOS doesn't have the complexity to break out agent with concept. Phase II investigate going beyond SKOS?
+* Adam: What's the relationship between pink and blue?
+* Laura: Subject is RDA entity, but concept is just an IRI. Trying not to impute subject relationship a cataloger hasn't assigned or relationship of person to the concept we've created for the subject heading; doesn't seem like a relationship we can apply RDA relationship to
+* Sofia: Related person of work is ok but there are some small problems in the graph
+* Crystal: Want to relate a person to concept; is there some component part in SKOS? Agent isn't a subject, but concept could be a subject; Subject linked to Agent, then subjects that start with the Agent and have subsequent parts could be linked to each other
+* Deborah: 'Has related person of work' rather than 'has subject', but only can link from the work; change coding from curie for subject to related person
+* Laura: seems like want something to happen for end users but can't get there with the tools that we have in RDA right now, without change RDA (which can't do) or coming up with something more complex than SKOS concepts or a 3rd undetermined path. Hesitant as seems like trying to shoehorn something in a way that it wasn't intended, then down the line has impacts.
+* Sofia: agrees with Deborah in order not to have loss, likes related person, RDA/LRM if had entity we could solve this with Nomen, but don't have this available. Related person of work, understands what suggest, this way would find relationship to agent without using subject
+* Problems with subjects in graph. "S. Will - Characters - Ophelia" isn't the subject of _The afterlife of Ophelia_
+* Decision: Do as related person of work, mark for community conversations, and mark as loss, since loss of specificity. Talk with SAC community about subjects and related person of subjects
 
 ## Transformation Code Review (35)
 * [600 for review](https://github.com/uwlib-cams/MARC2RDA/issues/487) : wrap up
+* [600 for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/488)
+    * We decided that using APs or AAPs in IRI formations for Agents was part of our initial decision. Perhaps wasn't implemented
+    * Choice made was to mint meaningful IRIs when have source provided, but normally don't since it's from NAF, so have unique meaningless IRIs
+    * Deborah Fritz from ORCID + Fritz, Deborah from NAF: ideally one person with two nomens but right now includes the source, so it's two entities
+        * Did this to prevent accidental merges
+    * Does the fact that we're not accepting NACO authority file and treatment of non-human personas, is that the main rationale for why minting IRIs with APs/AAPs instead of using IRIs from NACO authority? Yes
+    * Unless uncontrolled name there should be a source (unless ind2=4, there will be a source)
+    * Ind0 + 600, assumption go to authority file, but many names aren't established, so no authority anywhere, just in bib record. Coded as in accordance with rules, but there's no source for them. Can't know until go to NAF and see if the string is there. Plus, there are undifferentiated names.
+    * [Approved Sources](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/lookup/approvedSources.xml) list in the code
+    * Do we treat works like decided to treat agent? So, if work has subject subdivisions, going to make concept for whole string, will also breakout the work as subject of the work? Decided would not do agent is the subject of the work, instead use related agent of work. Deborah suggests doing same thing for the work - related work of work. 
+    * Poll
+
+        ![image](https://github.com/user-attachments/assets/f06ece5e-cf35-4275-8fcd-a207a388a021)
+    * Decision: 
+        * We are still going to make SKOS concept for the whole string. We will break out the agent and do as related agent to work. Apply same thing to the work that has 6XXs. What about agent portion? That gets attached to the work in the 600, not the work being described.
+        * Rather than making new subject statements for Work and Expressions portions and X, Y, or Z, we're going to do the same thing as Agents and make them related
+        * Crystal will add to the Decisions Index
+        * Plan to revisit in Phase II regardless
+    * This needs coding changes
+        * Added Code re-check label
+        * Keep as Transform review in progress - will want to look at as a group to confirm output is as expected
+
 * [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
-* [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545)
+* [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545) - one discussion with all tags shared
 
 ## Wrap-up (5)
 ### Action Items
+* Crystal will add Poll decision re: Agent IRIs to the Decisions Index
+* Crystal will email Laura and Ebe re: LD4
+* Everyone: asynchronous review of [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 ### Backburner
 
 # May 7, 2025
