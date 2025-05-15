@@ -1,15 +1,54 @@
 ## 2025-05-15
-**Present:**<br>
-**Notes:**<br>
+**Present: Crystal, Deborah, Sara H., Doreen, Matthew**<br>
+**Notes: Sara H.**<br>
 
 ## Check-in
+* Crystal
+    * Working on project management for transform and doing the issues for transformation review (laborious process!)
+    * Working on gathering the initial data sets for the transform review
+        * Thanks, Doreen, for doing transform at last minute this week!
+* Doreen
+    * Working on field-by-field coding. 
+    * Connected with Cypress on issue was having; need to create a new mode. Cypress suggested RelMan/Related Manifestation for the new mode. 
+        * Cypress is working on some docs/demos on how to create a new mode. Agreed work modes could be separated out more.
+        * Sometimes it's not clear a new mode needs to be created in the new notes - e.g. 530 was Manifestation -> Manifestation, and wasn't obvious. We'll also ask Cypress how to tell when a new mode needs to be created.
+        * To create a new mode, all you need to do is name it and apply call templates. There's not a separate function/place where this code lives.
+    * Could be better mode documentation
+        * List of modes in the m2r code
+        * Sara & Doreen can start on a draft and ask Cypress to correct and fill in any gaps
+* Sara
+    * 040 - ultimately decided this should be addressed in Phase II
+        * Deborah noted we're used to thinking in records; RDA/RDF is statements; community needs to address how provenance works. This is more philosophical and should be addressed in Phase II. 
+        * Discussed how this should be getting assigned to a metadata work, not the work being described
+        * Believe MARC records would be held in triple store so could be referenced as needed
+        * Sara will move the 040 code to a separate file and attach it to the issue, so it can be used when the issue is taken up again in Phase II
+    * 033 - dates in EDTF; trying to locate a table of dates/times in MARC; asked Cypress on the issue
+* Deborah
+    * Talked to Cypress recently
+    * Question for Sara about Headings mapping table- Headings for Agents tab
+        * Created bug for the issue: [[BUG] Headings Mapping Table: Agents: Corporate and Meeting names](https://github.com/uwlib-cams/MARC2RDA/issues/549)
+        * Need to split out code for x10 & x11 - subfield e is defined differently in each
+* Matthew
+    * Security approvals were required before could get started. Now in place.
+    * Coded 773. Tomorrow will work on 545. Then will test both, commit, and upload.
 
 ## Distribution of Work
 * Cypress would like to know who's doing what and how she can most usefully contribute
 
 ## Discussion: Workflows
 * Bug issues and how they work with table/other stuff too!
+    * While doing transform review, things might come up that aren't reviewing
+    * Want centralized place to bring them to the transformation team
+    * Use Bug label to review issues and self-assign to fix
+    * Deborah can't assign a project to an issue
+    * Matthew can have a go at handling bugs
 * Review of issues all around for transformation review
+    * Label for 'input data needed' added to an issue. Once input is added to the issue, the label is changed to 'output data needed'. Coders then transform and add the output to the issue. Then label is changed to 'ready for transformation review'.
+    * Can bulk update labels
+    * Team will review output. If changes are needed will assign 'Code re-check'
+    * Once done, moved from 'Transformation Review in Progress' to 'Transformation Review Complete' status
+    * Crystall will create documentation in Decisions Index to capture steps
+    * Code update requests put into the issue; Discussion kept separate since often lengthy
 
 ## 2025-05-08
 **Present:**<br>
