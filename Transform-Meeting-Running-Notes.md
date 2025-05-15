@@ -2,6 +2,14 @@
 **Present:**<br>
 **Notes:**<br>
 
+## Check-in
+
+## Discussion
+
+## 2025-05-08
+**Present:**<br>
+**Notes:**<br>
+
 ## Welcome Matthew and Sarah C.
 * Orientation document check-in
 * Best work to get started on? 
