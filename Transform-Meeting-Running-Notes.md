@@ -4,7 +4,12 @@
 
 ## Check-in
 
-## Discussion
+## Distribution of Work
+* Cypress would like to know who's doing what and how she can most usefully contribute
+
+## Discussion: Workflows
+* Bug issues and how they work with table/other stuff too!
+* Review of issues all around for transformation review
 
 ## 2025-05-08
 **Present:**<br>
