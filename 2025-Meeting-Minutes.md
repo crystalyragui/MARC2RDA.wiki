@@ -1,3 +1,30 @@
+# May 21, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Welcome Abhignya!
+* Sarah and Matthew are coding away
+* Crystal reviewed most of the classification tags, but there's an unresolved question about 070. Ebe has one tag left to review, Jian has two.
+* Cypress will join the transform meeting tomorrow
+* [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home)? Deadline May 30 to submit. Conference end of July.
+* Crystal will add Poll decision re: Agent IRIs to the Decisions Index today. She has been working on getting issues added and workflow lined up for the transformation review. Documentation on that also coming today.
+
+## Transformation Code Review
+* [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
+* [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545) - one discussion with all tags shared
+
+
+## Wrap-up (5)
+### Action Items
+### Backburner
+
 # May 14, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
