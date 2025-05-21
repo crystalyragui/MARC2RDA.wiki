@@ -9,6 +9,12 @@
 ## Quick error overview (Cypress)
 *[link to example](https://github.com/uwlib-cams/MARC2RDA/commit/b0f77530601a0627e73a3d11270c770e87718572)
 
+Things to look for in testing:
+* does the property type (rdae, rdaa, etc.) match the rdf:Description IRI
+* does the property exist (run lexical aliases or append labels)
+* are all IRIs valid (run serialize.py)
+
+
 ## 2025-05-15
 **Present: Crystal, Deborah, Sara H., Doreen, Matthew**<br>
 **Notes: Sara H.**<br>
