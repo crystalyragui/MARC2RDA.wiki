@@ -1,3 +1,14 @@
+##2025-05-22
+**Present:**<br>
+**Notes:**<br>
+
+## Check-in
+
+## Modes (Cypress)
+
+## Quick error overview (Cypress)
+*[link to example](https://github.com/uwlib-cams/MARC2RDA/commit/b0f77530601a0627e73a3d11270c770e87718572)
+
 ## 2025-05-15
 **Present: Crystal, Deborah, Sara H., Doreen, Matthew**<br>
 **Notes: Sara H.**<br>
