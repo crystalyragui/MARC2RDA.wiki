@@ -1,10 +1,10 @@
 # May 21, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Sara H., Cypress, Ebe, Deborah, Doreen, Adam, Laura, Abhignya, Junghae, Sarah C., Jian**<br>
+**Absent: Matthew, Sita, Gordon, Sofia, Tynan**<br>
+**Time: Ebe**<br>
+**Notes: Sara H.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -14,15 +14,62 @@
 * Crystal reviewed most of the classification tags, but there's an unresolved question about 070. Ebe has one tag left to review, Jian has two.
 * Cypress will join the transform meeting tomorrow
 * [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home)? Deadline May 30 to submit. Conference end of July.
+    * [Document](https://docs.google.com/document/d/1h-HfFLvvcAgyn9E6zLneLiWx123lE-I1XqbDBKJiLSk/edit?tab=t.0) created. 
+    * Email Crystal to join. 
 * Crystal will add Poll decision re: Agent IRIs to the Decisions Index today. She has been working on getting issues added and workflow lined up for the transformation review. Documentation on that also coming today.
 
 ## Transformation Code Review
 * [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 * [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545) - one discussion with all tags shared
-
+* 336
+    * Cypress: 336 has not been coded. It was originally coded by Theo or Zhuo but we switched approaches and 336 was put on hold for more discussion on how it would be mapped.
+    * Worked on manifestations and would come back to expressions, but didn't come back?
+    * Marked as code re-check needed and removed from today's review
+    * We want to map as many values as possible to RDA value vocabularies.
+* 337
+    * If the subfield is there, both 'has media type' and 'has media type value applies to' whatever is in subfield 3 
+    * Capture both media type and carrier type as didn't want to assume they were the same
+    * Looked at [Adventure time example](https://github.com/uwlib-cams/MARC2RDA/blob/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx/20250513-Test-3xx-appendlabels.rdf#L1849) and 2nd carrier type going to doi, probably because of an 008 and being minted to a vocab from UW. 
+    * For the 008, a lot mapped to RDA when could confirm, but some that couldn't went to doi and UW vocabulary. This will be captured in 008 mapping sheet.
+        * As with 33X, we want to map as many values as possible to RDA value vocabularies with the 008 as well.
+    * Is there mediatype from a different vocabulary? Not in these examples. Most will be from id.loc.gov since that's preferred by PPC for the field
+    * Liked the way it was transformed, and want to map as many values as possible to RDA vocabularies.
+* 338
+    * Carrier type comes from both $a and $b, so mapped both. In the transformation they will be deduped to one triple. We did this so wouldn't miss anything
+    * Online doesn't have an equivalent in doi? Could have been Online Resource in RDA
+    * 008 still in Ready for transform status. Sita completed a 2nd review. 
+        * Was anything changed? If not, then can be marked as done. Otherwise, will need code re-check.
+    * Ebe recalled long 008 conversations that they weren't entirely equivalent, and this was the best route for the time being.
+    * Deborah noted carrier type and content type are very important to be available in record access point qualifiers and discovery systems will need them for filtering. May have unintended merging otherwise. 
+    * Cypress noted qualifiers come from 336, 337, 338 right now. We will need an 008 mapping at some point, and that will take time to code
+    * We want to map as many values as possible to RDA value vocabularies
+        * Besides fixed values, will need to hunt for other places this could be derived. This will be more challenging and difficult for a student unless already deeply familiar with MARC.
+    * Sofia and Gordon did some work on mapping. Group made a similar decision on 03-05-2025 to look at this again at some point. See [issue for 336](https://github.com/uwlib-cams/MARC2RDA/issues/146)
+    * Created a [new issue](https://github.com/uwlib-cams/MARC2RDA/issues/552) from a [previous discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/392) - Deborah and Ebe will evaluate
+    * Cypress noted this will be a large coding sub-project
+* One MARC record to rule them all
+    * It's difficult to find records the represent every possible iteration of MARC. Time consuming to create.
+    * Sara proposed considering using GenAI to generate test MARC records that meet all the parameters we're trying to hit
+    * Crystal suggested could be a presentation on appropriate uses of AI for metadata: aid for technical work rather intellectual work (e.g., subject analysis and understanding a painting)
+    * Deborah noted will need multiple versions for different format. Deborah and Laura can help guide Sara on requirements
+    * New issue created: [One MARC Record to Rule Them All, per format](https://github.com/uwlib-cams/MARC2RDA/issues/553)
+* Transformation Review Goal
+    * Essentially, we're trying to answer, "does it look correct?" If the output is what we expect, even if we're not hitting every possibility.
+    * If/when a very "complete" record becomes available, we can add that to the review.
+* 340
+    * $a and $c use the same vocab; in RDA they map to the same property: all just material
+    * Group discussed the loss of specificity, challenges if someone ever wanted to convert back to MARC, and whether a note would be useful.
+    * Ebe recalled that when the vocabularies were pulled together, that the specificity of MARC was taken out, and they all went into one VES. This was intentionally done.
+    * She also noted that the idea was this is legacy data, let's put it in RDA/RDF; moving forward, being compliant with new content standard and saying the same things semantically; as a result, old data will unfortunately be left behind
+    * Adam agreed this was a persuasive argument and it's not so important to hold on to what's lost
+    * Laura noted that there are communities that do care about this kind of loss, with Getty and AAT as an example - losing granularity in properties, not values
+    * Unfortunately, this project can't bridge those losses for everyone, and they'll need to be taken up with RSC if needed.
+    * We'll leave the loss as is for now, and can revisit later if needed.
 
 ## Wrap-up (5)
+* It's best if the group can work on asynchronous review before next week so we can move on to the next review
 ### Action Items
+* Everyone: asynchronous review of [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 ### Backburner
 
 # May 14, 2025
