@@ -532,25 +532,7 @@ In Phase I, we will not break out agents from 6XX fields unless they are WE head
 
 **III.A.3.i.** Once Transformers have re-checked issues with the "code re-check" label and made any needed updates to the code, remove the re-check label when done. _2024-10-29_
 
-### III.A.4. Issue Phases: Transformation Review _2025-05-07_
-
-**III.A.3.a.** Transformation review issues begin in the "transformation review to-do" category of the GitHub project, and are prioritized using Milestones.
-
-**III.A.3.a.i.** When created, issues include links to mapping spreadsheets, the mapping and initial transformation issue (which should be closed), and links to and descriptions of any related patterns adding complexity to the mapping and transformation of that field. 
-
-**III.A.3.a.ii.** New transformation review issues are assigned the labels "Transformation review" and "Input data needed" to indicate that test MARC records should be supplied to coders at this point.
-
-**III.A.3.a.iii.** Once input data related to a transformation review issue is added to [the MARC Datasets folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/marcDatasets) and linked as a comment to the issue, the "Input data needed" label should be replaced with "Output data needed" to indicate that coders should run test input through the transformation and place the output into [the output data for review folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview), linked as another comment in the transformation review issue
-
-**III.A.3.a.iv.** Once test output data has been attached to an issue, the "Output data needed" label should be replaced with "ready for transformation review"
-
-**III.A.3.a.v.** Issues are not assigned, because everyone is assigned to all of these issues. Crystal moves issues which are ready for transformation review to "transformation review in progress" as issues become ready for group review.
-
-**III.A.3.a.vi.** Transformation review process: Issues which require changes to mapping or coding should be given labels reflecting the needed changes. For instance, "code re-check" should be added to issues where output is reviewed and as a result, mappings change. Discussions should be noted during meetings, and asynchronous discussion should be tracked using feedback discussions specific to each issue. Comments on issue should provide baseline information for reviewers, and record who is doing what when action needs to be taken. "Meeting discussion needed" and "Asynchronous discussion needed" labels should be added and removed as appropriate.
-
-**III.A.3.a.vii.** Once review is complete and any outstanding discussion is resolved or pushed downstream, Crystal moves the transformation review issue to "transformation review complete". The issue should be closed at that point. If changes are needed after an issue has been moved to "transformation review complete" and the changes can't be done immediately, the issue is re-opened and moved to the appropriate column. Notes should be made in the issue to describe what work is to be done and by whom. Once the work is complete, issues should be closed again.
-
-### III.A.3. Issue Phases: Transformation Review
+### III.A.4. Issue Phases: Transformation Review
 
 **III.A.4.a.** Transformation Review issues begin in the "Transformation Review To-Do" category of the GitHub project and are assigned an appropriate milestone, along with labels "Transformation Review To-Do" and "Input Data Needed". Other labels can be assigned as appropriate for sorting. Each issue includes links to the corresponding initial mapping and transformation issue, mapping spreadsheet, and input and output from the field-by-field testing done at the time of transformation by the coders. <br>
 
@@ -570,7 +552,7 @@ In Phase I, we will not break out agents from 6XX fields unless they are WE head
 
 **III.A.4.d.ii.** If no problems are found with the code, reviewers should state this in the discussion and change the issue from "transformation review in progress" to "done" in the workflow. <br>
 
-**III.A.4.d.iii.** If problems are found in the code, discussions should be used for all feedback until a clear comment can be left in the issue directing coders on how to fix the problem. After a clear comment has been made, the labels "code re-check" and "needs coder attention" should be added to the issue. Once issues are resolved, the issue can be closed. <br>
+**III.A.4.d.iii.** If problems are found in the code, discussions should be used for all feedback until a clear comment can be left in the issue directing coders on how to fix the problem. After a clear comment has been made, the labels "code re-check" and "needs coder attention" should be added to the issue. Once issues are resolved, the issue can be moved to "Transformation review complete" and closed. <br>
 
 **III.A.4.d.iv.** Issues with code may be found outside of this regular transformation review process. If that happens (say, for example, an issue with a field that isn't being reviewed yet is found during review for another field), create a new issue typed "Bug" with the labels "Transform" and "needs coder attention". Add the prefix [BUG] to the title. If possible, link to the area in the code that needs work. At least, link to the mapping spreadsheet and initial mapping and transformation issue related to the problem if they are relevant. Assign bugs to the to-do column of the project. Coders self-assign bugs by moving them into the "in progress" step in the workflow and assigning themselves to the issue. Once the bug is fixed, move the issue to "done". <br>
 
