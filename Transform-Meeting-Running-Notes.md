@@ -1,21 +1,68 @@
 # 2025-05-22
-**Present:**<br>
-**Notes:**<br>
+**Present: Crystal, Sara H., Cypress, Deborah, Matthew, Abhignya, Doreen**<br>
+**Notes: Crystal**<br>
 
 ## Check-in
+* Crystal is working on creating issues and documentation for transformation review
+* Matthew has started coding. Done 773 and 545 and a couple of others. 
+* Sara working on a bug in the Headings Attributes Table. 
+* Cypress changed relationships with 6XX agents and works and got agent IRIs set up so the ones without sources are getting meaningful IRIs. Corresponding to discussion/decision during main meeting.
+* Abhignya doing training, just started yesterday
 
 ## Modes (Cypress)
+* PowerPoint [slides]()
+* rdf:Description as a box. @rdf:about is the name of the box (IRI) telling us what the box is about. Everything inside is about that IRI. 
+* We always describe the main entities we know will be present. Main work(s), main expression, main manifestation. This gives us empty boxes. Then, we call templates that add things to the box. For instance for expressions, language of expression. The mode of the template tells us which box to put the information in. 
+* Other boxes, like agents, related works, and concepts have their boxes created inside the templates. We apply templates outside  of the box. Mode tells the template what type of thing the box is for. We can do this because each thing described outside the main WEMI stack are described within single MARC fields.
+    * This is true for all remaining modes aside from main works, expressions, manifestations
+* Depending on the mode, the template goes into an already set up box or creates its own box.
+* m2r.xsl --> expressions (line 286). RDF:description is set up, and we add things we know are true about the expression. 
+* When we call templates (starting line 403 for manifestations). All templates for original manifestation are called within the existing rdf:description. 
+* Templates where mode=agent has to set up a box where the mode=agent and then put things inside
+* Question: how does this work in practice when things only apply to a certain mode?
+    * Example: If something only applies to the augmented work, line 272 is only applying to the mode for that. 
+    * Line 28: For 240, if it is an aggregating work, only do line 30-32. For single expression and augmented works, do 34-41.
+* Demonstration of how to set up a mode
+    * Name, tell xsl the category exists and to skip if not found
+    * add additional apply-templates to tell xsl to apply all the templates found where mode=your new mode
+    * name the mode in relevant templates
+* additional modes in table Deborah suggested were all types of related work. The related works mode will work for all of these. Because this is an outside template, related work from different fields are inside the RDF description inside the template. It's in the 630 that we say thins is a subject work. We don't need to say it in the mode. Because these are within single MARC fields we can do this.
+* Sara started some basic documentation. Did Cypress start anything like this? 
+    * We can link to this meeting recording and Cypress will put slides into Transform documentation.
+    * Sara will finish up the documentation, review with Doreen, then review with Cypress
 
 ## Quick error overview (Cypress)
 *[link to example](https://github.com/uwlib-cams/MARC2RDA/commit/b0f77530601a0627e73a3d11270c770e87718572)
+* How to notify people of errors and what went wrong? 
+    * Cypress put a note in the commit and tagged the initial coder as gentle corrections. Sara and Doreen say the tagging is good.
+    * Bug reports from Deborah--read them with a critical eye and give feedback when appropriate. --Deborah <br>
 
 Things to look for in testing:
 * does the property type (rdae, rdaa, etc.) match the rdf:Description IRI
 * does the property exist (run lexical aliases or append labels)
 * are all IRIs valid (run serialize.py)
+* Examples, check that things exist before running things that expect that thing to exist
+
+## Deborah Questions
+* Running tests: how to run them on the headings table. Fixes and additional coding outlined in headings table. 
+* Is there a way to set up testing based on the table rather than field-by-field as we have been doing?
+* We will have to test all the fields regardless of their inclusion in the table
+* Testing to think of every scenario you can imagine, we can make up examples to include in the test. We don't have to find actual MARC records to review when we're just testing the actual function of the code
+* Put together attributes test file, put one MARC record in there minus any fields we don't want to look at, then add whatever is needed in order to test it. Manipulate for each test. 
+* At what point in the coding for headings spreadsheet will tests be run? Relator attribute test is one of the files Cypress created to do this.
+    * Every time you code something, before you push it, make sure it's functional by running a test. 
+    * Is this similar to how we do field by field coding? Or are we using the same input and editing the same output every time we code attribute table?
+        * With field-by-field, we have a test record for each field. For the attribute table, we don't necessarily need to create a new file for each row. We can do whatever is easiest. Can have one file per coder or choose one to share.
 
 ## One MARC Record to Rule Them All
-
+* [One MARC Record to Rule Them All, per format · Issue #553 · uwlib-cams/MARC2RDA](https://github.com/uwlib-cams/MARC2RDA/issues/553)
+* Deborah and Richard created one, but it lacks 006 and 008 and fixed fields and indicators. We will need these for testing, but they probably can't all go into one record. 
+* Would it make sense to make one per format?
+* group by indicator and values?
+* We want to have one where all subfields (regardless of repeatability) are repeated.
+    * We don't want bad MARC to break the transformation. So we should account for things in the code. For example, code knows to pick the first $2 in the field. 
+* If AI can do this, then great. If not, Deborah will ask Richard to take some time and do it.
+* FYI: Cypress unavailable Fri-Mon this week. You can tag her and she will respond next week.
 
 ## 2025-05-15
 **Present: Crystal, Deborah, Sara H., Doreen, Matthew**<br>
