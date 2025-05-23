@@ -222,9 +222,10 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.iv._** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity. _2024-11-13_
 
 &nbsp;&nbsp;&nbsp;&nbsp;**_II.C.1.a.v. How to mint the IRI_**
- * Nomens always use opaque IRIs, i.e. are randomly generated.
+ * Nomens always use opaque IRIs, i.e. are randomly generated. 
  * If an approved source is present, the IRI uses the source and access point to mint the IRI for the entity.
  * If there is not an approved source, the IRI also uses the source and access point to mint the IRI for the entity.
+ * Related works, expressions, and agents should always use the source and access point to mint the IRI for the entity. 
 
 ### II.C.2 $0's and $1's for 3XX fields
 
@@ -245,9 +246,11 @@ Any $1 value is used, and $0 is used if it is a FAST identifier and can be conve
 
 **II.D.1.b.** Prefer the following sources, in this order, for supplying outside IRIs:
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.D.1.b.i._** [Library of Congress](https://id.loc.gov/)
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.D.1.b.i._** [University of Washington 006-008](https://github.com/uwlib-cams/uwlswd_vocabs_marc_006_008) and [007](https://github.com/uwlib-cams/uwlswd_vocabs_marc_007)
 
-&nbsp;&nbsp;&nbsp;&nbsp;**_II.D.1.b.ii._** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/)
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.D.1.b.ii._** [Library of Congress](https://id.loc.gov/)
+
+&nbsp;&nbsp;&nbsp;&nbsp;**_II.D.1.b.iii._** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/) _2025-05-22_
 
 ### II.D.2. Properties
 
@@ -502,7 +505,7 @@ In Phase I, we will label our RDA-RDF note on manifestation mappings of MARC21 B
 ## II. W 6XX
 
 ### II.W.1 Agents
-In Phase I, we will not break out agents from 6XX fields unless they are WE headings. See [2025-05-07 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#6xx) _2025-05-07_
+In Phase I, we will not break out agents from topical 6XX fields unless they are WE headings. See [2025-05-07 meeting notes](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#6xx) _2025-05-22_
 
 # III. Workflow
 
