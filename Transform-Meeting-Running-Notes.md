@@ -25,6 +25,10 @@
     * output: `<rdaad:P50032>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50032>`
 * same is happening with `<rdaad:P50375>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50375>` - expected?
 
+## 246 - Collection Work and Collection Manifestation (Doreen on behalf of Sarah C.)
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1wAhP3OlQM_Ybv4s5CAJUKeGX1Sk1-Xnh_yiUWX0tJsU/edit?gid=416087655#gid=416087655)
+* Not sure how to interpret the transformation notes for last line. Are new modes needed Collection Work and Collection Manifestation?
+
 # 2025-05-22
 **Present: Crystal, Sara H., Cypress, Deborah, Matthew, Abhignya, Doreen**<br>
 **Notes: Crystal**<br>
