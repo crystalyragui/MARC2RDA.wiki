@@ -4,6 +4,11 @@
 
 ## Check-in
 
+## Transformation Discussion (Copied from Wednesday Meeting Minutes)
+* Discuss whether we can complete Phase I coding by end of June
+* Ask Matthew to review if the 336 mapping logic can be replicated for 337 and 338
+* Discuss switching from field-by-field review to record-level review; coder/reviewer workflow.
+
 ## x10 & x11 (Sara H.)
 * ending punctuation with repeated $a or $e with single letter ending (e.g., "Division A." or "Sub-Committee A.")
 * working:
