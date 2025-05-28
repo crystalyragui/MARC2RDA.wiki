@@ -1,3 +1,19 @@
+# 2025-05-29
+**Present: **<br>
+**Notes: **<br>
+
+## Check-in
+
+## x10 & x11 (Sara H.)
+* ending punctuation with repeated $a or $e with single letter ending (e.g., "Division A." or "Sub-Committee A.")
+* working:
+    * input: `F110 2# $a United Nations. $b Department of Economic and Social Affairs. $b Division Alpha.`
+    * output: `<rdaad:P50032>United Nations. Department of Economic and Social Affairs. Division Alpha</rdaad:P50032>`
+* not working:
+    * input: `F111 2# $a IEEE Symposium on Security and Privacy. $e Technical Committee on Security and Privacy. $e Sub-Committee A.`
+    * output: `<rdaad:P50032>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50032>`
+* same is happening with `<rdaad:P50375>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50375>` - expected?
+
 # 2025-05-22
 **Present: Crystal, Sara H., Cypress, Deborah, Matthew, Abhignya, Doreen**<br>
 **Notes: Crystal**<br>
