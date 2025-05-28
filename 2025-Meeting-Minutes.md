@@ -15,9 +15,9 @@
 * Crystal and Deborah worked on the mapping for 336 
 * It's the end of May: can we finish review and coding by the end of June?
 
-## 336 Mapping: Pattern Matching Table and Review
+## 336 Mapping: Pattern Matching Table and Review (30)
 
-## Transformation Code Review
+## Transformation Code Review (40)
 * [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 * [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545) - one discussion with all tags shared
 * Reviewed through 340 last week--do remaining tags 
