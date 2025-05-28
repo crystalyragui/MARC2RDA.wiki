@@ -39,7 +39,7 @@
     * Same mapping logic applies as with 336:
     * Use language codes in IRIs (e.g., `eng` for English).
     * Use terms in APs (e.g., "English").
-    * Subfield `l` may not always match the 008/041 codes (especially in parallel aggregates).
+    * Subfield l may not always match the 008/041 codes (especially in parallel aggregates).
     * 041 can contain multiple language codes; 008 supports only one.
 * Technical Implications
     * Current access point and IRI functions share logic and must be separated.
