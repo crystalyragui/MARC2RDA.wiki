@@ -33,7 +33,7 @@
     * `"other"` — it has no semantic value since "not other" is undefined.
     * `"unspecified"` — adds no meaningful information.
 * Codes vs. Terms
-    * IRIs: Should use RDA registry codes (e.g., `Pxxxx`) to support multilingual alignment and de-duplication.
+    * IRIs: Should use RDA curies (e.g., `(rdaco:1001)`) to support multilingual alignment and de-duplication.
     * Access Points: Will retain **human-readable terms** for now to support review and debugging.
 * Language
     * Same mapping logic applies as with 336:
