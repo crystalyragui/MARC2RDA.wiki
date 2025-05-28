@@ -9,8 +9,14 @@
 * Ask Matthew to review if the 336 mapping logic can be replicated for 337 and 338
 * Discuss switching from field-by-field review to record-level review; coder/reviewer workflow.
 
+## [One MARC Record to Rule Them All, per format](https://github.com/uwlib-cams/MARC2RDA/issues/553#top) (Sara H.)
+* [comprehensiveTextualMaterial.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_input/comprehensiveTextualMaterial.xml)
+* Any feedback before create additional formats?
+* Can't fully transform because running into errors with multiple arguments being passed when not allowed (thanks to our invalid repeated subfields in the example!)
+    * Sara is working through the errors, but hasn't pushed changes yet
+
 ## x10 & x11 (Sara H.)
-* ending punctuation with repeated $a or $e with single letter ending (e.g., "Division A." or "Sub-Committee A.")
+* ending punctuation with repeated $b or $e with single letter ending (e.g., "Division A." or "Sub-Committee A.")
 * working:
     * input: `F110 2# $a United Nations. $b Department of Economic and Social Affairs. $b Division Alpha.`
     * output: `<rdaad:P50032>United Nations. Department of Economic and Social Affairs. Division Alpha</rdaad:P50032>`
