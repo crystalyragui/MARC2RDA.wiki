@@ -11,7 +11,7 @@
 ## Updates (10)
 * [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home)? Deadline May 30 to submit. Conference end of July.
     * [Document](https://docs.google.com/document/d/1h-HfFLvvcAgyn9E6zLneLiWx123lE-I1XqbDBKJiLSk/edit?tab=t.0) created. 
-* Crystal added Poll decision re: Agent IRIs to the Decisions Index today. It would be awesome if folks would check to make sure everything came over that was expected.
+* Crystal added Poll decision re: Agent IRIs to the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic1-0s-and-1s-for-rda-entities) in II.C.1.a.v. How to mint the IRI. It would be awesome if folks would check to make sure everything came over that was expected.
 * Crystal and Deborah worked on the mapping for 336 
 * It's the end of May: can we finish review and coding by the end of June?
 
