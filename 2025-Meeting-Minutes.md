@@ -1,30 +1,82 @@
 # May 28, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Sara H., Cypress, Deborah, Doreen, Adam, Laura, Abhignya, Junghae, Sarah C., Jian, Tynan, Sita, Sophia**<br>
 **Absent: Ebe**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Sara**<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home)? Deadline May 30 to submit. Conference end of July.
     * [Document](https://docs.google.com/document/d/1h-HfFLvvcAgyn9E6zLneLiWx123lE-I1XqbDBKJiLSk/edit?tab=t.0) created. 
+    * Crystal: something ready by Thursday EOD. Laura is on vacation but available Thursday and Friday if needed.
 * Crystal added Poll decision re: Agent IRIs to the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index#iic1-0s-and-1s-for-rda-entities) in II.C.1.a.v. How to mint the IRI. It would be awesome if folks would check to make sure everything came over that was expected.
+* SWIB:
+    * Extended call for proposals; new deadline: June 11, 2025.
+    * Consider presenting there too — note that LD4 and SWIB are largely distinct communities.
 * Crystal and Deborah worked on the mapping for 336 
 * It's the end of May: can we finish review and coding by the end of June?
+    * Avoid delays into September; Phase II should start on time. 
+    * Coding review can extend into July, but initial coding must be complete.
+    * Coders currently have 53 tasks left; feasible with available coders.
+    * For transformation meeting tomorrow, talk about this with coders. 
 
 ## 336 Mapping: Pattern Matching Table and Review (30)
+* Deborah developed a pattern-matching table and mapping [spreadsheet](https://docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739#gid=1426120739).
+* 336 [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/146)
+* Mapping:
+    * All values for 336 are to be mapped using RDA ContentType IRIs — not as literal terms or MARC codes.
+    * If the IRI is an `http` and not from LC, include it in the "not LC" bucket.
+    * Do not map:
+    * `"other"` — it has no semantic value since "not other" is undefined.
+    * `"unspecified"` — adds no meaningful information.
+* Codes vs. Terms
+    * IRIs: Should use RDA registry codes (e.g., `Pxxxx`) to support multilingual alignment and de-duplication.
+    * Access Points: Will retain **human-readable terms** for now to support review and debugging.
+* Language
+    * Same mapping logic applies as with 336:
+    * Use language codes in IRIs (e.g., `eng` for English).
+    * Use terms in APs (e.g., "English").
+    * Subfield `l` may not always match the 008/041 codes (especially in parallel aggregates).
+    * 041 can contain multiple language codes; 008 supports only one.
+* Technical Implications
+    * Current access point and IRI functions share logic and must be separated.
+    * Coders/Cypress will try to:
+    * Rebuild the IRI generation function to accommodate code-based values.
+    * Implement or integrate a local lookup table to map codes ↔ terms for languages.
+    * Avoid reliance on external APIs; all lookups must be local.
+* Implementation Notes
+    * Old transform logic from Theo (commented-out code) should be deleted.
+    * For Matthew tomorrow during transformation meeting: additional mapping tables for `337` and `338` should be based on the same structure.
 
 ## Transformation Code Review (40)
 * [3XX for review](https://github.com/uwlib-cams/MARC2RDA/tree/2f53f8fc18ed1d226d38094a5c3200253a804c67/Working%20Documents/transformationCode/outputDataForReview/20250513-Test-3xx)
 * [3XX for review Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/545) - one discussion with all tags shared
 * Reviewed through 340 last week--do remaining tags 
+    * 344 Review: Looks good.
+    * 345: Not yet coded.
+    * 346: Reviewed using RIMMF
 * Assign asynchronous review individually or in small groups?
-
+* 3XX Review Process
+    * Current Method (field-by-field) is time-consuming and inefficient.
+    * Pending Decision: Shift to holistic record-level reviews:
+    * Select a diverse group of MARC records.
+    * Include a "one record to rule them all" that touches most transformations.
+    * Suggestion: Add coders’ test data to facilitate more comprehensive review. Limited usefulness?
+    * Suggestion: Combine real records and test outputs?
+    * Suggestion: Use more carefully selected MARC records since not everything has been coded?
+    * Needs to be discussed with coders tomorrow during transformation meeting. 
 ## Wrap-up (5)
 ### Action Items
+* General:
+    * Prepare LD4 proposal draft (Crystal, by Thursday EOD)
+    * Review Agent IRI entry in Decisions Index (All)
+* For Transformation meeting tomorrow: 
+    * Discuss whether we can complete **Phase I coding by end of June**
+    * Ask Matthew to review if the **336 mapping logic** can be replicated for **337 and 338**
+    * Discuss switching from **field-by-field** review to **record-level** review; coder/reviewer workflow. 
 ### Backburner
 
 # May 21, 2025
