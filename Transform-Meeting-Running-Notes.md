@@ -1,21 +1,56 @@
 # 2025-05-29
-**Present: **<br>
-**Notes: **<br>
+**Present: Crystal, Sara H., Cypress, Matthew, Deborah, Doreen, Abhignya**<br>
+**Notes: Sara H.**<br>
 
 ## Check-in
+* Sara: x10 & x11 and big test MARC record
+* Doreen: field by field coding; mode documentation and added thoughts/comments; met w/Sarah C for shadowing and questions on 246 to agenda
+* Matthew: working on bugs this week
+* Deborah: mostly working on 336/338 mapping tables, and checking completed edits to mapping table
+* Cypress: was on vacation, but planning on more coding over the weekend
+* Abhignya: started looking at issues that were assigned
 
 ## 336 & 338 Discussion (Deborah)
+* [Mapping spreadsheet](https://docs.google.com/spreadsheets/d/1rfW2nOSOZYqLmGAM6anwUCfNyyi1yKkk/edit?gid=838247868#gid=838247868)
+* Table columns: official RDA term, official RDA IRI (alignment mapping), LOC URI (equivalence of RDA), their term, their code - all can appear in various subfields in the records. They all should be mapping to RDA carrier type with the correct code/curie
+* Instructions are in rows below the table
+* Mode is always manifestation
+* Minted IRI we are trying to make as unique as possible to prevent bad deduplicating, so need qualifier. Code can be added to IRI, but should we? Code can't be added to AP
+* Examples for attribute, AAP, and IRI with different instructions - all in Combined Examples tab
+    * Includes: Marc code followed by comment; result is below
+    * Can be used, but coders will need to put into MARCXML
+* Matthew's open to taking a look at this as special project
+* 336 field mapping is going to be separate from AP and IRI; Cypress and Matthew will need to coordinate since Cypress is also working on AP with Headings
+* Need to create lookup document and reference it in order to retrieve RDA IRI from LC code. That will need to be done before attributes, AP, and IRI can be worked on it
+* 338 already has some coding (336 is old) - outputs are what we want except ID.LOC, so that needs to be replaced
+* 338 can serve as reference - has patterns that can be reused
 
 ## Transformation Discussion (Copied from Wednesday Meeting Minutes)
 * Discuss whether we can complete Phase I coding by end of June
+    * ~50 tags left to code
+    * Doreen & Sara about 2 weeks of time left
+    * New folks still ramping up
+    * Keep new complexities to a minimum and push to phase 2 if bigger coding challenges
 * Ask Matthew to review if the 336 mapping logic can be replicated for 337 and 338
+    * Review Deborah's mapping table to make sure usable
 * Discuss switching from field-by-field review to record-level review; coder/reviewer workflow.
+    * At 1st running full records through code and seeing what came up
+    * Then decided field by field to find example records that have fields in them, then look at one by one, but can't catch all fields since most used consistently in a couple ways
+    * Thinking about going back to record level review
+    * Coders already doing test of input/output - could be redundant for whole team to review if it's the same
+    * Decision: Switch over to record-level review with whole team rather than field by field
+    * Coders are testing of both field by field and tables
+    * When do commit, how long it takes to show up? Commit, then push, and push puts it up - usually not more than a couple minutes; in an issue it will show commit after pushed
 
 ## [One MARC Record to Rule Them All, per format](https://github.com/uwlib-cams/MARC2RDA/issues/553#top) (Sara H.)
 * [comprehensiveTextualMaterial.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_input/comprehensiveTextualMaterial.xml)
 * Any feedback before create additional formats?
 * Can't fully transform because running into errors with multiple arguments being passed when not allowed (thanks to our invalid repeated subfields in the example!)
     * Sara is working through the errors, but hasn't pushed changes yet
+* Instead of one for each format (e.g., text, video), have one that includes all types
+    * Record will be large, but reduces redundancy overall
+* Use labels of subfields rather than made-up text, so easier to track in review
+* Cypress recommends using Debugger in Oxygen to make it easier to trace through where is getting called
 
 ## x10 & x11 (Sara H.)
 * ending punctuation with repeated $b or $e with single letter ending (e.g., "Division A." or "Sub-Committee A.")
@@ -27,11 +62,16 @@
     * output: `<rdaad:P50032>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50032>`
 * same is happening with `<rdaad:P50375>IEEE Symposium on Security and Privacy. Technical Committee on Security and Privacy. Sub-Committee A.</rdaad:P50375>` - expected?
 * CP: Yes this is expected, when discussing ending punctuation we determined that we would retain punctuation when it matched a known abbreviation (abbreviations.xml) or when it ended in a single character.
+* Sara will add the single character decision to the Decisions Index.
 
 ## 246 - Collection Work and Collection Manifestation (Doreen on behalf of Sarah C.)
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1wAhP3OlQM_Ybv4s5CAJUKeGX1Sk1-Xnh_yiUWX0tJsU/edit?gid=416087655#gid=416087655)
 * Not sure how to interpret the transformation notes for last line. Are new modes needed Collection Work and Collection Manifestation?
 * CP: No, these are already minted in lookup/$5-preprocessedRDA.xml. You will need to mint an item and call uwf:s5Lookup in m2r-functions.xsl (although the mapping sheet says 'collector corporate body' - should this be 'holding of' like all the other $5s? [documentation](https://docs.google.com/document/d/1VlGHtYDQ9CfuYGZsfHfIbEGM1foNPZltwDNEaO9R_uw/edit?tab=t.0)
+* Look at 500 field for example of setting up for an item, tag Cypress if have any questions
+* Ok to ask in the issue and tag person who did mapping
+* $5 variant title with one institution's item (e.g., rare book that somebody added a new title to, maybe with a custom slipcase with different title on it).
+    * Collection is LC's holdings en masse - not about a collection work; it's about a collection of items in a literal library's collection
 
 # 2025-05-22
 **Present: Crystal, Sara H., Cypress, Deborah, Matthew, Abhignya, Doreen**<br>
