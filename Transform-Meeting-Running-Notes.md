@@ -29,7 +29,7 @@
 ## 246 - Collection Work and Collection Manifestation (Doreen on behalf of Sarah C.)
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1wAhP3OlQM_Ybv4s5CAJUKeGX1Sk1-Xnh_yiUWX0tJsU/edit?gid=416087655#gid=416087655)
 * Not sure how to interpret the transformation notes for last line. Are new modes needed Collection Work and Collection Manifestation?
-* CP: No, these are already minted in lookup/$5-preprocessedRDA.xml. You will need to mint an item and call uwf:s5Lookup in m2r-functions.xsl (although the mapping sheet says 'collector corporate body' - should this be 'holding of' like all the other $5s?
+* CP: No, these are already minted in lookup/$5-preprocessedRDA.xml. You will need to mint an item and call uwf:s5Lookup in m2r-functions.xsl (although the mapping sheet says 'collector corporate body' - should this be 'holding of' like all the other $5s? [documentation](https://docs.google.com/document/d/1VlGHtYDQ9CfuYGZsfHfIbEGM1foNPZltwDNEaO9R_uw/edit?tab=t.0)
 
 # 2025-05-22
 **Present: Crystal, Sara H., Cypress, Deborah, Matthew, Abhignya, Doreen**<br>
