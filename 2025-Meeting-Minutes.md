@@ -28,12 +28,12 @@
 * 336 [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/146)
 * Mapping:
     * All values for 336 are to be mapped using RDA ContentType IRIs — not as literal terms or MARC codes.
-    * If the IRI is an `http` and not from LC, include it in the "not LC" bucket.
+    * If the IRI is an `http` and not from LC, include it in the "not LC" bucket (this covers RDA Registry IRIs).
     * Do not map:
     * `"other"` — it has no semantic value since "not other" is undefined.
     * `"unspecified"` — adds no meaningful information.
 * Codes vs. Terms
-    * IRIs: Should use RDA curies (e.g., `(rdaco:1001)`) to support multilingual alignment and de-duplication.
+    * In minted IRIs: Should use RDA curies (e.g., `(rdaco:1001)`) to support multilingual alignment and de-duplication.
     * Access Points: Will retain **human-readable terms** for now to support review and debugging.
 * Language
     * Same mapping logic applies as with 336:
