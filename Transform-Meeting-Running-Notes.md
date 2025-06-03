@@ -85,7 +85,7 @@
 * Abhignya doing training, just started yesterday
 
 ## Modes (Cypress)
-* PowerPoint [slides]()
+* PowerPoint [slides](https://docs.google.com/presentation/d/1zFpBQYzUkGAf9QhNd8dKOonx602nVGlc/edit?slide=id.p1#slide=id.p1)
 * rdf:Description as a box. @rdf:about is the name of the box (IRI) telling us what the box is about. Everything inside is about that IRI. 
 * We always describe the main entities we know will be present. Main work(s), main expression, main manifestation. This gives us empty boxes. Then, we call templates that add things to the box. For instance for expressions, language of expression. The mode of the template tells us which box to put the information in. 
 * Other boxes, like agents, related works, and concepts have their boxes created inside the templates. We apply templates outside  of the box. Mode tells the template what type of thing the box is for. We can do this because each thing described outside the main WEMI stack are described within single MARC fields.
