@@ -20,14 +20,16 @@
 * Alternatively, we could make an additional Shared Drive for Phase II or just for meeting recordings
 * Could also permanently delete recordings from 2023, even though we don't have transcripts
 
-## Project Timeline Review (15)
+## Project Timeline Review (10)
 * 64 fields left to code, 50 in "ready for transform"
 * Nine waiting on attributes table (are these actually in progress?)
 * Five still in review
 * Adjust [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines), with Phase II still beginning September 1. Feasible if mappers begin working on other deliverables now
 * Who can work on what deliverables?
 
-## Headings Attributes Table Update (20)
+## One Big MARC Record (10)
+
+## Headings Attributes Table Update (15)
 
 ## Status Check: (10)
 * [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
