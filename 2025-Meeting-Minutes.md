@@ -1,3 +1,43 @@
+# June 4, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home) [proposal submitted](https://docs.google.com/document/d/1h-HfFLvvcAgyn9E6zLneLiWx123lE-I1XqbDBKJiLSk/edit?tab=t.0)
+* Crystal removed field-by-field transformation review issues and project steps after discussions last week. Strategy for review will be based instead on record-by-record review, with the One Big Record included
+* SWIB proposal: Who else wants to present? Deadline is June 11. Crystal drafted a proposal based on the LD4 proposal, but updated for where the project should be by SWIB-time
+
+## Project Timeline Review
+* 64 fields left to code, 50 in "ready for transform"
+* Nine waiting on attributes table (are these actually in progress?)
+* Five still in review
+* Adjust [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines), with Phase II still beginning September 1. Feasible if mappers begin working on other deliverables now
+* Who can work on what deliverables?
+
+## Headings Attributes Table Update
+
+## Status Check:
+* [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
+* [070](https://github.com/uwlib-cams/MARC2RDA/issues/89)
+* [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
+* [336](https://github.com/uwlib-cams/MARC2RDA/issues/146)
+
+## Transformation Q&A
+* How can mappers support coders in this work?
+* How is onboarding going for Matthew, Sarah, and Abhignya?
+* Do we need to leave some coding for Phase II? Can some fields be momentarily "left behind"?
+
+## Wrap-up (5)
+### Action Items
+### Backburner
+
+
 # May 28, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
