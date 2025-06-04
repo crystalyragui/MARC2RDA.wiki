@@ -1,3 +1,62 @@
+# 2025-06-05
+**Present:**<br>
+**Notes:**<br>
+
+## Check-in
+
+## Transformation Discussion (Copied from Wednesday Meeting Minutes)
+* How is onboarding going for Matthew, Sarah, and Abhignya?
+* One Big MARC Record, requirements, effort, and timeline
+* Processing for reviewing coder output, using a label, noting the ask and code, reviewers assignment
+
+## [One MARC Record to Rule Them All, per format](https://github.com/uwlib-cams/MARC2RDA/issues/553#top) (Sara H.)
+* Free Google AI Studio can handle the request; free ChatGPT cannot
+* Due to output limits, multiple requests in the same prompt/chat are required to get the full record
+    * For example, will stop in the middle of 044, and then request "can you provide the rest of the record starting from 044?"
+    * 1st iteration took less follow-up requests than 2nd iteration
+* Estimate 1st iteration took under 90-120 minutes from prompt creation, prompting, combining responses. 2nd iteration probably closer to under 60min (not including the human missing a closing tag)
+* **1st iteration**: [comprehensiveTextualMaterial.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_input/comprehensiveTextualMaterial.xml)
+    * System instructions: You are an expert in MARC21 standards and formats. You help create complex MARC records so colleagues can use them to test a variety of scenarios.
+    * Temperature: 1.5
+    * Model: Gemini 2.0 Flash-Lite
+    * Attachments: [MARC 21 Format for Bibliographic Data_ Field List.pdf](https://loc.gov/marc/bibliographic/ecbdlist.html); [marc bib test record (no fixed fields).mrc](https://drive.google.com/file/d/1Egjs_VK0SY8ottDaIO7LaH2NODVIprcW/view?usp=drive_link)
+    * Prompt: The attached files include the MARC 21 Format for Bibliographic Data Field List, which lists all valid and obsolete data elements that may appear in MARC 21 bibliographic records, and a single MARC record that contains every MARC field and within each field every subfield, but it does not contain any indicator data and does not include the 000-008 fields and does not contain repeated subfields.<br/><br/>
+Given the attached files for context:<br/><br/>
+Create 3 single-record MARC examples, each in a different format (e.g., text, video, map). The use is for system testing and validation. The goal is comprehensive exhaustiveness, rather than bibliographic correctness. They do not have to be realistic; it is more important to have the structure even if using placeholder text<br/><br/>
+Within each record:<br/>
+Include proper control fields (e.g., Leader, 000 + 008, 006, 007) for the format<br/>
+Include all fields: e.g., 0XX, 100, 600, 700, 800, 400, 110, 610, 710, 810, 410<br/>
+111, 611, 711, 811, 411, 130, 630, 730, 830, 440, 2XX, 3XX, 5XX<br/>
+Include all indicators: e.g., 0-9 or a space for blank<br/>
+Populate every possible subfield, even if semantically wrong<br/>
+Repeat every subfield, even those that aren’t technically repeatable<br/>
+Include any data elements that are now obsolete<br/><br/>
+The output should be downloadable file of MARCXML<br/>
+
+* **2nd iteration**: [comprehensiveMarcRecord.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_input/comprehensiveMarcRecord.xml)
+    * Only Prompt changed: The attached files include the MARC 21 Format for Bibliographic Data Field List, which lists all valid and obsolete data elements that may appear in MARC 21 bibliographic records, and a single MARC record that contains every MARC field and within each field every subfield, but it does not contain any indicator data and does not include the 000-008 fields and does not contain repeated subfields.<br/><br/>
+Given the attached files for context:<br/><br/>
+Create 1 single-record MARC example, that includes every format (e.g., text, video, map). The use is for system testing and validation. The goal is comprehensive exhaustiveness, rather than bibliographic correctness.<br/><br/>
+Use the labels of the subfields as the placeholder text. For example, in this MARC the label for field 010 subfield a is "LC control number (NR) " and subfield b is "NUCMC control number (R) ". <br/>
+`<marc:datafield tag="010" ind1=" " ind2=" ">`<br/>
+  `<marc:subfield code="9">LIBRARY OF CONGRESS CONTROL NUMBER (NR) </marc:subfield>`<br/>
+  `<marc:subfield code="a">LC control number (NR) </marc:subfield>`<br/>
+  `<marc:subfield code="b">NUCMC control number (R) </marc:subfield>`<br/>
+  `<marc:subfield code="z">Canceled/invalid LC control number (R) </marc:subfield>`<br/>
+  `<marc:subfield code="8">Field link and sequence number (R)</marc:subfield>`<br/>
+`</marc:datafield>`<br/>
+Using the labels as values makes it easier to trace errors in testing. It is also important to have the structure using this placeholder text, rather than to be realistic.<br/><br/>
+Within the record:<br/>
+Include all control fields (e.g., Leader, 000 + 008, 006, 007) for every format<br/>
+Include all fields: e.g., 0XX, 100, 600, 700, 800, 400, 110, 610, 710, 810, 410<br/>
+111, 611, 711, 811, 411, 130, 630, 730, 830, 440, 2XX, 3XX, 5XX<br/>
+Include all indicators: e.g., 0-9 or a space for blank<br/>
+Populate every possible subfield, even if semantically wrong<br/>
+Repeat every subfield, even those that aren’t technically repeatable<br/>
+Include any data elements that are now obsolete<br/><br/>
+The output should be downloadable file of MARCXML<br/>
+
+
 # 2025-05-29
 **Present: Crystal, Sara H., Cypress, Matthew, Deborah, Doreen, Abhignya**<br>
 **Notes: Sara H.**<br>
