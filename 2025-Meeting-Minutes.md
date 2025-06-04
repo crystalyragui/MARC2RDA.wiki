@@ -23,6 +23,12 @@
 ## Project Timeline Review (10)
 * 64 fields left to code, 50 in "ready for transform"
 * Nine waiting on attributes table (are these actually in progress?)
+   * One row that says "see headings mapping table", covers all subfields except 3, 6, 7, 8, maybe 0 and 1
+   * Cypress did this for agents headings fields, link should be updated
+   * Crystal can update spreadsheets and check links from the ones already done, and move them to "ready for transformation"
+   * 0 and 1 stuff should be in the spreadsheets
+   * Still need to address what to do with $0 and $1 in 130/240
+   * Find summary of $0/$1 and integrate or refer out to
 * Five still in review
 * Adjust [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines), with Phase II still beginning September 1. Feasible if mappers begin working on other deliverables now
 * Who can work on what deliverables?
