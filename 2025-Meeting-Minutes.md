@@ -1,15 +1,16 @@
 # June 4, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Sara H., Cypress, Crystal, Sarah C., Jian, Junghae, Laura, Adam, Tynan, Ebe, Sofia**<br>
+**Absent: Doreen, Gordon, Matthew, Sita, Abhignya**<br>
+**Time: Laura**<br>
+**Notes: Sara H.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * [LD4 Conference](https://sites.google.com/view/2025-ld4-conference/home) [proposal submitted](https://docs.google.com/document/d/1h-HfFLvvcAgyn9E6zLneLiWx123lE-I1XqbDBKJiLSk/edit?tab=t.0)
+   * Submitted abstract as is; Title was along the lines of: MARC 21 to LRM/RDA/RDF Mapping Project: Crossing the River with More Mountains to Climb
 * Crystal removed field-by-field transformation review issues and project steps after discussions last week. Strategy for review will be based instead on record-by-record review, with the One Big Record included
 * SWIB proposal: Who else wants to present? Deadline is June 11. Crystal drafted a proposal based on the LD4 proposal, but updated for where the project should be by SWIB-time
 
@@ -19,6 +20,9 @@
 * Thoughts on having meeting recordings upload to YouTube and only viewable by those with the link, and only keeping the links in private Google Drive? 
 * Alternatively, we could make an additional Shared Drive for Phase II or just for meeting recordings
 * Could also permanently delete recordings from 2023, even though we don't have transcripts
+* Previously decided to remove recordings in favor of transcripts, but old ones don't have them
+* The group's sense is that with detailed notes and documenting decisions, there's been less of a need to review older recordings; now more useful for catching up
+* Decision: remove videos that are more than a year old, but Crystal will back them up in case ever needed on a UW drive
 
 ## Project Timeline Review (10)
 * 64 fields left to code, 50 in "ready for transform"
@@ -31,25 +35,66 @@
    * Find summary of $0/$1 and integrate or refer out to
 * Five still in review
 * Adjust [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines), with Phase II still beginning September 1. Feasible if mappers begin working on other deliverables now
+   * Losing Doreen, Sara H.; still have Tynan; Cypress back; new coders continue to ramp
+   * Cypress is supporting error review; if others can take field-by-field Cypress could focus on other parts, but her time is more limited
+   * Tynan: would find it helpful to have quick reviews of the output to iterate quickly with any updates needed in the code as still solidifying conceptual side of the work
+   * Crystal, Jian, Laura and maybe Ebe depending on availability, all willing to provide feedback; Cypress on more complex cases
+   * Talk more in Transform meeting tomorrow about the process. Will share the decision with the group and record in the Decisions Index. Likely a label for coders and note with the ask and link to the code, then reviewers self-assign.
+   * Decision to push deadline to July 15.
 * Who can work on what deliverables?
+   * Crystal will set out work for the deliverables. Next week will discuss and start assigning.
 
 ## One Big MARC Record (10)
+* First iteration: [comprehensiveTextualMaterial.xml](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_input/comprehensiveTextualMaterial.xml)
+   * Was for textual materials, included indicators, fields, sub-fields with sub-fields repeated even when non-repeatable
+   * Comprehensive record rather than valid.
+* Running transform against it is helping to catch areas where code can be shored up against invalid MARC
+* Second iteration in progress
+* Specific test examples are available in [test_input](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/test_input) and [test_output](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/test_output) (e.g., looking at 008 or 245)
+* Talk more at Transform meeting tomorrow, about how much time putting into it and practicality - set deadline for once it's good enough
 
 ## Headings Attributes Table Update (15)
+* Cypress is working on the access points part and will having questions on string encoding schemes
+* Cypress will start a discussion; thinks it's going to be similar to 245
+* Deborah noted won't have to look at ISBD and instead take in order given; can put examples in the discussion
+* Crystal, Deborah, and Sofia will review
 
 ## Status Check: (10)
-* [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
-* [070](https://github.com/uwlib-cams/MARC2RDA/issues/89)
-* [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
-* [336](https://github.com/uwlib-cams/MARC2RDA/issues/146)
+* [007](https://github.com/uwlib-cams/MARC2RDA/issues/49): almost done; Jian needs to add questions to issue and then once answered can complete
+* [070](https://github.com/uwlib-cams/MARC2RDA/issues/89): there's a condition of whether something is "serial-like" that determines how an item is handled; need more detailed conditions for the coders; need a work-around for scheme of nomen to indicate this number comes from National Agricultural Library.
+* [752](https://github.com/uwlib-cams/MARC2RDA/issues/264): Junghae will look at it
+* [336](https://github.com/uwlib-cams/MARC2RDA/issues/146): moved to a table instead of mapping spreadsheet; Matthew is coding; Crystal will fix the [mapping spreadsheet](https://docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739#gid=1426120739) since it's not up to date anymore
 
 ## Transformation Q&A (20)
 * How can mappers support coders in this work?
+   * Helping review output, and any feedback on test input 
+   * When reviewing and it's already marked as coded and nothing changed then move it to Done instead of Ready to Transform; Crystal will look at these and move if needed
+   * Keep responding quickly when asks on clarifying mapping spreadsheet
 * How is onboarding going for Matthew, Sarah, and Abhignya?
+   * Will discuss at Transform meeting
 * Do we need to leave some coding for Phase II? Can some fields be momentarily "left behind"?
+   * Did this for 400/411 - obsolete/not in BSR, postpone to meet deadline
+   * Crystal will check whether in BSR and note whether need to be prioritized. Otherwise leave not in BSR and can take up if extra time before the July 15 deadline
+   * Can work on Access Points without a field being fully mapped
+   * Some in Transform may be moved: 005 not going to map; LDR 8 type of control is data provenance so should be looked at in Phase II
 
 ## Wrap-up (5)
+* Reviewing Test input and output
+   * Crystal recommends downloading both input and output and looking at them side by side; uses VSCode, thinks better than Notepad++
+   * The rdf:about is the IRI. If it ends with "man" it is a manifestation and everything with the "about" is about the manifestation
+   * 245 went through extensive testing and examples
+   * Mappers can suggest additions to the test to expand the use cases
+
 ### Action Items
+* Crystal will change Transform timeline to July 15
+* Crystal will start setting out work for deliverables
+* Crystal will remove old videos and back them up
+* Crystal will update spreadsheets of 9 issues waiting on attributes table and check links from the ones already done, and move them to "ready for transformation"
+* Transform topics tomorrow:
+   * How is onboarding going for Matthew, Sarah, and Abhignya?
+   * One Big MARC Record, requirements, effort, and timeline
+   * Processing for reviewing coder output, using a label, noting the ask and code, reviewers assignment
+
 ### Backburner
 
 
