@@ -13,22 +13,29 @@
 * Crystal removed field-by-field transformation review issues and project steps after discussions last week. Strategy for review will be based instead on record-by-record review, with the One Big Record included
 * SWIB proposal: Who else wants to present? Deadline is June 11. Crystal drafted a proposal based on the LD4 proposal, but updated for where the project should be by SWIB-time
 
-## Project Timeline Review
+## Private YouTube Channel for Meeting Recordings? (5)
+* Google Drive storage is pretty low
+* Phase II will mean more stuff
+* Thoughts on having meeting recordings upload to YouTube and only viewable by those with the link, and only keeping the links in private Google Drive? 
+* Alternatively, we could make an additional Shared Drive for Phase II or just for meeting recordings
+* Could also permanently delete recordings from 2023, even though we don't have transcripts
+
+## Project Timeline Review (15)
 * 64 fields left to code, 50 in "ready for transform"
 * Nine waiting on attributes table (are these actually in progress?)
 * Five still in review
 * Adjust [projected phases and timelines](https://github.com/uwlib-cams/MARC2RDA/wiki/Projected-Phases-and-Timelines), with Phase II still beginning September 1. Feasible if mappers begin working on other deliverables now
 * Who can work on what deliverables?
 
-## Headings Attributes Table Update
+## Headings Attributes Table Update (20)
 
-## Status Check:
+## Status Check: (10)
 * [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
 * [070](https://github.com/uwlib-cams/MARC2RDA/issues/89)
 * [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
 * [336](https://github.com/uwlib-cams/MARC2RDA/issues/146)
 
-## Transformation Q&A
+## Transformation Q&A (20)
 * How can mappers support coders in this work?
 * How is onboarding going for Matthew, Sarah, and Abhignya?
 * Do we need to leave some coding for Phase II? Can some fields be momentarily "left behind"?
