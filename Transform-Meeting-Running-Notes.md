@@ -3,9 +3,12 @@
 **Notes: Sarah, Crystal**<br>
 
 ## Check-in
-
+* Sara: Worked on generating and debugging the large AI-generated MARC record. Worked on 033, especially around date EDTF formatting using the LOC function.
+* Cypress: Worked on heading mapping table. Created test XML files for testing fields and attributes. Identified and fixed transform-breaking errors.
+* Doreen: Worked on field-by-field coding. 
 ## Transformation Discussion (Copied from Wednesday Meeting Minutes)
 * How is onboarding going for Matthew, Sarah, and Abhignya?
+    * Everything is good! Cypress offered to meet with Matthew. Abhignya and Sara will go over and review Abhignya's work together.
 * One Big MARC Record, requirements, effort, and timeline
 * Processing for reviewing coder output, using a label, noting the ask and code, reviewers assignment
     * Will have **review requested** label to signal to mappers for review
@@ -56,7 +59,7 @@ Populate every possible subfield, even if semantically wrong<br/>
 Repeat every subfield, even those that aren’t technically repeatable<br/>
 Include any data elements that are now obsolete<br/><br/>
 The output should be downloadable file of MARCXML<br/>
-
+* Some issues with AI-generated filee: Bad IRI values (i.e. spaces in URIs), repeatable vs non-repeatable fields, incomplete indicators in outputs. 
 * Deborah will ask Richard to see if he is willing to create the MARC record test files, as it may be more time-efficient.
 * Deborah: For testing purposes, we should focus on breaking down MARC records into smaller chunks, like 0xx, descriptive fields, leaders, etc. We should also test specific record types like 06 and 08 separately.
 * AI-generated files can be used as a resource for mappers and coders to grab test input for specific fields but data should still be manually verified.
