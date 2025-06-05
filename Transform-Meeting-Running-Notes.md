@@ -1,6 +1,6 @@
 # 2025-06-05
-**Present:**<br>
-**Notes:**<br>
+**Present: Matthew, Abhignya, Cypress, Deborah, Doreen, Sara**<br>
+**Notes: Sarah, Crystal**<br>
 
 ## Check-in
 
@@ -8,6 +8,7 @@
 * How is onboarding going for Matthew, Sarah, and Abhignya?
 * One Big MARC Record, requirements, effort, and timeline
 * Processing for reviewing coder output, using a label, noting the ask and code, reviewers assignment
+    * Will have **review requested** label to signal to mappers for review
 
 ## [One MARC Record to Rule Them All, per format](https://github.com/uwlib-cams/MARC2RDA/issues/553#top) (Sara H.)
 * Free Google AI Studio can handle the request; free ChatGPT cannot
@@ -55,6 +56,11 @@ Populate every possible subfield, even if semantically wrong<br/>
 Repeat every subfield, even those that aren’t technically repeatable<br/>
 Include any data elements that are now obsolete<br/><br/>
 The output should be downloadable file of MARCXML<br/>
+
+* Deborah will ask Richard to see if he is willing to create the MARC record test files, as it may be more time-efficient.
+* Deborah: For testing purposes, we should focus on breaking down MARC records into smaller chunks, like 0xx, descriptive fields, leaders, etc. We should also test specific record types like 06 and 08 separately.
+* AI-generated files can be used as a resource for mappers and coders to grab test input for specific fields but data should still be manually verified.
+* While AI experimentation is interesting, we should prioritize completing the mapping/coding work. 
 
 
 # 2025-05-29
