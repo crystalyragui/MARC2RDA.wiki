@@ -12,7 +12,7 @@
 * [SWIB proposal](https://docs.google.com/document/d/1BEdWoVOBM3DFBQIb3q85IGdGJLJEOdE0AyJNMcCFJRo/edit?usp=sharing) due today. Crystal will submit before 5:00 PDT.
 
 ## Deliverables Work (20)
-* Accompanying documentation for Code (Cypress & Sarah?)
+* Accompanying documentation for Code (Sarah, Abhignya, with question support from Cypress)
 * Spreadsheet cleanup (Crystal)
 * Sample data accumulation (who can store this much right now?)
 * Supplemental vocabularies and properties (Crystal & Sarah)
