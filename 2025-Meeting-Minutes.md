@@ -32,6 +32,7 @@
 
 ## Wrap-up (5)
 ### Action Items
+* Answer Jian's questions on the 007 review [here](https://github.com/uwlib-cams/MARC2RDA/issues/49#issuecomment-2942035432)
 #### From last week:
 * Crystal will change Transform timeline to July 15
 * Crystal will update spreadsheets of 9 issues waiting on attributes table and check links from the ones already done, and move them to "ready for transformation"
