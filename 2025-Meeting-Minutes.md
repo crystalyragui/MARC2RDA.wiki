@@ -1,3 +1,42 @@
+# June 11, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* [SWIB proposal](https://docs.google.com/document/d/1BEdWoVOBM3DFBQIb3q85IGdGJLJEOdE0AyJNMcCFJRo/edit?usp=sharing) due today. Crystal will submit before 5:00 PDT.
+
+## Deliverables Work (20)
+* Accompanying documentation for Code (Cypress & Sarah?)
+* Spreadsheet cleanup (Crystal)
+* Sample data accumulation (who can store this much right now?)
+* Supplemental vocabularies and properties (Crystal & Sarah)
+* GitHub README files for release (who can help?)
+* Selections from the GitHub wiki, issues, and discussions, such as
+    * Edited version of the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) (Crystal would love help with this one)
+    * [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions) (Crystal)
+    * [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list (Crystal)
+* Wikibase Cloud server with subset of data (Tynan?)
+* RSC feedback (who can help?)
+* PCC feedback (who can help?)
+* Overall write-up (who can help?)
+
+## 1XX-8XX BIG MARC record from Richard (25)
+
+## TMQ Triple store and RIMMF demo (25)
+
+## Wrap-up (5)
+### Action Items
+#### From last week:
+* Crystal will change Transform timeline to July 15
+* Crystal will update spreadsheets of 9 issues waiting on attributes table and check links from the ones already done, and move them to "ready for transformation"
+### Backburner
+
 # June 4, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
