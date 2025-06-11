@@ -1,42 +1,93 @@
 # June 11, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Cypress, Crystal, Sarah C., Sara H., Tynan, Jian, Deborah, Doreen, Adam, Abhignya, Junghae, Ebe, Laura**<br>
+**Absent: Gordon, Matthew**<br>
+**Time: Ebe**<br>
+**Notes: Sara H.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* [SWIB proposal](https://docs.google.com/document/d/1BEdWoVOBM3DFBQIb3q85IGdGJLJEOdE0AyJNMcCFJRo/edit?usp=sharing) due today. Crystal will submit before 5:00 PDT.
+* [SWIB proposal](https://docs.google.com/document/d/1BEdWoVOBM3DFBQIb3q85IGdGJLJEOdE0AyJNMcCFJRo/edit?usp=sharing) due today. Crystal will submit before 5:00 PDT. Ebe will take a look.
 
 ## Deliverables Work (20)
 * Accompanying documentation for Code (Sarah, Abhignya, with question support from Cypress)
 * Spreadsheet cleanup (Crystal)
 * Sample data accumulation (who can store this much right now?)
+    * 2.345M total MARC records, split by library
+    * Jeff Mixter at OCLC confirmed will be getting LC records
+    * Concern with splitting was that do not want to repeat IRIs
+    * Uniquely generated IRIs currently use a date stamp. Should probably use a date-time stamp in order to run multiple files through in one day.
+    * UW might be able to look at ex-Library resources for storing & conversion
 * Supplemental vocabularies and properties (Crystal & Sarah)
-* GitHub README files for release (who can help?)
+* GitHub README files for release (Ebe can help)
+   * Guide to implementation, use, etc. of Github
 * Selections from the GitHub wiki, issues, and discussions, such as
     * Edited version of the [Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index) (Crystal would love help with this one)
     * [Instructions](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions) (Crystal)
     * [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list (Crystal)
-* Wikibase Cloud server with subset of data (Tynan?)
-* RSC feedback (who can help?)
+* Wikibase Cloud server with subset of data (Tynan)
+   * About 1,000 records
+   * Can wait until after field-by-field coding is done
+* RSC feedback (Ebe can help)
 * PCC feedback (who can help?)
+   * Sofia: I would propose to reuse some texts, eg rsc and pcc docs may be almost the same. After use those documents for the overall write up
+   * Adam: One PCC decision I do not like at all is that for aggregates they want to use Expression manifested but are allowing work access points as the value.
+   * Ebe: How do they expect to be able to identify the various pieces of data. NLNZ is recording expression data so it can later extrapolate work if required. They are not muddling things together
 * Overall write-up (who can help?)
+   * Maybe submit as an article in an open publication?
+   * Explain what everything is, how the work was done
+   * Use Project Plans as a base
+   * Cypress can help with Transform aspects of it after coding is complete
+* Crystal will create issues for Deliverables and add to Phase I Closeout milestone
 
 ## 1XX-8XX BIG MARC record from Richard (25)
+* XML version of MARC bibliographic fields/sub-fields
+* Doesn't do indicators, does have all subfields, $9 included as a label; Value is given as tag subfield
+* Cypress transformed & Deborah loaded into RIMMF
+* Use for review as a group of what output looks like 
+* Review transformed record against record review spreadsheet - then doublecheck whether is expected per the mapping spreadsheet (e.g., is it expected $8 is missing)
+* Won't be able to check punctuation handling in this version since just using labels, rather than real titles with punctuation
+* Use is really to see where subfields got mapped and how things will be displayed to the user
+* If subfields are repeated, then can test code for breaking
+* Could be used as a base for coder testing
 
 ## TMQ Triple store and RIMMF demo (25)
+* Where can we store the data and what to do with it?
+* Richard tested creating a repository
+* Options are: 1. Linux server in-house 2. Pair.com
+* Limits:
+   * Read-only
+   * Needs to be made secure
+   * Not ready for public use; just to show progress so far
+* Chose GraphDB to test
+* Used every 50th LC from Feb 2025; this transform was from 6mo ago
+* Uses SPARQL
+   * Currently only a title proper index
+   * Crystal has some SPARQL skills and could help
+* Data can be displayed as a linked data graph, though not set up with labels yet
+* Discussed challenges with initial articles in titles and a programmatic way to handle; two title propers? use title proper and variant? since language isn't indicated for the 245 creates additional challenges (e.g., the in English (article) vs. the in French (tea)) - further discussion needed
+* Repository is accessible using RIMMF
+* Deborah can send info on how to access the repository and answer any RIMMF questions
+* Planning on updated GraphDB? Can do at anytime, and doesn't take a lot of time
+* Is GraphDB free? What does it cost to put project data there? Deborah thinks it's possible to host and then run GraphDB on it, and will check with Richard
 
 ## Wrap-up (5)
+
 ### Action Items
 * Answer Jian's questions on the 007 review [here](https://github.com/uwlib-cams/MARC2RDA/issues/49#issuecomment-2942035432)
+* Crystal will heck BSR status of 007
+* Update unique IRI generation from using a date stamp to using a date-time stamp
+* Crystal will create issues for Deliverables and add to Phase I Closeout milestone
+* Deborah will check GraphDB costs with Richard
+
 #### From last week:
 * Crystal will change Transform timeline to July 15
 * Crystal will update spreadsheets of 9 issues waiting on attributes table and check links from the ones already done, and move them to "ready for transformation"
+
 ### Backburner
+* Further discuss initial article handling
 
 # June 4, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
