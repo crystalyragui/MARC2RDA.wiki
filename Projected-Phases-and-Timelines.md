@@ -10,9 +10,9 @@
 ## Timeline
 * March 3, 2021 - May 30, 2025
     * Mapping: February 28, 2025
-    * Mapping review: March 31, 2025
-    * Transform code: April 30, 2025
-    * Output review: May 30, 2025
+    * Mapping review: June 1, 2025
+    * Transform code: July 15, 2025
+    * Output review: August 1, 2025 (performed during transform code production)
 
 ## Deliverables
 * An official GitHub release of Marc-to-RDA Mapping Project, Phase 1 resources, featuring:
@@ -38,7 +38,6 @@
 ## Timeline
 * June 1, 2025 - August 29, 2025
 ## Deliverables
-* Grant applications
 * Publications/conferences
 * Initial project plan for Phase II
 * Write up
