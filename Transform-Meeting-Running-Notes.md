@@ -1,3 +1,15 @@
+# 2025-06-12
+**Present:**<br>
+**Notes:**<br>
+
+## Check-In
+
+## New student coding feedback post-Doreen and Sara
+
+## Deborah
+
+## Action items
+
 # 2025-06-05
 **Present: Matthew, Abhignya, Cypress, Deborah, Doreen, Sara**<br>
 **Notes: Sarah, Crystal**<br>
