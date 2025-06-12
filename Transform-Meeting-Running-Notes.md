@@ -2,11 +2,20 @@
 **Present:**<br>
 **Notes:**<br>
 
+## Announcements
+* Doreen is just about done, and Sara has moved on from the project. Happy graduation to both!
+* Next week is Juneteenth, so we won't have a transform meeting
+
 ## Check-In
+* Crystal added BSR/Non-BSR labels to issues ready for xform
+* Doreen finished up more field by field coding. Unassigning things she hasn't started yet
+* Matthew: 338 lookup table, made code, being reviewed
+* Cypress reviewing other peoples' code, giving feedback and answering questions. Will start on access points soon. Tag Cypress multiple times if she doesn't respond in a week or so--things getting buried in email
+* Abhignya - made changes to 385 Sara asked for and sent it back to her
+* Deborah - working on 33X mapping, setting up examples for reviewing coding. Hopefully can be a pattern for 3XX/4XX's. Sample file of 338 test fields in issue page (first one was 336 by accident). Cypress working on access points and IRIs once lookup table is present for these kinds of fields. Where is test output for headings mapping table? For works and expressions there's one file in test input/output. Testing is done field-by-field, in their own files. For agents, testing is being done locally using test input for relevant fields. Finding content, media, and carrier type values in other fields when the record doesn't have a 336 etc. Worked on sample repo from yesterday. Is DBPedia useful for checking results? Cypress left early and will check recording/check it out [here](http://rimmfdata.com:7200/). Should be updated with a new file. [Input](https://drive.google.com/drive/folders/1ZIqYfQSWCVl8ekrd9FXA7LTvVgwPYv-u) is here, needs to be run again through the transform to update DBPedia. Still stuck on aggregates filtering, putting it off until field by field is done. Pass remaining aggregates pieces on to Cypress, she can take a look. Database is using free copy of GraphDB. Number of statements is unlimited, but you can only have five repositories running at the same time. Can't run more than two SPARQL queries at the same time. Paid version is expensive, but there's an educational discount available. 113K marc records = 5.5 million statements. Number of items/entities was pretty accurate estimate. Item triples showing up in other entities (Deborah will send examples to Cypress). Datatype and object properties aren't being consistently implemented throughout the code. Any found should be fixed to use datatype/object properties. In IRIs, 240 is being tacked onto 130 for IRI? (Deborah will create a new issue with output as an example, then coders can fix it). Single look up for 336/337/338 (maybe for phase II) to catch errors.
 
 ## New student coding feedback post-Doreen and Sara
-
-## Deborah
+* Matthew and Cypress can look when they have time. Coders should tag Matthew and Cypress when code is ready to review or they have questions
 
 ## Action items
 
