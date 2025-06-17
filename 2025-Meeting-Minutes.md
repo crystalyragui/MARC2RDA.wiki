@@ -80,7 +80,7 @@
 * Crystal will heck BSR status of 007
 * Update unique IRI generation from using a date stamp to using a date-time stamp
 * Crystal will create issues for Deliverables and add to Phase I Closeout milestone
-* Deborah will check GraphDB costs with Richard
+* Deborah will check GraphDB costs with Richard--_Richard says he is using a free copy of GraphDB which allows him to run 5 repositories of any size, but only run 2 SPARQL queries_
 
 #### From last week:
 * Crystal will change Transform timeline to July 15
