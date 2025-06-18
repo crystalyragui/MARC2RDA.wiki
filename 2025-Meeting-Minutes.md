@@ -17,26 +17,41 @@
     * Jian still working on 007 review
     * 35 total ready for transform (21 BSR)
     * Still need to compile a list of abbreviations for the code/punctuation omission (something AI could help get started?)
+        * lots of notes in the issue on abbreviation
+        * have someone compile these into one and look at it next week - Ebe volunteered
 
 ## Transformation Discussion (25)
 * How are coders doing with transform? Any questions that would have been asked tomorrow?
+
+Tynan is going to continue working on field-by-field coding	
+	* Cypress working on access points, reviewing 338 as Matthew works on it
+	* Abhignya working on 385, almost done
+	* Sarah working on field-by-field code - 388, was working on 336 but will leave it for Matthew, will work on 083
+	
+	* Deborah suggests not working on 041 for now
+	* Not mapping the 003s
+	* Cypress will go in tonight and label things as 'ready for self-assignment'
+	* Crystal will create a phase 2 column
 
 ## Initial Articles (20)
 * AAP for titles: 
     * Continue to remove initial articles for AAP and add VAP with them—for matching to current NAF practice
     * Change coding to map a title proper as a VAP for work/expression, ignoring the filing indicator 
     * Add coding to map a title proper as an AAP for work/expression, using the Filing indicator to skip [x] characters 
-
+* Decision: Can do this in the code, for Access Points, will drop initial articles for the AAP and retain it for the VAP.
 * Switch to retain initial articles for AAP and add VAP without them
     * Retain current coding to map a title proper as an AAP for work/expression, ignoring the filing indicator 
     * Add coding to map a title proper as a VAP for work/expression, using the Filing indicator to skip [x] characters 
 
 ## Output Review (25)
 * [Latest Jane Austen file](Working Documents/transformationCode/outputDataForReview/20250520/20250520-janeausten-NA-RDA-lexicalaliases.rdf)?
-
+* Need to talk about an SES for access points, has not been added in the code because we don't have the SES yet
+		LCCN
 ## Wrap-up (5)
 
 ### Action Items
+* Cypress will organize the ready for transform project column
+* Crystal will move issues to a phase 2 project column
 
 ### Backburner
 
