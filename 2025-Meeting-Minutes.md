@@ -1,3 +1,34 @@
+# June 18, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Tynan**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Sara H. and Doreen are graduating, and have rolled off the project for the time being (they're both welcome to return if they have time in their new post-graduation jobs!)
+* Crystal and Ebe submitted a proposal to the SWIB conference last week
+* No transformation meeting this week due to the Juneteenth holiday
+* Progress Report
+    * Crystal still needs to check and move 110, 130, 240, 711 & 730 to ready for transform
+    * Jian still working on 007 review
+    * 35 total ready for transform (21 BSR)
+    * Still need to compile a list of abbreviations for the code/punctuation omission (something AI could help get started?)
+
+## Transformation Discussion
+* How are coders doing with transform? Any questions that would have been asked tomorrow?
+
+## Output Review
+
+## Wrap-up (5)
+
+### Action Items
+
+### Backburner
+
 # June 11, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
