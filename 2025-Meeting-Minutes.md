@@ -18,10 +18,21 @@
     * 35 total ready for transform (21 BSR)
     * Still need to compile a list of abbreviations for the code/punctuation omission (something AI could help get started?)
 
-## Transformation Discussion
+## Transformation Discussion (25)
 * How are coders doing with transform? Any questions that would have been asked tomorrow?
 
-## Output Review
+## Initial Articles (20)
+* AAP for titles: 
+    * Continue to remove initial articles for AAP and add VAP with them—for matching to current NAF practice
+    * Change coding to map a title proper as a VAP for work/expression, ignoring the filing indicator 
+    * Add coding to map a title proper as an AAP for work/expression, using the Filing indicator to skip [x] characters 
+
+* Switch to retain initial articles for AAP and add VAP without them
+    * Retain current coding to map a title proper as an AAP for work/expression, ignoring the filing indicator 
+    * Add coding to map a title proper as a VAP for work/expression, using the Filing indicator to skip [x] characters 
+
+## Output Review (25)
+* [Latest Jane Austen file](Working Documents/transformationCode/outputDataForReview/20250520/20250520-janeausten-NA-RDA-lexicalaliases.rdf)?
 
 ## Wrap-up (5)
 
