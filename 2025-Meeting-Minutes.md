@@ -23,7 +23,7 @@
 ## Transformation Discussion (25)
 * How are coders doing with transform? Any questions that would have been asked tomorrow?
 
-Tynan is going to continue working on field-by-field coding	
+* Tynan is going to continue working on field-by-field coding	
 * Cypress working on access points, reviewing 338 as Matthew works on it
 * Abhignya working on 385, almost done
 * Sarah working on field-by-field code - 388, was working on 336 but will leave it for Matthew, will work on 083
