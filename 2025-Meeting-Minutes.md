@@ -3,8 +3,8 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Cypress, Deborah, Sita, Abhignya, Sarah, Adam, Ebe, Jian**<br>
 **Absent: Tynan, Laura**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Sita**<br>
+**Notes: Cypress, Crystal**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -29,7 +29,7 @@
 * Sarah working on field-by-field code - 388, was working on 336 but will leave it for Matthew, will work on 083
 	
 * Deborah suggests not working on 041 for now
-* Not mapping the 003s
+* Not mapping the 003s/001s
 * Cypress will go in tonight and label things as 'ready for self-assignment'
 * Crystal will create a phase 2 column
 
@@ -46,14 +46,21 @@
 ## Output Review (25)
 * [Latest Jane Austen file](Working Documents/transformationCode/outputDataForReview/20250520/20250520-janeausten-NA-RDA-lexicalaliases.rdf)?
 * Need to talk about an SES for access points, has not been added in the code because we don't have the SES yet
-		LCCN
+* LCCN has notes indicating scheme of nomen, should be revised to include scheme  of nomen. 
+* 8XX/4XX needs to go into numbering of part at the work level of the main WEMI stack (not the series work). 
+    * [Work identified in WEMI stack] is issue of [Series work (identified by 490/8XX)
+    * [Work identified in WEMI stack] has numbering of part [$v value (for $v value, prefer 8XX. If not in 8XX, use 490)]
 ## Wrap-up (5)
 
 ### Action Items
 * Cypress will organize the ready for transform project column
 * Crystal will move issues to a phase 2 project column
+* Crystal will put LCCN changes into spreadsheet and indicate code re-check needed
+* Crystal will assemble a dataset for next week's review
 
 ### Backburner
+* SES for access points (discuss at next meeting)
+
 
 # June 11, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
