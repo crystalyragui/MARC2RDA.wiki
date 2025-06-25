@@ -1,23 +1,47 @@
 # June 25, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present:** Crystal, Cypress, Deborah, Tynan, Abhignya, Sarah, Ebe<br>
+**Absent:** Sita, Adam, Jian, Laura<br>
+**Time:** Ebe<br>
+**Notes:** Sarah<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* LD4 proposal was accepted; Laura and Crystal will present next month.
+* Cypress has added "ready-for-self-assignment" tags to the fields under "Ready for transform" to improve clarity.
 
 ## 130/240 $0s and $1s (Cypress question) (20)
 * Can we use 'approved' $0s and $1s from a 130 or 240 as the main Work or Expression IRI? If not, what do we do with it? Include it as an identifier like we do with 630/730/830 and 6XX/7XX/8XX $t? 
 * That is - If a 130 or 240 has only work subfields and the IRI source is approved for works (from our list) - do we use it as the main Work IRI? (only HMML authority file, MusicBrainz, Web NDL)
 * and If a 130 or 240 has work and expression subfields and the IRI source is approved for expressions (from our list) - do we use it as the main expression IRI? (only HMML authority file)
 
+* It is unlikely that we will see this occur in practice, but we should still account for it in the 
+  code in case it comes up.
+* Existing code uses $0 and $1 as identifiers and not IRIs (i.e. the 630 fields)
+* If we use these fields as IRIs we don't know what information the creator has about it and we can't 
+  add as much information as we can to our own IRIs. 
+* IRI squatting (using another person's IRI and adding your information to it) is generally bad 
+  practice. 
+* It would be better to use our own IRIs and use OWL "same-as" to connect IRIs. We may want to have 
+  further discussion on how this would look/work in an open-access Triplestore environment.
+* For the time being, we will follow pattern set by 630 and 730 fields and mint our own IRIs, using 
+  $0s and $1s as identifiers. 
+
 ## Access point SES for Manifestation (25)
 * Title proper
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
+
+* In the 245 field, should $s and $f be included as part of the title proper, or should they be 
+  included in the access point as qualifiers?
+* Why are $s and $f in 245 and not separated in a 250? (There may be a few reasons for this: to 
+  facilitate display, avoid using a 250, or the difference between edition and version)
+* We decided that $s is not part of the title proper, need to discuss more regarding $f.
+* Further discussion needed on whether they should qualify access points. ($s may qualify access point 
+  for expression, $f may qualify access point for work, $c is for manifestation.) 
+* Currently, $f is included in the access point for expression.
+* We can discuss this further next week, when more people are present.
  
 ## Source codes with appended language codes (15)
 * $2 Source below is possibly RDA translations
@@ -42,7 +66,8 @@
     * 337    $a informatique $b c $2 isbdmedia/fre
     * 338    $a ressource en ligne $b cr $2 rdacarrier/fre
 <br>
-* Is this a legitimate source? How would someone look this up to find the meaning of the term or code? 
+ * Is this a legitimate source? How would someone look this up to find the meaning of the term or 
+   code?
 
 * Are they from the official RDA Registry for values? E.g. [https://www.rdaregistry.info/termList/RDAContentType/](https:/www.rdaregistry.info/termList/RDAContentType/)
 
@@ -50,9 +75,30 @@
 
 * How should we map these? Is it safe to map them to e.g.,  [RDAContentType](https:/docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739*gid=1426120739)
 
+ * RDA has URIs in non-Latin alphabets (i.e. it has simplified Chinese, but not Pinyin), so there may 
+   be issues with looking up language codes from a 336 where the language is transliterated. The 
+   related 880, however, may have the non-latin script and can be looked up.
+ * Crystal suggested: if 880 or 33X $b has a label found in RDA registry, use URI and don't map $a. 
+   if no $b or 880 matching a concept from rDA registry, mint a concept for $a and assign language 
+   tag and source from $2.
+ * These examples are incorrect in their usage of LC RDA content types. LC does not have language 
+   codes and should always be in English. However, RDA does have language codes.
+ * Since this is a recurring mistake, the code should account for it. 
+ * We can account for this by using $2 when "rdacontent/chi" or "rdaco/chi" to look up in RDA registry 
+   XML file, otherwise if not found there we can look up in lc registry file. 
+ * Currently, in the code, if there is no match for $2 in 336, it tosses the data out and doesn't 
+   output anything. We may want to add a step to this in phase II, where-if there is no match for 336, 
+   it uses related 880, instead. 
+ * Put decision into decision index under $2 
+
 ## Wrap-up (5)
 ### Action items
+ * Cypress will consult Gordon about $0 and $1 in 130/240.
+ * Deborah will write 336 $2 decision in a discussion and then feed into decision infex. Cypress will 
+   proofread.
+
 ### Backburner
+ * Discuss SES for access points with more people present next week.
 
 # June 18, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
