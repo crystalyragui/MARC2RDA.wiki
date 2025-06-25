@@ -17,17 +17,17 @@
 * That is - If a 130 or 240 has only work subfields and the IRI source is approved for works (from our list) - do we use it as the main Work IRI? (only HMML authority file, MusicBrainz, Web NDL)
 * and If a 130 or 240 has work and expression subfields and the IRI source is approved for expressions (from our list) - do we use it as the main expression IRI? (only HMML authority file)
 
-* It is unlikely that we will see this occur in practice, but we should still account for it in the 
-  code in case it comes up.
-* Existing code uses $0 and $1 as identifiers and not IRIs (i.e. the 630 fields)
-* If we use these fields as IRIs we don't know what information the creator has about it and we can't 
-  add as much information as we can to our own IRIs. 
-* IRI squatting (using another person's IRI and adding your information to it) is generally bad 
-  practice. 
-* It would be better to use our own IRIs and use OWL "same-as" to connect IRIs. We may want to have 
-  further discussion on how this would look/work in an open-access Triplestore environment.
-* For the time being, we will follow pattern set by 630 and 730 fields and mint our own IRIs, using 
-  $0s and $1s as identifiers. 
+    * It is unlikely that we will see this occur in practice, but we should still account for it in the 
+      code in case it comes up.
+    * Existing code uses $0 and $1 as identifiers and not IRIs (i.e. the 630 fields)
+    * If we use these fields as IRIs we don't know what information the creator has about it and we can't 
+      add as much information as we can to our own IRIs. 
+    * IRI squatting (using another person's IRI and adding your information to it) is generally bad 
+      practice. 
+    * It would be better to use our own IRIs and use OWL "same-as" to connect IRIs. We may want to have 
+      further discussion on how this would look/work in an open-access Triplestore environment.
+    * For the time being, we will follow pattern set by 630 and 730 fields and mint our own IRIs, using 
+      $0s and $1s as identifiers. 
 
 ## Access point SES for Manifestation (25)
 * Title proper
@@ -37,11 +37,11 @@
   included in the access point as qualifiers?
 * Why are $s and $f in 245 and not separated in a 250? (There may be a few reasons for this: to 
   facilitate display, avoid using a 250, or the difference between edition and version)
-* We decided that $s is not part of the title proper, need to discuss more regarding $f.
-* Further discussion needed on whether they should qualify access points. ($s may qualify access point 
-  for expression, $f may qualify access point for work, $c is for manifestation.) 
-* Currently, $f is included in the access point for expression.
-* We can discuss this further next week, when more people are present.
+    * We decided that $s is not part of the title proper, need to discuss more regarding $f.
+    * Further discussion needed on whether they should qualify access points. ($s may qualify access point 
+      for expression, $f may qualify access point for work, $c is for manifestation.) 
+    * Currently, $f is included in the access point for expression.
+    * We can discuss this further next week, when more people are present.
  
 ## Source codes with appended language codes (15)
 * $2 Source below is possibly RDA translations
@@ -75,21 +75,21 @@
 
 * How should we map these? Is it safe to map them to e.g.,  [RDAContentType](https:/docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739*gid=1426120739)
 
- * RDA has URIs in non-Latin alphabets (i.e. it has simplified Chinese, but not Pinyin), so there may 
-   be issues with looking up language codes from a 336 where the language is transliterated. The 
-   related 880, however, may have the non-latin script and can be looked up.
- * Crystal suggested: if 880 or 33X $b has a label found in RDA registry, use URI and don't map $a. 
-   if no $b or 880 matching a concept from rDA registry, mint a concept for $a and assign language 
-   tag and source from $2.
- * These examples are incorrect in their usage of LC RDA content types. LC does not have language 
-   codes and should always be in English. However, RDA does have language codes.
- * Since this is a recurring mistake, the code should account for it. 
- * We can account for this by using $2 when "rdacontent/chi" or "rdaco/chi" to look up in RDA registry 
-   XML file, otherwise if not found there we can look up in lc registry file. 
- * Currently, in the code, if there is no match for $2 in 336, it tosses the data out and doesn't 
-   output anything. We may want to add a step to this in phase II, where-if there is no match for 336, 
-   it uses related 880, instead. 
- * Put decision into decision index under $2 
+    * RDA has URIs in non-Latin alphabets (i.e. it has simplified Chinese, but not Pinyin), so there may 
+      be issues with looking up language codes from a 336 where the language is transliterated. The 
+      related 880, however, may have the non-latin script and can be looked up.
+    * Crystal suggested: if 880 or 33X $b has a label found in RDA registry, use URI and don't map $a. 
+      if no $b or 880 matching a concept from rDA registry, mint a concept for $a and assign language 
+      tag and source from $2.
+    * These examples are incorrect in their usage of LC RDA content types. LC does not have language 
+      codes and should always be in English. However, RDA does have language codes.
+    * Since this is a recurring mistake, the code should account for it. 
+    * We can account for this by using $2 when "rdacontent/chi" or "rdaco/chi" to look up in RDA registry 
+      XML file, otherwise if not found there we can look up in lc registry file. 
+    * Currently, in the code, if there is no match for $2 in 336, it tosses the data out and doesn't 
+      output anything. We may want to add a step to this in phase II, where-if there is no match for 336, 
+      it uses related 880, instead. 
+    * Put decision into decision index under $2 
 
 ## Wrap-up (5)
 ### Action items
