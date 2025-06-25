@@ -15,6 +15,45 @@
 * That is - If a 130 or 240 has only work subfields and the IRI source is approved for works (from our list) - do we use it as the main Work IRI? (only HMML authority file, MusicBrainz, Web NDL)
 * and If a 130 or 240 has work and expression subfields and the IRI source is approved for expressions (from our list) - do we use it as the main expression IRI? (only HMML authority file)
 
+## Access point SES for Manifestation
+* Title proper
+* See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
+
+## Source codes with appended language codes
+* $2 Source below is possibly RDA translations
+* We have found some examples in the UW file where $2 (source) is, e.g., 
+    * 336    $6 880-09 $a Wen zi $b txt $2 rdacontent/chi
+    * 337    $6 880-10 $a Wu mei jie $b n $2 rdamedia/chi
+    * 338    $6 880-11 $a Cheng ce $b nc $2 rdacarrier/chi
+<br>
+    * 336    $a text $b txt $2 rdacontent/chi
+    * 337    $a unmediated $b n $2 rdamedia/chi
+    * 338    $a volume $b nc $2 rdacarrier/chi
+<br>
+    * 336    $a text $b txt $2 rdacontent/cze
+    * 337    $a bez média $b n $2 rdamedia/cze
+    * 338    $a svazek $b nc $2 rdacarrier/cze
+<br>
+    * 336    $a Text $b txt $2 rdacontent/ger
+    * 337    $a Computermedien $b c $2 rdamedia/ger
+    * 338    $a Online-Ressource $b cr $2 rdacarrier/ger
+<br>
+    * 336    $a texte $b txt $2 rdacontent/fre
+    * 337    $a informatique $b c $2 isbdmedia/fre
+    * 338    $a ressource en ligne $b cr $2 rdacarrier/fre
+<br>
+* Is this a legitimate source? How would someone look this up to find the meaning of the term or code? 
+
+* Are they from the official RDA Registry for values? E.g. [https://www.rdaregistry.info/termList/RDAContentType/](https:/www.rdaregistry.info/termList/RDAContentType/)
+
+* Is there a lookup table for these translations?
+
+* How should we map these? Is it safe to map them to e.g.,  [RDAContentType](https:/docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739*gid=1426120739)
+
+## Wrap-up
+### Action items
+### Backburner
+
 # June 18, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
