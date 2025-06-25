@@ -10,16 +10,16 @@
 
 ## Updates (10)
 
-## 130/240 $0s and $1s (Cypress question)
+## 130/240 $0s and $1s (Cypress question) (20)
 * Can we use 'approved' $0s and $1s from a 130 or 240 as the main Work or Expression IRI? If not, what do we do with it? Include it as an identifier like we do with 630/730/830 and 6XX/7XX/8XX $t? 
 * That is - If a 130 or 240 has only work subfields and the IRI source is approved for works (from our list) - do we use it as the main Work IRI? (only HMML authority file, MusicBrainz, Web NDL)
 * and If a 130 or 240 has work and expression subfields and the IRI source is approved for expressions (from our list) - do we use it as the main expression IRI? (only HMML authority file)
 
-## Access point SES for Manifestation
+## Access point SES for Manifestation (25)
 * Title proper
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
-
-## Source codes with appended language codes
+ 
+## Source codes with appended language codes (15)
 * $2 Source below is possibly RDA translations
 * We have found some examples in the UW file where $2 (source) is, e.g., 
     * 336    $6 880-09 $a Wen zi $b txt $2 rdacontent/chi
@@ -50,7 +50,7 @@
 
 * How should we map these? Is it safe to map them to e.g.,  [RDAContentType](https:/docs.google.com/spreadsheets/d/1XaulSg6yJLxy2K5HOPBHdjOokBD6Ejr0/edit?gid=1426120739*gid=1426120739)
 
-## Wrap-up
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
