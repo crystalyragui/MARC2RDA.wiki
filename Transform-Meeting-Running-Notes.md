@@ -1,3 +1,20 @@
+# 2025-06-26
+**Present:**<br>
+**Notes:**<br>
+
+## Announcements
+* Richard is running transform on Saxon: missing namespace declaration. Cypress needs to push those and it'll be fixed.
+
+## Check-ins
+
+## Source codes with appended language codes
+
+## Lookup tables for 33X mapping tables
+
+## 0's and 1's from yesterday
+
+## Wrap-up
+
 # 2025-06-12
 **Present:**<br>
 **Notes:**<br>
