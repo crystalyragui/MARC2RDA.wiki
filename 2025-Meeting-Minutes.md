@@ -26,7 +26,7 @@
       practice. 
     * It would be better to use our own IRIs and use OWL "same-as" to connect IRIs. We may want to have 
       further discussion on how this would look/work in an open-access Triplestore environment.
-    * For the time being, we will follow pattern set by 630 and 730 fields and mint our own IRIs, using 
+    * For the time being, we will mint our own IRIs, using 
       $0s and $1s as identifiers. 
 
 ## Access point SES for Manifestation (25)
