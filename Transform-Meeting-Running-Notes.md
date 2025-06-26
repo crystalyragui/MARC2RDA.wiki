@@ -3,18 +3,46 @@
 **Notes:**<br>
 
 ## Announcements
-* Richard is running transform on Saxon: missing namespace declaration. Cypress needs to push those and it'll be fixed.
+* Richard is running transform on Saxon: missing namespace declaration. Cypress needs to push those and it'll be fixed
+* Crystal and Adam both out of town at ALA
+* Cypress unavailable July 3-7
+* Matthew out July 2-8
 
 ## Check-ins
+* Deborah still working on 336 and 338, needs to get back to 041. Content type, carrier type, language searching.
+* Cypress started looking at access points for WEM, doing bug fixes, been able to identify bugs from Richard running transform :)
+* Matthew still working on 336 and 338, hopefully complete soon
+* Abhignya completed 385, working on 082 now
+* Cypress can disregard tag in 338 field
 
 ## Source codes with appended language codes
-
-## Lookup tables for 33X mapping tables
+* discussed yesterday: topic came up because of 336/8/7 mapping tables
+* sometimes people add a $2 + /[MARC language code]
+* not in the tables Deborah has been making
+* maybe we just need to add to coding for $2
+* what do we do with foreign language terms in $a? 
+* lookup table is in lookups rda folder in the transform--it gets queried and downloaded
+* run [load lookupfiles.xsl](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/m2r-loadLookupFiles.xsl) to generate [lookup](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/lookup) prior to running the transform for RDA Registry vocabularies and all labels from RDA Registry XML file. if that fails, then use table Deborah has been working on. If those both fail, then give as a datatype. Run loadlookup files the first time you run a transform, and anytime you want to refresh your local lists to ensure they are up to date. 
+* in functions.xsl, there are code lookups done previously for 337/8/etc. those will be helpful for Matthew to adapt for current use.
 
 ## 0's and 1's from yesterday
+* "For the time being, we will follow pattern set by 630 and 730 fields and mint our own IRIs, using $0s and $1s as identifiers." should be changed to remove following pattern set by 630 and 730 fields.
+* Making a bunch of statements about someone else's IRI isn't good RDF practice. If we want to add things about entities, we will need to mint our own IRI and link to external IRI.
+* Is it best to use owl:sameAs? For approved sources this makes sense. For unapproved, continue using identifier as the relationship.
+* Should we just mint our own IRI from go, in case we ever want to say something more about these entities?
+* Ask Gordon for clarification on when to mint our own entities when all we're adding is an access point.
+
+## Richard running transform
+* We need to be running tests and making sure we haven't broken the transform locally before pushing changes
+* Pushing tons of data through helps us to catch problems we haven't seen before, which is great
+* Issue with RDA Registry vocabulary
+* Most things we can account for in the transform
+* XML doesn't validate IRIs so it won't catch things like IRIs with spaces in them, etc. When we serialize, that's when we catch IRI errors. 
+* When code refers to RDA curie but hadn't been added to namespace declaration, would it be good to have namespace declarations at the top of all these fields even if you'd never use them? That hasn't been consistently done, part of learning code, but it would be good at some point to go through and add them to every file. Maybe Sarah or Abhignya could do this? Could copy-paste from namespace file. Needs time and place added.
+    * At top of each xsl sheet, there's namespace declarations. They all should be there for each stylesheet, but they're not. Cypress will go through and add them all to 3XX, Abhignya will copy that and add it to all the files. 
 
 ## Wrap-up
-
+* Abhignya will email Cypress with questions and to look over things she's done once she's finished with them
 # 2025-06-12
 **Present:**<br>
 **Notes:**<br>
