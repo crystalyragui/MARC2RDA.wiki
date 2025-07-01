@@ -13,7 +13,7 @@
 ## Fields that need mapper eyes
 - [773](https://github.com/uwlib-cams/MARC2RDA/issues/275)
 - [383](https://github.com/uwlib-cams/MARC2RDA/issues/172)
-- [385](https://github.com/uwlib-cams/MARC2RDA/issues/174) - [spreadsheet](docs.google.com/spreadsheets/d/152jLyoVK7k68flf-dbu49pxmMYUQJcvyIwMaP1Flq-c/edit?gid=1278629378#gid=1278629378)
+- [385](https://github.com/uwlib-cams/MARC2RDA/issues/174) - [spreadsheet](https://docs.google.com/spreadsheets/d/152jLyoVK7k68flf-dbu49pxmMYUQJcvyIwMaP1Flq-c/edit?usp=sharing)
 
 # June 25, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
