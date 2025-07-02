@@ -56,6 +56,7 @@
 
 
 ## Source codes with appended language codes (15)
+* Note to UW: Do a cleanup project on these and reiterate policy in Staffweb.
 
 ## Test records for next week (5)
 * Crystal will send about ten records to students to run through the transform this week
