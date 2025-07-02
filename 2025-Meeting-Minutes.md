@@ -44,6 +44,15 @@
 * From last week: 
     * $s is not part of title proper. What about $f?
     * Should $f/$s qualify access points?
+   - What is the $s in a 245? 
+   - Do Titles Proper need to be distinguished? No, but the access points do 
+   - Can we do an ALMA list looking for245 $s in the catalogue?
+   - Also hard to know what $f was intended for – they are being used in different ways 
+   - Ignore $f for $245, because it is unclear how cataloguers were using the subfield 
+   - Drop $f for access points 
+   - $s we should keep for the access point 
+   - Ignore 245 $f and $s for titles proper for non-collection works
+
 
 ## Source codes with appended language codes (15)
 
