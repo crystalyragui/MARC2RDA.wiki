@@ -57,10 +57,21 @@
 
 ## Source codes with appended language codes (15)
 * Note to UW: Do a cleanup project on these and reiterate policy in Staffweb.
+* (Need to get a bit of the setup for this topic  from the recording, TC)
+   * We could make a marker for pre-processing to find and correct them
+   * Particularly for 33x, they should have a controlled vocabulary 
+   * There will, however, be other controlled vocabularies 
+   * There could be another content-type list outside of RDA that we want to use – makes it tricky 
+   * Instruction: if $2 present and it is not RDA, then mint a concept
+   * Decision: we should implement Deborah’s proposed solution (link)
+   * There is going to be a change in bibco standard record that says use RDACO and no RDA content
+
 
 ## Test records for next week (5)
 * Crystal will send about ten records to students to run through the transform this week
 * What would we like to see? More from the Jane Austen file, or fresh records with certain fields present?
+   * Record set on a topic: tuataras – or other lizards!
+
 
 ## Wrap-up (5)
 ### Action Items
