@@ -11,19 +11,21 @@
 ## Updates (10)
 * Sofia has a scheduling conflict with her new job. We'll do another round of scheduling polls after Phase I. Please ping Sofia for asynchronous participation for the time being
 
-## Fields that need mapper eyes (30)
+## Fields that need mapper eyes (25)
 - [773](https://github.com/uwlib-cams/MARC2RDA/issues/275)
 - [383](https://github.com/uwlib-cams/MARC2RDA/issues/172)
 - [385](https://github.com/uwlib-cams/MARC2RDA/issues/174) - [spreadsheet](https://docs.google.com/spreadsheets/d/152jLyoVK7k68flf-dbu49pxmMYUQJcvyIwMaP1Flq-c/edit?usp=sharing)
 
-## Access Point SES for Manifestation (30)
+## Access Point SES for Manifestation (25)
 * Title proper
 * See [discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/376)
 * From last week: 
     * $s is not part of title proper. What about $f?
     * Should $f/$s qualify access points?
 
-## Test records for next week (10)
+## Source codes with appended language codes (15)
+
+## Test records for next week (5)
 * Crystal will send about ten records to students to run through the transform this week
 * What would we like to see? More from the Jane Austen file, or fresh records with certain fields present?
 
