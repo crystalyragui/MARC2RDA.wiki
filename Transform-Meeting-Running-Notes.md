@@ -1,3 +1,15 @@
+# 2025-07-03
+**Present:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+## Sarah question about 083
+* Also applies to other classification fields. Anything using DDC at least (example, 082). 
+* Can Cypress answer these questions?
+
 # 2025-06-26
 **Present:**<br>
 **Notes:**<br>
