@@ -21,7 +21,7 @@
    - Changed in the spreadsheet, commented in the issue that an update was made to the transformation notes 
 
 - [383](https://github.com/uwlib-cams/MARC2RDA/issues/172)
-- Note 1 (from the issue #172)
+   - Note 1 (from the issue #172)
       - Change the mapping to the Cypress’s suggestion in the notes on this issue (#172) 
       - Retain $2, rather than finding an IRI for it 
    - Note 2 
