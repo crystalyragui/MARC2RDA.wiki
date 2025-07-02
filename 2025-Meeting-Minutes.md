@@ -13,6 +13,13 @@
 
 ## Fields that need mapper eyes (25)
 - [773](https://github.com/uwlib-cams/MARC2RDA/issues/275)
+   - why end with “: “
+   - We use the colon if there is a $3 or $4 present – so we need to amend this to make it conditional on there being a subfield 3 present  
+   - “Follow subfield value with “;” if $3 is present 
+   - “Follow final subfield value with “.” unless the value ends with “.”
+   - We also don’t need to have a “.” at the end of the URI
+   - Changed in the spreadsheet, commented in the issue that an update was made to the transformation notes 
+
 - [383](https://github.com/uwlib-cams/MARC2RDA/issues/172)
 - [385](https://github.com/uwlib-cams/MARC2RDA/issues/174) - [spreadsheet](https://docs.google.com/spreadsheets/d/152jLyoVK7k68flf-dbu49pxmMYUQJcvyIwMaP1Flq-c/edit?usp=sharing)
 
