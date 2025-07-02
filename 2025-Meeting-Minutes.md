@@ -30,6 +30,13 @@
      - The group endorses Cypress’s suggestion; Cypress will update what the coder should change 
 
 - [385](https://github.com/uwlib-cams/MARC2RDA/issues/174) - [spreadsheet](https://docs.google.com/spreadsheets/d/152jLyoVK7k68flf-dbu49pxmMYUQJcvyIwMaP1Flq-c/edit?usp=sharing)
+   - We should not map $m and $n, they are characteristics of the term in the vocabulary 
+   - $b is the code for $a
+   - We should use $a as the text string if  there is no $2
+   - When $2 is present, we need to mint a skos:concept 
+   - The spreadsheet needs an overhaul to get it ready to code: we need “$a without $2 present” and “$a with $2 present” options
+   - Crystal will re-map and Cypress will review
+
 
 ## Access Point SES for Manifestation (25)
 * Title proper
