@@ -1,14 +1,25 @@
 # 2025-07-03
-**Present:**<br>
-**Notes:**<br>
+**Present: Crystal, Deborah, Abhignya, Tynan**<br>
+**Notes: Crystal**<br>
 
 ## Announcements
+* Richard has had success running the transform using PC, MAC, Linux OS (Linux is fast!)
+* Has been reporting issues he finds as he goes along
+* Richard making a script for Deborah to run the transform with one button-push (probably not using Python/Java)
+    * Could make this available to mappers
 
 ## Check-ins
+* Tynan and Abhignya will meet to run the transform after the meeting today (Crystal will get them records ASAP)
+* Crystal: 385 mapping and record selection today. 
+* Deborah: break from 336/338 tables. Matthew working on mapping them, Cypress has parts to do with them. With Cypress gone, leaving them behind for a bit. Moved on to working on 041. Needs different modes. Single expression, augmented, aggregating. Complications with mapping subfield to ISO codes. Would coders like to help design and then map from it? Abhignya can help next week (7th-11th). Abhignya will email Deborah to set up a time. If they can't find a time they'll email Crystal and she will find someone whose schedule works with Deborah's :) Progress on getting feedback from Gordon on $0's and $1's? She was going to write something up and hasn't gotten it over to Deborah yet. Crystal will check in with her about it next week.
+* Abhignya: less time to work on xform this week. Emailed about 385 (ball in crystal's court for re-mapping)
+* Tynan: doing 046 (pretty long), about 2/3 done, could get some preliminary output today. Less confident about constructing IRIs especially timespans. Would like feedback on those.
 
 ## Sarah question about 083
 * Also applies to other classification fields. Anything using DDC at least (example, 082). 
 * Can Cypress answer these questions?
+* Crystal needs to get the NLNZ file, it would help with this and we need it anyway
+* For now, we should just use the $2 value to identify the scheme as a code without trying to guess the id.loc IRI. Revisit in phase II. Check this solution with Sofia and Cypress.
 
 # 2025-06-26
 **Present:**<br>
