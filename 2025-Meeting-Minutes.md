@@ -50,7 +50,7 @@
    - Can we do an ALMA list looking for245 $s in the catalogue?
    - Also hard to know what $f was intended for – they are being used in different ways 
    - Ignore $f for $245, because it is unclear how cataloguers were using the subfield 
-   - Drop $f for access points 
+   - Drop $f for access points [except for Collection works-- Phase II]
    - $s we should keep for the access point 
    - Ignore 245 $f and $s for titles proper for non-collection works
 
