@@ -27,6 +27,7 @@
 ## Wrap-Up (5)
 ### Action Items
 ### Backburner
+* Punctuation for access points: discuss next week
 
 # July 2, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
