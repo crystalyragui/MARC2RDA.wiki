@@ -33,10 +33,11 @@
 * Combined lookup table for 336, 337, 338 $a and $b?
 - We don't want to combine the lookup tables. If we do this then we will have to update the table each time RDA updates one.
 - We should keep them separate so we can automatically update each file as RDA updates.
+- Decision: look up either term or code in all three files.
 - Why are we mapping the codes by the notes?
    - When we find the URI, we are mapping it in the $3 note. 
    - In the case that we don't find a URI, do we want to have the $3 note with the code? Or, nothing at all?
-   - Decision: we don't want a note with code in it, so do not have a note if URi is not found.
+   - Decision: we don't want a note with code in it, so do not have a note if URI is not found.
 - Will discuss coding for this in transformation subunit meeting tomorrow.
 
 ## Output review (30)
