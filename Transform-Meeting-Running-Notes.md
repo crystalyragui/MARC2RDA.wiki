@@ -1,3 +1,28 @@
+# 2025-07-10
+**Present:**<br>
+**Absent: Crystal**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+## 041 Transformation
+* Formulate URIs rather than doing lookup table for ISO codes
+* Which coder can take this on?
+* [Notes from yesterday](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#041-transformation-15)
+
+## 33X $2
+* If Cypress takes this on, who can take over some other stuff for her?
+* [Notes from yesterday](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#2-discussion-20)
+
+## Escaped/protected characters in XML
+* Issue with loading into RIMMF: Deborah checking in with Richard prior to meeting
+* [Discussion from yesterday](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#output-review-30)
+
+## Action items
+
+
 # 2025-07-03
 **Present: Crystal, Deborah, Abhignya, Tynan**<br>
 **Notes: Crystal**<br>
