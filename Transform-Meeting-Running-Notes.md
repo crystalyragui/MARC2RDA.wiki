@@ -8,12 +8,16 @@
 ## Check-ins
 * Abhignya - will work on reviewing the 385 mapping and begin coding
 * Cypress - has not done much the last week - was on vacation. Did meet with Deborah to discuss coding. 
-* 
+* Tynan - First pass of 046 with some questions. Will try to meet with Cypress. Free to take on additional work. 
+* Matt - Also on holiday. Updated 773 punctuation.
+* Deborah - Working on 33x mapping tables and 041 mapping tables. 
 
 ## 041 Transformation
 * Formulate URIs rather than doing lookup table for ISO codes
+* MARC/LC lookup file already set up - in Lookups/LC once load lookup files is loaded.
 * Which coder can take this on?
 * [Notes from yesterday](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#041-transformation-15)
+* Tynan willing to take this on. Matthew, Deborah, and Cypress willing to advise. 
 
 ## 33X $2
 * If Cypress takes this on, who can take over some other stuff for her?
@@ -22,8 +26,17 @@
 ## Escaped/protected characters in XML
 * Issue with loading into RIMMF: Deborah checking in with Richard prior to meeting
 * [Discussion from yesterday](https://github.com/uwlib-cams/MARC2RDA/wiki/2025-Meeting-Minutes#output-review-30)
+* Unsure what the problem is, we will have to keep an eye out. 
+
+## Issue/Task assignment
+* Tynan to work on 041
+* Cypress will work on 33X
+* Matt will self assign work as he has the time
+* Abhignya will continue working on 385
 
 ## Action items
+* We can't forget about aggregates!
+* And properties in the wrong entities. 
 
 
 # 2025-07-03
