@@ -6,6 +6,9 @@
 ## Announcements
 
 ## Check-ins
+* Abhignya - will work on reviewing the 385 mapping and begin coding
+* Cypress - has not done much the last week - was on vacation. Did meet with Deborah to discuss coding. 
+* 
 
 ## 041 Transformation
 * Formulate URIs rather than doing lookup table for ISO codes
