@@ -15,49 +15,52 @@
 
 ## 041 transformation (15)
 * Which coder wants to take this on?
-- We will discuss this further at the transformation subunit meeting tomorrow.
+  - We will discuss this further at the transformation subunit meeting tomorrow.
 
 * Can a mapper help by constructing the lookup table?
-- We may not want to do lookups in this case due to the size of the lookup file and instead construct IRIs from $2, trusting that it is correct. 
-- If we're going to do lookups: multiple lookups might be a problem for users, so we may want to create tables. It’s better 
-  to cache the file and query it locally, rather than doing a live lookup.
+  - We may not want to do lookups in this case due to the size of the lookup file and instead construct IRIs from $2, 
+    trusting that it is correct. 
+  - If we're going to do lookups: multiple lookups might be a problem for users, so we may want to create tables. It’s 
+    better to cache the file and query it locally, rather than doing a live lookup.
 
 * Lookup table for MARC & ISO codes
-- LOC has URIs for ISO codes which match $2
-- We do have lookup for MARC, but at the moment it is querying LOC-this needs to be changed.
-  ISO lists are faceted and not all terms are in one XML file, so we might have to ask for that. This is something we can 
-  table for phase II. 
+  - LOC has URIs for ISO codes which match $2
+  - We do have lookup for MARC, but at the moment it is querying LOC-this needs to be changed.
+    ISO lists are faceted and not all terms are in one XML file, so we might have to ask for that. This is something we can 
+    table for phase II. 
 
 
 ## [$2 Discussion](https://github.com/uwlib-cams/MARC2RDA/discussions/359#discussioncomment-13707754) (20)
 * Combined lookup table for 336, 337, 338 $a and $b?
-- We don't want to combine the lookup tables. If we do this then we will have to update the table each time RDA updates one.
-- We should keep them separate so we can automatically update each file as RDA updates.
-- Decision: look up either term or code in all three files.
-- Why are we mapping the codes by the notes?
-   - When we find the URI, we are mapping it in the $3 note. 
-   - In the case that we don't find a URI, do we want to have the $3 note with the code? Or, nothing at all?
-   - Decision: we don't want a note with code in it, so do not have a note if URI is not found.
-- Will discuss coding for this in transformation subunit meeting tomorrow.
+   - We don't want to combine the lookup tables. If we do this then we will have to update the table each time RDA updates 
+     one.
+   - We should keep them separate so we can automatically update each file as RDA updates.
+   - Decision: look up either term or code in all three files.
+   - Why are we mapping the codes by the notes?
+     - When we find the URI, we are mapping it in the $3 note. 
+     - In the case that we don't find a URI, do we want to have the $3 note with the code? Or, nothing at all?
+     - Decision: we don't want a note with code in it, so do not have a note if URI is not found.
+   - Will discuss coding for this in transformation subunit meeting tomorrow.
 
 ## Output review (30)
 * [Tuatara output file](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/Tuatara-RDA.xml)
 * HTML character coding: incorrect character encoding scheme? 
-- Similar to HTML, quotations, apostrophes, ampersands, less than, and greater than symbols are protected characters in XML. This is well-formed XML and should validate.
-  - However, they may not be getting converted back to the symbols (i.e. ">") in RIMMF, which is causing issues.
-  - Converting the XML file to N-Triples before putting into RIMMF should correct this.
-  - Will discuss further in transformation meeting tomorrow.
-- Expression for work/access point:
-  - no space between author name and title
-  - if a record does not have 100 field, it goes to first 700 field: assuming that this is most significant and not a 
-    corporate body.
-  - Potential issue: if we are only picking first 700, we will likely end up with none-unique access points. This is part of what we will have to look at in Phase II.
-  - We will do further de-duplication in Phase II.
-- LCC versus LCSH in Tuatara.xml: 
-  - LCC has notation and alternative label, in Tuatara-RDA.xml these have the same value: "QL645"
-  - This may be because QL645 doesn't have a pref label and is a code.
-  - This output aligns with the mapping in Gordon's document, but we may want to review the mapping for classification 
-    concepts.
+  - Similar to HTML, quotations, apostrophes, ampersands, less than, and greater than symbols are protected characters in XML. This is well-formed XML and should validate.
+    - However, they may not be getting converted back to the symbols (i.e. ">") in RIMMF, which is causing issues.
+    - Converting the XML file to N-Triples before putting into RIMMF should correct this.
+    - Will discuss further in transformation meeting tomorrow.
+  - Expression for work/access point:
+    - no space between author name and title
+    - if a record does not have 100 field, it goes to first 700 field: assuming that this is most significant and not a 
+      corporate body.
+    - Potential issue: if we are only picking first 700, we will likely end up with none-unique access points. This is part 
+      of what we will have to look at in Phase II.
+    - We will do further de-duplication in Phase II.
+  - LCC versus LCSH in Tuatara.xml: 
+    - LCC has notation and alternative label, in Tuatara-RDA.xml these have the same value: "QL645"
+    - This may be because QL645 doesn't have a pref label and is a code.
+    - This output aligns with the mapping in Gordon's document, but we may want to review the mapping for classification 
+      concepts.
   - We don't want to strip punctuation from the end of "extent of manifestation" because we need the punctuation to be there 
     in the case of abbreviations. 
   - rdae: review lines 327 and 328 in XML output file
