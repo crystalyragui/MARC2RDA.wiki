@@ -26,7 +26,7 @@
 * Lookup table for MARC & ISO codes
   - LOC has URIs for ISO codes which match $2
   - We do have lookup for MARC, but at the moment it is querying LOC-this needs to be changed.
-    ISO lists are faceted and not all terms are in one XML file, so we might have to ask for that. This is something we can 
+  - ISO lists are faceted and not all terms are in one XML file, so we might have to ask for that. This is something we can 
     table for phase II. 
 
 
