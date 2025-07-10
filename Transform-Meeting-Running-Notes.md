@@ -1,7 +1,7 @@
 # 2025-07-10
-**Present:**<br>
+**Present: Deborah, Cypress, Abhignya, Tynan, Matt**<br>
 **Absent: Crystal**<br>
-**Notes:**<br>
+**Notes: Cypress**<br>
 
 ## Announcements
 
@@ -29,7 +29,7 @@
 * Unsure what the problem is, we will have to keep an eye out. 
 
 ## Issue/Task assignment
-* Tynan to work on 041
+* Tynan to work on 041 - Deborah will try and get that ready for Tynan by Tuesday
 * Cypress will work on 33X
 * Matt will self assign work as he has the time
 * Abhignya will continue working on 385
