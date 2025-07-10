@@ -10,7 +10,7 @@
 
 ## Updates (10)
 * Check-in: AP SES? Are we all set?
-- Still need to make decisions about punctuation.
+  - Still need to make decisions about punctuation.
 * Transformation progress: 3 tags left aside from those needing tables to start coding. Everything else in progress. This is great! 
 
 ## 041 transformation (15)
