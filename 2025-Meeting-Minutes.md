@@ -12,6 +12,7 @@
 
 ## Access Point String Encoding Scheme
 * Punctuation?
+* See original toolkit appendix E
 
 ## Output review
 * [Tuatara output file](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/Tuatara-RDA.xml)
