@@ -1,24 +1,57 @@
 # July 16, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Cypress**<br>
+**Present: Crystal, Sarah, Ebe, Tynan, Laura, Abhignya, Junghae, Adam**<br>
+**Absent: Cypress, Deborah**<br>
 **Time:**<br>
-**Notes:**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Cypress is now formally co-leading the project with Crystal and will head the transformation. She has a few more hours each week to dedicate   
+  to the project.
+* Laura and Crystal will be presenting at LD4 next week.
 
 ## Access Point String Encoding Scheme
 * Punctuation?
+  * Cypress and Deborah are not here this week: we will discuss this issue again next week. 
+  * Laura left a comment on issue #208 about output ISBD punctuation when there is no existing punctuation. This is a note, not an access point.
+  * NLNZ has a document in the RDA Toolkit regarding punctuation in access points.
+    * If you want to view this document, you will have to subscribe to it under documents in RDA Toolkit.
+    * We could look at creating our own documentation on RDA Toolkit for this project so that users can easily   
+      subscribe to and access it.
 * See original toolkit appendix E
 
 ## Output review
 * [Tuatara output file](https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/test_output/Tuatara-RDA.xml)
+  * Punctuation for all access points will be weird until we make a decision about it and implement it. 
+    * Ideally, expression access point in output would look like: The reptile database (Uetz, Peter). Text. English
+  * Remove initial articles from titles in access points? 
+    * Filtering for articles could be complicated. (i.e. a word that is an article in English may have the same spelling but different meaning in another language.)
+  * Question: should we make access points nomens so that we can say things about them like language, source, etc.? discuss in transformation meeting.
+  * We could include language of expression in expression access point to avoid duplicates. 
+    * We are working on this. We need to determine a way to look up language codes in 041. See mapping in Drive here: https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=812387425#gid=812387425
+      * ISO language code look up is in Phase II.
+  * <rdamd:30011> and timespan:
+    * Mint a timespan for "has date of publication".
+    * Question: how do we handle publications with a start-date, but no end-date?
+      * RDA toolkit defines timespan as "finite"
+      * Can we use date + hyphen as an appellation of timespan? Is this considered finite?
+      * Ask Gordon about appellation of timespan and on-going publications.
+      * Ebe will look at NLNZ documentation for information.
+    * Follow-up question: how do we handle timespans for works that are issued in multiple parts, but are not necessarily aggregating works? 
+      * We're not dealing with any successive works in Phase I; these will wait until Phase II.
+      * Are we not dealing with any works that are multi-part or which have two dates for any reason in Phase I? Ask Deborah and discuss next week. (Are all multi-part works aggregates, or not?)
+      * These questions will determine what we include in and exclude from Phase I.
+      * Questions documented in issue #382.
 
 ## Wrap-up
 ### Action Items
+* Discuss access points as nomens in transformation meeting.
+* Discuss access point SES at transformation meeting. 
+* Asked Gordon about timespan and Ebe will look at NLNZ documentation.
+
 ### Backburner
 
 # July 9, 2025
