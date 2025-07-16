@@ -31,7 +31,7 @@
     * Filtering for articles could be complicated. (i.e. a word that is an article in English may have the same spelling but different meaning in another language.)
   * Question: should we make access points nomens so that we can say things about them like language, source, etc.? discuss in transformation meeting.
   * We could include language of expression in expression access point to avoid duplicates. 
-    * We are working on this. We need to determine a way to look up language codes in 041. See mapping in Drive here: https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=812387425#gid=812387425
+    * We are working on this. We need to determine a way to look up language codes in 041. See mapping in Drive [here] (https://docs.google.com/spreadsheets/d/1CXBDgFvXzFiRytEz8G-9dkax8oyEA3q_/edit?gid=812387425#gid=812387425)
       * ISO language code look up is in Phase II.
   * <rdamd:30011> and timespan:
     * Mint a timespan for "has date of publication".
@@ -44,7 +44,6 @@
       * We're not dealing with any successive works in Phase I; these will wait until Phase II.
       * Are we not dealing with any works that are multi-part or which have two dates for any reason in Phase I? Ask Deborah and discuss next week. (Are all multi-part works aggregates, or not?)
       * These questions will determine what we include in and exclude from Phase I.
-      * Questions documented in issue #382.
 
 ## Wrap-up
 ### Action Items
