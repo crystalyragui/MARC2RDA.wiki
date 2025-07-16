@@ -16,7 +16,7 @@
 ## Access Point String Encoding Scheme
 * Punctuation?
   * Cypress and Deborah are not here this week: we will discuss this issue again next week. 
-  * Laura left a comment on issue #208 about output ISBD punctuation when there is no existing punctuation. This is a note, not an access point.
+  * Laura left a comment on [issue #208](https://github.com/uwlib-cams/MARC2RDA/issues/208) about output ISBD punctuation when there is no existing punctuation. This is a note, not an access point.
   * NLNZ has a document in the RDA Toolkit regarding punctuation in access points.
     * If you want to view this document, you will have to subscribe to it under documents in RDA Toolkit.
     * We could look at creating our own documentation on RDA Toolkit for this project so that users can easily   
