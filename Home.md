@@ -134,5 +134,3 @@ _Erin Grant is the Head of Cataloging and Metadata Services at the University of
 **-Melissa Morgan [mcm104](https://github.com/mcm104), Mapping Contributor, Metadata Consultant**<br>
 _Melissa Morgan (she/her) is the Cataloging & Metadata Specialist at Pacific Lutheran University. She holds an MLIS from the University of Washington (2022), and was formerly a Linked Data Specialist and Library Technician at the University of Washington Libraries from 2019 to 2022. During her time at UW, she participated in several linked data projects, including LD4P2, an RDA-to-BIBFRAME mapping, and the creation of RDA/RDF metadata application profiles. Her current work at PLU primarily involves cataloging in MARC and metadata clean-up._ <br><br>
 **-Alice Chung [cwarc](https://github.com/cwarc), Mapping Contributor**<br>
-
-***
