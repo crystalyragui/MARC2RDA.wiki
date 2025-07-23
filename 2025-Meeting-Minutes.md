@@ -1,20 +1,47 @@
 # July 23, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Deborah, Ebe, Sarah, Jian, Laura, Adam**<br>
 **Absent: Cypress, Tynan**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Laura and Crystal will be presenting at the LD4 conference on Monday, July 28th.
 
 ## String Encoding Scheme for Access Points (30)
 * [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/611)
 * Access points as nomens?
+  Manifestation AP:
+  * 008 vs. 26X ($c) for date of publication. 
+    * Will it be possible to take a look at some records to see what would be cleaner? (Laura may be able to do this after LD4)
+    * 26X will have less complicated coding, but we may already have code for 008. Deborah will look at this code to see if it works here.
+      * If we've already completed code for 008, we'll use that for date of publication.
+  * Using edition statement in every access point, when present, to ensure access points are unique. 
+    * This decision will mean that errors get included in access points, but it is a way to ensure de-duplication.
+    * We will discuss de-duplication in APs more during Phase II. 
+  Work AP:
+  * Discuss parentheses as separators for aggregating works.
+  Expression AP:
+  * Language codes 008 or 041?
+    * 008 is simpler; it would require additional coding to pull language codes from 041. 
+    * For now, we will stick with the simpler solution and see how it works.
+    * If this causes issues, we will revisit in Phase II.
+  * Designation of version:
+    * 250$a vs. 245$s
+      * We will use every 250$a and not 245$s for now, since it is uncommon and often misused. 
+  Aggregating Work AP:
+  * Base: Title of Work - ISBD says that when there are additional titles, the titles are strung together. Would this also apply when there are parallel titles?
+    * We will have to discuss this further later.
+  * Associated agent follows base.
+  * Creator/Aggregator is in 1xx, Other in 7xx. Deborah will flesh this distinction out further.
+    * Both Other and Creator/Aggregator will follow base.
+* Next step for SES for APs is to discuss coding. 
 
 ## Timespans (20)
+* Did not get to timespans today, will discuss next week.
 * [See Gordon's answer to our question from last week](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13779552)
 * Are we set to:
     * Treat "broken" timespans as years of identifiable non-broken timespans within (example: circa 1950 and ~1950 and 1950- all become "1950")
@@ -22,13 +49,19 @@
 * Who can implement this in code? Which fields need to be adjusted?
 
 ## Output review (30)
+* We did not get to Output Review this week, will review next week. 
 * RIMMF view
 * continue with Tuataras
 
 ## Wrap-up (5)
 ### Action Items
+* Work on Phase I deliverables
+
 ### Backburner
+
 ### Agenda Items for Transform Meeting
+* Briefly discuss timespans
+* Discuss SES for APs; how decisions made today will translate into code.
 
 # July 16, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
