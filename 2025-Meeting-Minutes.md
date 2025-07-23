@@ -1,3 +1,35 @@
+# July 23, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Cypress**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+
+## String Encoding Scheme for Access Points (30)
+* [See issue](https://github.com/uwlib-cams/MARC2RDA/issues/611)
+* Access points as nomens?
+
+## Timespans (20)
+* [See Gordon's answer to our question from last week](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13779552)
+* Are we set to:
+    * Treat "broken" timespans as years of identifiable non-broken timespans within (example: circa 1950 and ~1950 and 1950- all become "1950")
+    * Add notes on manifestation as broken timespans occur to say "date of [whatever element]: 'input broken timespan as it appears in MARC.'"?
+* Who can implement this in code? Which fields need to be adjusted?
+
+## Output review (30)
+* RIMMF view
+* continue with Tuataras
+
+## Wrap-up (5)
+### Action Items
+### Backburner
+### Agenda Items for Transform Meeting
+
 # July 16, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
