@@ -1,7 +1,7 @@
 # 2025-07-24
-**Present:**<br>
+**Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Tynan **<br>
 
 ## Announcements
 * Everyone should re-run m2r-loadLookupFiles.xsl - a new vocabulary was added for 041.
@@ -29,21 +29,55 @@
 
 ## LD4 Test output
 * X11 $n - can we safely remove punctuation? 
+   * Remove parentheses (both start and end, remove colons and extra spaces)
 * 776 - remove brackets from [Has equivalent]?
+   * Remove brackets 
+   * This is pervasive across the 77x notes
+   * We need to clean up the square brackets in the spreadsheet as well as in the code
+   * We should ask for someone to volunteer to go through the spreadsheets 
+   * We need a more complex punctuation instruction, that will involve $i 
+
 * 830 titles - can safely remove ending ;? 
+   * Remove semi-colon from 830 titles 
 * APs: 
    * Expression AP has two periods - only add a period if name doesn't end in one? e.g. Glude, John B.. NOAA aquaculture plan
    * Manifestation AP has repeated carrier types
 * Need to review 246
+   * Cypress will investigate 
 
 
 ## Updating spreadsheets in repo
+* Tynan will update this
+
 
 ## 041 debugging
+ * Deborah is trying to make separate WEM stack mini records
+ * The records don’t have any access points
+ * Adding 245 $a test 1, 245 $a test 2 etc. will accomplish this 
+
 
 ## Timespans
-
+ * We need to deal with broken time-spans (most for diachronic works or serials)
+ * e.g. circa 1950 or 1950- 
+ * These all need to become “1950”
+ * If there is no end, it cannot be a timespan 
+ * We need to figure back out with Gordon what we should do  
+   
 ## SES for APs
+* Deborah has a document, will share it with Cypress
+
+## Other
+* Richard ran test transform on Tuatara file
+   * Problem with 082 
+   * How should Richard report a bug?
+      * We can make a bug report sample issue
+      * Crystal will work on making one 
+      * We can have the issue created notify the coders
+      * We will make one for bugs and one for general feedback 
+   * For example, 008 needs fixing 
+      * Has base URI, but nothing after the “/” with the code coming from the 008
+   * 546 needs work – showing up as “note on manifestation” – needs something to indicate “language note”
+   * Re-open the issue and tag the mapper? This could be something else for the feedback system 
 
 # 2025-07-10
 **Present: Deborah, Cypress, Abhignya, Tynan, Matt**<br>
