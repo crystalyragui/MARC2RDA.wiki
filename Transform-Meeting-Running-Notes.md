@@ -1,7 +1,7 @@
 # 2025-07-24
 **Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
 **Absent:**<br>
-**Notes: Tynan **<br>
+**Notes: Tynan**<br>
 
 ## Announcements
 * Everyone should re-run m2r-loadLookupFiles.xsl - a new vocabulary was added for 041.
