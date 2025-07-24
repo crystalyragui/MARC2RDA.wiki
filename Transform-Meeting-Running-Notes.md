@@ -9,6 +9,23 @@
 * Are meeting recordings up for the last few M2R meetings? 
 
 ## Check-ins
+* Cypress:
+   * Lots of progress on 33x
+   * Access points has been slower 
+* Tynan 
+   * 041 – a few passes with Deborah, skos:Concepts
+   * 046 (back-burner)
+* Deborah
+   * 33x
+   * 041
+* Matthew
+   * 754 field 
+* Abhignya
+   * (sorry, I didn’t hear the field!)
+* Crystal
+   * Working on timespans
+   * Other project management work 
+
 
 ## LD4 Test output
 * X11 $n - can we safely remove punctuation? 
