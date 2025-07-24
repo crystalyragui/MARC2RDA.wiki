@@ -11,6 +11,14 @@
 ## Check-ins
 
 ## LD4 Test output
+* X11 $n - can we safely remove punctuation? 
+* 776 - remove brackets from [Has equivalent]?
+* 830 titles - can safely remove ending ;? 
+* APs: 
+   * Expression AP has two periods - only add a period if name doesn't end in one? e.g. Glude, John B.. NOAA aquaculture plan
+   * Manifestation AP has repeated carrier types
+* Need to review 246
+
 
 ## Updating spreadsheets in repo
 
