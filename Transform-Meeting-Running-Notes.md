@@ -1,3 +1,19 @@
+# 2025-07-24
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+* Everyone should re-run m2r-loadLookupFiles.xsl - a new vocabulary was added for 041. 
+
+## Check-ins
+
+## 041 debugging
+
+## Timespans
+
+## SES for APs
+
 # 2025-07-10
 **Present: Deborah, Cypress, Abhignya, Tynan, Matt**<br>
 **Absent: Crystal**<br>
