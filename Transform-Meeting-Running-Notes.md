@@ -35,7 +35,7 @@
    * This is pervasive across the 77x notes
    * We need to clean up the square brackets in the spreadsheet as well as in the code
    * We should ask for someone to volunteer to go through the spreadsheets 
-   * We need a more complex punctuation instruction, that will involve $i 
+   * We need a more complex punctuation instruction incorporating $i 
 
 * 830 titles - can safely remove ending ;? 
    * Remove semi-colon from 830 titles 
