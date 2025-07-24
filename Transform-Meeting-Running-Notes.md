@@ -61,7 +61,7 @@
  * e.g. circa 1950 or 1950- 
  * These all need to become “1950”
  * If there is no end, it cannot be a timespan 
- * We need to figure back out with Gordon what we should do  
+ * We need to figure out with Gordon what we should do  
    
 ## SES for APs
 * Deborah has a document, will share it with Cypress
