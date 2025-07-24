@@ -4,7 +4,8 @@
 **Notes:**<br>
 
 ## Announcements
-* Everyone should re-run m2r-loadLookupFiles.xsl - a new vocabulary was added for 041. 
+* Everyone should re-run m2r-loadLookupFiles.xsl - a new vocabulary was added for 041.
+* If you have sent an email or tagged Cypress in an issue and she has not responded yet, please send a follow-up email.  
 
 ## Check-ins
 
