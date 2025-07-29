@@ -1,3 +1,19 @@
+# 2025-07-31
+**Present:**<br>
+**Absent:**<br>
+**Notes: Tynan**<br>
+
+## Announcements
+
+## Check-ins
+
+## Left to do
+* What's ready for self assignment
+* Agent attributes
+* Code cleanup
+ * Lookup tables
+ * Cleaning up input and output tests
+
 # 2025-07-24
 **Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
 **Absent:**<br>
