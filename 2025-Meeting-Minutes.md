@@ -9,6 +9,12 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Transform:
+   * 11 RFT and 8 Waiting for Decision
+   * Of those, only 3 not currently being worked on by coders
+   * Also in progress is WEM access points
+   * 6 of the 8 Waiting for Decision are coded
+   * Biggest tasks for transform team after this will be code cleanup and adjusting as we review
 
 ## 007 (10)
 
