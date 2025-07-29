@@ -13,6 +13,7 @@
 * Code cleanup
  * Lookup tables
  * Cleaning up input and output tests
+* Documentation
 
 # 2025-07-24
 **Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
