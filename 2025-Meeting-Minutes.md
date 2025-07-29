@@ -21,8 +21,10 @@
 ## 856 (10)
 
 ## Finding carrier types
+ - See [Finding and mapping Carrier Type values](https://docs.google.com/spreadsheets/d/1HZHovK5dDiA_0UgJbK41q8a2vCzQp4dN/edit?gid=1616472841#gid=1616472841)
 
 ## Timespans
+  - See Issue Dates #[#382](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13927842)
 
 # July 23, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
