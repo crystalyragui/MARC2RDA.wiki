@@ -11,8 +11,8 @@
 * What's ready for self assignment
 * Agent attributes
 * Code cleanup
- * Lookup tables
- * Cleaning up input and output tests
+   * Lookup tables
+   * Cleaning up input and output tests
 * Documentation
 
 # 2025-07-24
