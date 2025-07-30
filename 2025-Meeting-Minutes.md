@@ -3,8 +3,8 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:Ebe**<br>
+**Notes:Tynan**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -18,16 +18,67 @@
 * Post Phase I wrap up
     * We need a structured work plan with benchmarks to meet our goal of September release
     * Crystal working on this in the coming week. Does anyone want to meet about it? Probably at least an hour.
+    * Crystal will email Ebe and Laura to work on this 
 
 ## 007 (10)
+* [Spreadsheets](https://docs.google.com/spreadsheets/d/1vrMwXry_Uwge8BnIDc_ToVm6vpG62oChS2YLNMY4nVo/edit?gid=377213512#gid=377213512)
+* Need someone to go through and add transformation notes
+* Some might need IRI value 
+* Problem is with “has note on manifestation” and “has category of manifestation”
+* 007 is important for 3 main access point qualifiers 
+   * But lots in there has never been used 
+   * Deborah: only position 1 and 2 need to go into the transformation 
+* Crystal will work on this today 
 
 ## 856 (10)
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1zdFN5tbH8cTWxZb3wjf44mD312rXOt59LT9wn7VBDZo/edit)
+* Transformation wants to mint second manifestation 
+* Is this conditional on second indicator?
+   * If value is 0, then identifier for resource 
+* Issue: we have marked delete all rows where the indicator 2 value is 0 
+   * So we will change row 667 to “reviewed” so that we can have that case 
+* “RDA for Uniform Resource Locator - Definition and Scope: An address of an online resource. A Uniform Resource Locator includes all manifestation identifiers intended to provide online access to a manifestation using a standard Internet browser.”
+* Decisions: 
+   * Row 688 transformation note: "[$3 value] at: [$u value]"
+   * Row 678 transformation note: "Related resource at: [value of $u]"
+   * Row 689 transformation note: "Version of resource at: [value of $u]"
+   * Row 690 transformation note: "Component part(s) of resource at: [value of $u]"
+   * Row 691 transformation note: Version of component part(s) of resource at: [value of $u]"
+* For phase I, the best we can is map the second indicator 0 when there is no $3 as the URI provided by the marc record; if there is a $3, then we say location for $3 value and have it be a note
+* If there are multiple indicator 0’s, map them both 
+* So in our mapping, there are URI’s associated with the manifestation 
+* The problem is that $3 can hold so many different types of things
 
 ## Finding carrier types (15)
- - See [Finding and mapping Carrier Type values](https://docs.google.com/spreadsheets/d/1HZHovK5dDiA_0UgJbK41q8a2vCzQp4dN/edit?gid=1616472841#gid=1616472841)
+* See [Finding and mapping Carrier Type values](https://docs.google.com/spreadsheets/d/1HZHovK5dDiA_0UgJbK41q8a2vCzQp4dN/edit?gid=1616472841#gid=1616472841)
+* Related to 336, 337, 338 (content media carrier)
+* Very few of these fields in many systems, such as LC
+* Where do we look to get content and carrier? 
+* Cypress: “I asked about the ISO639-3 in the LC session yesterday, and they will make a bulk download available at some point that we could use. At this point I think it is best to continue with creating ISO URIs by combining the expected base IRI with the code available in MARC, without checking that it is valid in LC at this point.”
+* 3 different versions: carrier type, content type, media type
+   * Carrier type might have enough to use
+   * Content type is likely finishable 
+   * We can’t address the access points or minting of the IRIs without this information 
 
 ## Timespans (15)
-  - See Issue Dates #[#382](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13927842)
+* See Issue Dates [#382](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13927842)
+* Primarily for ongoing works – we have issue with open-ended dates
+   * If date is open-ended, it is diachronic
+   * Worried that open-ended date cannot be a timespan, cannot be a timespan IRI
+   * Gordon: the unstructured description in any element is just like a note
+   * We are not sending it to a timespan, we are making a note on timespan 
+   * It is valid to put unstructured description in as “date of manifestation” when we have an open-ended date, i.e. manifestation of diachronic work 
+* We can record broken timespans as unstructured descriptions, “date of manifestation”
+* Should we use unstructured descriptions as date qualifiers in an AP for a manifestation? 
+* “-” versus “/”: if we go with “/”, then users need to learn a new way of understanding e.g. 1975/ means open-ended beginning with 1975
+* Need to be careful: is it a publication date or a chronological designation
+   * e.g. “the 1975 volume was published in 1976”
+* People should weigh in on the [issue](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13927842)
+* Additionally, we will do a poll asynchronously 
+   * Crystal will send out a poll via email, discussion will be asynchronous today and the poll will go and be decided by next week (8/6/25)
+* Laura: catalogers are encouraged to put a date, but if they put “n.d.”, then we’d have nothing to add to the access point
+   * All of these are cataloger guesses 
+   * The dates are not reliable enough to use as access points 
 
 # July 23, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
