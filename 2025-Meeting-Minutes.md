@@ -43,7 +43,7 @@
    * Row 678 transformation note: "Related resource at: [value of $u]"
    * Row 689 transformation note: "Version of resource at: [value of $u]"
    * Row 690 transformation note: "Component part(s) of resource at: [value of $u]"
-   * Row 691 transformation note: Version of component part(s) of resource at: [value of $u]"
+   * Row 691 transformation note: "Version of component part(s) of resource at: [value of $u]"
 * For phase I, the best we can is map the second indicator 0 when there is no $3 as the URI provided by the marc record; if there is a $3, then we say location for $3 value and have it be a note
 * If there are multiple indicator 0’s, map them both 
 * So in our mapping, there are URI’s associated with the manifestation 
