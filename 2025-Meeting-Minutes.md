@@ -23,10 +23,10 @@
 
 ## 856 (10)
 
-## Finding carrier types
+## Finding carrier types (15)
  - See [Finding and mapping Carrier Type values](https://docs.google.com/spreadsheets/d/1HZHovK5dDiA_0UgJbK41q8a2vCzQp4dN/edit?gid=1616472841#gid=1616472841)
 
-## Timespans
+## Timespans (15)
   - See Issue Dates #[#382](https://github.com/uwlib-cams/MARC2RDA/discussions/382#discussioncomment-13927842)
 
 # July 23, 2025
