@@ -15,6 +15,9 @@
    * Also in progress is WEM access points
    * 6 of the 8 Waiting for Decision are coded
    * Biggest tasks for transform team after this will be code cleanup and adjusting as we review
+* Post Phase I wrap up
+    * We need a structured work plan with benchmarks to meet our goal of September release
+    * Crystal working on this in the coming week. Does anyone want to meet about it? Probably at least an hour.
 
 ## 007 (10)
 
