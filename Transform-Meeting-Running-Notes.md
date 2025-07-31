@@ -12,7 +12,7 @@
 * What's ready for self assignment
    * [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
    * [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
-* Agent attributes
+* Agent attributes and appellations
    * [Headings mapping table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=580845826#gid=580845826)
 * Code cleanup
    * [Lookup tables](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/lookup)
