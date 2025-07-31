@@ -14,6 +14,7 @@
    * [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
 * Agent attributes and appellations
    * [Headings mapping table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=580845826#gid=580845826)
+   * [Code in m2r-relators.xsl](https://github.com/uwlib-cams/MARC2RDA/blob/bcc4ebe9cb9b475a07be8388f0013bf27aed0c68/Working%20Documents/transformationCode/m2r-relators.xsl#L1123)
 * Code cleanup
    * [Lookup tables](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/lookup)
    * Cleaning up input and output tests
