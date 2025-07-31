@@ -1,7 +1,7 @@
 # 2025-07-31
 **Present:**<br>
 **Absent:**<br>
-**Notes: Tynan**<br>
+**Notes:**<br>
 
 ## Announcements
 
