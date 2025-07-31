@@ -1,5 +1,5 @@
 # 2025-07-31
-**Present:**<br>
+**Present: Cypress, Deborah, Tynan, Matt, Abhignya**<br>
 **Absent:**<br>
 **Notes:**<br>
 
@@ -7,23 +7,54 @@
 
 ## Check-ins
 * Cypress - managerial stuff, code review, (will continue to work on access points)
+* Tynan - 046
+* Matt - available to self-assign to existing needs
+* Deborah 
+   * APs for works and agents are ready in the table, should be ready to go 
+   * Expressions and manifestations: we have all the subfields, but Deborah is getting back to the document for the authorized access points about the base, punctuation, and order
+      * Only things missing are qualifiers 
+   * Language: concerns about 008 language 
+      * Can someone look at the 008 language stuff to ensure it is suitable for using in AP?
+   * Next step is getting the IRIs working as well as we can 
+   * IRIs updated as the access point code gets updated 
 
 ## Left to do
+* Almost done category
+  * Almost everything here is completely coded
+  * 045 is not coded yet, but we are waiting on decisions regarding timespans
+
 * What's ready for self assignment
    * [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
+      * 007 is string instead of separate subfields – can model after 008 
+      * Assign and remove “ready for coder self-assignment”
+      * Cypress has useful notes on the 007 in the [issue](https://github.com/uwlib-cams/MARC2RDA/issues/49) 
+      * We call named templates for each set of characters that has meaning 
    * [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
 * Agent attributes and appellations
    * [Headings mapping table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=580845826#gid=580845826)
+      * The parts highlighted in red – we need someone to look at these in the code to ensure that they are doing what we hope they are doing 
+      * Unclear if the code was reviewed / tested
+      * We need someone to run some tests on this
+      * Code for attributes is m2r-relators.xsl
+      * Can test with the relator-attributes-table files in test_input 
    * [Code in m2r-relators.xsl](https://github.com/uwlib-cams/MARC2RDA/blob/bcc4ebe9cb9b475a07be8388f0013bf27aed0c68/Working%20Documents/transformationCode/m2r-relators.xsl#L1123)
 * Code cleanup
    * [Lookup tables](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/lookup)
    * Cleaning up input and output tests
+   * Need to get location of lookup tables into subfolders
+   * We need to rerun test input and test output for old fields 
+   * We should clean up the output to get up-to-date data that people want to look for for production
+
 * Documentation
    * [Transform documentation folder](https://drive.google.com/drive/u/1/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ)
+   * Coders can go in and update documentation – even marking things as needing updates will be helpful 
 * Timespan fields
    * 033, 045, 046
    * Talk of implementing EDTF or other encoding scheme which may involve updating timespan fields (and creating a function)
    * Need to discuss with group
+   * Add 008 dates and 260 $c dates – they also have timespan fields 
+   * Sara H found some code to standardize the EDTF – we might be able to reference this and cite in documentation 
+
 
 # 2025-07-24
 **Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
