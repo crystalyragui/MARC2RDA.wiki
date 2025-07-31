@@ -6,14 +6,23 @@
 ## Announcements
 
 ## Check-ins
+* Cypress - managerial stuff, code review, (will continue to work on access points)
 
 ## Left to do
 * What's ready for self assignment
+   * [007](https://github.com/uwlib-cams/MARC2RDA/issues/49)
+   * [752](https://github.com/uwlib-cams/MARC2RDA/issues/264)
 * Agent attributes
+   * [Headings mapping table](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=580845826#gid=580845826)
 * Code cleanup
-   * Lookup tables
+   * [Lookup tables](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents/transformationCode/lookup)
    * Cleaning up input and output tests
 * Documentation
+   * [Transform documentation folder](https://drive.google.com/drive/u/1/folders/1SwnC-vb8pxgasGPoiEZ_iXrFEYTgIreZ)
+* Timespan fields
+   * 033, 045, 046
+   * Talk of implementing EDTF or other encoding scheme which may involve updating timespan fields (and creating a function)
+   * Need to discuss with group
 
 # 2025-07-24
 **Present: Cypress, Crystal, Matt, Deborah, Tynan, Abhignya**<br>
