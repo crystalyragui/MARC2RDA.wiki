@@ -12,10 +12,16 @@
 * 007 is ready for transform
 * Crystal, Laura and Ebe met yesterday about Phase I wrap-up work
 
-## Transformation Output Review
+## Attribute fields spreadsheets (20)
+* [Attribute fields folder](https://drive.google.com/drive/folders/1xnB2b9rSt2xK8buqfId2F5gBVAd3h60f?usp=drive_link)
+    * [Coded fields and Content type](https://docs.google.com/spreadsheets/d/1oFvoqHE6heXP4ud2ZRBjxRYFA8QS2IGa/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
+    * [Coded fields and Media type](https://docs.google.com/spreadsheets/d/1ugl1ASWHlGaPVJvTRssq84Wnfr8M3o6h/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
+    * [Coded fields and Carrier type](https://docs.google.com/spreadsheets/d/1vAVvtGmFkIgMl4RLYjSyoQwLjg4Y7ibB/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
+
+## Transformation Output Review (35)
 * Aquaculture dataset in RIMMF?
 
-## Work Distribution
+## Work Distribution (30)
 * [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing)
 * Need to have reasonable due dates for everything and divvy up responsibilities
 * More eyes on deliverables outline = better
