@@ -15,6 +15,13 @@
 ## Attribute fields spreadsheets (20)
 * [Attribute fields folder](https://drive.google.com/drive/folders/1xnB2b9rSt2xK8buqfId2F5gBVAd3h60f?usp=drive_link)
     * [Coded fields and Content type](https://docs.google.com/spreadsheets/d/1oFvoqHE6heXP4ud2ZRBjxRYFA8QS2IGa/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
+      * Spreadsheet maps from reasonable map of a code, e.g. 006, 007, 008 to RDA value
+      * There isn’t a 1:1 mapping, need to refine it based on other fields
+      * Problematic content types in red 
+      * Diagram: content type is “cartographic image” 
+         * But we also have “cartographic tactile image”
+         * So we check 00-01 = fd, which indicates we have a tactile image
+
     * [Coded fields and Media type](https://docs.google.com/spreadsheets/d/1ugl1ASWHlGaPVJvTRssq84Wnfr8M3o6h/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
     * [Coded fields and Carrier type](https://docs.google.com/spreadsheets/d/1vAVvtGmFkIgMl4RLYjSyoQwLjg4Y7ibB/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
 
