@@ -21,12 +21,58 @@
       * Diagram: content type is “cartographic image” 
          * But we also have “cartographic tactile image”
          * So we check 00-01 = fd, which indicates we have a tactile image
-
+      * Representational:
+         * In the 008 
+         * An image is “still” as long as not moving, but it can be manipulated 
+      * Remote sensing (row 72)
+         * Can be video – we cannot call this still image
+      * Braille (row 81)
+         * Code f
+         * Must accompany tactile text
+         * 008 – is the primary content 
+         * Agreed on mapping
+      * Braille (row 82)
+         * If we are in the 008 for music and we want to say its tactile, (special category in 007 for tactile)
+         * Music for 008 music must be for the tactile texts 
+         * We need to ask a music cataloguer for this, people are inconsistent with their uses of 007
+         * The 008, when it’s just music and braille could be meant to express braille music form
     * [Coded fields and Media type](https://docs.google.com/spreadsheets/d/1ugl1ASWHlGaPVJvTRssq84Wnfr8M3o6h/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
     * [Coded fields and Carrier type](https://docs.google.com/spreadsheets/d/1vAVvtGmFkIgMl4RLYjSyoQwLjg4Y7ibB/edit?usp=drive_link&ouid=106066247188335830400&rtpof=true&sd=true)
+      * Carrier type for “play aways” – audio book in a box that you can plug headphones directly into 
+         * We are calling this “object”
+         * See instructions from [OLAC](https://cornerstone.lib.mnsu.edu/olac-publications/24/)
+            * Extent/Carrier type: 1 audio media player
+            * But they are saying “carrier type audio”, which the group agrees doesn’t make sense
+         * See [Best Practices for Cataloging Digital Media Storage Devices](https://docs.google.com/document/d/1FZm0Y9bbTmWUJ2i-vq7snADI7psXNYNg/edit?tab=t.0)
+      * Kit (row 69)
+         * Also calling this an object
+         * Crystal has never seen this with “kit” unless it contains objects like game pieces
+         * Decision: no carrier type for the kit itself 
+         * Does it make RDA description incomplete not to have a carrier type? 
+      * Slide (row 100)
+         * Deborah’s guess is that carrier type is “sheet” 
+         * Decision: use “slide” as carrier type – problem solved! 
 
 ## Transformation Output Review (35)
 * Aquaculture dataset in RIMMF?
+   * We need to make a list of questions that we need to go back to for phase II – for now, unless something is egregious, we aren’t going to fix things for phase I
+   *  We have been allowing redundancies to come through
+   * (1) Change 008 mapping to “Nature of content: ” and then the value, e.g. bibliographies, discographies, filmographies (whichever is present)
+   * When we have aggregating work, we don’t know what the subject heading applies to
+      * For phase II, do we want to fine-tune this: if we are only going to describe the primary work and apply all properties to primary work
+      * We should do this if the only thing that made something an aggregate is the presence of bibliographies
+      * (2) Fine-tune AAM in phase II
+   * The aggregating work has subject headings; the aggregated work does not in this example 
+   * Co-authors end up in related person of work property
+   * Why is related-agent editor ending up attached to the work and not contributor to manifestation? Deborah is looking into this
+   * 856 is not coming over: 
+      * We have mapped it, haven’t finished coding it
+   * Ok that OCoLC numbers are coming up
+   * Do we need “Has equivalent: ” when there is a $i present?
+      * (3) Refine 76x - 78x to drop prefix from field # if $i is present 
+   * (4) If there is a 530, currently we prefix the value from $a with “Additional physical form available note: ”
+      * But some of those notes already have a prefix
+      * Another redundancy to clean-up in phase II
 
 ## Work Distribution (30)
 * [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing)
