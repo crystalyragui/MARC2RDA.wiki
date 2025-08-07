@@ -1,15 +1,80 @@
 # 2025-08-07
-**Present:**<br>
+**Present: Cypress, Crystal, Deborah, Matt, Abhignya, Tynan**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Tynan**<br>
 
 ## Announcements
 
 ## Check-ins
+* Cypress: not as much time for coding this week, has met with members of the team
+* Tynan: 046, 355
+* Abhignya: will start working on 033 (date, time, place of event)
+* Matt: working on the 754, almost done with it, started looking at the 752 this morning
+* Deborah: still has to get back to the access points for the expressions and manifestations
+   * Has aggregates pull to get back to 
+   * Concerned about 008 language coding
+      * Needs to be an AP and IRI qualifier – is it coming across in a way that can be used?
+   * Finding content carrier-type codes from sources other than 33x
+      * Needs someone to code this 
+
 
 ## 880s
+* Alternate graphic representations, i.e. same information but in different characters
+   * Get linked to $6
+      * The first 3 characters show what field it it’s linked to, then a “-”, then 2 characters that shows what field it is linked to
+   * We are not doing anything with the script identification code
+   * First 3 characters are 300
+   * 300 maps to physical description extent 
+   * Complicated when we are minting an entity: in a 500, we might get a $5, note about an item
+      * If a 500 has a linked 880, we don’t want to mint two separate notes 
+      * When there is no $5, we match only on 500-00
+   * Code: (I will go back to the video to clean this up -- I'm sorry, I got a little turned around taking these notes)
+      * Minting entities: concept described in original field and in linked 880
+      * Check whether we mint an item ($5)
+         * If not, we are making a note on manifestation 
+      * Separate test: if tag is 500 (not 880) and there is $6, then we get linked 880 
+        * Look at mark 880 code for the string that we have just compiled 
+      * Are we using text values or linking to a newly created entity?
+      * We don’t want to create two separate concepts:
+         * Call uwf:fillconcept 2x, once for the main concept, once for the linked 880
+      * **We will need to write up Cypress's knowledge into a doc**
+      * In post-processing, we need to ensure we are accounting for 880’s every place that they need to be accounted for 
+      * Occurrence number tells us whether it is linked
+         * If $6 ends in 00 after the dash, it is unlinked 
 
-## CMC coded fields
+## CMC coded fields (I also need to clean some of this up from the video)
+* Content and carrier types are important for qualifiers
+* Looking for data outside of 33x’s because many records don’t have them
+* OCLC pulled information out of marc to create 33x’s
+* Matt and Cypress created a 33x lookup table 
+* Deborah put together all of the codes from the 000, 006, 007, 008 that will make it clear what the content type is
+* Can we add the codes that Deborah pulled to the lookup table? We need the test value, e.g. ‘ag’ as well as the source, e.g. from 007/00-01 
+* The element name needs to tell us where the characters are from
+* We want the text to be what we are looking for and we need the element name to tell us where
+* Next step:
+   * Can we add some special functions that identify when a record is describing a resource that is/is not tactile?
+   * Deborah has a set of codes that identify when a set of records is describing a resource that is tactile
+   * Same for microform, electronic, direct, regular print reproduction (e.g. photocopy)
+   * Need to be able to id everything that says something is tactile or not 
+   * We are calling this code to get the carrier type as an attribute, which can be a qualifier for an accept point, which can be added to an IRI
+   * Might be better to set this up without a lookup because there is some tough logic, rather than doing a lookup to another xml list
+   * We’ll do a series of checks in the code itself that provides the RDA values 
+   * Cypress needs to look at this more closely to determine how to approach this 
+   * The carrier type table would have a similar thing pulling information together 
+   * If it is not tactile, we don’t know the media type: could be microform etc. 
+   * Cypress has a lot of ideas – it will be a lot of code
+   * In xslt, there is a way to add notes to input; we can do this processing right at the beginning 
+   * Instead of trying to collect this information everywhere, we create it 
+   * Cypress has done this kind of coding before during input processing 
+   * If we can do something in pre-processing, worth it for phase I so that we can spend more time on this 
+   * There are 3 other places where we can find carrier type, content type, media type
+      * 245$h
+      * 655$a
+      * 300$a
+         * We can do this one in Phase I
+         * We need to take this to technical working group for phase II to have these alignments done 
+      * Deborah has this written up in her document 
+   * This is a separate use of 007 data to get different information – separate from the 007 mapping/coding
 
 # 2025-07-31
 **Present: Cypress, Deborah, Tynan, Matt, Abhignya**<br>
