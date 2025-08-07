@@ -1,3 +1,13 @@
+# 2025-08-07
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+
 # 2025-07-31
 **Present: Cypress, Deborah, Tynan, Matt, Abhignya**<br>
 **Absent:**<br>
