@@ -42,7 +42,8 @@
       * Occurrence number tells us whether it is linked
          * If $6 ends in 00 after the dash, it is unlinked 
 
-## CMC coded fields (I also need to clean some of this up from the video)
+## CMC coded fields 
+(I also need to clean some of this up from the video)
 * Content and carrier types are important for qualifiers
 * Looking for data outside of 33x’s because many records don’t have them
 * OCLC pulled information out of marc to create 33x’s
