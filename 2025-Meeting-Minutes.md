@@ -8,17 +8,19 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates (10)
+## Updates (5)
 * Crystal polished up the 8XX spreadsheets
 * Junghae exported UW original records and sent to Deborah and Richard
 * Crystal discussed mapping table spreadsheet music questions with Cate
 * Project referenced in Shoichi Taniguchi (2025) Addressing and Reducing Complexity in Metadata Mappings: RDA to DC and MARC 21, Cataloging & Classification Quarterly, 63:4, 240-266, DOI:10.1080/01639374.2025.2511804
 
-## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (40)
+## [Tynan questions on 046](https://github.com/uwlib-cams/MARC2RDA/issues/79#issuecomment-3169383411) (25)
+
+## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (30)
 * Cypress and Deborah have been working on getting this coded
 * Have found some unanswered questions in the issue ([SES for Access Points](https://github.com/uwlib-cams/MARC2RDA/issues/611#top))
 
-## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (30)
+## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
 * Check due dates/assignments
 * Work parties for these?
 * Concerns?
