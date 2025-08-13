@@ -1,10 +1,10 @@
 # August 13, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Sita, Deborah, Crystal, Cypress, Adam, Junghae, Laura, Abhignya, Ebe, Jian**<br>
+**Absent: Tynan**<br>
+**Time: Sita**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -15,19 +15,52 @@
 * Project referenced in Shoichi Taniguchi (2025) Addressing and Reducing Complexity in Metadata Mappings: RDA to DC and MARC 21, Cataloging & Classification Quarterly, 63:4, 240-266, DOI:10.1080/01639374.2025.2511804
 
 ## [Tynan questions on 046](https://github.com/uwlib-cams/MARC2RDA/issues/79#issuecomment-3169383411) (25)
+* Rows 41, 42, and 44 of mapping spreadsheet: why are these rows structured descriptions rather than IRIs?
+  * Should both work and manifestation be linked to the timespanIRI? 
+    * Decision: yes, rows 41, 42, and 44 should be IRIs.
+    * Other changes made to spreadsheet: delete row 46.
+* Should the transformation note for rows 47 and 48 of the [spreadsheet](https://docs.google.com/spreadsheets/d/1pSuSUcAIZ46f_tDtC7l30xX9etbPWtfHGWCU3UEWAkg/edit?gid=1099266674#gid=1099266674) be switched? Row 47 has a "reprint" date with the value of $b or $c, which are the earlier dates. Row 48 has the "original", with the value of $d or $e, which are the later dates.
+  * Decision: no, the transformation notes should remain as for these rows.
+* Should I try to clean up messy date formats, such as in test-36-58-62-77, where a date format I found on MARC looks like "20011027"
+  * Decision: for now don't clean it up, we will revisit this in Phase II.
+* For row 49 of the [spreadsheet](https://docs.google.com/spreadsheets/d/1pSuSUcAIZ46f_tDtC7l30xX9etbPWtfHGWCU3UEWAkg/edit?gid=1099266674#gid=1099266674), because the transformation note says "single date of distribution" should I make sure that $d and $e are not present?
+  * Decision: For now, don't worry about validating whether $d or $e are not present, just use the value of $b and $c regardless.
+* Same question for 50, 51, and 52. Should I ensure that if $b or $c is present that neither $d nor $e is and vice versa?
+  * Decision: Handle this in the same way as row 49-don't worry about testing for $d or $e.
+
+* Deborah brought up a mapping issue. The mapping in this field is disparate from mapping decisions made in the 008 field. We will need to discuss this further later on.
 
 ## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (30)
 * Cypress and Deborah have been working on getting this coded
 * Have found some unanswered questions in the issue ([SES for Access Points](https://github.com/uwlib-cams/MARC2RDA/issues/611#top))
+  1. We are omitting initial articles from titles (based on coding in 245 I2); should we also omit leading ellipses from titles? They usually 
+    mean the cataloger has left replaced words that change in manifestations of diachronic works. But, what if the title actually begins with
+    them? Should we just go with whatever the cataloger entered as 245 I2?
+    * We will go with what the cataloger has put in the record and handle pre-processing instructions that deal with this in Phase II.
+    * "Title begins with a definite or indefinite article that is disregarded in sorting and filing processes. Any diacritical mark, space or mark of punctuation associated with the article and any space or mark of punctuation preceding the first filing character after the article is included in the count of nonfiling characters. Any diacritic, however, associated with the first filing character is not included in the count of nonfiling characters." We need to include this in the pre-processing notes so that catalogers can clean up their records before transformation. 
+  2. Unless otherwise instructed, we will not be mapping 'broken' timespans from either the 008 or the 260$c or 264$c (see also Dates
+#382). 
+    * If there is no date in 008 or 260, then we should still use 264$c even though this is bad cataloging and there should usually be 008 or 
+      260.
+  3. Should we add other available qualifiers to an existing heading with qualifiers, as part of our transform?
+    * Should we add content type?
+    * Decision: We create two access points, one with content type and one without. This accounts for reconciliation and we can change it in  
+      Phase II, if needed.
+    * We will have to look at musical works again in regard to this question. Librettos to musical works as a content type present a unique   
+      challenge. 
+  6. Does a different performer mean a different expression? If so, how can we map a performer/narrator as part of an AP?
+    * We will revisit in Phase II.
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
 * Check due dates/assignments
+  * Refer to document for updated deadlines and assignments.
 * Work parties for these?
 * Concerns?
 
 ## Wrap-up (5)
 ### Action items
 ### Backburner
+* Next week we will discuss the deliverables work plan more and particularly the dessemination regarding the release. 
 
 # August 6, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
