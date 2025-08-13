@@ -1,3 +1,31 @@
+# August 13, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Crystal polished up the 8XX spreadsheets
+* Junghae exported UW original records and sent to Deborah and Richard
+* Crystal discussed mapping table spreadsheet music questions with Cate
+
+## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (40)
+* Cypress and Deborah have been working on getting this coded
+* Have found some unanswered questions in the issue ([SES for Access Points](https://github.com/uwlib-cams/MARC2RDA/issues/611#top))
+
+## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (30)
+* Check due dates/assignments
+* Work parties for these?
+* Concerns?
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
 # August 6, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
