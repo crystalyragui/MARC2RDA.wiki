@@ -12,6 +12,7 @@
 * Crystal polished up the 8XX spreadsheets
 * Junghae exported UW original records and sent to Deborah and Richard
 * Crystal discussed mapping table spreadsheet music questions with Cate
+* Project referenced in Shoichi Taniguchi (2025) Addressing and Reducing Complexity in Metadata Mappings: RDA to DC and MARC 21, Cataloging & Classification Quarterly, 63:4, 240-266, DOI:10.1080/01639374.2025.2511804
 
 ## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (40)
 * Cypress and Deborah have been working on getting this coded
