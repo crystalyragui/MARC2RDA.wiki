@@ -1,4 +1,15 @@
 # 2025-08-07
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+## When to push code to repo
+
+# 2025-08-07
 **Present: Cypress, Crystal, Deborah, Matt, Abhignya, Tynan**<br>
 **Absent:**<br>
 **Notes: Tynan**<br>
