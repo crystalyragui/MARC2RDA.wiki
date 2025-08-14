@@ -1,15 +1,48 @@
 # 2025-08-14
-**Present:**<br>
-**Absent:**<br>
-**Notes:**<br>
+**Present: Cypress, Deborah, Matt, Tynan, Crystal**<br>
+**Absent: Abhignya**<br>
+**Notes: Tynan**<br>
 
 ## Announcements
 
 ## Check-ins
+* Cypress: has been working with Deborah on access points 
+* Tynan: 046 
+* Matt: 752 – committed yesterday
+* Deborah: working with Cypress on the access point SES 
+   * Last night, worked on aggregate pulls 
+   * Will put together some files to run through for testing 
+   * Still thinking about content/media/carrier done
+   * 046 is throwing note information into date of manifestation 
+      * The prefix instructions cannot be put into date of manifestation 
+
+## 046
+* Update the spreadsheet to “note on manifestation”
+* Code it this way as well
+
+## Deliverables
+* Code done by Sept 1
+* Documentation: for now we prioritize running the transformation, not on helping people to understand it
+* Wikibase:
+   * We are just doing a 1000 record subset
+   * Any resources linked to those records that are not present won’t be there 
 
 ## When to push code to repo
+* Before push something, make sure it is tested and checked the output to make sure it is not throwing errors
+* Sometimes we’ve seen entities showing up in other entities 
+* If you want to save code up on github, just comment out the section of code under development 
 
 ## Action items
+* Sarah is working on 007
+* Cypress working on content/carrier types
+* Tynan – aggregates
+* Everyone: 
+   * Got to issues, and check for the prefix [BUG] in the issue name 
+* Deborah: 
+   * After we finish coded CMCs, there are other places that we can mine for CMC
+   * Applying an item list to 300 to identify carrier types 
+   * Need aggregate pulls before this is done
+   * The code is just using an item list 
 
 # 2025-08-07
 **Present: Cypress, Crystal, Deborah, Matt, Abhignya, Tynan**<br>
