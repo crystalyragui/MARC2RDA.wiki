@@ -28,7 +28,7 @@
 * Same question for 50, 51, and 52. Should I ensure that if $b or $c is present that neither $d nor $e is and vice versa?
   * Decision: Handle this in the same way as row 49-don't worry about testing for $d or $e.
 
-* Deborah brought up a mapping issue. The mapping in this field is disparate from mapping decisions made in the 008 field. We will need to discuss this further later on.
+* Deborah brought up a mapping issue in row 49. The registry label is "has date of manifestation" but the transformation notes tell us to create a note. We cannot have a triple with the property "has date of manifestation" where the object is a note. This is also disparate from the mapping and code for 008. We will need to discuss this further later on.
 
 ## [String Encoding Schemes (SES)](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) Guidance (30)
 * Cypress and Deborah have been working on getting this coded
@@ -46,8 +46,10 @@
     * Should we add content type?
     * Decision: We create two access points, one with content type and one without. This accounts for reconciliation and we can change it in  
       Phase II, if needed.
-    * We will have to look at musical works again in regard to this question. Librettos to musical works as a content type present a unique   
-      challenge. 
+    * We will have to look at musical works again regarding work access points. Librettos to musical works present a unique   
+      challenge because they should have a separate author from the musical work itself, but the author is not always listed. There may be a  
+      duplication issue if the author for a libretto or musical work are not listed in the access point. We should explore further options to 
+      distinguish the libretto from the musical work.
   6. Does a different performer mean a different expression? If so, how can we map a performer/narrator as part of an AP?
     * We will revisit in Phase II.
 
