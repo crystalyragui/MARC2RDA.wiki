@@ -34,6 +34,7 @@
 ## Wrap-up (5)
 ### Action items
 ### Backburner
+### [Issues Deferred to Phase 2](https://docs.google.com/document/d/1U7l-FXKZ1zqrrjJpgaGVLfzGrb7hA7ljOAe96bXFKvw/edit?usp=sharing) is a document in Non-Mapping Materials created by Laura just now as a handy place to collect brief descriptions and links to decisions in meeting notes and documents - as a start.  
 
 # August 13, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
