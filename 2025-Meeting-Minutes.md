@@ -17,12 +17,18 @@
 * Work parties for these?
 * Concerns?
 
-## Almost Done - waiting for decision Issues
+## Almost Done - waiting for decision Issues (10)
 * [Project board](https://github.com/orgs/uwlib-cams/projects/12/views/1)
 * What needs to happen to get these moved to Ready For Transform and/or Done?
 
 ## List of abbreviations (5)
 * [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/485)
+
+## APs for Original and Reproduction manifestations (30)
+* Current coding creates separate descriptions for original and reproduction manifestations, with certain fields assigned to descriptions of originals only, other fields assigned to reproductions only, and other fields assigned to both.
+* We are adding Date (of publication, etc.) + Name (of publication, etc.) + Version + Carrier type + Carrier qualifiers) to the APs of manifestations.
+* Carrier type is being assigned to the description of the reproduction. Is there anywhere in the MARC record that provides the carrier type of the original?
+* Given that we are now adding Date (of publication, etc.) + Name (of publication, etc.) + Version + Carrier type + Carrier qualifiers) to the APs of manifestations, we can use a normalized AP string in a Manifestation IRI. Was there are particular reason that we decided to use a MARC Record identifier as part of the Manifestation IRIs (016, 035 if OCLC, or 010 in that order of preference)? Should we remove that portion and only use the normalized AP string?
 
 ## Wrap-up (5)
 ### Action items
