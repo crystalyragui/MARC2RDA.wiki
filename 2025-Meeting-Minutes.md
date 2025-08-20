@@ -9,6 +9,7 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Abhignya's last week is this week. Congratulations on your graduation, and thank you for your hard work!
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
 * Check due dates/assignments
