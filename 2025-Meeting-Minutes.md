@@ -17,6 +17,13 @@
 * Work parties for these?
 * Concerns?
 
+## Almost Done - waiting for decision Issues
+* [Project board](https://github.com/orgs/uwlib-cams/projects/12/views/1)
+* What needs to happen to get these moved to Ready For Transform and/or Done?
+
+## List of abbreviations (5)
+* [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/485)
+
 ## Wrap-up (5)
 ### Action items
 ### Backburner
