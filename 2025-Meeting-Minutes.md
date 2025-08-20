@@ -11,19 +11,46 @@
 ## Updates (5)
 * Abhignya's last week is this week. Congratulations on your graduation, and thank you for your hard work!
 * Laura reviewed the non-mapping materials in our Google Drive and produced [a report](https://docs.google.com/document/d/1g46wf_Y-Ry9sn7u52MKzIjNSn27t_kxd/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) on what should/shouldn't be included in Phase I release, along with questions. We should all check it for relevant information on our deliverables assignments.
+* It’s possible that we could get someone from the British Library to join the group for phase II (Deborah has been exploring this)
+
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
 * Check due dates/assignments
   * Refer to document for updated deadlines and assignments.
-* Work parties for these?
-* Concerns?
+* Cypress feels as though we can complete the mapping even without Abhignya 
+* We are working to get everything done by the 15th so that we can deal with stylistic issues
+* Exportable formats:
+   * .csv files for tables
+* The tasks and assignees are laid out in the [Phase I Deliverables Planning](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?tab=t.0) document
+* Our goal is to run the transform starting Sept 1
+* Once we have our sample records run through the transform, we need to FTP them to UW and from there we put them in a Dryad database
+* Who will run the transform for that final run?
+   * Perhaps Deborah can run the transform and send the output to UW
+* Once we have the 2,345,000 records in hand, we will select a subset of 1,000 
+* Crystal will email people about the draft writeup for some help (item IV)
+* To double check what you are signed up to work on, see the [planning document](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?tab=t.0)
+* What supports to people need to get the work done? 
+   * Work parties for these?
+   * Concerns?
 
 ## Almost Done - waiting for decision Issues (10)
 * [Project board](https://github.com/orgs/uwlib-cams/projects/12/views/1)
 * What needs to happen to get these moved to Ready For Transform and/or Done?
+* 045: 
+   * Cypress moved it back because we had talked about edtf, we don’t have time to get timespans into edtf format at this point
+   * We should just code it following what’s present and fix edtf format in phase II
+ * Leader 6: type of record
+   * We are using this for content type
+* Moving LDR/DIR to phase II
+
 
 ## List of abbreviations (5)
 * [Issue](https://github.com/uwlib-cams/MARC2RDA/issues/485)
+* Needs to get into xml format for us to use it
+* Doesn’t need to be a coder 
+* Oxygen can take the spreadsheet that Sara H. created and read into xml 
+* Decision: add any additional abbreviations to the abbreviations [spreadsheet](https://docs.google.com/spreadsheets/d/1xazFf2gLR7Odiwzq38q_2j3ZUrHgcJjkkPYVcBkTKh0/edit?gid=0#gid=0) and tag Cypress when done 
+* Does anyone else want to look at this? 
 
 ## APs for Original and Reproduction manifestations (30)
 * Current coding creates separate descriptions for original and reproduction manifestations, with certain fields assigned to descriptions of originals only, other fields assigned to reproductions only, and other fields assigned to both.
@@ -31,7 +58,61 @@
 * Carrier type is being assigned to the description of the reproduction. Is there anywhere in the MARC record that provides the carrier type of the original?
 * Given that we are now adding Date (of publication, etc.) + Name (of publication, etc.) + Version + Carrier type + Carrier qualifiers) to the APs of manifestations, we can use a normalized AP string in a Manifestation IRI. Was there are particular reason that we decided to use a MARC Record identifier as part of the Manifestation IRIs (016, 035 if OCLC, or 010 in that order of preference)? Should we remove that portion and only use the normalized AP string?
 
+### APs meeting notes
+* For manifestation access points, we are getting the carrier type from different places
+* Carrier type might vary between original and reproduction
+   * 533 means 338 (carrier type) is for the reproduction but 300 is for the original 
+   * How do we check for this when creating access points?
+   * The 300 doesn’t always have data about the print in practice 
+   * We can’t reliably know whether what’s in the 300 is pagination for an original book or the extent of the carrier type for the reproduction 
+   * Is it safe to get carrier type from outside of the 338?
+   * Currently in the transform, one gets MAN and the other gets ORIGMAN
+   * 530 $e is seldom there
+* Online reproduction of a print book, carrier type is completely different 
+   * Photo-copy of book: carrier type is the same
+* We need a document indicating what to do for reproduction versus original
+* [Reproduction guidance](https://github.com/uwlib-cams/MARC2RDA/wiki/Reproductions-Guidance):
+   * Goes along with the decision on this
+ * Here is [guidance](https://original.rdatoolkit.org/lcpschp1_lcps1-99044.html) from the original RDA toolkit
+   * See Facsimiles and Reproductions section
+   * For a micro-form, we code as describing the original 
+* Also see [Reproduction Conditional Mappings](https://docs.google.com/document/u/1/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing) document 
+* There are places in 008 mapping where we apply carrier type to original instead of to reproduction
+   * We have to decide whether we can rely upon 300 in certain conditions 
+   * Depends on whether it is a provider-neutral reproduction
+   * We can tell this with: 040 $e pn
+   * 588 version record and subfield (see [Reproduction Conditional Mappings](https://docs.google.com/document/u/1/d/1cly9kfJViZOEwc7hoYIhUM2zVkdVudSU_LUWxodcOAw/edit?usp=sharing) notes)
+   * Provider-neutral guidelines: 
+* **Decision**: We should steer clear of using 300 to identify carrier types for original
+* Tackle this for deduplication purposes for phase II
+* For now we leave the IRIs including ORIGMAN 
+* Are we putting carrier type for original description and reproduction?
+   * Carrier type of reproduction will be different from that of the original 
+   * In other words, we are taking a record that describes the reproduction and speculating about the decision for the original 
+   * Our database is describing what we had
+   * Necessary to separate the data to enable clarity about what entity is being described 
+   * The URI needs to de-duplicate, but this won’t be perfect
+* For access points, if we are putting carrier type in all of them
+* Where to get access point from MARC?
+* Inconsistency from where carrier type is mapped from
+* We figured out how to describe an original 
+* Cypress’s suggestion:
+   * For phase I: use the AP for the main manifestation with addition of origman 
+   * Two reproductions from the same original manifestation will de-duplicate
+   * We will de-duplicate more in **phase II**
+* At some point we put a manifestation identifier as part of the IRI
+   * It helped with de-duplication of things that are separate
+   * Is it safe to remove these separate identifiers?
+   * **GET ANSWER FROM RECORDING AND UPDATE**
+
+
 ## Wrap-up (5)
+* Everyone look at the [report](https://docs.google.com/document/d/1g46wf_Y-Ry9sn7u52MKzIjNSn27t_kxd/edit?rtpof=true&sd=true) from Laura
+* Look at the deliverables workplan 
+* We have a deliverables [folder](https://drive.google.com/drive/u/1/folders/1bksBTVYQ1T7g-RM8JLMUrhAM9DZdBlIv) – feel free to put final versions of stuff in there
+* Laura will make the document for issues that we are deferring to phase II
+   * Laura will add the document to the meeting notes 
+
 ### Action items
 ### Backburner
 ### [Issues Deferred to Phase 2](https://docs.google.com/document/d/1U7l-FXKZ1zqrrjJpgaGVLfzGrb7hA7ljOAe96bXFKvw/edit?usp=sharing) is a document in Non-Mapping Materials created by Laura just now as a handy place to collect brief descriptions and links to decisions in meeting notes and documents - as a start.  
