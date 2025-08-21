@@ -5,9 +5,7 @@
 
 ## Announcements
 
-## Check-ins
-
-## Current work
+## Current work/Check ins
 * Sarah: 007, 751
 * Matt: 045
 * Tynan: 046
