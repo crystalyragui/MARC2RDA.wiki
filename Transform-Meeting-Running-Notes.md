@@ -12,21 +12,25 @@
 * Abhignya: 385
 * Cypress: 033, review coded fields that are still open,
 
-Can we get this done by Wednesday 8/27?
-   * Yes
-
+Can we get this done by Wednesday 8/27? (Yes)
 * Cypress: CMC, namespace/lookup cleanup
 * Tynan: Aggregates
 
 ## Turning aggregates on and off
+* Line 129 of m2r-xsl, tells you what to comment and un-comment
 
 ## During testing/documentation post-phase 1
 * Re-run field-by-field tests and check for issues when there are duplicate subfields
    * Assigning groups of fields i.e. 3xx, 4xx, 5xx, etc.
+   * In some cases can fix duplicate subfields with “for-each”
+   * Even if there should only be 1 subfield, people can do weird things when they catalog 
+   * Can also indicate “the first instance” with [1] in the code 
+
 * Bug self-assignment
+   * Search by “bug” in the issues
 * Test file cleanup (check with Crystal)
 * [Deliverables work plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?tab=t.0)
-   * README files for: 
+   * README files for: (After finishing code 9/1 we can move to self-assigning these READMEs)
        * /Working Documents
        * /Transformation code (currently instructions on running it - note: move serialize.py?)
        * /Extension (review existing README)
@@ -37,6 +41,8 @@ Can we get this done by Wednesday 8/27?
    * Wikibase Cloud - Tynan?
    * Documentation for the public
        * What do we think is important? 
+       * Might want to add how the code functions, e.g. documentation for the functions, basics of how we use modes and templates 
+
 
 # 2025-08-14
 **Present: Cypress, Deborah, Matt, Tynan, Crystal**<br>
