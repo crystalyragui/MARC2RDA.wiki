@@ -1,7 +1,7 @@
 # 2025-08-21
-**Present:**<br>
-**Absent:**<br>
-**Notes:**<br>
+**Present: Cypress, Matthew, Abhignya, Tynan**<br>
+**Absent: Crystal, Deborah**<br>
+**Notes: Tynan**<br>
 
 ## Announcements
 
