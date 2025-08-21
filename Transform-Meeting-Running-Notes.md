@@ -1,3 +1,42 @@
+# 2025-08-21
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+## Current work
+* Sarah: 007, 751
+* Matt: 045
+* Tynan: 046
+* Abhignya: 385
+* Cypress: 033, review coded fields that are still open,
+
+Can we get this done by Wednesday 8/27?
+
+* Cypress: CMC, namespace/lookup cleanup
+* Tynan: Aggregates
+
+## During testing/documentation post-phase 1
+* Re-run field-by-field tests and check for issues when there are duplicate subfields
+   * Assigning groups of fields i.e. 3xx, 4xx, 5xx, etc.
+* Bug self-assignment
+* Test file cleanup (check with Crystal)
+* [Deliverables work plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?tab=t.0)
+   * README files for: 
+       * /Working Documents
+       * /Transformation code (currently instructions on running it - note: move serialize.py?)
+       * /Extension (review existing README)
+       * /lookup
+       * /test_input
+       * /test_output
+       * /outputDataForReview
+   * Wikibase Cloud - Tynan?
+   * Documentation for the public
+       * What do we think is important? 
+
 # 2025-08-14
 **Present: Cypress, Deborah, Matt, Tynan, Crystal**<br>
 **Absent: Abhignya**<br>
