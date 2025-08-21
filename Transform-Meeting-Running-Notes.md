@@ -17,6 +17,8 @@ Can we get this done by Wednesday 8/27?
 * Cypress: CMC, namespace/lookup cleanup
 * Tynan: Aggregates
 
+## Turning aggregates on and off
+
 ## During testing/documentation post-phase 1
 * Re-run field-by-field tests and check for issues when there are duplicate subfields
    * Assigning groups of fields i.e. 3xx, 4xx, 5xx, etc.
