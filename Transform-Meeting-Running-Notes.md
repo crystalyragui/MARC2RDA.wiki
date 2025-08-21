@@ -13,6 +13,7 @@
 * Cypress: 033, review coded fields that are still open,
 
 Can we get this done by Wednesday 8/27?
+   * Yes
 
 * Cypress: CMC, namespace/lookup cleanup
 * Tynan: Aggregates
