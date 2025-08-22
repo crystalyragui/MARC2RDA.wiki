@@ -11,7 +11,7 @@
 ## Updates (5)
 * Abhignya's last week is this week. Congratulations on your graduation, and thank you for your hard work!
 * Laura reviewed the non-mapping materials in our Google Drive and produced [a report](https://docs.google.com/document/d/1g46wf_Y-Ry9sn7u52MKzIjNSn27t_kxd/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) on what should/shouldn't be included in Phase I release, along with questions. We should all check it for relevant information on our deliverables assignments.
-* It’s possible that we could get someone from the British Library to join the group for phase II (Deborah has been exploring this)
+
 
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
