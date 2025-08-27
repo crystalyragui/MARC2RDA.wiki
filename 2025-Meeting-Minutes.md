@@ -1,14 +1,33 @@
 # August 27, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Deborah, Crystal, Tynan, Laura, Cypress, Ebe, Dee, Adam, Sita, Junghae, Jian
+**<br>
 **Absent: Sarah**<br>
 **Time:**<br>
-**Notes:**<br>
+**Notes: Tynan**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Laura: [report](https://ulmsguide.calstate.edu/sites/default/files/2025-06/Linked%20data%20landscape%20and%20the%20CSU%20System%202025_2.pdf) for CA state libraries on linked data output mentioning RDA
+* Crystal: someone from the PCC standing committee on training requested some output from us for their linked data training
+   * They are including RDA/RDF for their linked data training
+* OCLC is changing their minds about whether we can use their data – legal changes
+   * Jeff Mixter is investigating getting copies of LC data as it comes into OCLC – whether this would be a feasible workaround 
+   * With the migration, it is more difficult to download records from the LC website – we might need to exclude that data or pick a few records by hand to include if we think it’s important 
+   * Laura: the public interface for the LC catalog has changed: we can no longer select a lot of records and bulk download them from that interface 
+   * Ebe: worth reaching out to British Library for records? Their database was hacked, so they are not up and running at the moment 
+   * Adam: we could reach out to the PCC in general and see if there’s anyone who wants to supply records; then we wouldn’t have any OCLC limitations on this sharing 
+   * Deborah: we still have a lot of files, so we shouldn’t get too bogged down in the last month with new reords
+* Deborah: she and Richard have been able to implement the transformation in RIMMF
+   * You can take a marc/xml record, import into RIMMF and run the transform to create the output
+   * Richard is also working on doing this with raw marc
+* Aggregates
+   * Splitting the augmenting manifestations for times when we want to describe the aggregating work and times when we don’t
+   * Do we want to let some of them go through as only describing the primary work? Or perhaps wait until Phase II to decide that 
+   * Bringing in NLNZ records and UW records: the legacy data have their own idiosyncrasies
+   * The more different types of records we bring in, the more challenges we have to deal with
 
 ## [CMC Qualifiers Explanation](https://docs.google.com/document/d/1GkEl3kV-KdDFr98V8rMcz-8Dor1Y_cdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Cypress and Deborah have been working on how to map Content type and Carrier type values when certain qualifiers are present:
