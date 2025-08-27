@@ -49,7 +49,7 @@
 * Deborah: it has proven more of a challenge that we have previously anticipated
 * 336, 337, 338 were machine-produced in many cases
 * Sometimes OCLC didn’t pick up everything when we were looking at narrowing results 
-* Sometimes we get code $f (tactile), which we don’t know whether it applies to the image or not, e.g. is it a cartographic tactile image?
+* Sometimes we get code $f (tactile), which we don’t know whether it applies to the image or not, e.g. for an atlas is it for tactile text or for cartographic tactile images or both?
 * Microforms: 
    * Always reproductions? Adam thinks there are some original microforms 
       * There are things created from digital files that have never been published and created originally as microforms, but this is RARE
@@ -101,7 +101,7 @@
    * There are records that mix the microform with the original – hard to deal with!
    * Many of these  involve errors in the coding if the cataloger forgot to change the fixed field
    * Very hard to determine if the records is describing the microform, the original, or both (as in adding a 533)
-      * Can we write an AI program to determine which ones were mis-coded?
+      * Laura: Can we write an AI program to determine which ones were mis-coded?
 * Adam: if there is some indication that the record is a microform, let’s assume it is; this will be right most of the time and we can refine this later 
    * Do the same for electronic – if some indication, we can assume that the data is bad
 * **Decisions**:
