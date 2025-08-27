@@ -112,6 +112,7 @@
 
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in
+* Crystal is adding some co-working joint sessions to work on deliverables -- join if you can!
 
 ## Wrap-up (5)
 ## Action items
