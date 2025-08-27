@@ -35,6 +35,81 @@
     * Microform—affects carrier type depending on whether or not the manifestation is a reproduction 
     * Electronic—affects carrier type depending on whether or not the manifestation is a reproduction
 * I have questions and concerns and would appreciate some guidance on wrapping up whatever we can ASAP. And leaving for Phase II what we cannot do quickly.
+* Deborah has put together a table 
+* We are looking in the 000, 007, 006/008
+* Also good things to be found in 245 $h
+   * Tells us that the thing we are describing is an electronic resource
+* We are also looking in the 300 $a and the 300$e for specific terms to pick up the carrier type
+   * Sometimes only the 300 $a is there to tell us
+   * Some UW records don’t have 336-338
+* Laura: 336 could be qualifier for an expression
+   * 337 and 338 are media-type and carrier type, manifestation-level properties
+   * What is the value of having an access point for a manifestation? It is not required. 
+   * Has direct impact on the way URIs are created
+   * We discussed this at length as a group before and decided we would make access points for manifestations – we decided we would do our best with Phase I and then refine in Phase I
+* Deborah: it has proven more of a challenge that we have previously anticipated
+* 336, 337, 338 were machine-produced in many cases
+* Sometimes OCLC didn’t pick up everything when we were looking at narrowing results 
+* Sometimes we get code $f (tactile), which we don’t know whether it applies to the image or not, e.g. is it a cartographic tactile image?
+* Microforms: 
+   * Always reproductions? Adam thinks there are some original microforms 
+      * There are things created from digital files that have never been published and created originally as microforms, but this is RARE
+      * In those records, hopefully everything is describing the microform
+   * But we are dealing with records that are referring to both the original and also the microform
+   * There are 008 values ($a, $b, $c) that are for the microform
+      * We have to take the mapping bite by bite as to what describes the original and what describes the reproduction
+   * Not everyone is PCC and not everyone is in PCC libraries describing the instructions
+   * There are examples where the individual things in the collection don’t have their own separate descriptions anywhere – these would be original microforms as well
+* Electronic qualifiers
+   * Some of this won’t be able to be done for Phase I
+   * How do we decide what should be phase I and what for phase II?
+   * e.g. save reproductions for phase II?
+   * sometimes they don’t have 533, but use 534 or 500 instead
+* Questions:
+   * (1) If we have multiple content types applying to an expression and we cannot determine which MARC tactile value applies to which RDA content-type values, which one is tactile?
+      * Should we in this situation add the qualifier tactile?
+      * Would this be a work characteristics? It is if it is an aggregating work
+      * We could code to add tactile when we know the tactile characteristics are in the description, but we don’t know which content it applies to
+      * We do the non-tactile for the content type and say that there is something tactile in there
+   * (2) Microform
+      * If no information about carrier type, then we can’t provide the carrier type value at all
+      * Should we put the media-type microform to replace the carrier type that we cannot provide in the access point and IRI?
+   * (3) Electronic 
+      * The same thing is happening in the electronic
+      * For example, do we add media type “computer” in AP and IRI
+         * Adam: use “electronic” instead?
+         * In a description of a manifestation, does that communicate? 
+         * Media type is type of media needed to access 
+         * In many places it is referred to it is called electronic – but that doesn’t tell you what is needed to access this information
+         * Electronic in cataloging just means computer files that are read and acted on
+         * Internet stuff and content on a floppy disk would both be electronic; electronic would be broad
+         * Mobile devices have computers in them 
+* Deborah’s suggestions: add tactile, add microform, add electronic to distinguish
+* Ebe: supports this if we want to do something in phase I 
+   * If we can’t do it simply, should we not transform it all?
+* Laura: we have already known that the de-duping would not be perfect
+   * Expression-level issues are much more important than manifestation-level issues
+   * If manifestations are associating with the same work and expression, then that’s a good thing
+   * Whether we use the same terminology in our additions to the manifestation access point or manifestation URI or not, that is ok
+   * If the de-duping doesn’t happen across manifestations, then so be it
+* Cypress: 
+   * Content type mostly done
+   * Need to get carrier type in (or vice versa!)
+   * If she can get some of the de-duping done then so be-it, but probably not before Sept 1?
+* Deborah
+   * The qualifiers are proving challenging to figure out
+   * Seconding Ebe: apply a filter to catch all the records and not transform them yet, and then deal with reproductions in phase II
+   * There are records that mix the microform with the original – hard to deal with!
+   * Many of these  involve errors in the coding if the cataloger forgot to change the fixed field
+   * Very hard to determine if the records is describing the microform, the original, or both (as in adding a 533)
+      * Can we write an AI program to determine which ones were mis-coded?
+* Adam: if there is some indication that the record is a microform, let’s assume it is; this will be right most of the time and we can refine this later 
+   * Do the same for electronic – if some indication, we can assume that the data is bad
+* **Decisions**:
+   * (1) add “microform” or “electronic” if the record seems to indicate so rather than disentangle records that are a mix
+   * (2) Supply media type as access point qualifier if no carrier type found?
+      * If we don’t have a media or a carrier type, then we let the records merge with the original print 
+
 
 ## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in
 
