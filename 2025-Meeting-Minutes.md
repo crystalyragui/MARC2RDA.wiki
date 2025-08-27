@@ -1,8 +1,7 @@
 # August 27, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Deborah, Crystal, Tynan, Laura, Cypress, Ebe, Dee, Adam, Sita, Junghae, Jian
-**<br>
+**Present: Deborah, Crystal, Tynan, Laura, Cypress, Ebe, Dee, Adam, Sita, Junghae, Jian**<br>
 **Absent: Sarah**<br>
 **Time:**<br>
 **Notes: Tynan**<br>
