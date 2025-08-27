@@ -10,7 +10,14 @@
 
 ## Updates (5)
 
-## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in (20)
+## [CMC Qualifiers Explanation](https://docs.google.com/document/d/1GkEl3kV-KdDFr98V8rMcz-8Dor1Y_cdq/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Cypress and Deborah have been working on how to map Content type and Carrier type values when certain qualifiers are present:
+    * Tactile—affects content type
+    * Microform—affects carrier type depending on whether or not the manifestation is a reproduction 
+    * Electronic—affects carrier type depending on whether or not the manifestation is a reproduction
+* I have questions and concerns and would appreciate some guidance on wrapping up whatever we can ASAP. And leaving for Phase II what we cannot do quickly.
+
+## [Deliverables Work Plan](https://docs.google.com/document/d/1UvnJgfGJ0o60iszBC_Kh__VHHOln9R1P1sNG79xSyHk/edit?usp=sharing) Check-in
 
 ## Wrap-up (5)
 ## Action items
