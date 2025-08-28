@@ -8,10 +8,14 @@
 
 ## Check-ins
 * Cypress - finished 033, reviewed some field-by-field code, working on CMC
+* Tynan - pushed aggregate code (last week), wikibase cloud
+* Deborah - CMC, Gordon's subject heading paper
 
 ## CMC
 
 ## Aggregates
+
+## Wikibase cloud
 
 
 # 2025-08-21
