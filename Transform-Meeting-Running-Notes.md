@@ -10,10 +10,15 @@
 * Cypress - finished 033, reviewed some field-by-field code, working on CMC
 * Tynan - pushed aggregate code (last week), wikibase cloud
 * Deborah - CMC, Gordon's subject heading paper
+    * Source of agent subject headings needs revisiting - ind2 = 0
 
 ## CMC
 
+
 ## Aggregates
+* need to add aggregate pull 000/06 or 245 $h - 'kit'
+* tidy up spreadsheet for public
+
 
 ## Wikibase cloud
 
