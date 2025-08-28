@@ -1,4 +1,15 @@
 # 2025-08-21
+**Present:**<br>
+**Absent:Crystal, Matt**<br>
+**Notes:**<br>
+
+## Announcements
+* Cypress will email everyone when people can get back to bugs/clean up tasks (hopefully the 2nd)
+
+## Check-ins
+* Cypress - finished 033, reviewed some field-by-field code, working on CMC
+
+# 2025-08-21
 **Present: Cypress, Matthew, Abhignya, Tynan**<br>
 **Absent: Crystal, Deborah**<br>
 **Notes: Tynan**<br>
