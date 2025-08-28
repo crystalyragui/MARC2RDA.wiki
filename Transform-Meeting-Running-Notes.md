@@ -9,6 +9,9 @@
 ## Check-ins
 * Cypress - finished 033, reviewed some field-by-field code, working on CMC
 
+## CMC
+
+
 # 2025-08-21
 **Present: Cypress, Matthew, Abhignya, Tynan**<br>
 **Absent: Crystal, Deborah**<br>
