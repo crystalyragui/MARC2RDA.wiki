@@ -15,6 +15,7 @@
 * Sofia is working on $0/$1 this weekend
 * Crystal has tidied 3XX-8XX spreadsheets and still needs to do 0XX, 00X, 1XX, 2XX
 * Ebe and Cypress handled abbreviations list
+* Field-by-field coding for Phase I is complete (with some review in progress)! Thank you coders. 
 
 ## Wrap-up (5)
 ## Action items
