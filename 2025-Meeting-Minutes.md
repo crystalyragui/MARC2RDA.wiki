@@ -8,7 +8,13 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates (5)
+## Updates (10)
+* Crystal scheduled 4 optional deliverables work parties over the next two weeks at varying times/days. If you're interested but don't see one you can attend, let Crystal know
+* Laura went through issues, discussions, etc. and made a list of things that might be worth including in the write-up. Look it over and comment on things if you have time
+* Crystal is just about done outlining the write-up
+* Sofia is working on $0/$1 this weekend
+* Crystal has tidied 3XX-8XX spreadsheets and still needs to do 0XX, 00X, 1XX, 2XX
+* Ebe and Cypress handled abbreviations list
 
 ## Wrap-up (5)
 ## Action items
