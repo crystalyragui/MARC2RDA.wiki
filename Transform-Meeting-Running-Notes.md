@@ -1,3 +1,20 @@
+# 2025-09-04
+**Present:**<br>
+**Absent: Tynan**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Check-ins
+
+## Input/Output cleanup and assignment
+
+## Bug assignment
+
+## Deliverables
+
+## CMC
+
 # 2025-08-21
 **Present:**<br>
 **Absent:Crystal, Matt**<br>
