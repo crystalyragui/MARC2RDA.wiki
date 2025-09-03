@@ -11,9 +11,8 @@
 ## Updates (10)
 * Crystal scheduled 4 optional deliverables work parties over the next two weeks at varying times/days. If you're interested but don't see one you can attend, let Crystal know
     * Crystal: Send to Deborah!
-* Laura went through issues, discussions, etc. and made a list of things that might be worth including in the write-up. Look it over and comment on things if you have time. https://docs.google.com/spreadsheets/d/1-4WlTQcWWGy002qQ3AZq_G_fAL1fmR56/edit?usp=sharing&ouid=103867023100737537293&rtpof=true&sd=true
-
-* Crystal is just about done outlining the write-up
+* Laura went through issues, discussions, etc. and made [a list](https://docs.google.com/spreadsheets/d/1-4WlTQcWWGy002qQ3AZq_G_fAL1fmR56/edit?usp=sharing&ouid=103867023100737537293) of things that might be worth including in the write-up. Look it over and comment on things if you have time. https://docs.google.com/spreadsheets/d/1-4WlTQcWWGy002qQ3AZq_G_fAL1fmR56/edit?usp=sharing&ouid=103867023100737537293&rtpof=true&sd=true
+* Crystal is just about done outlining the [write-up](https://docs.google.com/document/d/1tGvc5WLVN9DlElpmbjVyQUelfq2eJ1-JuhVUk3ZeBx4/edit?usp=sharing)
 * Sofia is working on $0/$1 this weekend
 * Crystal has tidied 3XX-8XX spreadsheets and still needs to do 0XX, 00X, 1XX, 2XX
 * Ebe and Cypress handled abbreviations list
