@@ -19,6 +19,11 @@
 
 ## CMC transform stuff (15)
 
+## Access Point IRIs for Agents (20)
+* See [Gordon's subject paper](https://docs.google.com/document/d/1bs_3FUwHQAyCN-cr12Qy-qEt2dhYit3YQ0-qKigxUoA/edit?usp=sharing)
+
+## Output review (if time)
+
 ## Wrap-up (5)
 ## Action items
 ## Backburner
