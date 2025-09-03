@@ -1,10 +1,10 @@
 # September 3, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Laura, Crystal, Cypress, Sarah, Sita, Adam, Ebe, Dee, Junghae**<br>
+**Absent: Tynan**<br>
+**Time: Crystal**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -19,13 +19,53 @@
 * Field-by-field coding for Phase I is complete (with some review in progress)! Thank you coders. 
 
 ## CMC transform stuff (15)
+* Cypress has implemented code that filters out items that have some sort of tactile element. This allows us to focus on microfilm.
+* Content and carrier type are currently transformed into MARC fields 336 and 337 during the transformation (they do not show up in the input or output, they only exist during transformation).
+* Why is subfield $7 allowed in 336 and 337, but not 338? 
+  * This seems to be an oversight; 338 should be able to have $7. We should contact MARC to correct this.
+* Should we leave the created 336s and 337s in the output test data note? If we are going to leave them in, should we use $7 for provenance?
+  * If you are going to leave the created 336s and 337s in the note, then use $9 instead of $7.
+  * Decision: We should take these created 336s and 337s fields out of the note to avoid confusion. 
+
+* Electronic reproductions versus born-digital resources: how do we tell if a resource is a reproduction or born-digital? We were testing for this in the 533, but not all of these records have a 533, or have that information in a 533. 
+  * Since there isn't a standard method to distinguish a reproduction from a born-digital, we can't reliably differentiate them. So, if the    
+    record has a 533 we can distinguish, if not, we can't. 
+  * Do we try to handle these records, or say that the program just can't handle them at all and pull them out? 
+    * If we pull them out, that would eliminate a huge amount of records from working with the transform.
+    * Decision: We process them anyway, even if they're incorrect, and the records can be cleaned after transformation or during pre-
+      processing. If a record has any indication that it is electronic, we treat it like an electronic resource; otherwise, it is treated as
+      physical. If it has a mish-mash of electronic/physical indicators, then we just treat it like an electronic resource.
 
 ## Access Point IRIs for Agents (20)
 * See [Gordon's subject paper](https://docs.google.com/document/d/1bs_3FUwHQAyCN-cr12Qy-qEt2dhYit3YQ0-qKigxUoA/edit?usp=sharing)
+* Names/corporate bodies in 6XXs
+  * We discussed handling this issue differently from how it is laid out in Gordon's subject paper. 
+  * Since we made a different decision on how to handle this issue than Gordon's paper suggests, the spreadsheet matches Gordon's 
+    paper, but the code does not. There is an issue where we wrote down our decision, but it hasn't been written into a summary yet. 
+  * When we have a source, we mint a nomen whether it's approved or not. If it's approved, that makes it an authorized access point; if it's 
+    not approved, we still mint a nomen, and it is an access point (but not an authorized one).
+  * When it comes to corporate bodies and agents, we can't say the name authority file is an approved access point. 
+  * There are issues with the decision we came to before, but it's too late to change the code drastically. What we need to do now is document
+    our decision and make note of how it is different from Gordon's. Next week, we can look at a transformed record to make sure our 
+    documentation matches the code. 
+  * Any big changes we want to make can happen in Phase II. 
+
+* Cypress: At no point did we go through and determine what sources might have identical access points for different agents. So right now, when we are minting IRIs, it assumes that the access point is unique within the source when it might not be. So, this is merging agents within a source.
+  * The solution is that we alter how we mint IRIs based on the source. Either we mint unique IRIs in every case, or we mint an IRI when one 
+    is not given.
+  * Crystal: We could include the title in the IRI, but this would create a different IRI for each manifestation.  
+  * Decision: When a source is provided with an access point and there is no IRI we can use, we mint a meaningful IRI. 
+    however, we understand that by doing this, we are merging agents. We need to document this, so it is clear what we are doing and that we 
+    are aware of it. We will revisit this in Phase II.
+* Laura put this in the defer to Phase II list:
+  * "Non-approved sources for name access points that can have non-unique names, when an IRI is not provided in the MARC record, can result in
+    our minting IRIs for person entities that are not unique, (meeting 9/3/2025)."
 
 ## Output review (if time)
+* We did not get to output review this week.
 
 ## Wrap-up (5)
+* Next week, we can do some output review. 
 ## Action items
 ## Backburner
 
