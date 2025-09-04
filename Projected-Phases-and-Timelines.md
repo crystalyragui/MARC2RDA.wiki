@@ -3,10 +3,10 @@
 * Phase I will include MARC21 fields considered core in the PCC Bibliographic Standard Record (BSR)
 * Phase I will exclude diachronic works (continuing resources)
 * Phase I will feature rudimentary treatments of aggregates, meant to be built upon in future phases
-    * Distinguish Group 1 resources (non-aggregates, parallel aggregates, and augmentation aggregates) from Group 2 resources (collection aggregates)
+    * Distinguish Group 1 resources (non-aggregates and augmentation aggregates) from Group 2 resources (parallel aggregates, collection aggregates)
     * Process Group 1 resources
     * Group 2 resources can be treated in Phase II (Phase II pending confirmation)
-* Phase I will not include entity reconciliation or deduplication
+* Phase I will include rudimentary entity deduplication
 ## Timeline
 * March 3, 2021 - May 30, 2025
     * Mapping: February 28, 2025
@@ -49,7 +49,7 @@
 * Phase II will exclude diachronic works (continuing resources)
 * Phase II will include entity reconciliation or deduplication
 * Phase II will feature more advanced treatments of aggregates and reproductions
-    * Distinguish Group 1 resources (non-aggregates, parallel aggregates, and augmentation aggregates) from Group 2 resources (collection aggregates)
+    * Distinguish Group 1 resources (non-aggregates and augmentation aggregates) from Group 2 resources (parallel aggregates and collection aggregates)
     * Process Group 1 resources
     * Process Group 2 resources
 ## Timeline (Tentative)
