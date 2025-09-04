@@ -20,12 +20,12 @@
 
 ## CMC transform stuff (15)
 * Cypress has implemented code that filters out items that have some sort of tactile element. This allows us to focus on microfilm.
-* Content and carrier type are currently transformed into MARC fields 336 and 337 during the transformation (they do not show up in the input or output, they only exist during transformation).
+* Content and carrier type are currently transformed from various MARC fields into MARC fields 336 and 337 (with sources of the values in $7) and are added to the MARCXML data that is then passed on to the transformation (they do not show up in the input or output, they only exist during transformation).
 * Why is subfield $7 allowed in 336 and 337, but not 338? 
   * This seems to be an oversight; 338 should be able to have $7. We should contact MARC to correct this.
 * Should we leave the created 336s and 337s in the output test data note? If we are going to leave them in, should we use $7 for provenance?
   * If you are going to leave the created 336s and 337s in the note, then use $9 instead of $7.
-  * Decision: We should take these created 336s and 337s fields out of the note to avoid confusion. 
+  * Decision: We should take these created 336s and 337s fields out of the data that we retain for historical purposes, to avoid confusion. 
 
 * Electronic reproductions versus born-digital resources: how do we tell if a resource is a reproduction or born-digital? We were testing for this in the 533, but not all of these records have a 533, or have that information in a 533. 
   * Since there isn't a standard method to distinguish a reproduction from a born-digital, we can't reliably differentiate them. So, if the    
@@ -38,13 +38,13 @@
 
 ## Access Point IRIs for Agents (20)
 * See [Gordon's subject paper](https://docs.google.com/document/d/1bs_3FUwHQAyCN-cr12Qy-qEt2dhYit3YQ0-qKigxUoA/edit?usp=sharing)
-* Names/corporate bodies in 6XXs
+* Agents in 6XXs
   * We discussed handling this issue differently from how it is laid out in Gordon's subject paper. 
   * Since we made a different decision on how to handle this issue than Gordon's paper suggests, the spreadsheet matches Gordon's 
     paper, but the code does not. There is an issue where we wrote down our decision, but it hasn't been written into a summary yet. 
   * When we have a source, we mint a nomen whether it's approved or not. If it's approved, that makes it an authorized access point; if it's 
     not approved, we still mint a nomen, and it is an access point (but not an authorized one).
-  * When it comes to corporate bodies and agents, we can't say the name authority file is an approved access point. 
+  * When it comes to agents, we can't say the name authority file is an approved access point. 
   * There are issues with the decision we came to before, but it's too late to change the code drastically. What we need to do now is document
     our decision and make note of how it is different from Gordon's. Next week, we can look at a transformed record to make sure our 
     documentation matches the code. 
@@ -58,7 +58,7 @@
     however, we understand that by doing this, we are merging agents. We need to document this, so it is clear what we are doing and that we 
     are aware of it. We will revisit this in Phase II.
 * Laura put this in the defer to Phase II list:
-  * "Non-approved sources for name access points that can have non-unique names, when an IRI is not provided in the MARC record, can result in
+  * "Non-approved (and approved) sources for name access points that can have non-unique names, when an IRI is not provided in the MARC record, can result in
     our minting IRIs for person entities that are not unique, (meeting 9/3/2025)."
 
 ## Output review (if time)
