@@ -36,6 +36,7 @@ When you encounter errors:
 
 ## IRIs
 * Subfield $5
+* Cypress check base IRI quotations
 
 ## Subfield $2
 
