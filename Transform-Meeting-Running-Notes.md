@@ -8,8 +8,22 @@
 ## Check-ins
 
 ## Input/Output cleanup and assignment
+*00x - Sarah
+* 0XX - Sarah
+* 1XX7XX
+* 2XX
+* 3XX
+* 4XX
+* 5XX
+* 6XX
+* 8XX
+
+When you encounter errors:
+* Solve if possible
+* Create bug report issue on GitHub
 
 ## Bug assignment
+* Self assign bug issues
 
 ## Deliverables
 
@@ -17,8 +31,6 @@
 
 ## IRIs
 * Subfield $5
-
-
 
 # 2025-08-21
 **Present:**<br>
