@@ -4,9 +4,11 @@
 **Notes:**<br>
 
 ## Announcements
-* Transform meeting next week
+* No transform meeting next week
 
 ## Check-ins
+* Deborah and Cypress - CMC
+* Sarah - finished field-by-field and owrking on input/output cleanup
 
 ## Input/Output cleanup and assignment
 * 00X - Sarah
