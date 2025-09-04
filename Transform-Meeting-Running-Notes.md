@@ -9,7 +9,7 @@
 ## Check-ins
 
 ## Input/Output cleanup and assignment
-*00x - Sarah
+* 00X - Sarah
 * 0XX - Sarah
 * 1XX7XX
 * 2XX
