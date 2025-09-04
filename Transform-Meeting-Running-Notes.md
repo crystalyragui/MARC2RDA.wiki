@@ -33,6 +33,8 @@ When you encounter errors:
 ## IRIs
 * Subfield $5
 
+## Subfield $2
+
 # 2025-08-21
 **Present:**<br>
 **Absent:Crystal, Matt**<br>
