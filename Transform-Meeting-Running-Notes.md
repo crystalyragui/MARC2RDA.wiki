@@ -25,6 +25,8 @@ When you encounter errors:
 * Solve if possible
 * Create bug report issue on GitHub
 
+* Cypress will create issues for these to self-assign
+
 ## Bug assignment
 * Self assign bug issues
 
