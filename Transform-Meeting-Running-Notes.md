@@ -4,6 +4,7 @@
 **Notes:**<br>
 
 ## Announcements
+* No transform meeting next week
 
 ## Check-ins
 
