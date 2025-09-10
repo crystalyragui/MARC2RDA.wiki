@@ -11,6 +11,7 @@
 ## Updates (5)
 
 ## Splitting Augmentation Aggregates Proposal (Deborah) (30)
+The document is [here](https://docs.google.com/document/d/1Jodf3PSsyX0cISjFfYQg26Xo_mgSbiph/edit)
 
 ## Web App Transformation Demonstration (Deborah) (15)
 
