@@ -1,10 +1,10 @@
 # September 10, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Cypress, Tynan**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Ebe, Dee, Deborah, Adam, Junghae, Sarah**<br>
+**Absent: Cypress, Tynan, Laura**<br>
+**Time: Ebe **<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,16 +12,64 @@
 
 ## Splitting Augmentation Aggregates Proposal (Deborah) (30)
 The document is [here](https://docs.google.com/document/d/1Jodf3PSsyX0cISjFfYQg26Xo_mgSbiph/edit)
+* We currently pull any records that have augmentation indications (i.e. where there is a single primary work and something added to it) and transform it as an aggregating work and a primary augmented work. 
+  * This means that most of the information goes to the aggregating work and there's little left for the primary augmented work.
+  * We had a suggestion that we could test whether the augmentation was a minor one or not. Based on that, we would only describe the aggregating work if the augmentation was big enough.  
+  * Deborah proposes to split augmented works into two categories: (1) an aggregate manifestation and augmented expression/work and aggregating work (2) an aggregate manifestation and an augmented work/expression
+  * There are two reasons for this split: (1) we have trouble with assigning attributes and relationships to the augmented expression/work (2) some people suggested this approach previously
+* Decision (we took a poll to determine approval): We unanimously approved this proposal 
 
 ## Web App Transformation Demonstration (Deborah) (15)
+* We now have a simple web app, hosted by UW, which allows users to upload a MARC XML file and then runs the transformation. 
+  * It's important that the user uploads a MARC XML file and not just a MARC file, those don't work with the web app at this point.
+* This web app will allow users to access the transformation online without having to download any special software or learn how to run the transformation themselves. 
+* We want to include this web app in our deliverables with Phase I, but there are a few modifications:
+  * More testing on how many records it can handle. (It is not meant to transform a library's entire catalog. If a user wants to do 
+    that, they will need to run the transform themselves.) 
+  * Testing on whether it can handle multiple users at once. 
+  * We need to create documentation for the web app and how/when to use it. 
+  * In the web app, if the transformation code is not working, then the web app will not work. So we need to continue to update and fix 
+    errors in the transformation code for the foreseeable future.
+  * Deborah suggests that we add a couple of things to the web app interface: (1) updates on issues with the transformation code (2) a 
+    place for community feedback where users can give us information on issues they are having or errors they see in the code.
+    * We do have a community feedback form we can distribute.
+* If we have this web app up for people to use at the end of Phase I, then we will need someone to spend time answering
+  questions from users. We hadn't previously planned on having the transform so freely available at the end of Phase I, so this will be
+  additional work.
+  * There will be more than technical questions; people will likely have conceptual/theoretical questions regarding RDA.
+  * Deborah would like to show the web app to a few individuals first before releasing it to a broader user base. 
+  * Crystal thinks that releasing the web app and getting a lot of questions would be a good sign that there is interest around RDA and 
+    the tool. 
+  * Ebe suggested that making this web app available could act as a counterweight to BIBFRAME. Many libraries are moving toward BIBFRAME
+    without really considering the long-term implications, because it has a simple conversion tool.
+  * Crystal said that garnering users and running into issues would allow us to apply for grants and get greater resources for the project. 
+  * Deborah suggested that we make the output as clean as possible so that users aren't getting bogged down in small errors and focus 
+    feedback on bigger issues.
 
 ## Progress check on deliverables (15)
+* For LC records, we probably aren't getting more from OCLC, so we'll have to work with what Deborah already has and download a few
+  other files one-by-one:
+  * Ebe brought up questions about the legality of taking records from WorldCat, even if you are the creating institution. Should we 
+    remove details that make them WorldCat records? What if the only record for a material exists in WorldCat, will it need to be 
+    re-cataloged?
+  * Deborah suggested focusing on cleaning up the records we already have, because they are currently choking the transform. 
+* Crystal has outlined write-up and will begin writing when she's done with spreadsheets.
+* We're about done with RFC and PCC feedback.
+* We're on track for the September 30th deadline.
+* We can set up a domain inexpensively hosted by RIMMF for the next five years for our IRIs and the conversion tool. We can shop around 
+  for organizations to pay for the domain after the initial five years (RDA toolkit, national libraries, etc.)
+  * It will cost more to secure the site, but Deborah suggested we could crowdsource this after the tool becomes available to users. 
+  * Sarah, Deborah, and Cypress will work on this.
+* We can make the bigger tables, like the mapping tables, available on Github or publish the Google Drive files online. We will need to create simple documentation on the tables. 
 
 ## Output review (15)?
+Working Documents/transformationCode/outputDataForReview/20250910-Aquaculture-nonAgg.rdf
+* We did not have time for output review, but Cypress re-ran the aquaculture file with the updated code. 
 
 ## Wrap-Up (5)
 ### Action Items
 * Crystal will update the Zoom information in Outlook invites for work parties and also email everyone the information.
+* We will work on output review next week.
 ### Backburner
 
 # September 3, 2025
