@@ -63,7 +63,7 @@ The document is [here](https://docs.google.com/document/d/1Jodf3PSsyX0cISjFfYQg2
 * We can make the bigger tables, like the mapping tables, available on Github or publish the Google Drive files online. We will need to create simple documentation on the tables. 
 
 ## Output review (15)?
-(https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250910-Aquaculture-nonAgg.rdf)
+https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250910-Aquaculture-nonAgg.rdf
 * We did not have time for output review, but Cypress re-ran the aquaculture file with the updated code. 
 
 ## Wrap-Up (5)
