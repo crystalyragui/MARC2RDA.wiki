@@ -49,8 +49,7 @@ The document is [here](https://docs.google.com/document/d/1Jodf3PSsyX0cISjFfYQg2
 ## Progress check on deliverables (15)
 * For LC records, we probably aren't getting more from OCLC, so we'll have to work with what Deborah already has and download a few
   other files one-by-one:
-  * Ebe brought up questions about the legality of taking records from WorldCat, even if you are the creating institution. Should we 
-    remove details that make them WorldCat records? What if the only record for a material exists in WorldCat, will it need to be 
+  * Ebe brought up questions about the legality of taking records from WorldCat, even if you are the creating institution. What if the only record for a material exists in WorldCat, will it need to be 
     re-cataloged?
   * Deborah suggested focusing on cleaning up the records we already have, because they are currently choking the transform. 
 * Crystal has outlined write-up and will begin writing when she's done with spreadsheets.
