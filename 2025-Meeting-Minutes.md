@@ -3,7 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Ebe, Dee, Deborah, Adam, Junghae, Sarah**<br>
 **Absent: Cypress, Tynan, Laura**<br>
-**Time: Ebe **<br>
+**Time: Ebe**<br>
 **Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
