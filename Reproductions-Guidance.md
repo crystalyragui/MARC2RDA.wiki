@@ -40,9 +40,11 @@ Only a, b, c, o, or r are specified (valid) in PCC instructions for this byte fo
 
 For 245, the instruction will be:
 
-- ... apply mapping/transformation to both OriginalM and ReproM."  //this is because both Manifestations need to have a title //
+- ... apply mapping/transformation to both OriginalM and ReproM."  
 
-For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only"  and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describe the reproduction in 300, but other instructions do not.
+This is because both manifestations need to have a title, which is not supplied in tag 533 and is thus assumed to be the same for original and reproduction.
+
+For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only" and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describe the reproduction in 300, but Facsimiles and Reproductions instructions say to describe the original with regard to extent, etc. (retaining existing 300 field from a cloned PCC record for the original if available).
 
 Upon examination, there did not seem to be no value in trying to apply conditional mapping to the 8xx fields.  From experience with MARC records, these may reflect both reproduction series and/or series within which the original was published.    
 
