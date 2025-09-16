@@ -46,7 +46,8 @@ This is because both manifestations need to have a title, which is not supplied 
 
 For tag 300, the Condition column needs to say "Check for Reproduction Condition 2 only" and the transform instruction would be "If a Reproduction condition is present, apply mapping/transformation to OriginalM, not ReproM". This is because Provider Neutral instructions say to describe the reproduction in 300, but Facsimiles and Reproductions instructions say to describe the original with regard to extent, etc. (retaining existing 300 field from a cloned PCC record for the original if available).
 
-Upon examination, there did not seem to be no value in trying to apply conditional mapping to the 8xx fields.  From experience with MARC records, these may reflect both reproduction series and/or series within which the original was published.    
+8XX fields:  Upon examination, there seemed to be no value in trying to apply conditional mapping to the 8xx fields. From experience with MARC records, these may reflect both reproduction series and/or series within which the original was published.  We are mapping them to the reproduction manifestation only. 
+    
 
 # Strategic Planning
 * See [Google Doc](https://docs.google.com/document/d/1OX1v6jOzSLXOSpYUhNd_XYBZQK_zIw428V12e_iQfVg/edit?usp=sharing)
