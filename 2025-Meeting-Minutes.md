@@ -1,31 +1,75 @@
 # September 17, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Cypress, Adam, Deborah, Crystal, Laura, Ebe, Dee, Junghae, Jian**<br>
+**Absent: Tynan**<br>
+**Time: Ebe**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Cypress is making a lot of progress with the transform: the final tasks are working on content and carrier type, which we are very close on. After we finish this, there will only be review. 
+* Gordon looked at the conversion tool and output, he was happy with them. 
 
 ## Phase I Wrap-Up (20)
 * Is everyone on track to finish their stuff by September 30?
+  * Finished tables and deliverables should be put into 'deliverables' in 'non-mapping materials' in Google Drive.
 * Crystal started on GitHub folder for deliverables--is arrangement what we want?
 * Has all the input test data gotten over to Deborah and Richard?
+  * Deborah is still waiting on the records from the National Library of Greece, it may be a day or two.
+  * Deborah and Richard are still in the process of running the data with the new aggregrate pulls. It's still choking, so they are focused on
+    debugging. 
 * Publicity plan needs fleshing out
+  * We need a press release
+  * We need an organized list of places to contact at the end of Phase I (Alert List)
+    * Laura suggested we have different types of communication with different organizations (personal letters vs. general announcements)
+    * Crystal suggested that the only two groups that should get different, more individualized messages are PCC and RSC. Everyone else needs
+      the same broad information.
+    * Everyone should look at the Alert List and add to it.
+    * Crystal, Cypress, and Ebe will put together a brief press release, others can help. 
 
 ## Phase II Planning (20)
 * Moving GitHub Repository
     * IRIs will hopefully dereference to the new repository. Should we move it now?
+      * Cypress advises that it might be worth doing and she knows how to change the URL-but it may be difficult. Will we fork this 
+        repository, or create a new one then manually move things?
+      * Crystal wants to fork the old repository. In this case, we will have to be careful to commit changes to the new repository and not the
+        old one.
+      * We will have to update links and makes sure they dereference to the new repository-including links in the wiki. 
+      * We'll decide at the transform meeting tomorrow when this transition will happen so that coders know when to stop pushing changes to 
+        the old repository.
 * Recruiting more coders
-    * More sophisticated deduplication along with coding for aggregates and diachronic works will require more coders who come in with XSL skills ideally
+    * More sophisticated deduplication along with coding for aggregates and diachronic works will require more coders who come in with XSL
+      skills ideally
+    * Deborah also suggested that it would be good to recruit more people who have expertise in linked data and repositories.
 * Timeline
    * Cypress and Crystal have less time than before to work on the project. Two years seems unrealistic unless we can recruit more help. What do we want to accomplish, and what is a good timeframe?
+     * Crystal suggests that until we ascertain our goals for Phase II, we just set the timeline as October 2025 forward. 
+     * We need to assess how many people we have and what they can do during Phase II. 
+     * Deborah suggests that instead of hard deadlines for deliverables, we move towards rolling deadlines where we focus on one thing at a 
+       time for releases.
+     * We will have versioning of our releases. 
+     * Cypress suggested that we make it clear in the press release that we want feedback on the release. We have an issue template in Github
+       that we would like users to put feedback into-this hopefully will minimize overhead and repetitive feedback.
 
 ## Output review (30)
 https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250910-Aquaculture-nonAgg.rdf
+* Duplicates access points based on source. 
+  * Adam wonders if we can use Wikidata or Worldcat entities to deduplicate these cases.
+  * Deborah says we could do this manually, but not automatically. 
+  * Crystal suggested that we have something like Wikidata's mix and match and crowd source identifiers and deduplication.
+  * This may require more sophisticated coding.
+* "Salvatore, R. A., 1959- Hunter's Blade's trilogy ;"
+  * Adam pointed out that the punctuation is incorrect here and it looks like an aggregate.
+  * Cypress suggested that this is a related work. 
+  * This is an 800 field with a punctuation issue that we will have to look at later. 
+  * This issue with punctuation is from the publication statement and appears repeatedly in the output and will need to be debugged in Phase
+    II.
+  * Cypress: do we want to remove all punctuation if it doesn't match the abbreviation list for access points? This is something we could work
+    on now.
+  * Laura: added to the Issues deferred to Phase 2 list: Errant semicolons and other punctuation in access points for manifestation, etc. see 
+    recording of meeting 9/17/25. 
 
 ## Wrap-Up (5)
 ### Action Items
