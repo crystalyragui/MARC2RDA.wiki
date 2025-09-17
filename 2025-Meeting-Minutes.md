@@ -1,6 +1,41 @@
 # September 10, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+
+## Phase I Wrap-Up (20)
+* Is everyone on track to finish their stuff by September 30?
+* Crystal started on GitHub folder for deliverables--is arrangement what we want?
+* Has all the input test data gotten over to Deborah and Richard?
+* Publicity plan needs fleshing out
+
+## Phase II Planning (20)
+* Moving GitHub Repository
+    * IRIs will hopefully dereference to the new repository. Should we move it now?
+* Recruiting more coders
+    * More sophisticated deduplication along with coding for aggregates and diachronic works will require more coders who come in with XSL skills ideally
+* Timeline
+   * Cypress and Crystal have less time than before to work on the project. Two years seems unrealistic unless we can recruit more help. What do we want to accomplish, and what is a good timeframe?
+
+## Output review (30)
+https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformationCode/outputDataForReview/20250910-Aquaculture-nonAgg.rdf
+
+## Wrap-Up (5)
+### Action Items
+* Crystal will update the Zoom information in Outlook invites for work parties and also email everyone the information.
+* We will work on output review next week.
+### Backburner
+
+# September 10, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Ebe, Dee, Deborah, Adam, Junghae, Sarah**<br>
 **Absent: Cypress, Tynan, Laura**<br>
 **Time: Ebe**<br>
