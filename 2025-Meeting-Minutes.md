@@ -18,8 +18,8 @@
 * Crystal started on GitHub folder for deliverables--is arrangement what we want?
 * Has all the input test data gotten over to Deborah and Richard?
   * Deborah is still waiting on the records from the National Library of Greece, it may be a day or two.
-  * Deborah and Richard are still in the process of running the data with the new aggregrate pulls. It's still choking, so they are focused on
-    debugging. 
+  * Deborah and Richard are still in the process of loading the transformed data with the new aggregate pulls to the marc2rda repository. It's still choking, so they are focused on
+    reporting the bugs and trying again. 
 * Publicity plan needs fleshing out
   * We need a press release
   * We need an organized list of places to contact at the end of Phase I (Alert List)
@@ -47,7 +47,7 @@
    * Cypress and Crystal have less time than before to work on the project. Two years seems unrealistic unless we can recruit more help. What do we want to accomplish, and what is a good timeframe?
      * Crystal suggests that until we ascertain our goals for Phase II, we just set the timeline as October 2025 forward. 
      * We need to assess how many people we have and what they can do during Phase II. 
-     * Deborah suggests that instead of hard deadlines for deliverables, we move towards rolling deadlines where we focus on one thing at a 
+     * Deborah suggests that instead of hard deadlines for deliverables, we move towards rolling roll-outs where we focus on one thing at a 
        time for releases.
      * We will have versioning of our releases. 
      * Cypress suggested that we make it clear in the press release that we want feedback on the release. We have an issue template in Github
@@ -64,9 +64,9 @@ https://github.com/uwlib-cams/MARC2RDA/blob/main/Working%20Documents/transformat
   * Adam pointed out that the punctuation is incorrect here and it looks like an aggregate.
   * Cypress suggested that this is a related work. 
   * This is an 800 field with a punctuation issue that we will have to look at later. 
-  * This issue with punctuation is from the publication statement and appears repeatedly in the output and will need to be debugged in Phase
+  * Another AAP had an issue with punctuation this time from the publication statement and this happens repeatedly in the output and will need to be debugged in Phase
     II.
-  * Cypress: do we want to remove all punctuation if it doesn't match the abbreviation list for access points? This is something we could work
+  * Cypress: do we want to remove all ending punctuation if it doesn't match the abbreviation list for access points? This is something we could work
     on now.
   * Laura: added to the Issues deferred to Phase 2 list: Errant semicolons and other punctuation in access points for manifestation, etc. see 
     recording of meeting 9/17/25. 
@@ -99,7 +99,7 @@ The document is [here](https://docs.google.com/document/d/1Jodf3PSsyX0cISjFfYQg2
 * Decision (we took a poll to determine approval): We unanimously approved this proposal 
 
 ## Web App Transformation Demonstration (Deborah) (15)
-* We now have a simple web app, hosted by UW, which allows users to upload a MARC XML file and then runs the transformation. 
+* We now have a simple web app, which allows users to upload a MARC XML file and then runs the transformation. 
   * It's important that the user uploads a MARC XML file and not just a MARC file, those don't work with the web app at this point.
 * This web app will allow users to access the transformation online without having to download any special software or learn how to run the transformation themselves. 
 * We want to include this web app in our deliverables with Phase I, but there are a few modifications:
