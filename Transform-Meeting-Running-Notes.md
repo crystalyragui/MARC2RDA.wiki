@@ -24,6 +24,8 @@
 * What is a GitHub release, how do we do it, how do we update code for bugs afterwards?
 * Versioning
 
+## Electronic resources
+
 # 2025-09-04
 **Present:**<br>
 **Absent: Tynan**<br>
