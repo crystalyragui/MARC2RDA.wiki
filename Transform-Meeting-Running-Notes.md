@@ -4,6 +4,12 @@
 **Notes:**<br>
 
 ## Check-ins
+* Cypress - CMC, bugs, aggregates
+* Deborah - CMC, aggregates, still working on electronic qualifiers
+* Richard - using transform to process files (has done NLNZ file in 100,000 records each), reporting bugs
+* Sarah - code cleanup, bugs
+* Tynan - will be jumping back into things, working on bugs, heading into Wikibase stuff
+* Crystal - met with Dee about DFW
 
 ## Final output and presentation of data
 * Before we start
@@ -11,15 +17,34 @@
    * Remove errant punctuation from access points
 * Who is doing what? 
    * Selecting files
+       * we have UW, NLNZ files. Waiting on NLG file (small). 
+       * have not determined how many LC files to run through (will do random record pull)
+       * For Wikibase - combine and then randomize - easy for Deborah to do
+           * across time periods
+           * half book/half non-book?
+           * maybe try to filter using MARCedit - schedule something to talk about it
    * Running the transform
+      * mtoro (marc to rda online)
+      * takes up to 20 MB of MARC data !!
+      * need to talk about making it available/providing info about it
    * Serializing for de-duplication (does RIMMF de-duplicated as it is loaded in?)
+      * Is Richard serializing using serialize.py?
    * Deciding/dividing files for Dryad
+      * Need to figure out how MARC size translates to RDF/XML size 
+      * Tell people files need to be downloaded together - split for file size limitations
    * Uploading to Dryad
+      * Crystal will do this with ORCID account
    * Setting up Wikibase Cloud
-   * Upolading to Wikibase Cloud
+      * Tynan will keep us updated
+   * Uploading to Wikibase Cloud
+      * Tynan will 1000 record output in RDF
 
 ## GitHub Repo and Pages
 * When do we move things?
+   * Sunday night
+   * email from Crystal Monday morning
+   * download/clone and use new repository
+   * Cypress will email Matt about this
 * Can we create the HTML page for the transform functions before this gets moved, or should we wait until after?
 * What is a GitHub release, how do we do it, how do we update code for bugs afterwards?
 * Versioning
