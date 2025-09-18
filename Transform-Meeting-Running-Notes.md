@@ -1,4 +1,4 @@
-#2025-09-18
+# 2025-09-18
 **Present:**<br>
 **Absent: Tynan**<br>
 **Notes:**<br>
