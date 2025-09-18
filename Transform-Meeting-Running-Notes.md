@@ -1,3 +1,29 @@
+#2025-09-18
+**Present:**<br>
+**Absent: Tynan**<br>
+**Notes:**<br>
+
+## Check-ins
+
+## Final output and presentation of data
+* Before we start
+   * Finish Electronic CMC filtering
+   * Remove errant punctuation from access points
+* Who is doing what? 
+   * Selecting files
+   * Running the transform
+   * Serializing for de-duplication (does RIMMF de-duplicated as it is loaded in?)
+   * Deciding/dividing files for Dryad
+   * Uploading to Dryad
+   * Setting up Wikibase Cloud
+   * Upolading to Wikibase Cloud
+
+## GitHub Repo and Pages
+* When do we move things?
+* Can we create the HTML page for the transform functions before this gets moved, or should we wait until after?
+* What is a GitHub release, how do we do it, how do we update code for bugs afterwards?
+* Versioning
+
 # 2025-09-04
 **Present:**<br>
 **Absent: Tynan**<br>
