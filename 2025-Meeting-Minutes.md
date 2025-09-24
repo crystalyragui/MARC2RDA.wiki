@@ -12,6 +12,10 @@
 
 ## Record validation - Cypress (30)
 
+## Deliverables check-in (15)
+
+## Output review (30)
+
 ## Wrap-up (5)
 ## Action items
 ## Backburner
