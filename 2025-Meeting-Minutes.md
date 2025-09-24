@@ -13,21 +13,19 @@
 
 ## Record validation - Cypress (30)
 
-## Deliverables check-in (15)
+## Deliverables check-in (25)
 * Crystal is almost through the spreadsheet cleanup and is drafting the write-up
 * Laura generated a draft of the press release for Ebe and Cypress to start from
 * Sofia sent $0/$1 write-up
 * Anyone need assistance with their deliverables?
 
-## Draft report on record processing test - Deborah (15)
+## Draft report on record processing test - Deborah (20)
 * Contributed files
 * Processing steps
 * Statistics
 * Phase I vs Phase II counts and percentages
 * Records loaded 
 * See records in the MARC2RDA triplestore
-
-## Output review (15)
 
 ## Wrap-up (5)
 ## Action items
