@@ -9,12 +9,25 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
+* Crystal moved this repository, everything should have come over ok. If you notice something out of place, please move it or alert Crystal to do it
 
 ## Record validation - Cypress (30)
 
 ## Deliverables check-in (15)
+* Crystal is almost through the spreadsheet cleanup and is drafting the write-up
+* Laura generated a draft of the press release for Ebe and Cypress to start from
+* Sofia sent $0/$1 write-up
+* Anyone need assistance with their deliverables?
 
-## Output review (30)
+## Draft report on record processing test - Deborah (15)
+* Contributed files
+* Processing steps
+* Statistics
+* Phase I vs Phase II counts and percentages
+* Records loaded 
+* See records in the MARC2RDA triplestore
+
+## Output review (15)
 
 ## Wrap-up (5)
 ## Action items
