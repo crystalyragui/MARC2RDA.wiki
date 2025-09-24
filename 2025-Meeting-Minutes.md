@@ -1,23 +1,58 @@
 # September 24, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Adam, Deborah, Crystal, Laura, Ebe, Dee, Junghae, Jian, Sarah, Tynan **<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Tynan**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
 * Crystal moved this repository, everything should have come over ok. If you notice something out of place, please move it or alert Crystal to do it
+* Deborah: out of action for 2 weeks after 10/2, able to answer questions, but not able to do much until mid-October
+* Perhaps in October we won’t meet as much or not at all to get ourselves reorganized 
 
 ## Record validation - Cypress (30)
+* Trying to prevent transform from breaking with invalid Marc
+* We can test what happens by adding duplicate subfields to datafields and running them through and then writing code to address the errors
+* Quick validation: multiple 245, multiple 2xx, look for repeated subfields
+* We recommend that people validate their Marc before running their records through
+* What validation do we want to include?
+   * Checking whether important subfields are duplicated
+   * Ideal: Marc xml schema
+   * Cypress can create an xsl message that reports a few validity checks
+   * For example, can indicate why a record wasn’t transformed, e.g. multiple 245 $a
+   * Deborah: would like a running total of how many records were successfully processed and how many rejected
+   * $5 we could likely account for repetition, easier to fix than $6
+   * Cypress will provide a list of validation errors that we need to filter out
+* Ebe: is it worth considering creating a pre-processing script that we include with the validation? 
+   * Marc xml has a validation schema that is possible to run
+   * Also possible to do it with Marc Report
 
 ## Deliverables check-in (25)
 * Crystal is almost through the spreadsheet cleanup and is drafting the write-up
 * Laura generated a draft of the press release for Ebe and Cypress to start from
+   * Laura created a draft using Perplexity
+   * Cypress plans to look over the draft before it goes out
+   * Crystal has created an issue to track the creation of the press release
+   * Laura: our group needs some kind of a name so that we can define who created this project and who is making this announcement 
+   * Crystal will look over the draft from perplexity and then send it to Ebe and Cypress afterword 
+   * Cypress: our name could be MARC2RDA (that is the website) we can clarify later that it is specifically for MARC21
 * Sofia sent $0/$1 write-up
 * Anyone need assistance with their deliverables?
+* When we publish a page from github, we can specify to have the landing page url be [marc2rds.info](http://marc2rds.info/)
+* Decisions index
+* $2, $6, $5, $3
+   * Cypress will put together a short summary of how to approach $2 and $6 (Crystal knows $5 and $3)
+   * Put these in the write-up
+* Crystal will reach out to LC about the use of their records
+* Feedback for RSC and PCC don’t need to be done by September 30th
+* Alert list: 
+   * We need to fill in email addresses on the alert list for disseminating the release 
+   * We have to decide between cross-posting versus potentially missing some interested parties
+   * Many people are in all of the ALA-core groups
+   * We aren’t going to worry about cross-posting (perhaps an apology at the top of the email)
 
 ## Draft report on record processing test - Deborah (20)
 * Contributed files
@@ -26,6 +61,18 @@
 * Phase I vs Phase II counts and percentages
 * Records loaded 
 * See records in the MARC2RDA triplestore
+* Tynan: add statistics to the transform to count the aggregate types
+* For WikiBase, use the combined file to pull 1000 records from it 
+   * We are unlikely to get a good mix of text and non-text, RDA and non-RDA
+* Have pulled approx 600,000 - 1,000,000 records for loading to the triplestore
+* Laura is interested in having a database-space measure, e.g. how many bites per triple etc.
+* Triplestore
+   * Is there a way to allow people to query but not make changes? 
+   * Deborah is looking into this
+   * People can create their own SPARQL queries 
+   * What is the upper limit to data that goes into this? 
+   * Cypress has an IRI question that we will discuss tomorrow at the transform meeting 
+* We will put Deborah’s report into the writeup so that we can know what went into creating the dataset when creating SPARQL queries
 
 ## Wrap-up (5)
 ## Action items
