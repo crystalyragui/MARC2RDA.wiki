@@ -1,3 +1,14 @@
+# 2025-09-25
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## marc2rda.info
+* Redirect
+* Transform function page
+
+## Wikibase cloud
+
 # 2025-09-18
 **Present:**<br>
 **Absent:**<br>
