@@ -14,9 +14,14 @@
 * Redirect
 * Transform function page
 
+* Cypress email instructions on BASE to Deborah
+* add BASE instructions to running transform
+
 ## Aggregates
+* Tynan will look at 7XX added pattern issues
 
 ## Wikibase cloud
+* Cypress and Tynan will meet post phase I to look at code
 
 # 2025-09-18
 **Present:**<br>
