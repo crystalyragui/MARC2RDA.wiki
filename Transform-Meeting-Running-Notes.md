@@ -3,6 +3,13 @@
 **Absent:**<br>
 **Notes:**<br>
 
+## Check ins
+* Cypress - CMC, validation, 3XX and 5XX duplicate subfields
+* Deborah - splitting augmentation aggregates, CMC, prepping records for transformation and loading to triplestore
+* Sarah - fixing bugs, code cleanup
+* Matt - fixing bugs, 2XX code cleanup
+* Tynan - Wikibase cloud, has got RDA properties uploaded, will push records soon, aggregates
+
 ## marc2rda.info
 * Redirect
 * Transform function page
