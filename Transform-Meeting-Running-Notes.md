@@ -7,6 +7,8 @@
 * Redirect
 * Transform function page
 
+## Aggregates
+
 ## Wikibase cloud
 
 # 2025-09-18
