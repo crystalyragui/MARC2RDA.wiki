@@ -19,13 +19,13 @@ MARC21 Bibliographic library data is siloed, with variations across communities 
 ## Contributing
 [Instructions folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)<br>
 [Working documents folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents)<br>
-We are currently holding 90-minute working meetings via Zoom every week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
+We are currently holding 90-minute working meetings via Zoom every week. Email crystalyragui@gmail.com for Zoom link and calendar invite.<br>
 ### Communication
 Please post and discuss issues [here.](https://github.com/crystalyragui/MARC2RDA/issues)<br>
 [Create a new issue](https://github.com/crystalyragui/MARC2RDA/issues/new)<br>
 General questions, announcements, and discussion that doesn't center around an issue goes [here.](https://github.com/crystalyragui/MARC2RDA/discussions)<br>
-[Project Management Board](https://github.com/orgs/uwlib-cams/projects/12/views/1?filterQuery=milestone%3A%22Phase+I+%28BSR%29%22)<br>
-[Decisions Index](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index)<br>
+[Project Management Board](https://github.com/users/crystalyragui/projects/2)<br>
+[Decisions Index (June 2021-September 2025)](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index)<br>
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
