@@ -1,44 +1,36 @@
 # MARC21 Bibliographic to LRM/RDA/RDF Mapping and Transformation Project
 July 2021-TBD
 ## About
-This is a project of the Metadata and Cataloging Initiatives Unit of the Cataloging and Metadata Services Department at the University of Washington Libraries initiated in 2021 to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
+This is an independent, volunteer-based project initiated in 2021 at the University of Washington Libraries' Cataloging and Metadata Services Department to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
 ### Problem Statement
-Traditional library data is siloed, with variations across communities of practice and uncontrolled text strings, that limits its connection to and reuse by external online resources and groups. This combined with the use of differing, non-interoperable ontologies and incompatibility with the Library Reference Model (LRM), an internationally recognized framework for library descriptive metadata, further compounds the challenges.
+MARC21 Bibliographic library data is siloed, with variations across communities of practice and uncontrolled text strings that limit its connection to and reuse by external online resources and groups. Emerging library linked data uses differing ontologies with conceptual models not interoperable with the IFLA Library Reference Model (LRM), an internationally recognized framework for library descriptive metadata. 
 ### Goals
 * Primary:
-  * Create an open source, robust mapping between MARC21 Bibliographic and LRM/RDA/RDF
+  * Create an open source, robust mapping between MARC21 Bibliographic and LRM/RDA/RDF, an ontology which is interoperable with the IFLA LRM and reflects RDA descriptive practices by catalogers around the world
   * Move from record-based cataloging to entity-based cataloging by identifying, relating, and describing appropriate RDA entities from legacy MARC21 bibliographic records
   * Create a corresponding open-source transformation tool using XSLT
   * Create a large sample dataset of transformed legacy MARC21 which is openly accessible for testing
 * Secondary:
   * Provide feedback to the RSC on the documentation available through the Official RDA Toolkit and RDA Registry
-  * Provide feedback to the PCC
-  * Maintain mapping and transformation tool as both standards evolve
+  * Provide feedback to the PCC on its approaches to Official RDA and linked bibliographic data
+  * Maintain mapping and transformation tools as both standards evolve
   * Maintain clear documentation to facilitate wide adoption of LRM/RDA/RDF
-### Impact
-* Produce a large pool of RDA/RDF entity descriptions based on legacy MARC21 data
-* Demonstrate the feasibility for libraries of adopting the RDA in RDF data model for cataloging that best supports the full RDA standard, and planning to convert legacy MARC records
-* Proof of concept towards the sustainability of open collaborative linked data tools and systems for libraries
-* Demonstrate thought leadership within the library linked data community
-* Community adoption of LRM/RDA/RDF resulting in increased interoperability of data
-* Improvements to RSC's Official RDA Toolkit and RDA Registry, and PCC documentation
 
 ## Contributing
-[Instructions folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Instructions)<br>
-[Working documents folder](https://github.com/uwlib-cams/MARC2RDA/tree/main/Working%20Documents)<br>
+[Instructions folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)<br>
+[Working documents folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents)<br>
 We are currently holding 90-minute working meetings via Zoom every week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
 ### Communication
-Please post and discuss issues [here.](https://github.com/uwlib-cams/MARC2RDA/issues)<br>
-[Create a new issue](https://github.com/uwlib-cams/MARC2RDA/issues/new)<br>
-General questions, announcements, and discussion that doesn't center around an issue goes [here.](https://github.com/uwlib-cams/MARC2RDA/discussions)<br>
+Please post and discuss issues [here.](https://github.com/crystalyragui/MARC2RDA/issues)<br>
+[Create a new issue](https://github.com/crystalyragui/MARC2RDA/issues/new)<br>
+General questions, announcements, and discussion that doesn't center around an issue goes [here.](https://github.com/crystalyragui/MARC2RDA/discussions)<br>
 [Project Management Board](https://github.com/orgs/uwlib-cams/projects/12/views/1?filterQuery=milestone%3A%22Phase+I+%28BSR%29%22)<br>
-[Decisions Index](https://github.com/uwlib-cams/MARC2RDA/wiki/Decisions-Index)<br>
-[Internal UW folder for outreach efforts](https://teams.microsoft.com/_#/school/files/MARC%20to%20RDA?threadId=19%3Ac8c0da51181f4dc38bbdcba7e0b518de%40thread.tacv2&ctx=channel&context=outreach&rootfolder=%252Fsites%252Fog_library_cams%252FShared%2520Documents%252FMARC%2520to%2520RDA%252FAdmin%252Foutreach)
+[Decisions Index](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index)<br>
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
 [RDA Registry RDA to MARC21 Mapping](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)<br>
-[TMQ/RIMMF Mapping](https://github.com/uwlib-cams/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
+[TMQ/RIMMF Mapping](https://github.com/crystalyragui/MARC2RDA/tree/main/TMQ_RIMMF_MAPS)<br>
 [RDA Registry Alignment between soft-deprecated and recommended properties](http://www.rdaregistry.info/Aligns/alignSoft2Rec.html)<br>
 [Original RDA Toolkit](https://original.rdatoolkit.org/)<br>
 [Official RDA Toolkit](https://access.rdatoolkit.org/)<br>
