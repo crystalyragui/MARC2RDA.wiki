@@ -21,30 +21,30 @@ A check will need to be made on whether obsolete fields/subfields/character posi
 **I.B.3.a.** $8 will not be mapped until a use case is provided.
 
 ### I.B.4. 008 "Fixed Length Data Elements" Character Positions
-**I.B.4.a.** 008/05 "Date entered on file"
-**I.B.4.b.** 008/38 "Modified record"
-**I.B.4.c.** 008/39 "Cataloging source"
-**I.B.4.d.** 008/32 BOOKS "Main entry in body of entry" [OBSOLETE]
-**I.B.4.e.** 008/18 COMPUTER FILES "Frequency" [OBSOLETE]
-**I.B.4.f.** 008/19 COMPUTER FILES "Regularity" [OBSOLETE]
-**I.B.4.g.** 008/27 COMPUTER FILES "Type of machine" [OBSOLETE]
-**I.B.4.h.** 008/20 CONTINUING RESOURCES "ISSN center" [OBSOLETE]
-**I.B.4.i.** 008/30 CONTINUING RESOURCES "Title page availability" [OBSOLETE]
-**I.B.4.j.** 008/31 CONTINUING RESOURCES "Index availability" [OBSOLETE]
-**I.B.4.k.** 008/32 CONTINUING RESOURCES "Cumulative index availability" [OBSOLETE]
-**I.B.4.l.** 008/34 CONTINUING RESOURCES "Entry convention"
-**I.B.4.m.** 008/26-27 MAPS "Publisher code" [OBSOLETE]
-**I.B.4.n.** 008/32 MAPS "Citation indicator" [OBSOLETE]
-**I.B.4.o.** 008/30 MIXED MATERIALS "Case file indicator" [OBSOLETE]
-**I.B.4.p.** 008/32 MIXED MATERIALS "Processing status code" [OBSOLETE]
-**I.B.4.q.** 008/33 MIXED MATERIALS "Collection status code" [OBSOLETE]
-**I.B.4.r.** 008/34 MIXED MATERIALS "Level of collection control code" [OBSOLETE]
-**I.B.4.s.** 008/32 MUSIC|VISUAL MATERIALS "Main entry in body of entry" [OBSOLETE]
-**I.B.4.t.** 008/21 VISUAL MATERIALS "In LC Collection" [OBSOLETE]
-**I.B.4.u.** 008/23-27 VISUAL MATERIALS "Accompanying matter" [OBSOLETE]
+**I.B.4.a.** 008/05 "Date entered on file"<br>
+**I.B.4.b.** 008/38 "Modified record"<br>
+**I.B.4.c.** 008/39 "Cataloging source"<br>
+**I.B.4.d.** 008/32 BOOKS "Main entry in body of entry" [OBSOLETE]<br>
+**I.B.4.e.** 008/18 COMPUTER FILES "Frequency" [OBSOLETE]<br>
+**I.B.4.f.** 008/19 COMPUTER FILES "Regularity" [OBSOLETE]<br>
+**I.B.4.g.** 008/27 COMPUTER FILES "Type of machine" [OBSOLETE]<br>
+**I.B.4.h.** 008/20 CONTINUING RESOURCES "ISSN center" [OBSOLETE]<br>
+**I.B.4.i.** 008/30 CONTINUING RESOURCES "Title page availability" [OBSOLETE]<br>
+**I.B.4.j.** 008/31 CONTINUING RESOURCES "Index availability" [OBSOLETE]<br>
+**I.B.4.k.** 008/32 CONTINUING RESOURCES "Cumulative index availability" [OBSOLETE]<br>
+**I.B.4.l.** 008/34 CONTINUING RESOURCES "Entry convention"<br>
+**I.B.4.m.** 008/26-27 MAPS "Publisher code" [OBSOLETE]<br>
+**I.B.4.n.** 008/32 MAPS "Citation indicator" [OBSOLETE]<br>
+**I.B.4.o.** 008/30 MIXED MATERIALS "Case file indicator" [OBSOLETE]<br>
+**I.B.4.p.** 008/32 MIXED MATERIALS "Processing status code" [OBSOLETE]<br>
+**I.B.4.q.** 008/33 MIXED MATERIALS "Collection status code" [OBSOLETE]<br>
+**I.B.4.r.** 008/34 MIXED MATERIALS "Level of collection control code" [OBSOLETE]<br>
+**I.B.4.s.** 008/32 MUSIC|VISUAL MATERIALS "Main entry in body of entry" [OBSOLETE]<br>
+**I.B.4.t.** 008/21 VISUAL MATERIALS "In LC Collection" [OBSOLETE]<br>
+**I.B.4.u.** 008/23-27 VISUAL MATERIALS "Accompanying matter" [OBSOLETE]<br>
 
 ### I.B.5. 245 subfields
-**I.B.5.a.** $d "Designation of section (SE)" [OBSOLETE]
+**I.B.5.a.** $d "Designation of section (SE)" [OBSOLETE]<br>
 **I.B.5.b.** $e "Name of part/section (SE)" [OBSOLETE]
 
 ### I.B.6. 871 "Variant corporate name" [OBSOLETE]
@@ -72,34 +72,34 @@ This is authenticating the MARC record as part of a workflow among specific agen
 These numbers only apply for Library of Congress internal acquisitions. Will not map unless there's clear utility beyond LoC internally.
 
 ### I.B.14. LDR Positions Not Mapped
-**I.B.14.a.** 00-04 Logical record length
-**I.B.14.b.** 00-05 Record status
-**I.B.14.c.** 00-08 Type of control
-**I.B.14.d.** 00-09 Character coding scheme
-**I.B.14.e.** 00-10 Indicator count
-**I.B.14.f.** 00-11 Subfield code count
-**I.B.14.g.** 12-16 Base address of data
-**I.B.14.h.** 17 Encoding level
-**I.B.14.i.** 18 Descriptive cataloging form
-**I.B.14.j.** 20 Length of the length-of-field portion
-**I.B.14.k.** 20-23 Entry map
-**I.B.14.l.** 21 Length of the starting-character-position portion
-**I.B.14.m.** 22 Length of the implementation-defined portion
+**I.B.14.a.** 00-04 Logical record length<br>
+**I.B.14.b.** 00-05 Record status<br>
+**I.B.14.c.** 00-08 Type of control<br>
+**I.B.14.d.** 00-09 Character coding scheme<br>
+**I.B.14.e.** 00-10 Indicator count<br>
+**I.B.14.f.** 00-11 Subfield code count<br>
+**I.B.14.g.** 12-16 Base address of data<br>
+**I.B.14.h.** 17 Encoding level<br>
+**I.B.14.i.** 18 Descriptive cataloging form<br>
+**I.B.14.j.** 20 Length of the length-of-field portion<br>
+**I.B.14.k.** 20-23 Entry map<br>
+**I.B.14.l.** 21 Length of the starting-character-position portion<br>
+**I.B.14.m.** 22 Length of the implementation-defined portion<br>
 **I.B.14.n.** 23 Undefined Entry map character position
 
 ### I.B.15 DIR Positions Not Mapped
-**I.B.15.a.** 00-02 Tag
-**I.B.15.b.** 03-06 Field length
+**I.B.15.a.** 00-02 Tag<br>
+**I.B.15.b.** 03-06 Field length<br>
 **I.B.15.c.** 07-11 Starting character position
 
 ### I.B.16 Values Not Mapped
 **I.B.16.a.** Values not considered useful:
-"Unknown"
-"Other"
-"Not applicable"
-"Not specified"
-"No attempt to code"
-"Not [*]"
+"Unknown"<br>
+"Other"<br>
+"Not applicable"<br>
+"Not specified"<br>
+"No attempt to code"<br>
+"Not [*]"<br>
 "None of the following"
 
 **I.B.16.b.** Obsolete values
@@ -125,11 +125,11 @@ When subfields are collated into one unstructured description, the subfields wil
 ### II.B.3.
 When a field or subfield is private, the field or subfield is reified as a metadata work with category of work "private"
 > e.g.
-ex:Item1 rdaio:P40164 ex:MetaWork1 [is item described with metadata by]
-ex:MetaWork1 rdf:type rdf:statement .
-ex:MetaWork1 rdf:subject ex:Item1
-ex:MetaWork1 rdf:predicate http://rdaregistry.info/Elements/i/P40026 [has custodial history of item]
-ex:MetaWork1 rdf:object "[contents of private field or subfield]" .
+ex:Item1 rdaio:P40164 ex:MetaWork1 [is item described with metadata by]<br>
+ex:MetaWork1 rdf:type rdf:statement .<br>
+ex:MetaWork1 rdf:subject ex:Item1<br>
+ex:MetaWork1 rdf:predicate http://rdaregistry.info/Elements/i/P40026 [has custodial history of item]<br>
+ex:MetaWork1 rdf:object "[contents of private field or subfield]" .<br>
 ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 [See issue for field 561 for discussion on decision](https://github.com/crystalyragui/MARC2RDA/issues/225)
@@ -139,8 +139,8 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 **II.C.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used.
 
 **II.C.1.b.** Prefer the following sources, in this order, for supplying outside IRIs:
-    **II.C.1.b.i.** [University of Washington 006-008](https://github.com/uwlib-cams/uwlswd_vocabs_marc_006_008) and [ 007](https://github.com/uwlib-cams/uwlswd_vocabs_marc_007)
-    **II.C.1.b.ii.** [Library of Congress](https://id.loc.gov/)
+    **II.C.1.b.i.** [University of Washington 006-008](https://github.com/uwlib-cams/uwlswd_vocabs_marc_006_008) and [ 007](https://github.com/uwlib-cams/uwlswd_vocabs_marc_007)<br>
+    **II.C.1.b.ii.** [Library of Congress](https://id.loc.gov/)<br>
     **II.C.1.b.iii.** [MARC21 Vocabularies from Metadata Management Associates, available via Open Metadata Registry](http://www.marc21rdf.info/)
 
 ### II.C.2. Properties
@@ -257,19 +257,19 @@ In Phase I, agents will be broken out from topical 6XX fields unless they are WE
 ### III.A.1 $0's and $1's for RDA Entities
 **III.A.1.a** A developed list of approved sources will be used for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) - “Approved” refers to [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list, which is used alongside [URIs in MARC](https://urldefense.com/v3/__https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC__;!!K-Hz7m0Vt54!mp419bC4XElozU53dru1CyfR8tB8vmhnMVAwgt6cPJxwm0e9MKB9wXYNSvteNfFg2V_-w_P4jRLRsg$) list.
 
-When $1 is approved: $1 value is used as the entity IRI
-When $1 is unapproved or not present: an IRI is minted for the entity
-When $1 is present: it is stringified as an identifier for the entity
-When $2 is present: a nomen is minted for the access point with the scheme of nomen from $2
-When $2 is approved: the access point is authorized (AAP)
-When $2 is unapproved: the access point is not authorized (AP)
+When $1 is approved: $1 value is used as the entity IRI<br>
+When $1 is unapproved or not present: an IRI is minted for the entity<br>
+When $1 is present: it is stringified as an identifier for the entity<br>
+When $2 is present: a nomen is minted for the access point with the scheme of nomen from $2<br>
+When $2 is approved: the access point is authorized (AAP)<br>
+When $2 is unapproved: the access point is not authorized (AP)<br>
 When $2 is not present: The access point is not authorized (AP) and is a string value with a datatype property
 
-**III.A.1.a.i.** No statements will be made about the IRI in subfield $1 except for adding an access point triple and any identifiers stringified from $0 or $1 values. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted,  statements will be made about the nomen that include the nomen string and the scheme/source of the nomen.
-**III.A.1.a.ii.** When the field contains multiple $1 values, the first approved value provided will be accepted.
-**III.A.1.a.iii.** In phase 1, the project will recognize and process $0 values as $1 values for RDA Entities only when they are FAST identifiers that can be transformed into RWO IRIs.
-**III.A.1.a.iv.** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity.
-**III.A.1.a.v.** How to mint the IRI
+**III.A.1.a.i.** No statements will be made about the IRI in subfield $1 except for adding an access point triple and any identifiers stringified from $0 or $1 values. If the source of the heading is given, the heading object will be a minted nomen; if not, the object will be a literal string. If a nomen is minted,  statements will be made about the nomen that include the nomen string and the scheme/source of the nomen.<br>
+**III.A.1.a.ii.** When the field contains multiple $1 values, the first approved value provided will be accepted.<br>
+**III.A.1.a.iii.** In phase 1, the project will recognize and process $0 values as $1 values for RDA Entities only when they are FAST identifiers that can be transformed into RWO IRIs.<br>
+**III.A.1.a.iv.** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity.<br>
+**III.A.1.a.v.** How to mint the IRI<br>
 
 Nomens always use opaque IRIs, i.e. are randomly generated.
 If an approved source is present, the IRI uses the source and access point to mint the IRI for the entity.
@@ -277,7 +277,7 @@ If there is not an approved source, the IRI also uses the source and access poin
 Related works, expressions, and agents should always use the source and access point to mint the IRI for the entity.
 
 **III.A.2** $0's and $1's for 3XX fields
-**III.A.2.a** An external IRI in a subfield $0 or $1 from a 3XX field will be recorded as the object of a triple of an attribute property.
+**III.A.2.a** An external IRI in a subfield $0 or $1 from a 3XX field will be recorded as the object of a triple of an attribute property.<br>
 **III.A.2.a.i.** The project will recognize and use subfield $0 values as IRIs when they contain 'http'.
 
 [See discussion for more details](https://github.com/crystalyragui/MARC2RDA/discussions/456)
@@ -319,13 +319,13 @@ OCLC #910728126
 
 655 7History. ǂ2 fast ǂ0 (OCoLC)fst01411628
 
-**III.B.4.** $6 and Minting of new Nomen Entities for literal field values
+**III.B.4.** $6 and Minting of new Nomen Entities for literal field values<br>
 **III.B.4.a.** Nomens will be minted where the property range for a regular/880 field maps to either an RDA Entity with a secondary property with a range of Nomen, or when the mapped property's range is simply a Nomen. Where a property lacks a range, literal values only will be created. Triples with literal values will not be reified in order to retain equivalence relationships between string values not associated with a Nomen.
 
 **III.B.4.b.** Where a Nomen is minted, the MARC 880 and regular field linked by $6 are mapped this way:
 
->[WEMIEntity1] [propertyWRangeNomen1] [Nomen1]
-[Nomen1] [hasNomenString](rdand:P80068) ["literal value of regular field"]
+>[WEMIEntity1] [propertyWRangeNomen1] [Nomen1]<br>
+[Nomen1] [hasNomenString](rdand:P80068) ["literal value of regular field"]<br>
 [Nomen1] [isEquivalentTo](rdand:P80113) ["literal value of 880"]
 
 **III.B.4.c.** Where a Nomen is not minted, the MARC 880 and regular field linked by $6 are mapped this way:
@@ -336,16 +336,16 @@ OCLC #910728126
 See [2022-10-05 meeting notes for more notes on this decision](https://github.com/crystalyragui/MARC2RDA/wiki/2022-Meeting-Minutes#6-documentation-review-discussion-approval-30-minutes).
 
 ### III.C. $5
-**III.C.1.** Preliminary processing for cultural heritage organizations and their collections
-**III.C.1.a.** Take information from id.loc's Code List for Cultural Heritage Organizations
-**III.C.1.b.** Mint corporate body IRI for each nomen
-**III.C.1.c.** Mint one collection work IRI for each organization using boilerplate for appellations based on institution label in code list and identifiers based on codes
-**III.C.1.d.** Mint one collection manifestation for each collection work using similar boilerplate, including identifiers based on codes
+**III.C.1.** Preliminary processing for cultural heritage organizations and their collections<br>
+**III.C.1.a.** Take information from id.loc's Code List for Cultural Heritage Organizations<br>
+**III.C.1.b.** Mint corporate body IRI for each nomen<br>
+**III.C.1.c.** Mint one collection work IRI for each organization using boilerplate for appellations based on institution label in code list and identifiers based on codes<br>
+**III.C.1.d.** Mint one collection manifestation for each collection work using similar boilerplate, including identifiers based on codes<br>
 **III.C.1.e.** Publish somewhere for re-use. No decision on location has been made.
 
-**III.C.2.** When $5 indicates that a statement applies to an item entity
-**III.C.2.a.** Mint one item entity/IRI for each occurrence of $5
-**III.C.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5
+**III.C.2.** When $5 indicates that a statement applies to an item entity<br>
+**III.C.2.a.** Mint one item entity/IRI for each occurrence of $5<br>
+**III.C.2.b.** Relate the item to the published collection manifestation that corresponds to the code value in $5<br>
 **III.C.2.c.** Illustration of model:
 
 image
@@ -353,8 +353,8 @@ image
 **III.C.2.d.** [Example Mapping: MARC Record with Multiple $5's](https://github.com/crystalyragui/MARC2RDA/discussions/361#discussioncomment-3655941)
 
 ### III.D. $2 and 65X indicator 2
- **III.D.1.** When there is no accompanying IRI, retain the source in $2 or 65X indicator 2
-**III.D.1.a.** For a concept, use as skos:inScheme
+ **III.D.1.** When there is no accompanying IRI, retain the source in $2 or 65X indicator 2<br>
+**III.D.1.a.** For a concept, use as skos:inScheme<br>
 **III.D.1.b.** For a nomen, use as rdan:P80069 has scheme of nomen
 
 **III.D.2.** If there is an expectation for the source vocabulary to have an IRI somewhere (for example, a "Source Vocabulary" at id.loc.gov, or an RDA vocabulary at the RDA Registry), enter that information in the spreadsheet in the "Transformation Notes" column.
