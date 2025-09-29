@@ -1,4 +1,8 @@
-_This version of the Decisions Index was active until September 2025. Decisions reflected here may not be up-to-date. This page has been retained to preserve links. Please check new pages for updates after September 2025._
+_This version of the Decisions Index was active until September 2025. Decisions reflected here may not be up-to-date. This page has been retained to preserve links. Please check new pages for updates after September 2025._ <br>
+
+[New Decisions Index: Workflow](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index:-Workflow)<br>
+
+New Decisions Index: Mapping & Transformation](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index:-Mapping-&-Transformation)<br>
 
 # I. Documentation
 
