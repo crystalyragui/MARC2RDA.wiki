@@ -153,7 +153,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 ### II.D.1 Punctuation
 **II.D.1.a** Internal punctuation provided in the MARC field will be retained in the transformed access point.
 
-**II.D.1.b** For now, the code will retain all ending punctuation apart from commas for agent access points. The transform output data will determine if any other punctuation requires a different approach.
+**II.D.1.b** For now, the code will retain ending punctuation apart from commas and ISBD punctuation for access points. Periods will be removed from subject headings unless the word/abbreviation is part of a compiled list. The transform output data will determine if any other punctuation requires a different approach.
 
 **II.D.1.c** Periods will be removed from subject headings unless the word/abbreviation is part of a compiled list. This will utilize a function and lookup table in the transform.
 
@@ -218,8 +218,8 @@ For records describing reproductions of originals that include details about the
 **II.I.1** Punctuation
 For square brackets, the project decided to only strip surrounding brackets and [sic] as well as strip ending punctuation for 245. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5).
 
-**II.I.2** $n $p $s
-$n, $p, and $s following $b other title information should be part of the title proper not other title information. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30).
+**II.I.2** $n and $p
+$n and $p following $b other title information should be part of the title proper not other title information. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30).
 
 ### II.J 264 $c Dates
 Use date in 008 as publication date, if it has one. If it is not possible to find a more reliable date from another field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15).
@@ -255,11 +255,11 @@ In Phase I, agents will be broken out from topical 6XX fields unless they are WE
 
 ## III.A. $0/$1
 ### III.A.1 $0's and $1's for RDA Entities
-**III.A.1.a** A developed list of approved sources will be used for $0, $1, and $2 values for each RDA entity type to determine whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) - “Approved” refers to [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list, which is used alongside [URIs in MARC](https://urldefense.com/v3/__https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC__;!!K-Hz7m0Vt54!mp419bC4XElozU53dru1CyfR8tB8vmhnMVAwgt6cPJxwm0e9MKB9wXYNSvteNfFg2V_-w_P4jRLRsg$) list.
+**III.A.1.a** A developed list of approved sources will be used for $0, $1, and $2 values for each RDA entity type to determin whether $1 and $2 values are retained in the mapping and transform ([see slides for additional details](https://docs.google.com/presentation/d/1_RJ7Px5MoQ_O7loOMvcQx5fLJI5e2sD_/edit?usp=sharing&ouid=107028048308947749195&rtpof=true&sd=true) - “Approved” refers to [Approved URI](https://docs.google.com/spreadsheets/d/1ryMjPPLD6QyRx2vEruxqR7xWYNinaZjA1DWDuLr4ltI/edit?gid=0#gid=0) list, which is used alongside [URIs in MARC](https://urldefense.com/v3/__https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC__;!!K-Hz7m0Vt54!mp419bC4XElozU53dru1CyfR8tB8vmhnMVAwgt6cPJxwm0e9MKB9wXYNSvteNfFg2V_-w_P4jRLRsg$) list.
 
 When $1 is approved: $1 value is used as the entity IRI<br>
 When $1 is unapproved or not present: an IRI is minted for the entity<br>
-When $1 is present: it is stringified as an identifier for the entity<br>
+When $1 is unapproved and not present: it is stringified as an identifier for the entity<br>
 When $2 is present: a nomen is minted for the access point with the scheme of nomen from $2<br>
 When $2 is approved: the access point is authorized (AAP)<br>
 When $2 is unapproved: the access point is not authorized (AP)<br>
@@ -271,18 +271,17 @@ When $2 is not present: The access point is not authorized (AP) and is a string 
 **III.A.1.a.iv.** Unused, unapproved $1 values will be retained as stringified identifiers for the RDA Entity.<br>
 **III.A.1.a.v.** How to mint the IRI<br>
 
-Nomens always use opaque IRIs, i.e. are randomly generated.
 If an approved source is present, the IRI uses the source and access point to mint the IRI for the entity.
 If there is not an approved source, the IRI also uses the source and access point to mint the IRI for the entity.
-Related works, expressions, and agents should always use the source and access point to mint the IRI for the entity.
+Related works and agents should always use the source and access point to mint the IRI for the entity.
 
-**III.A.2** $0's and $1's for 3XX fields
+**III.A.2** $0's and $1's for 3XX fields<br>
 **III.A.2.a** An external IRI in a subfield $0 or $1 from a 3XX field will be recorded as the object of a triple of an attribute property.<br>
 **III.A.2.a.i.** The project will recognize and use subfield $0 values as IRIs when they contain 'http'.
 
 [See discussion for more details](https://github.com/crystalyragui/MARC2RDA/discussions/456)
 
-**III.A.3** $0's and $1's for skos:Concepts
+**III.A.3** $0's and $1's for skos:Concepts<br>
 Any $1 value is used, and $0 is used if it is a FAST identifier and can be converted or if it is identified as an IRI (containing http). There is no approved list for concepts like there is for RDA Entities.
 
 
@@ -362,4 +361,4 @@ III.D.2.a. The transform will have to perform look-ups for the source IRIs. This
 
 Bulk download of files for these vocabularies at the start of the transform and perform local lookups to those files during the transform. For 3XX: the terms can often be looked up and an IRI retrieved to be used as the object of the attribute property. If this cannot be done, mint a skos:concept and III.D.1.a. applies
 
-**III.D.2.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation should output a message that a $2 value has been lost. Preferably, a report of all lost $2 values will be produced.
+**III.D.2.b.** If the value of $2 cannot be associated with an IRI of a source vocabulary, then the transformation retains the $2 value as a datatype (text) value. 
