@@ -181,7 +181,7 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 ### II.E.4. Aggregates
 **II.E.4.a.** Aggregates will be modelled according to the Official RDA structure, using aggregating works and aggregated expressions, where they can be detected.
 
-### II.F. Identifiers
+## II.F. Identifiers
 **II.F.1.a.** Nomens will be consistently minted for nomen strings for identifiers found in MARC data. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2023-Meeting-Minutes#identifiers-strings-or-things-45-minutes).<br>
 **II.F.1.b.** Aligned with the approach to minting Nomens, if a source is not present the identifier cannot be treated as a minted nomen. See [discussion](https://github.com/crystalyragui/MARC2RDA/issues/54) and [II.C.1.a](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index#iic1-0s-and-1s-for-rda-entities).
 
@@ -198,7 +198,7 @@ I.e., the default entity for an identifier in a MARC21 record is Manifestation, 
 
 **II.F.7.** Identifier subfields can be mapped to Nomen provenance properties, aligned with the approach for 6xx. See [discussion](https://github.com/crystalyragui/MARC2RDA/discussions/375).
 
-### II.G. WEMI-to-Agent and WEMI-to-WEMI Relationships
+## II.G. WEMI-to-Agent and WEMI-to-WEMI Relationships
 **II.G.1.** WEMI-to-Agent: will default to related agent of manifestation
 When the relationship between an Agent and a WEMI Entity cannot be determined from the MARC field and relator subfields, the default will be a relationship with the manifestation.
 
@@ -209,44 +209,44 @@ When the relationship between a described WEMI and an associated WEMI cannot be 
 MARC records use Original RDA, Original RDA Labels that have changed or become deprecated will be mapped alongside the project's mapping of Official RDA labels.
 
 
-### II.H. Reproductions
+## II.H. Reproductions
 **II.H.1.** Minting of separate manifestations for original and reproduction
 For records describing reproductions of originals that include details about the original, the project attempts to distinguish the descriptive elements of the original manifestation. These elements will be associated with a minted URI for the original manifestation. This process relies on specific cues, such as the presence of tag 533 and other conditions. This approach aligns with PCC decisions and practices regarding reproductions, including microfilm, electronic (including "provider neutral"), and print-on-demand reproductions. However, this may not handle all cases where original dates or details appear in the main descriptive fields of reproductions, particularly when cataloging practices are inconsistent. See [Reproductions Guidance](https://github.com/crystalyragui/MARC2RDA/wiki/Reproductions-Guidance) for more detail.
 
 
-### II.I. 245
+## II.I. 245
 **II.I.1.** Punctuation
 For square brackets, the project decided to only strip surrounding brackets and [sic] as well as strip ending punctuation for 245. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5).
 
 **II.I.2.** $n and $p
 $n and $p following $b other title information should be part of the title proper not other title information. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30).
 
-### II.J. 264 $c Dates
+## II.J. 264 $c Dates
 Use date in 008 as publication date, if it has one. If it is not possible to find a more reliable date from another field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15).
 
-### II.K. 3XX with $3 Present
+## II.K. 3XX with $3 Present
 The 3XX fields that map to a manifestation property (34Xs, 336-338), $3 can be mapped to a note on manifestation that states something like "[value] applies to: [$3]". See [2024-07-10](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#3xx-with-3-present-25) and [2025-02-19](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#issues-meeting-discussion-needed-25) meeting notes.
 
-### II.L. 656, 657, 658
+## II.L. 656, 657, 658
 **II.L.1.** These fields will be mapped to note on work.
 See [2024-10-23 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision.
 
-### II.M. 8XX
+## II.M. 8XX
 **II.M.1.** 800 series added entry--personal name<br>
 Treat the same as 1xx and 7xx; they are like 7xx except with presence of numbering at the end. See [2024-10-30 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5). See related [Issue](https://github.com/crystalyragui/MARC2RDA/issues/16).
 
 **II.M.2.** 841-88X<br>
 MARC fields after 83X will not be mapped. Exceptions are: 856, 857, 880, 881 (stay in Phase I) and 843, 883, 886 (stay in Phase II). See [2024-12-4 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#outstanding-bsr-tasks-what-do-we-attempt-to-do-who-will-do-it-and-what-do-we-push-to-phase-ii-25), [2025-02-26 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45).
 
-### II.N. Appendix J
+## II.N. Appendix J
 **II.N.1.** $7 postponed to Phase II.<br>
 It is not yet implemented and in use. See [2025-02-26 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45).
 
-### II.O. Linking Entry Fields
+## II.O. Linking Entry Fields
 **II.O.1.** Labels<br>
 In Phase I, the project will label its RDA-RDF note on manifestation mappings of MARC21 Bibliographic linking fields in 760-787 using amended RDA Registry Element Labels. These are labels Deborah Fritz has created which amend labels from the RDA Registry based on what elements the linking fields might be mapped to, if entities rather than notes had been created to make them more user-friendly. See [table](https://docs.google.com/spreadsheets/d/1TuU9Esu2Zi18R9kFa1S2M1yAN_ovP8Gt/edit?gid=673960371#gid=673960371) under "Field labels" tab, Column D.
 
-### II.P. 6XX
+## II.P. 6XX
 **II.P.1.** Agents<br>
 In Phase I, agents will be broken out from topical 6XX fields unless they are WE headings. See [2025-05-07 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#6xx).
 
@@ -286,7 +286,7 @@ Related works and agents should always use the source and access point to mint t
 Any $1 value is used, and $0 is used if it is a FAST identifier and can be converted or if it is identified as an IRI (containing http). There is no approved list for concepts like there is for RDA Entities.
 
 
-### III.B. $6
+## III.B. $6
 **III.B.1.** $6 data will be preserved, even for entities where authorities exist.
 
 **III.B.2.** The 880 should be mapped according to the associated field identified in $6.
@@ -336,7 +336,7 @@ https://lccn.loc.gov/2021421243
 **III.B.4.d.** Script and language of strings cannot be reliably determined from the MARC format in $6, and so are not mapped.
 See [2022-10-05 meeting notes for more notes on this decision](https://github.com/crystalyragui/MARC2RDA/wiki/2022-Meeting-Minutes#6-documentation-review-discussion-approval-30-minutes).
 
-### III.C. $5
+## III.C. $5
 **III.C.1.** Preliminary processing for cultural heritage organizations and their collections<br>
 **III.C.1.a.** Take information from id.loc's Code List for Cultural Heritage Organizations<br>
 
@@ -360,7 +360,7 @@ See [2022-10-05 meeting notes for more notes on this decision](https://github.co
 
 **III.C.2.d.** [Example Mapping: MARC Record with Multiple $5's](https://github.com/crystalyragui/MARC2RDA/discussions/361#discussioncomment-3655941)
 
-### III.D. $2 and 65X indicator 2
+## III.D. $2 and 65X indicator 2
 **III.D.1.** When there is no accompanying IRI, retain the source in $2 or 65X indicator 2<br>
 **III.D.1.a.** For a concept, use as skos:inScheme<br>
 
