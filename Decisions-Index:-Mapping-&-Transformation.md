@@ -136,6 +136,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 ## II.C. Properties and IRIs from Outside the RDA Registry
 ### II.C.1. IRIs
+<a id=II.C.1.a."></a>
 **II.C.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used.
 
 **II.C.1.b.** Prefer the following sources, in this order, for supplying outside IRIs:<br>
@@ -183,7 +184,7 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 ## II.F. Identifiers
 **II.F.1.a.** Nomens will be consistently minted for nomen strings for identifiers found in MARC data. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2023-Meeting-Minutes#identifiers-strings-or-things-45-minutes).<br>
-**II.F.1.b.** Aligned with the approach to minting Nomens, if a source is not present the identifier cannot be treated as a minted nomen. See [discussion](https://github.com/crystalyragui/MARC2RDA/issues/54) and [II.C.1.a](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index#iic1-0s-and-1s-for-rda-entities).
+**II.F.1.b.** Aligned with the approach to minting Nomens, if a source is not present the identifier cannot be treated as a minted nomen. See [discussion](https://github.com/crystalyragui/MARC2RDA/issues/54) and [II.C.1.a](#II.C.1.a.).
 
 **II.F.2.** Outside IRIs will not be used to identify these Nomens (although they could be mapped later), or link to these from the Nomens that the project create at this time.
 
@@ -191,7 +192,7 @@ Labels should be retrieved via IRI by implementers, and unless an IRI is not pre
 
 **II.F.4.** Add a status for invalid identifiers (use n/P80168 'status of identification'...)
 
-**II.F.5.** [II.G.4.b](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index#iig4-6-and-minting-of-new-nomen-entities-for-literal-field-values) will not apply for Nomens minted for identifiers. Paired 0XX fields are rarely used.
+**II.F.5.** [III.B.4.b](#III.B.4.b) will not apply for Nomens minted for identifiers. Paired 0XX fields are rarely used.
 
 **II.F.6.** The control number for a bibliographic description maintained by an agency is treated as an identifier for the manifestation described by the record.
 I.e., the default entity for an identifier in a MARC21 record is Manifestation, in the absence of any fields indicating it is assigned to a different entity. See discussion and issue.
@@ -323,6 +324,7 @@ https://lccn.loc.gov/2021421243
 **III.B.4.** $6 and Minting of new Nomen Entities for literal field values<br>
 **III.B.4.a.** Nomens will be minted where the property range for a regular/880 field maps to either an RDA Entity with a secondary property with a range of Nomen, or when the mapped property's range is simply a Nomen. Where a property lacks a range, literal values only will be created. Triples with literal values will not be reified in order to retain equivalence relationships between string values not associated with a Nomen.
 
+<a id="III.B.4.b"></a>
 **III.B.4.b.** Where a Nomen is minted, the MARC 880 and regular field linked by $6 are mapped this way:
 
 >[WEMIEntity1] [propertyWRangeNomen1] [Nomen1]<br>
