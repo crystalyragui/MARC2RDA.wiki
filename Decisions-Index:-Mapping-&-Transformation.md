@@ -136,7 +136,7 @@ ex:MetaWork1 rdawd:P10004 "private" [category of work]
 
 ## II.C. Properties and IRIs from Outside the RDA Registry
 ### II.C.1. IRIs
-<a id=II.C.1.a."></a>
+<a id="II.C.1.a."></a>
 **II.C.1.a.** When an IRI is needed and cannot be found in the RDA Registry, IRIs from other sources may be used.
 
 **II.C.1.b.** Prefer the following sources, in this order, for supplying outside IRIs:<br>
