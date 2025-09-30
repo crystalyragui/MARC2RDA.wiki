@@ -124,7 +124,7 @@ When subfields are collated into one unstructured description, the subfields wil
 
 ### II.B.3.
 When a field or subfield is private, the field or subfield is reified as a metadata work with category of work "private"
-> e.g.
+> e.g.<br>
 ex:Item1 rdaio:P40164 ex:MetaWork1 [is item described with metadata by]<br>
 ex:MetaWork1 rdf:type rdf:statement<br>
 ex:MetaWork1 rdf:subject ex:Item1<br>
@@ -301,7 +301,7 @@ https://lccn.loc.gov/2021421243
 
 880 ## |6 520-06/$1 |a "学者的人间情怀"是陈平原的代表作,论及"学术史""走出'五四'""左图右史""述学文体","演说现场","报刊研究"等重要话题,也都点到为止,好在大都日后在专业著作中有所展开.最重要的是,反映了他当时"压在纸背的心情".
 
-
+<br>
 邱振中主编., & Qiu Zhenzhong zhu bian. (2014). 书法与中国社会 (邱振中 & Z. Qiu, Eds.; Di 2 ban). 中国人民大学出版社. (OCLC #910728126)
 
 650 #7 ǂa藝術社會學. ǂ2 lcstt ǂ0 http://catld.ncl.edu.tw/subject/sh0018327
