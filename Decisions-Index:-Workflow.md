@@ -4,7 +4,7 @@
 ### I.A.1. "Delete" status
 Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column.
 
-**I.A.1.a. "Not Mapped" status**
+**I.A.1.a. "Not Mapped" status**<br>
 Like "Delete" status, "Not Mapped" reasons for not mapping a row should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column.
 
 ### I.A.2. Transformation notes
@@ -14,14 +14,13 @@ Add transformation notes whenever possible.
 Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issues should be located and tracked in GitHub.
 
 ### I.A.4. Syntax
-**I.A.4.a. Condition Layering**
-**I.A.4.a.i.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter.
-**I.A.4.a.ii.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row.
- **I.A.4.a.iii.** New sets of MARCTagCondition/ConditionValue columns may be added as needed to create more layered conditions with AND relationships to one another.
- **I.A.4.b.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string.
-**I.A.4.c.** Updated [Instructions](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells.
+**I.A.4.a. Condition Layering**<br>
+**I.A.4.a.i.** Multiple values for the same MARC subfield condition with OR relationships should be recorded in the same cell, with | as delimiter.<br>
+**I.A.4.a.ii.** Independent conditions get separate rows in the spreadsheet. Layered conditions are in multiple columns of the same row.<br>
+ **I.A.4.a.iii.** New sets of MARCTagCondition/ConditionValue columns may be added as needed to create more layered conditions with AND relationships to one another.<br>
+ **I.A.4.b.** Punctuation differences in label values for conditions should be ignored/treated as the same. For instance, “Based on (work)” and “Based on work” should be treated as the same string.<br>
+**I.A.4.c.** Updated [Instructions](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells.<br>
 **I.A.4.d.** Added [table](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators.
-
 
 ### I.A.5. Finished Spreadsheets
 Mapping Spreadsheets that are finished should move rows with final statuses other than "done" to new sheets in the workbook to reduce redundancy and improve readability e.g. move deleted rows to a new “Deleted” sheet within the workbook. See [issue](https://github.com/crystalyragui/MARC2RDA/issues/475).
@@ -33,7 +32,7 @@ The project will rely on GitHub’s versioning control, and refrain from adding 
 ### I.B.2. Draft Versions in Google Sheets
 Draft versioning will rely on Google Sheets, with frequent semi-automated pushes to GitHub by University of Washington staff.
 
-
+<br><br>
 # II. Priorities
 
 ## II.A. Milestones
@@ -46,7 +45,7 @@ Draft versioning will rely on Google Sheets, with frequent semi-automated pushes
 
 **II.B.1.b.** The project will create a set of conditions to identify and exclude aggregates, serials, collections etc., adding them back and treating them appropriately in stages.
 
-
+<br><br>
 # III. Workflow
 
 ## III.A. GitHub
@@ -78,17 +77,17 @@ When an issue is closed, if it isn't self-explanatory, a note and link will be i
 ### III.A.4. Issue Phases: Transformation Review
 **III.A.4.a.** Transformation Review issues begin in the "Transformation Review To-Do" category of the GitHub project and are assigned an appropriate milestone, along with labels "Transformation Review To-Do" and "Input Data Needed". Other labels can be assigned as appropriate for sorting. Each issue includes links to the corresponding initial mapping and transformation issue, mapping spreadsheet, and input and output from the field-by-field testing done at the time of transformation by the coders.
 
-**III.A.4.b.** Project team members: Crystal, Adam, or Deborah supply input test data to review issues either together or in groups.
-   **III.A.4.b.i.** Test data in the form of approximately ten records in MARC XML format goes into the [MARCDatasets folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents/transformationCode/marcDatasets) in the GitHub repository.
-**III.A.4.b.ii.** Once a test dataset has been supplied, it is linked to in a comment in the Transformation Review issue(s) and a corresponding review discussion is created. Review discussions are also linked from the Transformation Review issues as comments. One discussion per review dataset may be used, to combine discussions on several tags at once.
+**III.A.4.b.** Project team members: Crystal, Adam, or Deborah supply input test data to review issues either together or in groups.<br>
+   **III.A.4.b.i.** Test data in the form of approximately ten records in MARC XML format goes into the [MARCDatasets folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents/transformationCode/marcDatasets) in the GitHub repository.<br>
+**III.A.4.b.ii.** Once a test dataset has been supplied, it is linked to in a comment in the Transformation Review issue(s) and a corresponding review discussion is created. Review discussions are also linked from the Transformation Review issues as comments. One discussion per review dataset may be used, to combine discussions on several tags at once.<br>
 **III.A.4.b.iii.** The label "input data needed" is replaced with "output data needed" and "needs coder attention".
 
 **III.A.4.c.** Coders self-assign issues with the labels "input data needed" and "needs coder attention". Input data from the [MARCDatasets folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents/transformationCode/marcDatasets) is run through the current version of the transformation to produce outputs in the [output data for review folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents/transformationCode/outputDataForReview). At this point, the labels "need coder attention" and "output data needed" are replaced with "ready for transformation review"
 
-**III.A.4.d.** Review
-**III.A.4.d.i.** Once it is decided to review an issue, the "ready for transformation review" label is removed and "transformation review in progress" is added. Issues may be reviewed either asynchronously or during a meeting or both. "Asynchronous discussion needed" and "Meeting discussion needed" labels should be added to both issues and discussions as appropriate at this stage.
-**III.A.4.d.ii.** If no problems are found with the code, reviewers should state this in the discussion and change the issue from "transformation review in progress" to "done" in the workflow.
-**III.A.4.d.iii.** If problems are found in the code, discussions should be used for all feedback until a clear comment can be left in the issue directing coders on how to fix the problem. After a clear comment has been made, the labels "code re-check" and "needs coder attention" should be added to the issue. Once issues are resolved, the issue can be moved to "Transformation review complete" and closed.
+**III.A.4.d.** Review<br>
+**III.A.4.d.i.** Once it is decided to review an issue, the "ready for transformation review" label is removed and "transformation review in progress" is added. Issues may be reviewed either asynchronously or during a meeting or both. "Asynchronous discussion needed" and "Meeting discussion needed" labels should be added to both issues and discussions as appropriate at this stage.<br>
+**III.A.4.d.ii.** If no problems are found with the code, reviewers should state this in the discussion and change the issue from "transformation review in progress" to "done" in the workflow.<br>
+**III.A.4.d.iii.** If problems are found in the code, discussions should be used for all feedback until a clear comment can be left in the issue directing coders on how to fix the problem. After a clear comment has been made, the labels "code re-check" and "needs coder attention" should be added to the issue. Once issues are resolved, the issue can be moved to "Transformation review complete" and closed.<br>
 **III.A.4.d.iv.** Issues with code may be found outside of this regular transformation review process. If that happens (say, for example, an issue with a field that isn't being reviewed yet is found during review for another field), create a new issue typed "Bug" with the labels "Transform" and "needs coder attention". Add the prefix [BUG] to the title. If possible, link to the area in the code that needs work. At least, link to the mapping spreadsheet and initial mapping and transformation issue related to the problem if they are relevant. Assign bugs to the to-do column of the project. Coders self-assign bugs by moving them into the "in progress" step in the workflow and assigning themselves to the issue. Once the bug is fixed, move the issue to "done".
 
 ## III.B Transformation
@@ -97,7 +96,8 @@ Select field using the main project board and assign yourself to the issue on Gi
 
 ### III.B.2. Moving to "Done"
 A field can be moved into "Done" on the main project board if two conditions are met:
-(1) the coding is done; (2) mappers have moved the field into "Ready for Transform."
+(1) the coding is done;<br>
+(2) mappers have moved the field into "Ready for Transform."
 
 ### III.B.3. When selecting a field to code in "Awaiting Review" or "Review in Progress"
 **III.B.3.a.** Manually edit the issue by adding the appropriate label indicating the field's status on the main project board at the time of the coding. Either use "coding-ar" (for a field being coded while "Awaiting Review") or "coding-rip" (for a field being coded while "Review in Progress").
@@ -116,7 +116,7 @@ A field can be moved into "Done" on the main project board if two conditions are
 ### III.B.5. To complete a field
 **III.B.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field.
 
-
+<br><br>
 ## IV. Meeting Norms
 
 ### IV.A.
