@@ -10,7 +10,7 @@
 
 ## Updates (5)
 * Wikibase Cloud is taking a bit longer to get running than the rest of our Phase I deliverables. Crystal took it out of the initial release, and we'll add it once it's ready. Crystal, Ying-Hsiang, and Tynan are meeting to troubleshoot on Friday
-* Mapping spreadsheets and transformation code are finished
+* Mapping spreadsheets and transformation code are finished (mapping spreadsheets need to be re-uploaded to GitHub. Tynan will do today.]
 * Press releases going out today
 * This is our last meeting for Phase I. Do we want a break between phases, or do we want to start up meetings for Phase II next week?
 
