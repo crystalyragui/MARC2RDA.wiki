@@ -204,7 +204,7 @@ I.e., the default entity for an identifier in a MARC21 record is Manifestation, 
 When the relationship between an Agent and a WEMI Entity cannot be determined from the MARC field and relator subfields, the default will be a relationship with the manifestation.
 
 **II.G.2.** WEMI-to-WEMI: will default to related work of manifestation
-When the relationship between a described WEMI and an associated WEMI cannot be determined, the default will be a related work of manifestation. See [2024-7-17 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#july-17-2024).
+When the relationship between a described WEMI and an associated WEMI cannot be determined, the default will be a related work of manifestation. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#wemi-to-wemi-question-15).
 
 **II.G.3.** Original RDA labels will be mapped
 MARC records use Original RDA, Original RDA Labels that have changed or become deprecated will be mapped alongside the project's mapping of Official RDA labels.
@@ -217,31 +217,31 @@ For records describing reproductions of originals that include details about the
 
 ## II.I. 245
 **II.I.1.** Punctuation
-For square brackets, the project decided to only strip surrounding brackets and [sic] as well as strip ending punctuation for 245. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5).
+For square brackets, the project decided to only strip surrounding brackets and [sic] as well as strip ending punctuation for 245. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#marc2rda-tiebreaker-survey-00-results-5).
 
 **II.I.2.** $n and $p
-$n and $p following $b other title information should be part of the title proper not other title information. See [2024-10-9 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30).
+$n and $p following $b other title information should be part of the title proper not other title information. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#remaining-open-245-question-for-discussion-aside-from-poll-30).
 
 ## II.J. 264 $c Dates
-Use date in 008 as publication date, if it has one. If it is not possible to find a more reliable date from another field, pick the 1st date in 264 $c. See [2024-8-7 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15).
+Use date in 008 as publication date, if it has one. If it is not possible to find a more reliable date from another field, pick the 1st date in 264 $c. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#264-c-dates-15).
 
 ## II.K. 3XX with $3 Present
 The 3XX fields that map to a manifestation property (34Xs, 336-338), $3 can be mapped to a note on manifestation that states something like "[value] applies to: [$3]". See [2024-07-10](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#3xx-with-3-present-25) and [2025-02-19](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#issues-meeting-discussion-needed-25) meeting notes.
 
 ## II.L. 656, 657, 658
 **II.L.1.** These fields will be mapped to note on work.
-See [2024-10-23 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision.
+See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#656--657658-mapping-review-15) for more notes on this decision.
 
 ## II.M. 8XX
 **II.M.1.** 800 series added entry--personal name<br>
-Treat the same as 1xx and 7xx; they are like 7xx except with presence of numbering at the end. See [2024-10-30 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5). See related [Issue](https://github.com/crystalyragui/MARC2RDA/issues/16).
+Treat the same as 1xx and 7xx; they are like 7xx except with presence of numbering at the end. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#8xx-treatment-question-5). See related [Issue](https://github.com/crystalyragui/MARC2RDA/issues/16).
 
 **II.M.2.** 841-88X<br>
 MARC fields after 83X will not be mapped. Exceptions are: 856, 857, 880, 881 (stay in Phase I) and 843, 883, 886 (stay in Phase II). See [2024-12-4 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2024-Meeting-Minutes#outstanding-bsr-tasks-what-do-we-attempt-to-do-who-will-do-it-and-what-do-we-push-to-phase-ii-25), [2025-02-26 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45).
 
 ## II.N. Appendix J
 **II.N.1.** $7 postponed to Phase II.<br>
-It is not yet implemented and in use. See [2025-02-26 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45).
+It is not yet implemented and in use. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#mapping-check-in-45).
 
 ## II.O. Linking Entry Fields
 **II.O.1.** Labels<br>
@@ -249,7 +249,7 @@ In Phase I, the project will label its RDA-RDF note on manifestation mappings of
 
 ## II.P. 6XX
 **II.P.1.** Agents<br>
-In Phase I, agents will be broken out from topical 6XX fields unless they are WE headings. See [2025-05-07 meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#6xx).
+In Phase I, agents will be broken out from topical 6XX fields unless they are WE headings. See [meeting notes](https://github.com/crystalyragui/MARC2RDA/wiki/2025-Meeting-Minutes#6xx).
 
 <br><br>
 # III. Numerical subfields
