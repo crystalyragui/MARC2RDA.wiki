@@ -1,3 +1,42 @@
+# October 1, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+* Wikibase Cloud is taking a bit longer to get running than the rest of our Phase I deliverables. Crystal took it out of the initial release, and we'll add it once it's ready. Crystal, Ying-Hsiang, and Tynan are meeting to troubleshoot on Friday
+* Mapping spreadsheets and transformation code are finished
+* Press releases going out today
+* This is our last meeting for Phase I. Do we want a break between phases, or do we want to start up meetings for Phase II next week?
+
+## Licensing
+* We've had a CCO-1.0 license on our draft materials so far. What license do we want to use for the first release? Some are considering a [CC-BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/deed.en). This would add requirements that uses of our code be attributed to us (who are we?), and that any new versions of our code/mappings be shared openly as we have done, using the same terms. Under a 1.0 license, anyone can modify and sell our code in any way under any terms without restriction. 
+    * BIBFRAME conversion repository uses a 1.0 license
+    * We can't change our license for the release, but if we release new versions in the future, we can choose different licenses for those
+    * It might be easier to start out more restrictive, then move to something less restrictive rather than the other way around
+    * A 4.0 license does not preclude us from making additional agreements with others who want to do things with our project outputs the license doesn't allow. They would just need our permission.
+* We have historically made decisions using a majority vote. How do we feel about this decision making method? We can change it whenever we like if we think something else would be more effective or fair.
+* Who are we? Attribution would need to go to, maybe, the MARC2RDA Project. That would include everyone on the project roster, past and present?
+
+## Deliverables Check
+* Is everything aside from the Wikibase Cloud instance ready for prime time?
+
+## Release
+* Review press release
+* Do GitHub release
+* Review alerts list
+
+## Wrap-up (5)
+## Action items
+* Crystal will send a survey to determine who is still "in" for Phase II. 
+* Based on survey results, Crystal will send a scheduling poll to determine the best time for everyone to meet for Phase II
+## Backburner
+
 # September 24, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
