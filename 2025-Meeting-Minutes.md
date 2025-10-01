@@ -13,6 +13,12 @@
 * Mapping spreadsheets and transformation code are finished (mapping spreadsheets need to be re-uploaded to GitHub. Tynan will do today.]
 * Press releases going out today
 * This is our last meeting for Phase I. Do we want a break between phases, or do we want to start up meetings for Phase II next week?
+* WikiBase taking longer to get up and running
+* Mapping spreadsheets need to be re-uploaded to GitHub (Tynan)
+* Phase II meetings:
+   * Crystal will send out a survey to see who is signing up for phase II
+   * Crystal will send out a scheduling poll for those signing up for phase II to see when is the best time to meet
+   * Suggestion: use October for planning; start back up with phase II in November 
 
 ## Licensing (15)
 * We've had a CCO-1.0 license on our draft materials so far. What license do we want to use for the first release? Some are considering a [CC-BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/deed.en). This would add requirements that uses of our code be attributed to us (who are we?), and that any new versions of our code/mappings be shared openly as we have done, using the same terms. Under a 1.0 license, anyone can modify and sell our code in any way under any terms without restriction. 
@@ -22,17 +28,84 @@
     * A 4.0 license does not preclude us from making additional agreements with others who want to do things with our project outputs the license doesn't allow. They would just need our permission.
 * We have historically made decisions using a majority vote. How do we feel about this decision making method? We can change it whenever we like if we think something else would be more effective or fair.
 * Who are we? Attribution would need to go to, maybe, the MARC2RDA Project. That would include everyone on the project roster, past and present?
+* We’ve had an unrestrictive license on the draft GitHub
+* Laura: we can challenge companies (e.g. AI) from doing things with the project that we don’t like
+   * e.g. How do we care about attribution and restriction?
+   * If we assert this, we need to get the “who are we?” question straightened out
+   * Without a legal entity for the project, we might be taking a risk
+   * Laura thinks that 1.0 is the safest thing for us to do at the moment
+* A license doesn’t require us to sign a contract
+* Ebe: 
+   * We still have a lot of work to do
+   * Easier to go from restrictive to open
+   * Sees no reason why we can’t use the 4.0 license – has seen many entities using this license
+   * The 4.0 doesn’t stop people from looking at it or playing around with it
+   * Can’t imagine a vendor approaching us about the project in the next 12-18 months
+* Laura
+   * Ex-libris has an editor for RDF/RDA for the first half of 2027; e.g. there is seriousness about it out there
+* Crystal
+   * We can give or not give permission to people to use the project
+* Deborah
+   * Vendors are skittish creatures
+   * If we put any kind of impediment to them exploring this, then they may dismiss it
+   * Phase II is what everyone really wants
+   * If people aren’t showing a lot of interest, we put the 4.0 license at the phase II release
+   * For now, we want to make it easy for people to get in and look at the work
+* Laura
+   * We’ll have time to think it over between phase I and phase II
+* Decision: we will take a poll for today
+   * People like the 4.0 license best
+   * So we will do 4.0 for the phase I release
+   * We need to do it for the Github repo, the .io wep-page, and the website that Deborah and Richard have launched
+* What does attribution look like for us?
+   * MARC2RDA Project might be out collective name
+   * Who does this refer to? Everyone ever on the project roster or only people currently working on it?
+   * Many organizations put everyone including the years of service
+   * Decision: the “we” is current volunteers
 
 ## Deliverables Check (30)
 * Is everything aside from the Wikibase Cloud instance ready for prime time?
 * Review Phase I write-up
     * Do we need a markdown version in GitHub in addition to the PDF?
 * [Wiki Landing Page](marc2rda.info/wiki)
+* Decisions index: 
+   * Good to go
+* Write-up
+   * Can we make a table of contents? The headers automatically become a navigation table of contents bar on the side when we open the PDF in a viewer such as Firefox’s viewer
+      * It should be possible in other PDF viewers as well
+   * Is there a link to the mapping spreadsheets in the write-up? It is in the landing page, but needs to be up under the deliverables as well 
+   * Crystal will copy over the spreadsheets into the deliverables section
+   * Need to remove the WikiBase cloud instance from the landing page
+   * Landing page doesn’t need to be completely static
+      * Deborah: people will give feedback to Crystal and encourages us to make updates
+   * The landing page is the first thing we are sending people to look at, needs to be in good shape
+   * We do have a call to join us
+   * We should leave in GitHub links that we feel people won’t easily be able to navigate to in GitHub
+   * There are a few tables that are not quite done yet and ready for the release (e.g. some of Deborah’s tables)
+   * We will have sub-releases with a versioning scheme
+   * When we talk about releases, we are talking about the code
+   * At the very least we should have an updated date – the Wiki has that for us at the bottom!
+   * Add “apologies for cross-posting” when we send out release the list-servs
+* We have added info about phase II to the landing page
 
 ## Release (30)
 * Review press release
 * Do GitHub release
 * Review alerts list
+* Feedback: the press release feels a little long
+* The group likes the ChatGPT version, although we don’t want to just put out ChatGPT’s work
+* However: some people will only know about the project through the email, meaning that longer can be useful – we are sticking with the longer one
+* We point external readers to the template for making an issue if they find issues
+* Release email
+   * Add sentence or two of context in the first paragraph explaining the acronyms LRM, RDA, RDF
+   * RDA is an implementation of LRM – important for international recognizability 
+   * LRM/RDA/RDF is the phrase we’ve been using throughout our documentation for the project
+* We have added an FAQ about the acronyms to the Wiki page
+* Is it worth putting the deliverables in the press release? This would entice people to check out the landing page 
+* We want to make sure that the press release clearly directs people to the landing page so that people can immediately start to play with the content 
+* We also have a shorter slack/LinkedIn/social media release
+   * Currently it is AI generated, so we can edit to make it our own
+
 
 ## Wrap-up (5)
 ## Action items
