@@ -25,6 +25,9 @@
 
 ## Deliverables Check
 * Is everything aside from the Wikibase Cloud instance ready for prime time?
+* Review Phase I write-up
+    * Do we need a markdown version in GitHub in addition to the PDF?
+* [Wiki Landing Page](marc2rda.info/wiki)
 
 ## Release
 * Review press release
@@ -35,6 +38,7 @@
 ## Action items
 * Crystal will send a survey to determine who is still "in" for Phase II. 
 * Based on survey results, Crystal will send a scheduling poll to determine the best time for everyone to meet for Phase II
+* Everyone: reach out to friends with skills in XSLT, MARC21, RDA, CONSER, SPARQL to see whether they are interested in Phase II volunteering. Have them email Crystal at crystalyragui@gmail.com if they are interested. We will especially need coders.
 ## Backburner
 
 # September 24, 2025
