@@ -3,8 +3,8 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Tynan**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -14,7 +14,7 @@
 * Press releases going out today
 * This is our last meeting for Phase I. Do we want a break between phases, or do we want to start up meetings for Phase II next week?
 
-## Licensing
+## Licensing (15)
 * We've had a CCO-1.0 license on our draft materials so far. What license do we want to use for the first release? Some are considering a [CC-BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/deed.en). This would add requirements that uses of our code be attributed to us (who are we?), and that any new versions of our code/mappings be shared openly as we have done, using the same terms. Under a 1.0 license, anyone can modify and sell our code in any way under any terms without restriction. 
     * BIBFRAME conversion repository uses a 1.0 license
     * We can't change our license for the release, but if we release new versions in the future, we can choose different licenses for those
@@ -23,13 +23,13 @@
 * We have historically made decisions using a majority vote. How do we feel about this decision making method? We can change it whenever we like if we think something else would be more effective or fair.
 * Who are we? Attribution would need to go to, maybe, the MARC2RDA Project. That would include everyone on the project roster, past and present?
 
-## Deliverables Check
+## Deliverables Check (30)
 * Is everything aside from the Wikibase Cloud instance ready for prime time?
 * Review Phase I write-up
     * Do we need a markdown version in GitHub in addition to the PDF?
 * [Wiki Landing Page](marc2rda.info/wiki)
 
-## Release
+## Release (30)
 * Review press release
 * Do GitHub release
 * Review alerts list
