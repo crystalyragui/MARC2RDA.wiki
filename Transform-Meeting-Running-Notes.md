@@ -1,3 +1,10 @@
+# 2025-11-05
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Orientation materials
+
 # 2025-09-25
 **Present:**<br>
 **Absent:**<br>
