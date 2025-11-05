@@ -1,11 +1,41 @@
 # 2025-11-05
-**Present:**<br>
-**Absent:**<br>
+**Present: Cypress, Crystal, Matthew, Ebe, Deborah, Sarah C., Zhuo**<br>
+**Absent: Dave, Sara H., Abhignya**<br>
 **Notes:**<br>
 
 ## Orientation materials
-* [Phase II Transform Intro slides](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
 * [Transformers: Phase II doc](https://docs.google.com/document/d/17Kv8uaQM8DcP_bre9c7c9y9WiOuUJY0x5scXhrko3gk/edit?pli=1&tab=t.0#heading=h.pw5hfyb8fx7d)
+   - At some point this will have a directory of code
+   - Google folder has lots of transformation guidance. Check for "last updated" date at the top of these documents and be aware that things may not be completely current
+* [Phase II Transform Intro slides](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
+    - XSLT resources
+    - Important concepts in XML
+    - GitHub workflow for Phase II = using branches. Development branch for larger key components which affect how the transform works.
+    - Small bug fixes can be pushed directly to the main branch. This way, we're not breaking the main branch all the time. 
+    - Git branch = which branch you're working in
+    - Project board: "Ready for transform" is the big one we use, also have worked on things that are "awaiting review" or "review in progress". May be adjusted a bit for Phase II. 
+    - GitHub issues is a good place to find things to work on as well.
+    - Issue labels (see slides) indicate whether things are being coded/have been coded and at what place in workflow the coding was done Also have several status labels flagging things that need specific kinds of attention. e.g. code on hold, code re-check, discussion needed...
+    - Basic structure of the transform:
+* m2r.xsl sets up main WEM stack--skeleton of output RDA/RDF/XML
+* Modes matches parts of the source document to multiple templates, resulting in multiple outputs from one part of the record
+* Project began with simple field-by-field templates. Each field has its own "match" template(s) with appropriate mode based on the mapping. Fields that match to multiple entities have multiple match templates with multiple modes.
+* Each entity is represented by its own rdf:Description
+* As entities got more complex, so did the coding. Added custom functions and templates. Relator table, acccess points and IRI generation, content and carrier type 
+* File organization (see Cypress's chart in slides). Ask Cypress if you have any questions
+* Use of AI: Can be useful to solve coding problems and find new ways to implement code. Don't use to generate code for this project and copy-paste things in. Ok to get help, not ok to copy-paste AI code into M2R code. Please feel free to ask Cypress if you have any questions come up about using AI in M2R work.
+* Homework (optional): 
+    - Read through instructions for running the transform, which can be found in the transformation code folder README or in the Wiki under Transform guidance
+* Next week will be an asynchronous video from Cypress on setting up the repository in Oxygen and running the transform
+* After reading/watching the instructions, try running the transform yourself
+* Remember not to push any changes to the repository!
+
+* Modes
+- rdf:Description is a box. @rdf is the name of the box. Everything inside is about that thing.
+- We always set up the "boxes" to describe the entities we know will be in the record: main work(s), main expression, main manifestation. This gives us empty boxes.
+- Then we call templates, which add things to the boxes. The mode of the template tells the code which box to put it in.
+- For other entities, the mode tells the template what type of thing the box is for. Everything is done within the match template. For items, nomens, metadata works, agents, related works, ...
+
 # 2025-09-25
 **Present:**<br>
 **Absent:**<br>
