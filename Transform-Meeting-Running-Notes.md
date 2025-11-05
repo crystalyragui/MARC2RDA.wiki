@@ -3,7 +3,7 @@
 **Absent:**<br>
 **Notes:**<br>
 
-## Orientation materials
+## [Orientation materials](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
 
 # 2025-09-25
 **Present:**<br>
