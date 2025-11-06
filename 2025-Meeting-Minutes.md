@@ -1,3 +1,24 @@
+# November 7, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** - NOTE: Seattle just moved from PDT to PST. Do check your time zone! <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Introductions (10)
+* If you are a new or returning project member, please send Crystal a brief bio, your GitHub username, and the email address you prefer to use for Google Docs so she can get you listed on the project roster and access to project materials
+
+## Meeting Norms (10)
+* Discussion/changes
+
+## Announcements (5)
+* Next Thursday at 9am PST = onboarding session. If you're new and this time doesn't work for you, email Crystal and she will set up an additional session at a convenient time
+
+## 
+
 # October 1, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
