@@ -1,10 +1,10 @@
 # November 7, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** - NOTE: Seattle just moved from PDT to PST. Do check your time zone! <br>
-**[Meeting norms](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index:-Workflow#iv-meeting-norms)**<br>
-**Present:**<br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:Crystal, Xiaoli, Ebe, Cypress, Doreen, Jian, Deborah, Kyla, Jorge, Zhuo, Laura, Sarah, Kyla, Jorge, Adam**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -13,11 +13,14 @@
 
 ## Meeting Norms (10)
 * Discussion/changes
+  * We went over meeting norms, did not make any adjustments or changes.
+  * Meeting recordings are not public and are in the shared Google Drive.
 
 ## Announcements (5)
 * Next Thursday at 9am PST = onboarding session. If you're new and this time doesn't work for you, email Crystal and she will set up an additional session at a convenient time
 * Next Friday meeting will be a refresher on aggregates from Deborah
 * We have a [skills survey](https://forms.gle/pyvGyuEZt9PWXGns7) for everyone to fill out (particularly new participants). This will help Crystal and Cypress understand whether further recruitment is needed, and to spread work among volunteers in a way that makes sense
+  * There will be no transform team meeting next week, but Cypress will send out asynchronous materials for the transform team to go over.
 
 ## Phase II Approach (25)
 * How we did phase I in a nutshell -
@@ -32,9 +35,38 @@
 * We may not find the field-by-field approach as useful. 
 * May want to use an RDA-based approach, where we isolate elements or element groups and pull them out of MARC21
 
+Questions and Comments:
+* The PCC has created application profiles for RDA, however there is a gap between how the PCC wants to implement RDA and creating well-formed RDA. 
+* We can look at these PCC application profiles for guidance on which elements to pull out of MARC. 
+* The National Library of New Zealand also has RDA application profiles.
+* If we are not mapping something from the MARC record to RDA, we should discuss why we're not including it and what impact that will have. 
+  There are somethings that we can move to Phase III or let go altogether.
+
 ## Phase II Workflow (25)
+* Crystal would like for us to have application profiles to guide our work in Phase II (i.e. PCC, NLNZ, etc.), but how do we what to format these profiles? Do we want them in sheets? 
+  * A planning committee will plan mapping, organizing, and formatting for Phase II.
+  * Instead of having separate mapping sheets for each field, which may not work as well in Phase II as it did in Phase I, we put information 
+    about elements and fields together in a sheet organized by fields that share patterns. 
+  * Transformation team members know the old sheet style and would have to learn to read the new style, but this new approach may be easier to 
+    parse and will be more standardized (there's less room for disparate notes from different mappers).
+  * If there is no pattern (i.e. one field to one element) we could use the old sheet format. When there is a pattern (i.e. multiple fields to
+    one element) then we can use the new sheet format. 
+  * The tricky part about using both sheet formats will be how we should organize them in the Google Drive.
+  * We may need to treat lookup tables differently. Crystal suggests that we have a team create a set list of patterns and sheet types before
+    we begin mapping.
+  * We should have a central spreadsheet that links to all of the other sheets, Github issues, and transformation code so these things are 
+    easy to find and access.
+  * Next week the planning team will come with a proposal for how this organization will work.
+  * Part of the new mapping sheets will be determining the mapping differences between an aggregate and single expression. 
+  * The purpose of this project is to facilitate RDA cataloging. We want to make sure to include CSR, but to also include non-CSR based on 
+    what we determine is needed.
+  * So far, for "Mapping Approach" we have identified three categories: pattern, field-by-field, lookup. Cypress will go through the code to 
+    see if there are any other mapping approaches we need to include.
+  * We may need to create various working groups to give feedback on the mapping of different materials throughout Phase II.
+  * If anyone has expertise in Triplestore, we now have Triplestore set up and need help with this.  
 * What does this approach look like as far as workflow?
 * Start with CSR elements/element sets we think will be different for aggregates (read: work/expression level), data provenance elements, etc., then make a table as we did with the headings fields?
+* Crystal went over the Github and how we handle Github issues. If you would like review on Github, you can refer to the meeting recording.
 
 ## Wrap-Up (10)
 ### Action items
