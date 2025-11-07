@@ -37,6 +37,7 @@ General questions, announcements, and discussion that doesn't center around an i
 [Hierarchical list of RDA Properties by RDA entity with links to the Official Toolkit](https://uwlib-cams.github.io/map_storage/html/RDA_hierarchy
 )<br>
 [LC-PCC-PS (policy statements)](https://access.rdatoolkit.org/PolicyStatement/Index?externalId=en-US_lc_ps_landing)<br>
+[PCC RDA Application Profile: CONSER](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
 [MARC 21 to BIBFRAME 2.0 Conversion Specifications](https://www.loc.gov/bibframe/mtbf/)<br>
