@@ -16,8 +16,31 @@
 
 ## Announcements (5)
 * Next Thursday at 9am PST = onboarding session. If you're new and this time doesn't work for you, email Crystal and she will set up an additional session at a convenient time
+* Next Friday meeting will be a refresher on aggregates from Deborah
+* We have a [skills survey](https://forms.gle/pyvGyuEZt9PWXGns7) for everyone to fill out (particularly new participants). This will help Crystal and Cypress understand whether further recruitment is needed, and to spread work among volunteers in a way that makes sense
 
-## 
+## Phase II Approach (25)
+* How we did phase I in a nutshell -
+* Select fields based on BSR
+* Pick out different types of manifestations: static single-expression and "simple augmentation" aggregates only
+* Map field-by-field (mostly)
+* XSLT: set up main WEM stack, then functions match and map individual fields
+* Some exceptions, such as relator table or headings table, organized flow differently
+* For phase II - 
+* We will include all manifestation types
+* We will include CSR fields
+* We may not find the field-by-field approach as useful. 
+* May want to use an RDA-based approach, where we isolate elements or element groups and pull them out of MARC21
+
+## Phase II Workflow (25)
+* What does this approach look like as far as workflow?
+* Start with CSR elements/element sets we think will be different for aggregates (read: work/expression level), data provenance elements, etc., then make a table as we did with the headings fields?
+
+## Wrap-Up (10)
+### Action items
+* Fill out the [skills survey](https://forms.gle/pyvGyuEZt9PWXGns7)
+* New folks: attend an onboarding session
+### Backburner
 
 # October 1, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250108T160000&p1=234&p2=25&p3=1314&p4=304&p5=26&p6=22)**<br>
