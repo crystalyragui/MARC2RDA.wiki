@@ -77,6 +77,9 @@ _Deborah Fritz is a semi-retired cataloging trainer who lives in Florida. She wa
 **-Matthew Hill, [MHill-BL](https://github.com/MHill-BL), Transformation Contributor**<br>
 _Matthew Hill is a Collection Metadata Analyst at the British Library, where he specialises in data transformation, metadata standardisation, and collection analysis. He has developed workflows using Python and XSLT, including a transformation system for converting XML to MARC21. Knowledge of library encoding such as MARC21 and standards including  RDA and MODS. As a Wikimedia Champion, he contributes to Linked Data initiatives._
 <br><br>
+**-Kyla Jemison, [kylamj](https://github.com/kylamj), Mapping Contributor**<br>
+_Kyla Jemison is a metadata librarian at the University of Toronto. She is currently involved with the LD4 Wikidata Affinity Group, OLAC, and the Ex Libris Linked Open Data Community of Practice Working Group._
+<br><br>
 **-Ebe Kartus [corialanus](https://github.com/corialanus), Mapping Contributor**<br>
 _Ebe Kartus is currently one of the Systems Librarians at Libraries Tasmania. Previously she was in the position of Team Leader, Serials Cataloguing Team at the National Library of New Zealand where she led the Team in the implementation of Official RDA for serial works and archived websites. She has worked in a variety of Library environments in Australia. She is a past member of the RSC as the ORDAC representative and the Wider Community Engagement Officer and a current member of the Technical Working Group._
 <br><br>
