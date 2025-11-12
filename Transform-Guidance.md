@@ -12,7 +12,7 @@ Instructions are included for running the code using Oxygen or using Saxon HE (o
 *For transforming 1 MARC/XML file or 1 folder containing MARC/XML files with no subfolders*
 
 1. In Oxygen, create a project and select the entire MARC2RDA repository to be included, along with the folder containing the MARC/XML file(s) to be transformed.
-2. If this is the first time running the transform, see [setting up lookup files](#setting_up_lookup_files) and follow instructions before proceeding. This step may also need to be repeated if LC or RDA have updated their vocabularies since the last transformation was run. 
+2. If this is the first time running the transform, see [setting up lookup files](#setting-up-lookup-files) and follow instructions before proceeding. This step may also need to be repeated if LC or RDA have updated their vocabularies since the last transformation was run. 
 3. Once you have confirmed that the 'lookup' folder in the repository contain 'lc' and 'rda' subfolders, open a MARC/XML file to be transformed. 
 4. In the toolbar at the top of Oxygen, select the Configure Transformation Scenario(s) button, which looks like a wrench. 
 5. Select “New” at the bottom of the pop-up menu and select "XML transformation with XSLT".
