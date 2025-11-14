@@ -8,15 +8,15 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Announcements
+## Announcements (15)
 * No meeting November 28
 * Aggregates refresher moved to November 21
 * Teams
 * Jorge's work
 
-## Workflow for Phase II
+## Workflow for Phase II (60)
 
-## Wrap-up
+## Wrap-up (10)
 ### Action Items
 ### Backburner
 
