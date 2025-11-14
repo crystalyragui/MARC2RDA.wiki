@@ -20,8 +20,8 @@
 * Jorge's work
   * Jorge is focusing on **Spanish translation** work to make the transform international and accessible.
   * Deborah mentioned RDA already has Spanish labels for many controlled vocabulary terms, so the focus is really on unstructured note phrases that are used as conditions in mappings.
-  * **Deborah's suggestion** The team should cechk if RDA has already provided a Spanish label for a specific term.
-  * **Cypress' suggestion:** Cypress suggested using a **GitHub label** to mark an issue as "translated" so the Transform Team knows when to update the transformation code.
+  * **_Deborah's suggestion_:** The team should check if RDA has already provided a Spanish label for a specific term.
+  * **_Cypress' suggestion:_** We should use **GitHub label** to mark an issue as "translated" so the Transform Team knows when to update the transformation code.
 * We are also interested in finding someone to provide similar translation expertise for **Greek**.
 
 ## Workflow for Phase II (60)
