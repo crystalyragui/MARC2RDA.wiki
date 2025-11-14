@@ -1,20 +1,48 @@
 # November 14, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Adam, Deborah, Jorge, Cypress, Ebe, Jian, Kyla, Sarah, Zhuo, Clair, Laura, Dee, Xiaoli, Doreen <br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe <br>
+**Notes:** Doreen <br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Announcements (15)
-* No meeting November 28
+* No meeting November 28 (US Holiday)
 * Aggregates refresher moved to November 21
 * Teams
+  * Internal project roster (partcipants list) exists in planning committee folder in drive.
+* Cypress sent out a "transform setup demo video" via email to the transform team. 
+* Deborah shared the **[M2R online transformation tool](https://marc2rda.info/x/m2r-online.html)** on the project wiki allows non-coders to run transforms and experiment with records to see the results in RDA/RDF. 
+* The project is running out of Google Drive space (currently at 9% availability); older video and audio recordings are being moved to the UW's OneDrive space to free up storage. 
 * Jorge's work
+  * Jorge is undertaking **Spanish translation** work to make the transform international.
+  * Focus is on translating **unstructured terms** and phrases in notes that function as **conditions for mappings**
+  * **Deborah's suggestion** The team should cechk if RDA has already provided a Spanish label for a specific term.
+  * **Cypress' suggestion:** Cypress suggested using a **GitHub label** to mark an issue as "translated" so the Transform Team knows when to update the transformation code.
+* We are also interested in finding someone to provide similar translation expertise for **Greek**.
 
 ## Workflow for Phase II (60)
+
+### Key Differences from Phase One
+* **RDA-first Approach:** Phase Two will use an **RDA-first approach**, listing all RDA elements for the work and expression levels, rather than starting strictly with MARC fields.
+* Unlike Phase One, which assumed a single WEMI structure, Phase Two must account for **multiple entities** (e.g., an aggregating work, an aggregated work, or multiple expressions).
+### Legacy Data
+* Determining which elements mapped in Phase One need to be changed to assign the correct **subject entity** (the work, expression, or manifestation) in complex scenarios.
+* **Default Strategy:** If the correct entity is unclear, the data might be defaulted to a **note on manifestation** to prevent generating incorrect data.
+* **Example:** A series statement (MARC 440) for an illustrated edition (*Emma* augmentation) must be assigned to the **aggregating work** because the series applies to the whole enhanced package, not the original primary work.
+### Initial Spreadsheet Development (Conceptual Stage)
+* Deborah suggested exporting all relevant **Work and Expression elements** (including related Place and Time Span, but excluding the extensive lists of related Agent elements) from the RIMMF RDA editing tool.
+* The eventual field-by-field spreadsheets used by coders will need **new columns** for complex data management:
+  1. **Type of Resource:** To categorize the resource being described (e.g., simple aggregate, complex augmentation, diachronic).
+  2. **Subject Entity:** To specify whether the resulting triple is about the **aggregating work**, the **aggregated work**, the expression, or the manifestation.
+### Standards and Principles
+* **PCC Standards:** While the project aims to transform PCC MARC records, the mapping is based on RDA principles and is not strictly limited by PCC standards. Currently, there is no specific PCC documentation solely on how to catalog aggregates.
+* **Value of Legacy Data:** The group maintains the overarching principle of **not throwing away valuable legacy MARC data** if possible, even if it lacks ideal RDA granularity (e.g., handling enhanced 505 fields).
+### Timeline and Tools
+* The process of finding the right methodology for Phase Two, involving planning, trial runs, and group consensus, is expected to take time, similar to the initial stages of Phase One.
+* The ability to search the Google Drive by RDA URI (e.g., `elements/w.`) remains a useful tool for locating existing Phase One mappings.
 
 ## Wrap-up (10)
 ### Action Items
