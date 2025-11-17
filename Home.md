@@ -1,7 +1,8 @@
 # MARC21 Bibliographic to LRM/RDA/RDF Mapping and Transformation Project
 July 2021-
 ## About
-This is an independent, volunteer-based project initiated in 2021 at the University of Washington Libraries' Cataloging and Metadata Services Department to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html)
+This is an independent, volunteer-based project initiated in 2021 at the University of Washington Libraries' Cataloging and Metadata Services Department to create an open source, robust mapping between the MARC21 bibliographic format and RDA-RDF and a corresponding conversion tool. Authority data is out of scope for this mapping. This project builds on the work of the RDA/MARC 21 Alignment Task Force within the RSC Technical Working Group, specifically the mapping available [here.](http://www.rdaregistry.info/Maps/mapRDA2M21B.html) <br>
+* Attention: Data and URIs output from this project are currently experimental. URIs should not be expected to be persistent or ready for production environments.
 ### Problem Statement
 MARC21 Bibliographic library data is siloed, with variations across communities of practice and uncontrolled text strings that limit its connection to and reuse by external online resources and groups. Emerging library linked data uses differing ontologies with conceptual models not interoperable with the IFLA Library Reference Model (LRM), an internationally recognized framework for library descriptive metadata. 
 ### Goals
