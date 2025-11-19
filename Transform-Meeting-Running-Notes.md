@@ -25,7 +25,7 @@
       assigned, what still needs to be done, and what we get stuck on.
 * Fill out Phase II doc
   * Directory of code
-    * We've created an issue [#767](https://github.com/crystalyragui/MARC2RDA/issues/767)where we can discuss what the 
+    * We've created an issue [#767](https://github.com/crystalyragui/MARC2RDA/issues/767) where we can discuss what the 
       documentation should look like.
     * Sarah will work on documentation. 
 
