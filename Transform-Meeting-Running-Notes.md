@@ -3,6 +3,9 @@
 **Absent:**<br>
 **Notes:**<br>
 
+## Updates
+* No meetings next week - Thanksgiving
+
 ## Orientation materials
 * [Transformers: Phase II doc](https://docs.google.com/document/d/17Kv8uaQM8DcP_bre9c7c9y9WiOuUJY0x5scXhrko3gk/edit?pli=1&tab=t.0#heading=h.pw5hfyb8fx7d)
 * [Phase II Transform Intro slides](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
