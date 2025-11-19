@@ -1,7 +1,7 @@
 # 2025-11-19
 **Present: Ebe, Sarah C., Dave, Matthew, Zhuo, Cypress**<br>
-**Absent: Doreen, Deborah **<br>
-**Notes:**<br>
+**Absent: Doreen, Deborah**<br>
+**Notes: Sarah C.**<br>
 
 ## Announcements
 * No meetings next week - Thanksgiving
