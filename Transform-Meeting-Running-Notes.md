@@ -1,6 +1,6 @@
 # 2025-11-19
-**Present:**<br>
-**Absent:**<br>
+**Present: Ebe, Sarah C., Dave, Matthew, Zhuo, Cypress**<br>
+**Absent: Doreen, Deborah **<br>
 **Notes:**<br>
 
 ## Announcements
@@ -12,12 +12,22 @@
 * [Phase II Transform Intro slides](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
 
 ## File organization
+* You can review file organization with the 'M2R Transform Intro' slides on the shared Drive.
 
 ## To-do
 * Bugs
   * Done in 1 month? Some things need further discussion
+    * Assign yourself to issues that are labelled "ready for coder self-assignment", then label them as 'coding-rft' (coding ready-for-
+      transform) while you're working on them.
+    * Coding might be slow in this part of the project because there's a lot of conceptual work the mapping team has to do, so we can work on 
+      self-assigning bug issues that we are interested in doing. 
+    * We will stick with the 1 month deadline, our next transform meeting is on Dec. 3rd so we will check in to see what has been done, 
+      assigned, what still needs to be done, and what we get stuck on.
 * Fill out Phase II doc
   * Directory of code
+    * We've created an issue [#767](https://github.com/crystalyragui/MARC2RDA/issues/767)where we can discuss what the 
+      documentation should look like.
+    * Sarah will work on documentation. 
 
 # 2025-11-05
 **Present: Cypress, Crystal, Matthew, Ebe, Deborah, Sarah C., Zhuo**<br>
