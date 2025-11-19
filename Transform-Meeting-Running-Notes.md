@@ -3,7 +3,7 @@
 **Absent:**<br>
 **Notes:**<br>
 
-## Updates
+## Announcements
 * No meetings next week - Thanksgiving
 
 ## Orientation materials
@@ -14,6 +14,7 @@
 
 ## To-do
 * Bugs
+  * Done in 1 month? Some things need further discussion
 * Fill out Phase II doc
 
 # 2025-11-05
