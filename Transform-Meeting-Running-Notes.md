@@ -12,7 +12,7 @@
 * [Phase II Transform Intro slides](https://docs.google.com/presentation/d/1OndP3wDYktFOu6r6c0JbCpGopa6T5uTIDFF3-3uBNJM/edit?usp=sharing)
 
 ## File organization
-* You can review file organization with the 'M2R Transform Intro' slides on the shared Drive.
+* You can review file organization with the [M2R Transform Intro](https://docs.google.com/presentation/d/1QSDhjzIl8dnLueW6QrxucPVekLSHkL53QLbMYGuxjXY/edit?slide=id.g2e75bed08fb_0_382#slide=id.g2e75bed08fb_0_382) slides on the shared Drive.
 
 ## To-do
 * Bugs
