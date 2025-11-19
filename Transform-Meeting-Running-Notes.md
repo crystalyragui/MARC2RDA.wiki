@@ -23,6 +23,7 @@
       self-assigning bug issues that we are interested in doing. 
     * We will stick with the 1 month deadline, our next transform meeting is on Dec. 3rd so we will check in to see what has been done, 
       assigned, what still needs to be done, and what we get stuck on.
+    * Always ask questions if you get stuck!
 * Fill out Phase II doc
   * Directory of code
     * We've created an issue [#767](https://github.com/crystalyragui/MARC2RDA/issues/767) where we can discuss what the 
