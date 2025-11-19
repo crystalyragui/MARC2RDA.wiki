@@ -17,6 +17,7 @@
 * Bugs
   * Done in 1 month? Some things need further discussion
 * Fill out Phase II doc
+  * Directory of code
 
 # 2025-11-05
 **Present: Cypress, Crystal, Matthew, Ebe, Deborah, Sarah C., Zhuo**<br>
