@@ -27,6 +27,10 @@ Please post and discuss issues [here.](https://github.com/crystalyragui/MARC2RDA
 General questions, announcements, and discussion that doesn't center around an issue goes [here.](https://github.com/crystalyragui/MARC2RDA/discussions)<br>
 [Project Management Board](https://github.com/users/crystalyragui/projects/2)<br>
 [Decisions Index (June 2021-September 2025)](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index)<br>
+[Decisions Index-Workflow](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index:-Workflow)<br>
+[Decisions Index-Mapping and Transformation](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index:-Mapping-&-Transformation)<br>
+[Community Feedback Issue Form](https://github.com/crystalyragui/MARC2RDA/issues/new?template=community-feedback-template.md)<br>
+[BUG Report Issue Form](https://github.com/crystalyragui/MARC2RDA/issues/new?template=bug_report.md)<br>
 ### Resources
 [RDA Registry](http://www.rdaregistry.info/)<br>
 [MARC21 Format for Bibliographic Data](https://www.loc.gov/marc/bibliographic/)<br>
