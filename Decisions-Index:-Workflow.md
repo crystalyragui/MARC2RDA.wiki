@@ -36,21 +36,19 @@ Draft versioning will rely on Google Sheets, with frequent semi-automated pushes
 # II. Priorities
 
 ## II.A. Milestones
-**II.A.1.a.** Current milestone: BSR. Minimal Viable Product (MVP) for Transform has been collapsed into BSR. Mapping Review has been abandoned. Publication has been collapsed into BSR or CSR as appropriate. Priority order for subsequent milestones: Post-Phase I Close-out, CSR [Phase II]. See [discussion](https://github.com/crystalyragui/MARC2RDA/issues/462#issuecomment-2433399837).
+**II.A.1.a.** Current milestone: CSR. See [discussion](https://github.com/crystalyragui/MARC2RDA/issues/462#issuecomment-2433399837).
 
-**II.A.1.b.** Old milestone: MVP for Transform. Priority order for subsequent milestones: BSR, CSR, Mapping Review, Publication [milestone for transform will be created once the project has MVP done].
+**II.A.1.b.** Old milestones: MVP for Transform, Publication, BSR, Mapping Review.
 
 ## II.B. Entity Types and Structures
-**II.B.1.a.** The project will focus initial mapping of MVP and BSR Milestones on singleton Work-Expression entities (non-aggregates), with aggregates and serials integrated in subsequent phases.
-
-**II.B.1.b.** The project will create a set of conditions to identify and exclude aggregates, serials, collections etc., adding them back and treating them appropriately in stages.
+**II.B.1.a.** Phase I of the project focused on initial mapping of BSR Milestone on singleton Work-Expression entities (non-aggregates) and simple augmentation aggregates, with aggregates and serials integrated in Phase II.
 
 <br><br>
 # III. Workflow
 
 ## III.A. GitHub
 ### III.A.1. Push / pull requests
-The project will use a semi-automated script to push changes directly to the Master branch. the project will not be utilizing pull requests.
+The project will use a semi-automated script to push changes directly to the Master branch. The project will not be utilizing pull requests. [This is out of date. 2025-11-20]
 
 ### III.A.2. Closed issues
 When an issue is closed, if it isn't self-explanatory, a note and link will be included to the related decisions recorded in the decisions index at the time of issue-closing.
@@ -88,7 +86,17 @@ When an issue is closed, if it isn't self-explanatory, a note and link will be i
 **III.A.4.d.i.** Once it is decided to review an issue, the "ready for transformation review" label is removed and "transformation review in progress" is added. Issues may be reviewed either asynchronously or during a meeting or both. "Asynchronous discussion needed" and "Meeting discussion needed" labels should be added to both issues and discussions as appropriate at this stage.<br>
 **III.A.4.d.ii.** If no problems are found with the code, reviewers should state this in the discussion and change the issue from "transformation review in progress" to "done" in the workflow.<br>
 **III.A.4.d.iii.** If problems are found in the code, discussions should be used for all feedback until a clear comment can be left in the issue directing coders on how to fix the problem. After a clear comment has been made, the labels "code re-check" and "needs coder attention" should be added to the issue. Once issues are resolved, the issue can be moved to "Transformation review complete" and closed.<br>
-**III.A.4.d.iv.** Issues with code may be found outside of this regular transformation review process. If that happens (say, for example, an issue with a field that isn't being reviewed yet is found during review for another field), create a new issue typed "Bug" with the labels "Transform" and "needs coder attention". Add the prefix [BUG] to the title. If possible, link to the area in the code that needs work. At least, link to the mapping spreadsheet and initial mapping and transformation issue related to the problem if they are relevant. Assign bugs to the to-do column of the project. Coders self-assign bugs by moving them into the "in progress" step in the workflow and assigning themselves to the issue. Once the bug is fixed, move the issue to "done".
+**III.A.4.d.iv.** Issues with code may be found outside of this regular transformation review process. If that happens (say, for example, an issue with a field that isn't being reviewed yet is found during review for another field), create a new issue typed "Bug" with the labels "Transform" and "needs coder attention". Add the prefix [BUG] to the title. If possible, link to the area in the code that needs work. At least, link to the mapping spreadsheet and initial mapping and transformation issue related to the problem if they are relevant. Assign bugs to the to-do column of the project. Coders self-assign bugs by moving them into the "in progress" step in the workflow and assigning themselves to the issue. Once the bug is fixed, move the issue to "done". <br>
+
+**III.A.5.** Issue Templates <br>
+**III.A.5.a.** [BUG Report](https://github.com/crystalyragui/MARC2RDA/issues/new?template=bug_report.md) <br>
+**III.A.5.a.i.** When the transformation is not functioning as intended, a bug report issue should be submitted using the "BUG report" issue template. The template should be filled out as completely as possible, with a concise description of the bug, relevant MARC21 tags and/or RDA elements, XSL stylesheet(s) where the bug is located, steps to reproduce the bug, expected behavior, screenshots illustrating the bug, information about the hardware and software being used when the bug appears, and any additional context deemed useful. If information is not known the corresponding portion of the template may be left blank. <br>
+**III.A.5.a.ii.** Bugs will automatically be assigned to project managers. Do not remove them from the assignees section, as the routing and resolution of the bug depends on the emails they will receive once the issue is submitted. <br>
+**III.A.5.a.iii.** Project managers will assign a project, a milestone, and additional labels as needed. Then, they will route the bug to relevant team member(s) or add a "ready for coder self-assignment" label. The bug will be placed in the "To do" project status until it is assigned, and then it will move to "In progress". Once the bug is resolved, the issue will be closed. <br>
+**III.A.5.b.** [Community Feedback](https://github.com/crystalyragui/MARC2RDA/issues/new?template=community-feedback-template.md)<br>
+**III.A.5.b.i.** Before submitting a new community feedback issue, [click here](https://github.com/crystalyragui/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Community%20Feedback%22) to view current open community feedback issues to avoid duplication. <br>
+**III.A.5.b.ii.** Feedback from persons outside the MARC2RDA project should be routed through the Community Feedback issue template. If feedback is received via email or some other means, team members should fill out this form on behalf of the person(s) who gave feedback to them, or direct feedback-givers to the template. In this way, the project will ensure that all feedback received is tracked and acted upon as appropriate.<br>
+**III.A.5.b.iii.** Feedback issues should include the relevant MARC21 Bibliographic tag(s) and RDA elements, a description of the feedback, and the desired outcome if known. Issues will be automatically assigned the label "Community Feedback" and assigned to Crystal Yragui. Do not remove the assignee or label, as the project's response to feedback depends on them. Crystal will route the feedback to the appropriate person(s) and add other labels as appropriate, and place the feedback issue into the relevant workflow stage. Once the feedback has been fully reviewed, and either incorporated or taken as a consideration, the issue will be closed. <br>
 
 ## III.B Transformation
 ### III.B.1. Select fields to code, field by field
