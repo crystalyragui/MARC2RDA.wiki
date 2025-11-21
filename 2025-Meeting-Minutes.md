@@ -9,6 +9,7 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates/Announcements (10)
+* SWIB happened! [playlist](https://www.youtube.com/playlist?list=PL7fMsenbLiQ3HIQDE065KaTp4XFz7CB0_), [program](https://forum.swib.org/t/swib25-programme/934) 
 * Crystal and Deborah will meet to strategize about Jorge's work early next week
 * Reminder: no meeting next week
 * Update on bug reporting/community feedback procedures
