@@ -1,10 +1,10 @@
 # November 21, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Crystal, Deborah, Ebe, Laura, Sarah, Jian, Doreen, Kyla, Xiaoli, Jorge, Zhuo**<br>
+**Absent: Adam, Sita, Richard, Gordon, Dee**<br>
+**Time: Crystal**<br>
+**Notes: Crystal**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -14,10 +14,31 @@
 * Reminder: no meeting next week
 * Update on bug reporting/community feedback procedures
 * Getting triplestore team together for a synchronous introductory meeting sometime in next couple of weeks. Reminder: please fill out the scheduling poll for this if it was sent to you and you want your availability considered
-* Update on Phase II workflow spreadsheet?
+* Update on Phase II workflow spreadsheet will  happen during Deborah's presentation
 
 ## Aggregates Refresher (70)
-
+### Project purpose
+* The M2R project turns MARC21 data into RDA/RDF entity description sets in a triplestore
+* Triplestore team working on searching and refining display 
+* Demonstration of visual graph in GraphDB
+* Working on displaying access points rather than IRIs, among other things
+### On Aggregates
+* Aggregates shortcut: Manifestation --> Aggregating Expression --> Aggregated expressions replaced by Work Manifested
+    * Manifestation --> Aggregating Work <br>
+or <br>
+    * Manifestation --> Aggregated expression --> Aggregated work
+* We don't describe Aggregating Expressions--we use representative expression properties or a note on individual expressions/aggregating works
+* Identifying non-aggregates
+* Defining "WEM Stack" = main work, expression, manifestation -- the core of the RDA bibliographic description set
+* SEM = "single expression manifestation", W-E-M
+* RDA borrows categories of aggregate manifestations from LRM: Augmentation, Parallel, and Collection aggregates
+* The transformation currently detects aggregate and non-aggregate patterns from the last half-century of descriptions of works, expressions, and manifestations in MARC
+* Aspects of aggregate manifestations change the way we perform the transformation (see slide 15)
+* Pattern matching splits manifestations into categories including SEM, AML, WW, AUGM only, AUGM & AW, PARA + AW, ... 
+* AggPulls/aggregates logic spreadsheet explains pattern-matching for RDA works and manifestations, for identifying categories of W-E in M. Includes 106 logical patterns. We will need to add more during Phase II
+* Augmentation aggregate: primary WE + 1+ augmenting WE which supplement primary WE
+* Some MARC data applies to 
+[To be continued..]
 ## Wrap-up (5)
 ### Action Items
 ### Backburner
