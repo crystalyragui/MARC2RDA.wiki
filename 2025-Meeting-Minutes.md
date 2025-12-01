@@ -37,8 +37,34 @@ or <br>
 * Pattern matching splits manifestations into categories including SEM, AML, WW, AUGM only, AUGM & AW, PARA + AW, ... 
 * AggPulls/aggregates logic spreadsheet explains pattern-matching for RDA works and manifestations, for identifying categories of W-E in M. Includes 106 logical patterns. We will need to add more during Phase II
 * Augmentation aggregate: primary WE + 1+ augmenting WE which supplement primary WE
-* Some MARC data applies to 
-[To be continued..]
+* Some MARC data applies to main/augmented WE, some to augmenting/supplementary. (Illustrated in slide 18)
+* Note: it's inevitable that we and catalogers are going to need to learn RDA/LRM language for aggregates. We're trying to use the same language as RDA to avoid confusion as much as possible
+* We map what we can when we are confident of what entity a piece of data relates to. When we can't tell, we move up in the hierarchy to the aggregating work or to the manifestation
+* Often with augmentations, they can just be described as a SEM. Essentially, do we need an entity or just the augmenting WE?
+--> In RDA, this will be catalogers' judgment for new cataloging
+* Parallel aggregates: begins slide 22
+* Two or more expressions of the same work in one manifestation
+* Maybe also an aggregating work, maybe only an aggregating work, will be described
+* We haven't split results of aggpulls code into these categories yet. Sifting through aggregate types will be part of the work of Phase II
+* Collection aggregate: begins slide 25
+* Multiple expressions and works in one manifestation
+* Question from Jorge about multi-unit manifestations: Each manifestation contains one or more WE, each is either an aggregate or not. The whole multi-unit manifestation is another aggregating manifestation. Deborah will discuss this further next week, as it's an area of confusion for many of us. She will insert slide(s) after slide 26
+* Series in RDA can only be applied for things issued over time
+* Monographic sets = aggregating works issued as a multiple unit manifestation
+* Issued over time = diachronic
+* For collection aggregates, we really only need to describe an aggregating work if something more than an access point and the aggregated work relationships need to be recorded
+* What entities and elements can we map from a MARC record? (a question of this project as we move through mapping work)
+* Mapping work & expression categories
+* Slide 29 has a working table for mapping WE categories. Expression attribute elements, work attribute elements, RDA curie, MARC field, then different types of aggregate combinations: SEM, AML, WW, Augm-AW, AAMAW, PARAonly, PARA+AW, PAMAW, CTEPonly, CTED+AW, CAMAW, DW, CW --> we'll return to this table next week
+* 3 categories: static aggregating work, diachronic successive aggregating work, diachronic integrating aggregating work
+* Adding diachronicity on top of augmentation
+* What is the aggregating plan? This is how you tell static vs diachronic
+* field 440=same as 830 for legacy records. Make sure it's mapped!
+* Describe successive aggregating works from 830
+* Successive = collection aggregating works
+* When issues and series records have matching access points, they will hopefully deduplicate
+* Integrating aggregating works (next time) 
+
 ## Wrap-up (5)
 ### Action Items
 ### Backburner
