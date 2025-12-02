@@ -1,3 +1,14 @@
+# 2025-12-03 Asynchronous check-in
+
+## Check-in
+* Matt - worked on issue #766
+* Dave (and Matt) - worked on issue #654
+* Cypress - reviewed bug issues and marked those ready as 'ready for coder self-assignment'
+
+## To-do
+* Review translation meeting notes and approach to translations document in [this folder](https://drive.google.com/drive/u/1/folders/1ud_VcCme1rvhcWgrE430gH0MMKHG7x_w). This will guide our approach for phase II and for revising phase I code to handle various languages. You may also take a look at the language translation approach chat that Richard had using AI to better understand Richard's idea for how to approach this. We will be implementing this to a degree, but it is complicated by how the transform is already set up! More details to follow. 
+* Continue working on bug issues
+
 # 2025-11-19
 **Present: Ebe, Sarah C., Dave, Matthew, Zhuo, Cypress**<br>
 **Absent: Doreen, Deborah**<br>
