@@ -17,4 +17,4 @@
 
 # Project Management
 * [Project Board]
-* [Triplestore issues]
+* [Triplestore issues](https://github.com/issues?q=is%3Aissue%20state%3Aopen%20label%3ATriplestore)
