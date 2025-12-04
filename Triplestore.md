@@ -18,3 +18,4 @@
 # Project Management
 * [Project Board](https://github.com/users/crystalyragui/projects/3/views/1)
 * [Triplestore issues](https://github.com/crystalyragui/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3ATriplestore)
+* [Triplestore issue template](https://github.com/crystalyragui/MARC2RDA/issues/new?template=triplestore-issue.md)
