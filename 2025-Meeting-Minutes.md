@@ -1,25 +1,50 @@
 # December 5, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Deborah, Ebe, Laura, Sarah, Jian, Doreen, Kyla, Xiaoli, Jorge, Zhuo, Dee, Adam, Cypres<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Planning committee is finalizing translation plans. We hope to start in the new year
-* Tynan met with Lazaros and Ying-Hsiang this morning about Wikibase. (update?)
-* Triplestore team met to establish goals and share skills. Crystal created a project board specific to the triplestore, documentation on a wiki page, and an issue template
+* Tynan met with Lazaros from Open Knowledge Greece and Ying-Hsiang this morning about Wikibase. (update?). It was a productive meeting and Crystal will share them the updates.
+* Triplestore team met to establish goals and share skills. Crystal created a project board specific to the triplestore, documentation on a wiki page, and an issue template. Team members are asked to review their skills to make sure nothing is missing.
+  * There is a dedicated project board, a wiki page, and issue template for standardized reporting. Teammembers should also report missing documentation.
+* Kyla drafted Python scripts for all sample queries and will test them once database access is available. 
 
-## Aggregates refresher, continued (30)
-* Multiple unit manifestations
+## Aggregates refresher, continued (Rest of the Meeting)
+* Multiple-unit manifestations / parallel expressions
+  * Discussion centered on identifying and handling parallel expressions—cases where multiple expressions of a work appear within a single manifestation.
+  * **Key points:** 
+  * Music parts are considered multiple expressions of the same work and may need unique handling.
+  * Identification relies on:
+  * Multiple languages listed in uniform titles (130, 240)
+  * Language-indicative terms in 245, 546, 520, and 65X fields
+  * Confirmation through 041 language codes
+  * Cataloging inconsistencies may lead to missed parallel expressions; some records may fall out incorrectly as single expressions.
+  * Not all parallel expressions involve multiple languages; differences in content type (e.g., text + sound) also create parallel expressions.
+Example: print book + audio gadget embedded in cover.
+  * Cases of “inverted books” (two works presented back-to-back) complicate detection.
+Cataloging practices were not historically aligned with these distinctions, so retrospective identification is challenging.
 
-## Mapping strategy and spreadsheet for Phase II (30)
+## [Mapping Expressions Category Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
+* Intended as directory for coders and catalogers to locate:
+  * Mapping instructions for each RDA element, Where data should be found in MARC, where coding instructions live.
+  * Tables consolidate data scattered across: Mapping spreadsheets, RDA registry, NLNZ encoding documentation, RDA Toolkit, etc.
+* Is the table too complicated? Feedback is welcomed.
+* Many tabs for different conceptual groups: Expression-agent relationships, expression-expressionr elationships, etc. 
+* Use Cases: 
+  * Condensed reference for catalogers to locate where code should be applied. 
+  * Helps identify whether multiple MARC fields may map to the same RDA element.
+* For Each MARC field: add a link to the corresponding mapping table, a link where coding actually occurs (done by coders)
 
 ## Wrap-up (10)
 ### Action Items
+* Need written step-by-step instructions so the full group (coders and mappes) can help add mapping links. 
+* We will review the table together next week. 
 ### Backburner
 
 # November 21, 2025
