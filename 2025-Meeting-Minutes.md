@@ -12,38 +12,35 @@
 * Planning committee is finalizing translation plans. We hope to start in the new year
 * Tynan met with Lazaros from Open Knowledge Greece and Ying-Hsiang this morning about Wikibase. (update?). It was a productive meeting and Crystal will share them the updates.
 * Triplestore team met to establish goals and share skills. Crystal created a project board specific to the triplestore, documentation on a wiki page, and an issue template. Team members are asked to review their skills to make sure nothing is missing.
-  * There is a dedicated project board, a wiki page, and issue template for standardized reporting. Teammembers should also report missing documentation.
-* Kyla drafted Python scripts for all sample queries and will test them once database access is available. 
+  * There is a dedicated project board, a wiki page, and issue template for standardized reporting. 
+* Kyla drafted Python scripts for all sample queries and will test them once database access is available. These scripts will be tested and shared on a private GitHub repository once database access is secured the following week 
+* Report any missing pieces or "holes" in the project documentation so they can be fixed. 
 
 ## Aggregates refresher, continued (Rest of the Meeting)
-* Multiple-unit manifestations / parallel expressions
-  * Discussion centered on identifying and handling parallel expressions—cases where multiple expressions of a work appear within a single manifestation.
-  * **Key points:** 
-  * Music parts are considered multiple expressions of the same work and may need unique handling.
-  * Identification relies on:
-  * Multiple languages listed in uniform titles (130, 240)
-  * Language-indicative terms in 245, 546, 520, and 65X fields
-  * Confirmation through 041 language codes
-  * Cataloging inconsistencies may lead to missed parallel expressions; some records may fall out incorrectly as single expressions.
-  * Not all parallel expressions involve multiple languages; differences in content type (e.g., text + sound) also create parallel expressions.
-Example: print book + audio gadget embedded in cover.
-  * Cases of “inverted books” (two works presented back-to-back) complicate detection.
-Cataloging practices were not historically aligned with these distinctions, so retrospective identification is challenging.
+* Answering Jorge's question from a previous meeting. 
+* **The Example:** The specific example is collective title published in multiple volumes, where each volume has its own title. 
+* According Deborah, this structure represents a **multiple unit collection aggregate manifestation** (the nine-volume set, which is static). Each individual volume is a **single unit collection aggregate manifestation** that acts as a *part manifestation* of the whole. This physical relationship between the overall collection and its individual volumes is managed using the *has part* and *is part of* manifestation properties. The connection between the individual aggregated expressions/works and the overall collection must happen **through the manifestation level**
+* **Point:** The question of how to handle the **856 link** (often used for the table of contents) was raised, and we will make a note to double-check the team’s decision on this point.
+
+## Pattern Matching for Entity Categorization
+- **Categorization:** We use pattern matching to identify specific categories, including **Collection Aggregates**, **Parallel Aggregates**, **Augmentation Aggregates**, and **Single Expression Manifestations** (non-aggregates).
+- **The Pattern Matching Process:** Transformation coders convert patterns from a central table into XSLT code. This code runs on MARC records in a specific sort order. The sort order is crucial because **as soon as a pattern is matched, the record is removed** from further pattern searching, which helps to narrow subsequent searches. A successful match results in a category code being added to the record in the **979 subfield A**.
+- **Diachronic Works (Successive/Integrating):** These are works planned to be embodied over time. Initial patterns look for the 's' or 'i' code in the Leader. Other flags include open or closed date ranges (e.g., in 260/264 subfield C), the presence of multiple 26x fields indicating a publisher change, and terms like "loose leaf" in 300 subfield A. A suggestion was made to also search for the **247 field** (earlier title information) to identify older serial records cataloged using "latest entry" practice.
+- **Collection Aggregates:** Patterns search for terms or phrases indicating collections in various fields, such as "conference proceedings," "atlases," "chapters with different titles," or specific indicators in analytical added entries (7xx indicator 2=2).
+- **Parallel Aggregates:** These are manifestations containing multiple expressions of a single work. Patterns primarily look for multiple languages listed in the uniform title (130 or 240) and confirmation via multiple language codes in the **041 $a or $d**. They also acknowledged that parallel expressions can be in the same language but different content types (e.g., text vs. sound, or different versions of English).
+- **Augmentation Aggregates:** These contain a primary work/expression plus one or more supplementary items. Patterns target terms like "bibliography," "index," or "illustrations" in note fields, or specific supplementary content codes in fixed fields (like 008 or 041).
+- **Single Expression Manifestations:** Records that fail to match any of the aggregate or diachronic patterns are assumed to be **single expression manifestations**. This file has been put up for volunteers to review for records that may have been missed by the pattern matching.
 
 ## [Mapping Expressions Category Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
-* Intended as directory for coders and catalogers to locate:
-  * Mapping instructions for each RDA element, Where data should be found in MARC, where coding instructions live.
-  * Tables consolidate data scattered across: Mapping spreadsheets, RDA registry, NLNZ encoding documentation, RDA Toolkit, etc.
+* The complex table expands on previous mapping approaches and is intended to serve as a **directory** of done work, identifying which MARC fields supply data for which RDA element. It includes links to the RDA Toolkit, the National Library of New Zealand's encoding document, and places to link mapping instructions and transformation code. 
+* Table consolidate data scattered across: Mapping spreadsheets, RDA registry, NLNZ encoding documentation, RDA Toolkit, etc.
 * Is the table too complicated? Feedback is welcomed.
-* Many tabs for different conceptual groups: Expression-agent relationships, expression-expressionr elationships, etc. 
-* Use Cases: 
-  * Condensed reference for catalogers to locate where code should be applied. 
-  * Helps identify whether multiple MARC fields may map to the same RDA element.
+* Many tabs for different conceptual groups: Expression-agent relationships, expression-expression relationships, etc. 
 * For Each MARC field: add a link to the corresponding mapping table, a link where coding actually occurs (done by coders)
 
 ## Wrap-up (10)
 ### Action Items
-* Need written step-by-step instructions so the full group (coders and mappers) can help add mapping links. 
+* Need written step-by-step instructions so the full group (coders and mappers) can help add links to the table. 
 * We will look at the table and send any questions before the meeting next week to review it together.
 * Triplestore team: Review the section that details their skills and make sure nothing is amiss.  
 ### Backburner
