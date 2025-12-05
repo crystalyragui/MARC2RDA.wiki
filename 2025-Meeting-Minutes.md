@@ -43,8 +43,9 @@ Cataloging practices were not historically aligned with these distinctions, so r
 
 ## Wrap-up (10)
 ### Action Items
-* Need written step-by-step instructions so the full group (coders and mappes) can help add mapping links. 
-* We will review the table together next week. 
+* Need written step-by-step instructions so the full group (coders and mappers) can help add mapping links. 
+* We will look at the table and send any questions before the meeting next week to review it together.
+* Triplestore team: Review the section that details their skills and make sure nothing is amiss.  
 ### Backburner
 
 # November 21, 2025
