@@ -1,3 +1,27 @@
+# December 5, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Planning committee is finalizing translation plans. We hope to start in the new year
+* Tynan met with Lazaros and Ying-Hsiang this morning about Wikibase. (update?)
+* Triplestore team met to establish goals and share skills. Crystal created a project board specific to the triplestore, documentation on a wiki page, and an issue template
+
+## Aggregates refresher, continued (30)
+* Multiple unit manifestations
+
+## Mapping strategy and spreadsheet for Phase II (30)
+
+## Wrap-up (10)
+### Action Items
+### Backburner
+
 # November 21, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
