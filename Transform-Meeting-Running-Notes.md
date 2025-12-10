@@ -44,7 +44,7 @@
 * Triplestore team works with main (bug-free version)
 * **Action items:**
   * Look at Translation Folder before next meeting (next week)
-  * Review issues: #774, #773
+  * Review issues: [#774](https://github.com/crystalyragui/MARC2RDA/issues/774), [#773](https://github.com/crystalyragui/MARC2RDA/issues/773)
 * **Current workflow issues in discussion:**
   * Transform uses xml files
   * Past: lookup files in Google Sheets/Excel, manually converted to xml
