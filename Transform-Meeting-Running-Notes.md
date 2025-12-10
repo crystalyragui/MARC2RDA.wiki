@@ -11,6 +11,7 @@
 * Remaining bugs need asynchronous discussion before editing code
 
 ## Translation
+* [Folder](https://drive.google.com/drive/u/1/folders/1ud_VcCme1rvhcWgrE430gH0MMKHG7x_w)
 * Development branch
 * Current issues that can be worked on
 * Possible script for CSV to XML in the correct format (with attributes)
