@@ -1,23 +1,60 @@
-# 2025-11-19
-**Present:**<br>
+# 2025-12-10
+**Present:** Cypress, Matt, Zhuo, Crystal, Doreen<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes:** Doreen<br>
 
 ## Announcements
+* Last meeting of the year: 12/17
+* Light agenda for beginning of Phase II
 * No transform meetings 12/24 & 12/31
 * Cypress has a new email she prefers for M2R related things - cypresspayne@gmail.com
 
 ## Bugs
-* Remaining bugs need asynchronous discussion before editing code
+* Matt, Cypress, and Dave completed work on bugs
+* Remaining bugs all need further discussion before fixing things in the code
+* Cypress has tagged people to resolve them asynchronously
+* Once discussion is done, Cypress will move them
+* All bugs are done except for those needing discussion
+* Bug fixes go to main branch (small changes), translation work goes to development branch
 
 ## Directory of code
-* What does this look like?
+* **Purpose to determine:** What do the mappers want? Sarah said she can work on this
+* **Format considerations:**
+  * Lightweight, brief notes with GitHub links to file locations
+  * Annotated explanation of code organized by file/introduction
+  * Challenge: Difficult to pinpoint locations as files move around frequently
+  * Format should be easy for reference
+* **Key questions to address:**
+  * Supplement for Deborah's spreadsheet to help mappers fill it out
+  * Where are the lookups, functions, and when do things get called?
+  * How helpful is linking locations in the big spreadsheet? (Good for coders? Discuss goals in general meeting)
+* **Action items:**
+  * FIGURE OUT WHAT THE MAPPERS WANT
+  * Discuss goals and best ways to familiarize people in general meeting
+### Transform Demo/Intro
+* Consider doing it again (doesn't seem to be sticking)
+* Leave updated Phase II Intro and Transform Intro available for people who want them
+* MENTION IN General to watch the recording
 
 ## Translation
 * [Folder](https://drive.google.com/drive/u/1/folders/1ud_VcCme1rvhcWgrE430gH0MMKHG7x_w)
-* Development branch
-* Current issues that can be worked on
-* Possible script for CSV to XML in the correct format (with attributes)
+* **IMPORTANT:** Work in DEVELOPMENT BRANCH to look at code for translation work
+* Don't worry about pull requests from development to main - Cypress will handle it
+* LABELS tell you where work needs to be (development or main)
+* Triplestore team works with main (bug-free version)
+* **Action items:**
+  * Look at Translation Folder before next meeting (next week)
+  * Review issues: #774, #773
+* **Current workflow issues in discussion:**
+  * Transform uses xml files
+  * Past: lookup files in Google Sheets/Excel, manually converted to xml
+  * Oxygen can convert CSV to XML but difficult with attributes
+  * Translators prefer working in Google Sheets/Excel
+  * Need a way to get data into XML as translators update
+  * Need more discussion - not ready to assign work yet
+* **Next steps:**
+  * Cypress Set up separate meeting with leadership team (Deborah and Crystal) and Jorge to discuss workflow
+  * Deborah and Cypress are discussing approach to some issues
 
 # 2025-12-03 Asynchronous check-in
 
