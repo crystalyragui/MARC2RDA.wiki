@@ -5,11 +5,15 @@
 
 ## Announcements
 * No transform meetings 12/24 & 12/31
+* Cypress has a new email she prefers for M2R related things - cypresspayne@gmail.com
 
 ## Bugs
 * Remaining bugs need asynchronous discussion before editing code
 
 ## Translation
+* Development branch
+* Current issues that can be worked on
+* Possible script for CSV to XML in the correct format (with attributes)
 
 # 2025-12-03 Asynchronous check-in
 
