@@ -10,6 +10,9 @@
 ## Bugs
 * Remaining bugs need asynchronous discussion before editing code
 
+## Directory of code
+* What does this look like?
+
 ## Translation
 * [Folder](https://drive.google.com/drive/u/1/folders/1ud_VcCme1rvhcWgrE430gH0MMKHG7x_w)
 * Development branch
