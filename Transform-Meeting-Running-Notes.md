@@ -1,3 +1,16 @@
+# 2025-11-19
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+* No transform meetings 12/24 & 12/31
+
+## Bugs
+* Remaining bugs need asynchronous discussion before editing code
+
+## Translation
+
 # 2025-12-03 Asynchronous check-in
 
 ## Check-in
