@@ -32,6 +32,7 @@
 ## [Phase II Mapping Workflow](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md#phase-ii-mapping-instructions-for-mapping-expression-categories-table) (30)
 * Expressions table
 * Proposed workflow
+* Navigating code: What is needed, and what is most useful way to meet needs?
 * [Asynchronous discussion (New)](https://github.com/crystalyragui/MARC2RDA/discussions/775)
 
 ## [Translation Workflow](https://docs.google.com/document/d/1vagb56-5U-Sf7nRxJwyHEtwqYJW0RLbpvxxQECezwjQ/edit?usp=sharing) (25)
