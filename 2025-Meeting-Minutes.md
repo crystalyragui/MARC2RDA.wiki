@@ -11,6 +11,7 @@
 ## Updates (5)
 * Next week will be our last meeting in December. We'll resume synchronous meetings January 9
 * Many will continue to work asynchronously, with the understanding that response times will be delayed due to holidays and time off work
+* [Project contact list exists](https://docs.google.com/document/d/1vf5f_NoGgBq0Xja8JK0iVOrimKG09NtROpPY2HtfAGM/edit?tab=t.jdg9nkirv15q#heading=h.7ohtizz6ue32)
 
 ## GitHub Resources (15)
 * [Data School Introduction to GitHub YouTube Series](https://www.youtube.com/playlist?list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD)
