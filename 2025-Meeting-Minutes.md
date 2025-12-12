@@ -17,6 +17,7 @@
     * We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage
     * Updates to deliverables for users are published formally using GitHub releases
     * During Phase I, branches and pull requests were not used. Rather, coders pushed changes directly to the main branch. Now that we've gone "live", we are using a production and development branch for the transformation code and are utilizing pull requests. This affects the transformation team only
+    * [GitHub's own documentation](https://docs.github.com/en)
 * [About Wikis](https://docs.github.com/en/enterprise-cloud@latest/communities/documenting-your-project-with-wikis/about-wikis)
     * Our [Wiki is here](https://github.com/crystalyragui/MARC2RDA/wiki).
     * We use the Wiki for general public-facing project information, basic instructions for contribution and communication, handy project resources, meeting minutes, recording important decisions, and guidance on specific areas of the project such as the triplestore, transformation, and reproductions mapping
