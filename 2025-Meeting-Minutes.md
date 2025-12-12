@@ -39,7 +39,7 @@
 
 ## [Phase II Mapping Workflow](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md#phase-ii-mapping-instructions-for-mapping-expression-categories-table) (30)
 * Expressions table
-    *Discussed what is in the table and organization of the table
+    * Discussed what is in the table and organization of the table
         * M2R coding column - hard to link to, because the location in the files changes, changed to coding status instead
         * Example files - useful to have links to file with examples of fields being worked on
         * Where do these example files go, will need to figure this out
