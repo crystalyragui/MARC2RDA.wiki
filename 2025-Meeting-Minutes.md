@@ -1,24 +1,26 @@
 # December 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Sita, Cypress, Crystal, Ebe, Laura, Deborah, Kyla, Jian, Zhuo, Sarah**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (5)
 * Next week will be our last meeting in December. We'll resume synchronous meetings January 9
 * Many will continue to work asynchronously, with the understanding that response times will be delayed due to holidays and time off work
+* Cypress' email for the project has changed - cypresspayne@gmail.com
 * [Project contact list exists](https://docs.google.com/document/d/1vf5f_NoGgBq0Xja8JK0iVOrimKG09NtROpPY2HtfAGM/edit?tab=t.jdg9nkirv15q#heading=h.7ohtizz6ue32)
 
 ## GitHub Resources (15)
 * [Data School Introduction to GitHub YouTube Series](https://www.youtube.com/playlist?list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD)
-    * We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage
+    * Good video resource to start with. Also googling specific things and finding tutorials on youtube is a good way to go. 
+* We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage
     * Updates to deliverables for users are published formally using GitHub releases
     * During Phase I, branches and pull requests were not used. Rather, coders pushed changes directly to the main branch. Now that we've gone "live", we are using a production and development branch for the transformation code and are utilizing pull requests. This affects the transformation team only
-    * [GitHub's own documentation](https://docs.github.com/en)
+* [GitHub's own documentation](https://docs.github.com/en)
 * [About Wikis](https://docs.github.com/en/enterprise-cloud@latest/communities/documenting-your-project-with-wikis/about-wikis)
     * Our [Wiki is here](https://github.com/crystalyragui/MARC2RDA/wiki).
     * We use the Wiki for general public-facing project information, basic instructions for contribution and communication, handy project resources, meeting minutes, recording important decisions, and guidance on specific areas of the project such as the triplestore, transformation, and reproductions mapping
@@ -30,22 +32,51 @@
 * [About Discussions](https://docs.github.com/en/enterprise-cloud@latest/discussions/collaborating-with-your-community-using-discussions/about-discussions)
     * [Our discussions are here.](https://github.com/crystalyragui/MARC2RDA/discussions)
     * If a discussion is broader than one issue, or needs complex discussion (think more than one or two back-and-forths about each specific question), we use discussions.
+    * Allows for individual responses to each comment (while issues are linear)
+    * We use labels for issues and discussions to organize
+
+* Our Google Drive lets us collaborate on in progress things that aren't ready for public view, internal documentation, etc. 
 
 ## [Phase II Mapping Workflow](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md#phase-ii-mapping-instructions-for-mapping-expression-categories-table) (30)
 * Expressions table
+    *Discussed what is in the table and organization of the table
+        * M2R coding column - hard to link to, because the location in the files changes, changed to coding status instead
+        * Example files - useful to have links to file with examples of fields being worked on
+        * Where do these example files go, will need to figure this out
+        * Columns A-E is done for attributes. 
 * Proposed workflow
+    * In as README file in instructions, currently a draft based on Deborah's work
+    * Prototype workflow for phase II mapping work
+    * Many tabs broken down into comprehensive list of RDA expression elements and categories of these elements
+    * Plan is to make sure this works well for expressions, and then apply/update for work properties
+    * Attribute - no range, it's a description of the entity instead of a relationship to another entity
+    * Want to finalize this before next meeting and then practicing mapping as a group
 * Navigating code: What is needed, and what is most useful way to meet needs?
+* Each M2R mapping link is a new row in the table
+* Use judgement on when to link to a table versus to a range in a table
+* Not covering numbered (controlled) subfields
+* How to divvy thiings up - need a column in the table? Separate spreadsheet?
 * [Asynchronous discussion (New)](https://github.com/crystalyragui/MARC2RDA/discussions/775)
+    * Use to discuss workflow and planning
 
 ## [Translation Workflow](https://docs.google.com/document/d/1vagb56-5U-Sf7nRxJwyHEtwqYJW0RLbpvxxQECezwjQ/edit?usp=sharing) (25)
 * This is a work in progress, and will become more complex as the mapping and transformation teams discuss further
 * Please add asynchronous discussion & comments
 * Would like to begin in January
+* Want the transform to be able to handle records with other languages of cataloging
+* Transform code is complex, need to figure out where and how code does this
+* Excel table vs. XML
+* Regular expressions
+* Putting together instructions and a cheatsheet for translators when we're ready
 
 ## Wrap-up (5)
 ### Backburner
 ### Action items
-
+* Crystal will add GitHub resources to a wiki section
+* Cypress will provide link to transform intro/demo for people interested
+* Everyone review workflow and expressions table before next week's meeting
+* Crystal will make a spreadsheet for assignment
+* Cypress will draft email to Jorge
 # December 5, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
