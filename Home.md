@@ -53,13 +53,13 @@ General questions, announcements, and discussion that doesn't center around an i
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
 [Stack Overflow explanation of datatype vs. object properties](https://stackoverflow.com/questions/17724983/how-can-i-recognize-object-properties-vs-datatype-properties)
 #### GitHub Resources
-GitHub for M2R: We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage
-    * Updates to deliverables for users are published formally using GitHub releases
-    * During Phase I, branches and pull requests were not used. Rather, coders pushed changes directly to the main branch. Now that we've gone "live", we are using a production and development branch for the transformation code and are utilizing pull requests. This affects the transformation team only 
-    * We use the Wiki for general public-facing project information, basic instructions for contribution and communication, handy project resources, meeting minutes, recording important decisions, and guidance on specific areas of the project such as the triplestore, transformation, and reproductions mapping
-    * We have a project for the [mapping and triplestore teams](https://github.com/users/crystalyragui/projects/2) and another project for the triplestore team. Both are attached to the [GitHub repository](https://github.com/crystalyragui/MARC2RDA). Folks outside the triplestore team don't need to worry about checking that project board
-    *  We use issues to plan, describe, discuss, and manage discrete pieces of work. Brief questions and answers directly related to the issue can be added as comments to issues. 
-    * If a discussion is broader than one issue, or needs complex discussion (think more than one or two back-and-forths about each specific question), we use discussions. Allows for individual responses to each comment (while issues are linear)
+GitHub for M2R: We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage <br>
+    * Updates to deliverables for users are published formally using GitHub releases<br>
+    * During Phase I, branches and pull requests were not used. Rather, coders pushed changes directly to the main branch. Now that we've gone "live", we are using a production and development branch for the transformation code and are utilizing pull requests. This affects the transformation team only <br>
+    * We use the Wiki for general public-facing project information, basic instructions for contribution and communication, handy project resources, meeting minutes, recording important decisions, and guidance on specific areas of the project such as the triplestore, transformation, and reproductions mapping <br>
+    * We have a project for the [mapping and triplestore teams](https://github.com/users/crystalyragui/projects/2) and another project for the triplestore team. Both are attached to the [GitHub repository](https://github.com/crystalyragui/MARC2RDA). Folks outside the triplestore team don't need to worry about checking that project board <br>
+    *  We use issues to plan, describe, discuss, and manage discrete pieces of work. Brief questions and answers directly related to the issue can be added as comments to issues. <br>
+    * If a discussion is broader than one issue, or needs complex discussion (think more than one or two back-and-forths about each specific question), we use discussions. Allows for individual responses to each comment (while issues are linear) <br>
     * We use labels for issues and discussions to organize <br>
 [GitHub documentation](https://docs.github.com/en)
 [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
