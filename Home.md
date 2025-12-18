@@ -46,16 +46,32 @@ General questions, announcements, and discussion that doesn't center around an i
 [MARC Code List for Relators](https://www.loc.gov/marc/relators/relacode.html)<br>
 [ALA Connect RDA-L Community](https://connect.ala.org/communities/community-home?CommunityKey=1557c8d6-d568-4ba5-b72b-e9b99c7777f2)<br>
 [MARC 21 to BIBFRAME 2.0 Conversion Specifications](https://www.loc.gov/bibframe/mtbf/)<br>
-[Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
-[Tutorial video on running the transform, Cypress Payne, 2025](https://drive.google.com/file/d/1oiwp15umOthCRWT6GMUnjqmz693Xmsd_/view) <br>
-[Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
-[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
 [PCC RDA BIBCO Standard Record](https://www.loc.gov/aba/pcc/bibco/documents/PCC-RDA-BSR.pdf)<br>
 [PCC RDA CONSER Standard Record](https://www.loc.gov/aba/pcc/conser/documents/CONSER-RDA-CSR.pdf)<br>
 [PCC RDA Metadata Guidance Documentation (MGD)](https://www.loc.gov/aba/rda/mgd/)<br>
 [PCC RDA MGD: Relationship Labels](https://www.loc.gov/aba/rda/mgd/relationshipLabels/index.html)<br>
 [URIs in MARC](https://www.wikidata.org/wiki/Wikidata:WikiProject_URIs_in_MARC)<br>
 [Stack Overflow explanation of datatype vs. object properties](https://stackoverflow.com/questions/17724983/how-can-i-recognize-object-properties-vs-datatype-properties)
+#### GitHub Resources
+GitHub for M2R: We use GitHub for project communication, public-facing documentation, code storage and collaboration, and for deliverables storage
+    * Updates to deliverables for users are published formally using GitHub releases
+    * During Phase I, branches and pull requests were not used. Rather, coders pushed changes directly to the main branch. Now that we've gone "live", we are using a production and development branch for the transformation code and are utilizing pull requests. This affects the transformation team only 
+    * We use the Wiki for general public-facing project information, basic instructions for contribution and communication, handy project resources, meeting minutes, recording important decisions, and guidance on specific areas of the project such as the triplestore, transformation, and reproductions mapping
+    * We have a project for the [mapping and triplestore teams](https://github.com/users/crystalyragui/projects/2) and another project for the triplestore team. Both are attached to the [GitHub repository](https://github.com/crystalyragui/MARC2RDA). Folks outside the triplestore team don't need to worry about checking that project board
+    *  We use issues to plan, describe, discuss, and manage discrete pieces of work. Brief questions and answers directly related to the issue can be added as comments to issues. 
+    * If a discussion is broader than one issue, or needs complex discussion (think more than one or two back-and-forths about each specific question), we use discussions. Allows for individual responses to each comment (while issues are linear)
+    * We use labels for issues and discussions to organize <br>
+[GitHub documentation](https://docs.github.com/en)
+[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)<br>
+[About Wikis](https://docs.github.com/en/enterprise-cloud@latest/communities/documenting-your-project-with-wikis/about-wikis)<br>
+[About Projects](https://docs.github.com/en/enterprise-cloud@latest/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+[About Issues](https://docs.github.com/en/enterprise-cloud@latest/issues/tracking-your-work-with-issues/learning-about-issues/about-issues) <br>
+[About Discussions](https://docs.github.com/en/enterprise-cloud@latest/discussions/collaborating-with-your-community-using-discussions/about-discussions) <br>
+[Training video to get started on GitHub, clone a repository, push changes](https://www.youtube.com/watch?v=iv8rSLsi1xo)<br>
+[Tutorial video on running the transform, Cypress Payne, 2025](https://drive.google.com/file/d/1oiwp15umOthCRWT6GMUnjqmz693Xmsd_/view) <br>
+[Tutorial video on GitHub Issues](https://www.youtube.com/watch?v=TJlYiMp8FuY)<br>
+[Data School Introduction to GitHub YouTube Series](https://www.youtube.com/playlist?list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD)<br>     
+
 # Project Roster (We are recruiting for Phase II. If you have knowledge of MARC21, Official RDA, or XSLT, please reach out to volunteer!)
 **-Laura Akerman, [lake44me](https://github.com/lake44me), Mapping Contributor**<br>
 _Laura Akerman is a Librarian and Product Manager at Emory University Libraries, where she leads and contributes to technology projects and oversight, including work on multiple discovery systems.  She has served as Chair and is currently a member of the IGELU-ELUNA Linked Open Data Community of Practice Working Group, working with vendor Ex Libris on its plans to incorporate linked data features into products, and has written and presented on linked data topics including BIBFRAME and RDA.  In the past, she led the ALA Catalog Form and Function Interest Group and ALA Library Linked Data Interest Group Tools and Resources Subgroup, and contributed to the SAC Subcommittee on FAST._
