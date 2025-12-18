@@ -1,3 +1,31 @@
+# December 19, 2025
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Jorge, Deborah, Richard**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (5)
+* Last meeting of the year! Happy Holidays :)
+* GitHub resources have been added to Wiki
+* Link to transform intro/demo
+* Crystal added to the workflow asynch discussion and added a tab to the expressions spreadsheet for element assignment
+* Status on Jorge email about XML for translation workflow?
+* Deborah and Richard are traveling and will rejoin us next time 
+* Translations: we'll have another follow-up meeting about this in the new year
+
+## Expressions Phase II Mapping Workflow (70)
+* Review discussion and workflow documentation (20)
+* Practice table together up to M2R Mapping (35)
+* Finalize spreadsheet up to M2R mapping row and tab for assignment (15)
+
+## Wrap-up (5)
+### Backburner
+### Action items
+
 # December 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -77,6 +105,7 @@
 * Everyone review workflow and expressions table before next week's meeting
 * Crystal will make a spreadsheet for assignment
 * Cypress will draft email to Jorge
+
 # December 5, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
