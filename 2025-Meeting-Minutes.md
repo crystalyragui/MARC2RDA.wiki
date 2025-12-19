@@ -1,10 +1,10 @@
 # December 19, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Sita, Laura, Kyla, Ebe, Jian, Xiaoli, Adam**<br>
 **Absent: Jorge, Deborah, Richard**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Kyla**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -12,15 +12,61 @@
 * Last meeting of the year! Happy Holidays :)
 * GitHub resources have been added to Wiki
 * [Link to transform intro/demo](https://drive.google.com/drive/folders/1-1bZGnrPMPM-D2xI5XCwDExfmKkkmAK0?usp=drive_link)
+    * Has slides, video on how the transform works, and video on transform file organization
 * Crystal added to the workflow asynch discussion and added a tab to the expressions spreadsheet for element assignment
 * Status on Jorge email about XML for translation workflow?
+    * Not started, will be worked on after translation follow-up meeting
 * Deborah and Richard are traveling and will rejoin us next time 
 * Translations: we'll have another follow-up meeting about this in the new year
 
 ## Expressions Phase II Mapping Workflow (70)
-* Review discussion and [workflow documentation](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#phase-ii-mapping-instructions-for-mapping-expression-categories-table) (20)
+* Review discussion and workflow documentation (20)
+    * [workflow](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)
+    * [dicussion](https://github.com/crystalyragui/MARC2RDA/discussions/775)
+    * [table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?gid=1944845265#gid=1944845265)
+    
 * Practice table together up to M2R Mapping (35)
 * Finalize spreadsheet up to M2R mapping row and tab for assignment (15)
+
+### Discussion questions
+
+1. As per our discussion on 12/12, I've moved the "Sources" tab contents into "Notes" and removed that tab.
+2. In order to begin work, we really only need columns up to "M2R Mapping" finalized for each tab. The rest we can discuss in more detail in January.
+3. Do we want to include toolkit mappings? They were assessed when creating M2R mappings so it might not make sense.
+   * No
+5. Is Datatype/Object indicating the presence or use of corresponding properties?
+    * use of corresponsding properties in the transformation 
+    * This is determined by the mappers based on what the expected value is and coders implement this. 
+    * Mappers should fill out this column while mapping
+    * New row when there are both object and datatype circumstances
+6. What is F&M Table
+7. Do we have storage for example files? Where?
+8. Is MARC record format best as a column or as a condition where it's relevant?
+9. Is "Mapping approach" redundant?
+10. Should we use comments instead of notes, or just notes? Or both? We've generally steered clear of Drive comments in spreadsheets, but could change our minds here if it makes sense
+
+* Discussed columns - coders should not look at MRC Field and NLNZ R2M columns, which are more to orient and contextualize the mappings and properties
+* 'Not mapped' vs. 'Unable to map' vs. 'n/a'
+    * NOTE: Maybe should use 'not found' instead in MRC Field column
+* We should break down what goes in each column in the instructions
+
+* Might be time to separate out 'delete' and 'not mapped' sections of spreadsheets, but will take time to do
+    * 'delete' is used for generated rows from reversing the RDA to MARC mapping that aren't mappable
+    * 'not mapped' is for subfields that we aren't mapping at all
+    * organization needs explanation/understanding for people who haven't mapped before - Crystal will hold sessions with new mappers to walk through this process
+* Element assignment tab is only whether column H is filled out, not whether mapping is complete
+* Mapping workflow is in issues not spreadsheet
+* Ebe: column H is finding what is already done in spreadsheets, columns N onwards is thinking about whole scheme of aggregates and figuring out what applies where. This will inform which mappings need to be updated that were a part of Phase I
+* M2R coding status - what does this mean? Let's ask Deborah when she returns
+* Also ask Deborah about datatype/object column - maybe not necessary because it can vary and this is represented in the mapping spreadsheets
+
+### Practice run
+* Content type
+    * Search 'P20001' in Google Drive, filtered to spreadsheets
+    * Needs to have 'P' there or search doesn't work well
+    * 336 and 008 - all other hits were not mapped or delete.
+    * Add new column in table for 008
+    * Add link to range in 008 mapping table and link to MARC bibliographic
 
 ## Wrap-up (5)
 ### Backburner
