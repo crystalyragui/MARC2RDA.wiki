@@ -18,7 +18,7 @@
 * Translations: we'll have another follow-up meeting about this in the new year
 
 ## Expressions Phase II Mapping Workflow (70)
-* Review discussion and workflow documentation (20)
+* Review discussion and [workflow documentation](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#phase-ii-mapping-instructions-for-mapping-expression-categories-table) (20)
 * Practice table together up to M2R Mapping (35)
 * Finalize spreadsheet up to M2R mapping row and tab for assignment (15)
 
