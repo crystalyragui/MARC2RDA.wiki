@@ -68,6 +68,8 @@
     * Add new column in table for 008
     * Add link to range in 008 mapping table and link to MARC bibliographic
 
+* [Discussion for mapping questions while filling out table](https://github.com/crystalyragui/MARC2RDA/discussions/777)
+
 ## Wrap-up (5)
 ### Backburner
 ### Action items
