@@ -73,6 +73,9 @@
 ## Wrap-up (5)
 ### Backburner
 ### Action items
+* Start self-assigning and working on table (column H)
+* Crystal will work on updating instructions for specific columns
+* Add questions to discussions
 
 # December 12, 2025
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
