@@ -1,21 +1,37 @@
 # January 9, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Laura, Crystal, Deborah, Cypress, Ebe, Sita, Doreen, Jian, Xiaoli, Kyla, Jorge, Sarah C., Zhuo**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:Ebe**<br>
+**Notes:Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
+* Reminder that anyone can add agenda items which they want to address in
+  meetings. 
 
 ## Updates (5)
 * National Library of Norway (Deborah) 
+  * They are looking for ways to convert good-quality MARC21 records to RDA/RDF in RIMMF. 
+  * Should we suggest that they get involved in our project?
+  * Crystal suggested that it would be great to get them involved, 
+    especially with consideration to our recent translation efforts. We 
+    could invite 
+    them to a meeting to get to know more about M2R. 
+  * Cypress suggested that even if they don't want to get heavily involved, they can use our conversion tool and provide feedback.
+  * We could possibly get records for them, once we've established 
+    translations more.
+  * Deborah will reach out to them and ask about how/if they want to be 
+    involved.
 * Translations workflow is coming along
 * Crystal has been added to Clair's [GitHub Repository with GraphDB queries](https://github.com/Superraptor/MARC212RDA-queries), but needs to check in with Clair (who is on leave) about permissions to add others
 
 ## Expressions Mapping Table Workflow Review: Column H (40)
+* [You can access the table here](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
+* [You can access Phase II mapping instructions here](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)
 * Do a couple of properties, ask questions for Deborah
 * Once this is clear and working well for everyone, Crystal can reach out to new folks for individual mapping training sessions
+* We will continue discussion and development of mapping instructions for Phase II asynchronously. The discussion on Github is [here](https://github.com/crystalyragui/MARC2RDA/discussions)
 
 ## Expressions Mapping Table Workflow Review: Columns J & K (30)
 * Deborah explanation
