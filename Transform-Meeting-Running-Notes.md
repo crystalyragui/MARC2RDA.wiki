@@ -1,3 +1,16 @@
+# 2026-01-21
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## F&M tables
+* Setting up format, filling in RDA vocabs
+
+## Translations
+* Python script
+
 # 2025-12-10
 **Present:** Cypress, Matt, Zhuo, Crystal, Doreen<br>
 **Absent:**<br>
