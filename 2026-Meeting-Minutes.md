@@ -24,9 +24,15 @@
 ## Expressions Mapping Table Workflow Review 
 * [You can access the table here](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
 * [You can access Phase II mapping instructions here](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)
+### Overall plan review (10)
 * Review overall plan, making sure everything is clear and order of steps makes sense
+### RDA Vocab column (5)
+### Notes column (5)
+### M2R Mapping Column (40)
 * Test the Source: M2R Mapping column again
 * Co-working session: everyone self-assign an element and walk through the workflow, asking questions as we go along
+### F&M Tables (10)
+
 
 ## Wrap-Up (5)
 ### Backburner
