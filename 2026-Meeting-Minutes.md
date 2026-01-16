@@ -1,3 +1,37 @@
+# January 16, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+
+## Updates (5)
+* Richard made some updates to M2R-online:
+    * Security updates
+    * Minor improvements to UI
+    * Support for uploading .mrc files
+    * Statistics on processing
+    * Existing links are not affected--shouldn't be very noticeable on surface
+* Crystal, Deborah and Cypress met about the transformation workflow
+* Crystal and Deborah spent time on the expressions mapping table workflow. Crystal did some formatting cleanup on the spreadsheet. Things should be ready to use
+* Crystal and Gordon exchanged emails about the next triplestore meeting. Crystal will send a scheduling poll today
+* Clair is on parental leave--Crystal will likely clone and re-upload her repository and then share with triplestore team members
+
+## Expressions Mapping Table Workflow Review 
+* [You can access the table here](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
+* [You can access Phase II mapping instructions here](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)
+* Review overall plan, making sure everything is clear and order of steps makes sense
+* Test the Source: M2R Mapping column again
+* Co-working session: everyone self-assign an element and walk through the workflow, asking questions as we go along
+
+## Wrap-Up (5)
+### Backburner
+### Action Items
+
 # January 9, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
