@@ -1,10 +1,10 @@
 # January 16, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Laura, Crystal, Deborah, Cypress, Ebe, Sita, Doreen, Jian, Xiaoli, Kyla, Jorge, Sarah C., Zhuo, Dee**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:Ebe**<br>
+**Notes:Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -17,6 +17,8 @@
     * Statistics on processing
     * Existing links are not affected--shouldn't be very noticeable on surface
 * Crystal, Deborah and Cypress met about the transformation workflow
+    * Initial translation workflow will take time to set up
+    * Once established, translations to additional languages (beyond Spanish) will be easier
 * Crystal and Deborah spent time on the expressions mapping table workflow. Crystal did some formatting cleanup on the spreadsheet. Things should be ready to use
 * Crystal and Gordon exchanged emails about the next triplestore meeting. Crystal will send a scheduling poll today
 * Clair is on parental leave--Crystal will likely clone and re-upload her repository and then share with triplestore team members
@@ -27,16 +29,53 @@
 ### Overall plan review (10)
 * Review overall plan, making sure everything is clear and order of steps makes sense
 ### RDA Vocab column (5)
+* RDA vocabularies tab should be kept up to date
+* Important for future creation of **F&M tables**
+* Deprecated RDA vocabularies remain consultative, not primary
 ### Notes column (5)
+* Notes that represent **needed changes** should be turned into **GitHub issues**
+* Notes that are purely informational can remain notes
+* If an issue already exists:
+  * either reopen it (if appropriate), or
+  * create a new issue and link to the old one
+* Notes tab needs **additional documentation** clarifying:
+  * when to create an issue
+  * when to create a discussion
+  * when a note is sufficient
+* Blank Source Mapping cells are ambiguous:
+  * unclear whether a mapping exists but is not yet done
+  * recommendation: include a link to the relevant sheet even if mapping is not complete
 ### M2R Mapping Column (40)
 * Test the Source: M2R Mapping column again
 * Co-working session: everyone self-assign an element and walk through the workflow, asking questions as we go along
+* Example discussed:
+  * 041 $a / $d
+  * Existing condition (Leader 06 = J) identified as **redundant**
+  * Decision: do **not** include unnecessary conditions in mapping
+  * Action: create GitHub issue to remove redundant condition and trigger code recheck
+* When working independently:
+  * It is acceptable to mark “needs further discussion”
+  * Issues/discussions can be created without full resolution
 ### F&M Tables (10)
-
+* Stage 4 (F&M tables) expected Feb–Mar 2025, likely longer
+* Two-step process:
+  1. Identify **needed / not needed**
+  2. Determine whether an F&M table already exists or must be created
+* Best suited for contributors with experience in both:
+  * mapping
+  * transformation coding
+* Volunteers encouraged; not expected for one person to do all work
 
 ## Wrap-Up (5)
 ### Backburner
 ### Action Items
+* Crystal to send triplestore scheduling poll
+* Crystal to clone and re-upload Claire’s repository and re-share access
+* Add documentation clarifying use of Notes tab (issue vs discussion vs note)
+* Begin self-assignment and start filling M2R Mapping column
+* Set up individual onboarding sessions if needed:
+  * Crystal with Kyla and Xiaoli
+* Explore optional co-working sessions if helpful
 
 # January 9, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
