@@ -22,7 +22,15 @@
 * Crystal and Deborah spent time on the expressions mapping table workflow. Crystal did some formatting cleanup on the spreadsheet. Things should be ready to use
 * Crystal and Gordon exchanged emails about the next triplestore meeting. Crystal will send a scheduling poll today
 * Clair is on parental leave--Crystal will likely clone and re-upload her repository and then share with triplestore team members
-
+## Conceptual Discussion: RDA ↔ BIBFRAME / SHARE-VDE
+* **Question (Xiaoli):** whether BIBFRAME → RDA mapping exists.
+* **Response (Crystal):**
+  * RDA → BIBFRAME mapping is possible.
+  * BIBFRAME → RDA is generally not feasible due to lower granularity and inconsistent semantics.
+* **Notes:**
+  * SHARE-VDE uses a modified BIBFRAME profile; interoperability with other BIBFRAME variants remains unclear.
+  * LC “hubs” are inconsistently defined and cannot be reliably mapped into RDA.
+* RDA remains the source-of-truth model; reverse mapping from BIBFRAME is out of scope.
 ## Expressions Mapping Table Workflow Review 
 * [You can access the table here](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
 * [You can access Phase II mapping instructions here](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)
