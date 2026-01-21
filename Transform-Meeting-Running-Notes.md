@@ -10,12 +10,14 @@
 
 ## Translations
 * Summary of main plan for aggregates
+* [Translation sheets](https://drive.google.com/drive/u/1/folders/1kkMxXH4cCjMw0en_P_9pZu9QdE69srcH)
+* [XML example](https://github.com/crystalyragui/MARC2RDA/blob/development/Working%20Documents/transformationCode/lookup/List110b245aConferenceTerms.xml)
 * Things to do:
    * Python code for google sheet -> xml (and back?)
       * Figuring out best sheet and xml formats that translators _and_ coders can work with
       * What do we think of current set up? 
    * Updating current lists with language and id and getting them into google sheets
-   * Work on aggregatePatternTerms.xml - same idea but slightly different 
+   * Work on [aggregatePatternTerms.xml](https://github.com/crystalyragui/MARC2RDA/blob/development/Working%20Documents/transformationCode/lookup/aggregatePatternsTerms.xml) - same idea but slightly different 
        * single list here, or separate out? Thoughts?
 
 # 2025-12-10
