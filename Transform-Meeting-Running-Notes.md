@@ -1,6 +1,6 @@
 # 2026-01-21
 **Present:**<br>
-**Absent:**<br>
+**Absent: Matt, Dave**<br>
 **Notes:**<br>
 
 ## Announcements
