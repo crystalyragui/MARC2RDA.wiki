@@ -9,7 +9,14 @@
 * Setting up format, filling in RDA vocabs
 
 ## Translations
-* Python script
+* Summary of main plan for aggregates
+* Things to do:
+   * Python code for google sheet -> xml (and back?)
+      * Figuring out best sheet and xml formats that translators _and_ coders can work with
+      * What do we think of current set up? 
+   * Updating current lists with language and id and getting them into google sheets
+   * Work on aggregatePatternTerms.xml - same idea but slightly different 
+       * single list here, or separate out? Thoughts?
 
 # 2025-12-10
 **Present:** Cypress, Matt, Zhuo, Crystal, Doreen<br>
