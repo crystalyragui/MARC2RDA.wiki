@@ -4,7 +4,7 @@
 **Notes:**<br>
 
 ## Announcements
-
+    
 ## Translations
 * Summary of main plan for aggregates
 * [Translation sheets](https://drive.google.com/drive/u/1/folders/1kkMxXH4cCjMw0en_P_9pZu9QdE69srcH)
