@@ -1,10 +1,10 @@
 # January 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Deborah, Jian, Jorge, Laura, Doreen, Kyla, Sarah C., Ebe**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: N/A**<br>
+**Notes: Sarah C.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -15,13 +15,33 @@
 * Crystal cloned Clair's repository with queries and accompanying scripts and shared with the rest of the triplestore team, as Clair is out on leave
 * Tynan working with Lazaros on Wikibase Suite instance for us to share with Open Knowledge Greece, with an experimental dataset. Possible interest to triplestore team, but also will be neat as a proof-of-concept
 
+* Questions on Updates: 
+  * Will our Wikibase Suite instance be separate from Greece's? Answer: Yes,
+    it will.
+
 ## Expressions Mapping Table working session
 * Add a new column for "MARC Field Links" (DF)
 * Rename " Source: MRC Field" as "Source: Searched MARC fields" (DF)
 * Clarify together what goes in notes column, what goes in an issue, and what goes in a discussion
+  * In Columns: notes on a field that do not need action.
+  * Issues: action items that do not need further discussion. 
+  * Discussions: ask questions, discuss ideas.
+
+##  Mapping Notes and Questions
+* Stage 3 under expression table work [form](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md#stage-3-fill-out-m2r-mapping-column-january-february-2025) has step-by-step instructions.
+* Self-deprecated fields are marked with "not mapped".
+* If you run into challenges that need further input from team members, you can create discussion posts. Add labels to better organize discussions. Remember to put discussion link in "Github Discussion or Issue Link" column and row associated with field in the sheet. (Can keep main workflow discussion link, or replace it with specific discussion link).
+* All information for a MARC field associated with a given RDA curie should stay in one row of the sheet, even if the conditions/subfield are different. Just add it to the same row to avoid creating more rows in sheet.
+* 255 $a - NLNZ says this is mapped to "additional scale information", which is different than existing M2R mapping. Should we change mapping to match NLNZ, or keep it as is? View and contribute to discussion [here](https://github.com/crystalyragui/MARC2RDA/discussions/782)
+* If a field needs info from mappings heading table or F&M, this information does not have to be added to individual field-by-field tables. Rather, we can just link the relevant tables in the mapping expression categories sheet.
 
 ## Wrap-up 
 ### Action items
+* Work asynchronously on mapping in [mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?gid=1282199378#gid=1282199378).
+* Crystal will update all tabs in "Mapping expression categories" with new
+  column for "MARC field Links" and rename.
+* Crystal will add descriptions for distinguishing what goes into columns, issues, and discussions to notes, to Wiki, and to ["Welcome to MARC2RDA Discussions!"](https://github.com/crystalyragui/MARC2RDA/discussions/18) section.
+* Crystal will finish individual on-boarding.
 ### Backburner
 
 # January 16, 2026
