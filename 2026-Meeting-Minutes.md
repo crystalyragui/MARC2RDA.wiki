@@ -16,6 +16,8 @@
 * Tynan working with Lazaros on Wikibase Suite instance for us to share with Open Knowledge Greece, with an experimental dataset. Possible interest to triplestore team, but also will be neat as a proof-of-concept
 
 ## Expressions Mapping Table working session
+* Add a new column for "MARC Field Links"
+* Rename " Source: MRC Field" as "Source: Searched MARC fields"
 * Clarify together what goes in notes column, what goes in an issue, and what goes in a discussion
 
 ## Wrap-up 
