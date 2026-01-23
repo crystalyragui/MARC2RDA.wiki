@@ -1,7 +1,26 @@
 # January 23, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates
 * Crystal, Deborah, Rick working on [proposal for ALA Core LDIG session](https://docs.google.com/document/d/1x17yzHh-Fj95bySqX_-Mx9okZwnwkM5kpCOH1HjT0hk/edit?usp=sharing) - a short 15 minute update on what we've accomplished in "phase 1.5" and what we are working on for phase 2, with time for q&a
+* Translation workflow is coming along, transformation team is working on getting spreadsheets that can be converted into XML and implemented in the XSL
+* Crystal sent scheduling poll for the next triplestore team meeting, Gordon drafted an agenda
+* Crystal cloned Clair's repository with queries and accompanying scripts and shared with the rest of the triplestore team, as Clair is out on leave
+* Tynan working with Lazaros on Wikibase Suite instance for us to share with Open Knowledge Greece, with an experimental dataset. Possible interest to triplestore team, but also will be neat as a proof-of-concept
+
+## Expressions Mapping Table working session
+* Clarify together what goes in notes column, what goes in an issue, and what goes in a discussion
+
+## Wrap-up 
+### Action items
+### Backburner
 
 # January 16, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
