@@ -14,8 +14,17 @@
       * Figuring out best sheet and xml formats that translators _and_ coders can work with
       * What do we think of current set up? 
    * Updating current lists with language and id and getting them into google sheets
-   * Work on [aggregatePatternTerms.xml](https://github.com/crystalyragui/MARC2RDA/blob/development/Working%20Documents/transformationCode/lookup/aggregatePatternsTerms.xml) - same idea but slightly different 
+   * Work on [aggregatePatternTerms.xml](https://github.com/crystalyragui/MARC2RDA/blob/development/Working%20Documents/transformationCode/lookup/aggregatePatternsTerms.xml) - same idea but slightly 
        * single list here, or separate out? Thoughts?
+
+### Translation discussion
+* Going with one spreadsheet that includes all terms is easier on the translators
+* By including which list file the term comes from and repeating terms that appear in multiple lists, this can be used to generate the XML files we need for the transform
+* Identifiers are needed for the transform, but not necessarily useful for the translators
+
+## Next steps
+* Deborah will upload a draft copy of this spreadsheet to the Google Drive
+* Zhuo will work on the python script
 
 # 2025-12-10
 **Present:** Cypress, Matt, Zhuo, Crystal, Doreen<br>
