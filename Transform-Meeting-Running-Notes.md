@@ -1,6 +1,7 @@
 # 2026-01-28 - Asynchronous check-in
 
 ## Updates
+* Cypress - assigned myself to [issue 774](https://github.com/crystalyragui/MARC2RDA/issues/774) for going through the aggregatePatterns file to pull out terms that will need translation
 
 # 2026-01-21
 **Present:**<br>
