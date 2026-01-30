@@ -1,7 +1,7 @@
 # January 30, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Laura, Sarah C., Cypress, Crystal, Xiaoli, Jian, Ebe, Deborah, Jorge, Kyla**<br>
 **Absent:**<br>
 **Time: N/A**<br>
 **Notes: Sarah C.**<br>
@@ -11,7 +11,10 @@
 ## Updates
 * Crystal, Deborah, Rick, and Cypress working on [proposal for ALA Core LDIG session](https://docs.google.com/document/d/1x17yzHh-Fj95bySqX_-Mx9okZwnwkM5kpCOH1HjT0hk/edit?usp=sharing) - a short 15 minute update on what we've accomplished in "phase 1.5" and what we are working on for phase 2, with time for q&a. deadline for this is February 13--we need to get it in soon!
 * Triplestore team meeting again February 19
-* Transform now outputs the aggregate pattern that caused an aggregate to not be processed
+* Transform now outputs the aggregate pattern that caused an aggregate to not be processed.
+  * This will help people on the transform team identify what is 
+    causing something to be identified as an aggregate in the 
+    transform.
 * Transform team hard at work on the translation implementation set-up
 
 ## Entities & their attributes - high-level Phase II work distribution (60)
@@ -24,11 +27,94 @@
 
 ## Expression element table
 * Thinking through Phase II portion of table, filling out as we do earlier columns - could make work more efficient and interesting
-* Deborah present ideas then figure out what the group wants to do
+  * How can we divide the work so that it is easier to work on?
+* Deborah present ideas then figure out what the group wants to
+  do:
+  * Headings Mapping table discussion: 
+    * Aggregating work versus expression/manifestation.
+    * Aggregating Patterns General List: 
+      * Xiaoli - different elements in different contexts might 
+        need a description where they don't in other contexts. 
+        How do we handle this?
+        Answer: sometimes we don't describe aggregating works when 
+        we are describing augmentation aggregate manifestations.
+        This is under AAM in the aggregate patterns general list 
+        document. 
+      * Jorge - the introduction, the prologue, and the epilogue 
+        are augmented works, but are they augmented expressions or 
+        augmented works?
+        Answer - we don't have enough information to describe them
+        in the work or expression, so they will just be described 
+        in the manifestation. If it is a professor/agent 
+        associated with your university, you can add description 
+        on the work or expression level, but our transform won't 
+        get to that level.
+  * In Phase I we are just describing the collection work, 
+    including the expression information: 
+    * If there is a representative expression element in a record,
+      we can move that information up to the collection work. 
+      Otherwise, it may have to go into an expression note.
+    * We can go through the headings mapping table and make 
+      decisions about what goes into the collection aggregating 
+      work and what goes into the collection manifestation.
+      * Deborah suggests that for the WEM stack in this case we 
+        only have collection aggregating work and collection 
+        manifestation. There is no expression, we go directly from
+        work to manifestation.
+      * Right now we're focused on making decisions about the 
+        aggregating work, we will look at the collected/aggregated
+        work later. We are establishing the framework, and then we 
+        can come back to the collected work.
+      * We should always be thinking about what a cataloger would 
+        practically put in the heading for a collection.
+   * Music headings:
+      * Kyla, Cypress, and Cate can be consulted on music 
+        cataloging questions.
+      * Medium of Performance of musical content of representative 
+        expression.
+        * We cannot include medium of performance in the 
+          aggregating work because medium of performance only 
+          applies to the first work that is being used to describe
+          the collection, the second work may have a different 
+          medium of performance.
+      * Medium of performance: We need to decide when a 100/240 is 
+        describing the first work in a collection versus when it
+        is describing the collection as a whole.
+      * If we make changes to mapping tables that have already 
+        been implemented in the code, we should create issues 
+        regarding the change in Github for the coders to see.
+   * Title of Work: 
+     * Question: is there a list of fields we're looking at for 
+       the heading mapping table? 
+       Answer: There is no list, so we should look at each field 
+       that might be relevant.
+     * When we have an aggregating work, we don't want to show the
+       130 or 240 as the uniform title of work because though it
+       is a title, we can't distinguish whether it is the 
+       collective title or a single title of a work in the 
+       collection. We will have to discuss this point further in 
+       the future.
+* Deborah needs help discussing and making decisions about the 
+  Headings Mapping Table:
+  * This requires synchronous meetings/discussion.
+  * Laura, Kyla, Ebe, and Xiaoli have volunteered to help.
 
 ## Wrap-up
+* Crystal will be on vacation next week, so Crystal won't be attending
+  our next meeting on Feb. 6th. 
+* We can make the Feb. 6th a working meeting, Deborah and Cypress can
+  give guidance.
+* Crystal will set up exact meeting times to do mapping training with 
+  individual people once she's back from vacation.
+  * If you need anything for M2R while Crystal is out, you can contact
+    Cypress.
+  * We can email Kate (Crystal's supervisor) if we need anything from
+    University of Washington, i.e. Google Drive items owned by UW.
 ### Backburner
 ### Action items
+* We still need help on the expressions mapping table, people can work 
+  on that between our meetings. We can make changes as we go and discuss
+  questions in future meetings.
 
 # January 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
