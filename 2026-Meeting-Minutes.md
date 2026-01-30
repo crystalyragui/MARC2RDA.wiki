@@ -11,6 +11,8 @@
 ## Updates
 * Crystal, Deborah, Rick, and Cypress working on [proposal for ALA Core LDIG session](https://docs.google.com/document/d/1x17yzHh-Fj95bySqX_-Mx9okZwnwkM5kpCOH1HjT0hk/edit?usp=sharing) - a short 15 minute update on what we've accomplished in "phase 1.5" and what we are working on for phase 2, with time for q&a. deadline for this is February 13--we need to get it in soon!
 * Triplestore team meeting again February 19
+* Transform now outputs the aggregate pattern that caused an aggregate to not be processed
+* Transform team hard at work on the translation implementation set-up
 
 ## Entities & their attributes - high-level Phase II work distribution (60)
 
