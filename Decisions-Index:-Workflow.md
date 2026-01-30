@@ -50,6 +50,9 @@ Draft versioning will rely on Google Sheets, with frequent semi-automated pushes
 ### III.A.1. Push / pull requests
 The project will use a semi-automated script to push changes directly to the Master branch. The project will not be utilizing pull requests. [This is out of date. 2025-11-20]
 
+### III.A.1.5 Issues
+This project uses issues to identify, track, and briefly discuss discrete pieces of work. See open issues for examples. Broader discussions, decision-making conversations, and other ideas which do not represent specific tasks use the [GitHub Discussions](https://github.com/crystalyragui/MARC2RDA/discussions) functionality instead.
+
 ### III.A.2. Closed issues
 When an issue is closed, if it isn't self-explanatory, a note and link will be included to the related decisions recorded in the decisions index at the time of issue-closing.
 
@@ -123,6 +126,12 @@ A field can be moved into "Done" on the main project board if two conditions are
 
 ### III.B.5. To complete a field
 **III.B.5.a.** Change the transformation-related tags from the appropriate "coding" tag to the matching "coded" tag. If the field was in "Ready for Transform", close the issue for the field.
+
+## III.C. Discussions
+[Discussions](https://github.com/crystalyragui/MARC2RDA/discussions) are used by this project for sharing ideas, giving feedback, asking questions, and generally discussing aspects of project work which are not discrete pieces of work which need to be assigned, tracked, and completed (these are recorded as GitHub issues]. Discussions may be linked from issues or notes in spreadsheets, and may also be converted into issues when appropriate. Discussions which no longer need participation should be closed. Labels may be used to help sort discussions. 
+
+## III.D. Notes
+Notes in spreadsheets and project documentation outside of discussions and issues should be brief, and are meant to convey specific pieces of information. Questions, discussions, and pieces of work should instead utilize GitHub discussions and issues. Notes should be initialed and dated using EDTF format, and separated using " ; ".
 
 <br><br>
 ## IV. Meeting Norms
