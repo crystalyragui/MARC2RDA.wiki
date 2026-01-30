@@ -1,3 +1,33 @@
+# January 30, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: Crystal, Deborah, Jian, Jorge, Laura, Doreen, Kyla, Sarah C., Ebe**<br>
+**Absent:**<br>
+**Time: N/A**<br>
+**Notes: Sarah C.**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates
+* Crystal, Deborah, Rick, and Cypress working on [proposal for ALA Core LDIG session](https://docs.google.com/document/d/1x17yzHh-Fj95bySqX_-Mx9okZwnwkM5kpCOH1HjT0hk/edit?usp=sharing) - a short 15 minute update on what we've accomplished in "phase 1.5" and what we are working on for phase 2, with time for q&a. deadline for this is February 13--we need to get it in soon!
+* Triplestore team meeting again February 19
+
+## Entities & their attributes - high-level Phase II work distribution (60)
+
+## Entities for Phase II manifestation types, aggregating works, and appellations
+* WEMI stack created first thing in transform for SEM
+* Creating scaffolding for how manifestations and works in phase II ought to be shaped and named will give us places to put our attributes/relationships
+* Small team needed to flesh out -- Xiaoli and Kyla interested in working with Deborah on this?
+* Collection works could be mostly done at the same time, since very few elements will not map to the aggregating work (pretty much just analytical access points)
+
+## Expression element table
+* Thinking through Phase II portion of table, filling out as we do earlier columns - could make work more efficient and interesting
+* Deborah present ideas then figure out what the group wants to do
+
+## Wrap-up
+### Backburner
+### Action items
+
 # January 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
