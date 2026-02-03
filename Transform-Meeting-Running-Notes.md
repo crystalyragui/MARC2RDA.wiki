@@ -1,3 +1,14 @@
+# 2026-02-04
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Aggregate pattern output update
+
+## Translations
+
 # 2026-01-28 - Asynchronous check-in
 
 ## Updates
