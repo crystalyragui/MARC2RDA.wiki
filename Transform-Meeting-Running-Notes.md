@@ -4,10 +4,15 @@
 **Notes:**<br>
 
 ## Announcements
+* Multiple bug issues ready for coder self-assignment
 
 ## Aggregate pattern output update
 
 ## Translations
+
+## F&M tables
+
+## $2
 
 # 2026-01-28 - Asynchronous check-in
 
