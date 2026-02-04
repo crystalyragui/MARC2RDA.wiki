@@ -5,6 +5,7 @@
 
 ## Announcements
 * Multiple bug issues ready for coder self-assignment
+* No transform meeting next week (2/11)
 
 ## Aggregate pattern output update
 * The aggregate patterns code now packages the output in a marc field 979 format with $a containing the aggregate type and $b the pattern name that it matched on
