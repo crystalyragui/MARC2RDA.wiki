@@ -7,10 +7,14 @@
 * Multiple bug issues ready for coder self-assignment
 
 ## Aggregate pattern output update
+* The aggregate patterns code now packages the output in a marc field 979 format with $a containing the aggregate type and $b the pattern name that it matched on
+* The code in m2r.xsl retrives the $a value to determine how to process the record, and if the record is not processed, both $a and $b are used to generate a message on why that record was not processed
 
 ## Translations
+* Cypress working on pulling strings used in the aggregatePatterns.xml and placing them in lists for future step
 
 ## F&M tables
+
 
 ## $2
 
