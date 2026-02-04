@@ -1,24 +1,73 @@
 # 2026-02-04
-**Present:**<br>
+**Present:Cypress, Doreen, Deborah, Ebe, Matthew, Zhuo, Sarah**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes:Doreen**<br>
 
 ## Announcements
-* Multiple bug issues ready for coder self-assignment
+* Multiple bug issues ready for coder self-assignment (Main Branch)
 * No transform meeting next week (2/11)
 
 ## Aggregate pattern output update
 * The aggregate patterns code now packages the output in a marc field 979 format with $a containing the aggregate type and $b the pattern name that it matched on
 * The code in m2r.xsl retrives the $a value to determine how to process the record, and if the record is not processed, both $a and $b are used to generate a message on why that record was not processed
-
+* Previously: once a match was found, it output only the aggregate type.
+* Now: it can output data in a way that supports “record is this type, identified by this pattern, and did not match / was not processed,” patterned after testaggregates.
+* Richard implemented this in the online tool, so users can see why a record wasn’t processed.
+* _**Action Item for Cypress:**_ needs to confirm where Aggregate Documentation lives.
 ## Translations
 * Cypress working on pulling strings used in the aggregatePatterns.xml and placing them in lists for future step
+- **Zhuo’s proposed ID scheme:**
+  - **Translator ID:** derived from terms  
+    - spaces → underscores  
+    - language tag removed
+  - **Source ID:** derived from lookup files
+  - **Coder ID:** Translator ID + Source ID (joined by a hyphen)
+- **Discussion:**  
+  - Deborah asked how including source in the name helps coders.  
+  - Rationale: coding/transform may differ by pattern match source; scripts may need to separate output into different XML files by source rather than one large file.
+- **Next step:** determine XML → Excel workflow and which XML file(s) to target.
+- Cypress can mirror the aggregate patterns ID approach once all file names are finalized.
 
 ## F&M tables
+- Status: everything that currently needs to be added has been added.
+- **Carrier Types / alignment:**
+  - RDA Content Term **336 $a** vs codes in **Leader/06**
+  - **RDACarrier / RDAContent / RDAMedia** are in sync.
+- **LC vocab sources:**
+  - Genre/Form and LC Linked Data Service (LC may include additional terms).
+- **Proposed approach (per Gordon):**
+  - If **term + definition** match RDA, use LC Linked Data Service to capture **URI** and **code** and add to F&M table.
+  - Definition shouldn't change unless changing code.
+  - Example discussed: *Format of Notated Music* (RDA vs LC Linked Data).
+- **Next steps / priority:**
+  - Bring to group about filling out the rest of F&M tables on Friday (likely not this Friday due to Crystal’s absence).
+  - Coding-wise: mappings are needed first before any coding can be done.
+  - Manifestation F&M tables are not high priority; Work tables needed (diachronic attributes).
+  - Similar work may later be done for Manifestation and Work.
 
-
-## $2
-
+## $2 (Deborah)
+- **Goal:** identify every MARC field with **$2**, listing field name and definition using MARC documentation links.
+  - Mapping spreadsheets have evolved since 2021; need to check whether $2 handling is consistent across time and fields.
+  - Historically, $2 behaviors weren’t encoded in headings mapping tables, assuming patterns lived in mapping spreadsheets.
+- **Method:**
+  - For each field with $2 source codes, locate corresponding mapping spreadsheet(s) and transformation instructions.
+  - If multiple relevant columns exist, additional columns may be needed (example: **337**).
+- **Discussion:**
+  - Compare instructions for **with $2 vs without $2** to see if they are effectively the same aside from identifiers.
+  - If instructions differ, coding may differ; ensure mapping sheets reflect intended transform behavior.
+  - Example: **240** — MARC docs include $2 instructions, but mapping currently deletes $2; check consistency with related access points (e.g., **130**).
+  - Cypress: 130/240 treated as access points (not AAP); work IRI minted; $2 not used there. Names use nomens; works use strings for main work.
+  - Focus first on **non-headings** where $2 is critical (e.g., **337, 338**).
+  - Prefer comparing mapping spreadsheets against transformation documentation/code, then flag and fix inconsistencies.
+  - Mapping spreadsheets are public-facing; they should align with coded behavior.
+  - Consider adding a “status” column (Phase II, deleted, etc.).
+- **Outcome:**
+  - More thinking needed; revisit later.
+  - Deborah and Cypress welcomed others if interested in exploring.
+## Friday optional work session
+- Actual mapping work.
+- Headings attributes: assess applicability to **Collections**.
+- Collection mapping: what can/can’t be assigned to **Collection Attribute** in Collection Aggregating Work. 
 # 2026-01-28 - Asynchronous check-in
 
 ## Updates
