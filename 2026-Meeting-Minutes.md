@@ -1,3 +1,48 @@
+# February 5, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: **<br>
+**Absent:**<br>
+**Time: N/A**<br>
+**Notes:  **<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates
+
+## Collection aggregate manifestations mapping
+### Examples of MARC records
+* Look at some examples of MARC records that we have identified as describing collection aggregate manifestations 
+* Links to are provided in a document that will be made available after the meeting.
+
+### Steps
+* Today: Focus on Heading Table >>  [Appellations](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206&range=32:32): Access points only
+  * Collection aggregating work
+    * Main entry headings
+      * Include expression values as terms qualifying collection aggregating works
+        * Our SES for collection aggregating works is here: [String encoding schemes_SES.20250808_2](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit) >>  Work AP (aggregating work) 
+        * For the AP of the collection aggregating work, we will use the main entry as our source
+          * Problem: sometimes the m.e. is not for the collection aggregating work but for the first collected work, with or without a.e. for other collected works.
+            * Look at some examples
+            * How can we identify these? If we can do so, we can follow the SES instructions at Work AP (aggregating work) >> APs not provided
+  * Collected aggregated works
+    * Analytical added entry headings
+
+* Maybe today: Focus on Heading Table >> [Appellations](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206&range=32:32): Titles
+  * Collection aggregating work
+    * 245
+  * Collected aggregated works
+    * 700-710$t and 730$a
+
+* Then: Focus on Heading Table >> [Attributes](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206&range=3:31) from headings: 
+  * Collection aggregating work
+  * Collected aggregated works
+
+## Wrap-up
+### Action items
+### Backburner
+
+
 # January 30, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
