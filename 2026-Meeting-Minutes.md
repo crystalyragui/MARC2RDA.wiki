@@ -19,65 +19,69 @@
 
 ## Entities & their attributes - high-level Phase II work distribution (60)
 
-## Entities for Phase II manifestation types, aggregating works, and appellations
+### Entities for Phase II manifestation types, work types, and their appellations
 * WEMI stack created first thing in transform for SEM
-* Creating scaffolding for how manifestations and works in phase II ought to be shaped and named will give us places to put our attributes/relationships
+* Need coding for creating a WM stack for aggregating works; this will provide a framework for manifestations and works to which we can add appellations,  attributes, and relationships
 * Small team needed to flesh out -- Xiaoli and Kyla interested in working with Deborah on this?
-* Collection works could be mostly done at the same time, since very few elements will not map to the aggregating work (pretty much just analytical access points)
+* Concentrating on collection aggregating works to begin with, since very few elements will not map to the aggregating work 
 
-## Expression element table
-* Thinking through Phase II portion of table, filling out as we do earlier columns - could make work more efficient and interesting
-  * How can we divide the work so that it is easier to work on?
-* Deborah present ideas then figure out what the group wants to
-  do:
-  * Headings Mapping table discussion: 
-    * Aggregating work versus expression/manifestation.
-    * Aggregating Patterns General List: 
-      * Xiaoli - different elements in different contexts might 
+### Identifying Aggregate manifestations
+* The patterns that were coded during Phase I are provided in the “Pattern match” column of the [CW_DW_AM_Markers.20241112](https://docs.google.com/spreadsheets/d/1gMpqLYYE9hLCSFEbWOyaP3F-Wf8iRLDZ/edit?gid=1241667605#gid=1241667605) spreadsheet
+* A summary of those patterns is provided in a newly added [Aggregate Patterns general list](https://docs.google.com/document/d/1v0OrYkZ6XkOJxA89hwsRh7BONm2vNZAC/edit)
+  * Xiaoli - different elements in different contexts might 
         need a description where they don't in other contexts. 
         How do we handle this?
         Answer: sometimes we don't describe aggregating works when 
         we are describing augmentation aggregate manifestations.
         This is under AAM in the aggregate patterns general list 
         document. 
-      * Jorge - the introduction, the prologue, and the epilogue 
+  * Jorge - the introduction, the prologue, and the epilogue 
         are augmented works, but are they augmented expressions or 
         augmented works?
-        Answer - we don't have enough information to describe them
-        in the work or expression, so they will just be described 
-        in the manifestation. If it is a professor/agent 
+        Answer - They are augmented expressions and works, but 
+        we don't have enough information to describe them 
+        separately, so they will just be described using
+        manifestation notes. If it is a professor/agent 
         associated with your university, you can add description 
         on the work or expression level, but our transform won't 
         get to that level.
-  * In Phase I we are just describing the collection work, 
-    including the expression information: 
-    * If there is a representative expression element in a record,
+
+### Augmentation aggregate manifestations mapping
+The primary focus of the MARC record is a primary augmented single-expression work and its expression and manifestation
+* Headings Mapping table 
+  * appellation values (titles and access points) found in headings fields
+    * for the WEM stack: 130; 100-111+240; 100-111+245; 245 (without 100-111)
+      * See Headings Mapping Table >> Headings for WEM >> rows for [Appellations](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206&range=32:32)
+  * other expression/work values found in the above headings fields
+    * See Headings Mapping Table >> Headings for WEM >> rows for [Attributes: Find in:](https://docs.google.com/spreadsheets/d/1k-ZevqjVntyqyGZ89IGma5j71ySLYZabGrn4Ls5GM3E/edit?gid=92335206#gid=92335206&range=3:31) (note that those rows might be hidden)
+  * other expression/work values found in other fields
+    * See Mapping Spreadsheets or other mapping tables
+
+## Collection aggregate manifestations mapping
+The primary focus of the MARC record is a collection aggregating work and its manifestation
+* To begin, we are just describing the collection work: 
+  * If there is a representative expression element in a record,
       we can move that information up to the collection work. 
-      Otherwise, it may have to go into an expression note.
-    * We can go through the headings mapping table and make 
+      Otherwise, it may have to go into an manifestation note.
+  * We can go through the headings mapping table and make 
       decisions about what goes into the collection aggregating 
       work and what goes into the collection manifestation.
-      * Deborah suggests that for the WEM stack in this case we 
-        only have collection aggregating work and collection 
-        manifestation. There is no expression, we go directly from
-        work to manifestation.
-      * Right now we're focused on making decisions about the 
+      There is no expression, we go directly from work to 
+      manifestation.
+  * Right now we're focused on making decisions about the 
         aggregating work, we will look at the collected/aggregated
-        work later. We are establishing the framework, and then we 
-        can come back to the collected work.
-      * We should always be thinking about what a cataloger would 
-        practically put in the heading for a collection.
+        work later.
    * Music headings:
       * Kyla, Cypress, and Cate can be consulted on music 
         cataloging questions.
       * Medium of Performance of musical content of representative 
         expression.
         * We cannot include medium of performance in the 
-          aggregating work because medium of performance only 
+          aggregating work when medium of performance only 
           applies to the first work that is being used to describe
           the collection, the second work may have a different 
           medium of performance.
-      * Medium of performance: We need to decide when a 100/240 is 
+      * We need to decide when a 100/240 is 
         describing the first work in a collection versus when it
         is describing the collection as a whole.
       * If we make changes to mapping tables that have already 
@@ -86,11 +90,9 @@
    * Title of Work: 
      * Question: is there a list of fields we're looking at for 
        the heading mapping table? 
-       Answer: There is no list, so we should look at each field 
-       that might be relevant.
-     * When we have an aggregating work, we don't want to show the
-       130 or 240 as the uniform title of work because though it
-       is a title, we can't distinguish whether it is the 
+       Answer: Yes, they are provided in the columns
+     * We don't want to show the 130 or 240 as the title of work
+       because we can't distinguish whether it is a
        collective title or a single title of a work in the 
        collection. We will have to discuss this point further in 
        the future.
