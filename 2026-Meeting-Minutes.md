@@ -1,10 +1,10 @@
-# February 6, 2026
+# February 6, 2026 (optional working meeting)
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: **<br>
+**Present: Cypress, Deborah, Ebe, Doreen, Xiaoli, Sita, Kyla, Laura, Jorge, Zhuo**<br>
 **Absent:**<br>
 **Time: N/A**<br>
-**Notes:  **<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -38,9 +38,30 @@
   * Collection aggregating work
   * Collected aggregated works
 
+## Working session notes
+* Is the new change to not requiring certain ISBD punctuation going to be an issue with the aggregate patterns?
+* Looked at outputs of different aggregate patterns
+* Are selections from a single work aggregates? If not, what are they? Need to ask RSC
+* 740s may be left over in older records pre-246
+* Xiaoli was looking in to aggregates
+    * We looked at 776 field
+    * [LC-PCC Metadata guidance document on aggregates](https://www.loc.gov/aba/rda/mgd/mg-aggregates.pdf)
+    * Zhuo notes that MGD documents are not supposed to be used by catalogers now until the adoption of Official RDA
+    * Ebe: [Mac discussion paper](https://www.loc.gov/marc/marbi/dp/dp89.html)
+
+* Xiaoli, Ebe, Laura, and Sita interested in continuing to work on this in future meetings.
+* Problem: 240s that contain only one title of a collection aggregating work, not the title of the whole collection aggregating work
+* Ebe - how many of these are there? Is it a small proportion that we could pull out? 
+* Xiaoli - not every collection aggregating work may have a collective title. This project isn't to try and correct legacy data, just to follow practice that was done.
+* Deborah - current default is to just use the access point provided.
+* We have to take what we've been given in the MARC. 
+* Ebe: NLNZ has guidance in the toolkit in the document section on aggregates
+
 ## Wrap-up
 ### Action items
+* Deborah will reach out to Crystal and set up future meetings for this mini team
 ### Backburner
+* Need to discuss multiple titles in 245 ( ; )
 
 
 # January 30, 2026
