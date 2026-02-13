@@ -11,7 +11,7 @@
 ## Updates (10)
 
 ## Bugs that need discussion (35)
-* Look at them, gear up for asynchronous discussion
+* [Look at them](https://github.com/crystalyragui/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22asynchronous%20discussion%20needed%22), gear up for asynchronous discussion
 
 ## Mapping MARC records identified as describing Aggregate manifestations (35)
 * issues that we need to raise with the group about our  [SES](https://urldefense.com/v3/__https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.4k2wailysyns__;Iw!!K-Hz7m0Vt54!h4m2oPx-xPLza-z5ZIsnLH31AVIp35ke1tc2VuFzJSmZ2PB8R922peerazrefpTzon-0FOwCpZhFKV-xV2K-$) for AP for Aggregating work
