@@ -1,10 +1,10 @@
 # February 13, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Cypress, Sarah, Jian, Deborah, Ebe, Doreen, Xiaoli, Sita, Kyla, Laura, Jorge, Zhuo**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe **<br>
+**Notes: Doreen**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -65,6 +65,12 @@
 ## Wrap-up (5)
 ### Action items
 * Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment
+* Crystal will create standardized mapping-status vocabulary  ￼
+* Investigate additional organization code sources (British Library and others)  ￼
+* Continue expression mapping work  ￼
+*  Everyone should regularly review asynchronous discussion issues  ￼
+* Aggregate manifestation access point problem remains open for next meeting
+
 ### Backburner
 
 # February 6, 2026 (optional working meeting)
