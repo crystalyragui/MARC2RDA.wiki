@@ -26,7 +26,7 @@
 	1.	Pre-processing XSLT mints organizations from LC code list
 	2.	Transform links items to those organizations  ￼
     * Proposed solution:
-    * Obtain additional code lists (possibly from the British Library) and incorporate them into the pipeline  ￼
+    * Obtain additional code lists (possibly from the [British Library](https://cdn.sanity.io/files/v5dwkion/production/117209c610914f5c919ab96ea4c995e44493bad5.pdf)) and incorporate them into the pipeline  ￼
     * Investigate other missing national codes (Canada, Germany, Estonia, etc.)  ￼
 * Carrier type IRIs
     * Multiple IRIs exist for the same terms because they were created from different MARC contexts  ￼
@@ -44,7 +44,6 @@
     * Replace with appropriate punctuation instead  ￼
 ## Mapping MARC records identified as describing Aggregate manifestations (35)
 * issues that we need to raise with the group about our  [SES](https://urldefense.com/v3/__https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.4k2wailysyns__;Iw!!K-Hz7m0Vt54!h4m2oPx-xPLza-z5ZIsnLH31AVIp35ke1tc2VuFzJSmZ2PB8R922peerazrefpTzon-0FOwCpZhFKV-xV2K-$) for AP for Aggregating work
-
     * AP provided
     * AP not provided
 * Current approach
