@@ -69,7 +69,7 @@
 * Investigate additional organization code sources (British Library and others)  ￼
 * Continue expression mapping work  ￼
 *  Everyone should regularly review asynchronous discussion issues  ￼
-* Aggregate manifestation access point problem remains open for next meeting
+* Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon)
 
 ### Backburner
 
