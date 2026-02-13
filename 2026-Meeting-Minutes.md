@@ -9,16 +9,59 @@
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
+* Crystal submitted proposal for an ALA Core Linked Data Interest Group presentation (Mar 2 - 6) and invited co-presenters. 
+* Reminder that to check discussions that has "async discussion needed" tag and that asynchronous discussions should be used for questions between meetings.
+* Decision index includes info on [discussion]([Discussion](https://github.com/crystalyragui/MARC2RDA/discussions)) vs an [issue](https://github.com/crystalyragui/MARC2RDA/wiki/Decisions-Index%3A-Workflow#iiia15-issues)  ￼
+* “Phase 2” should be used instead of “not mapped” when an element is expected to be mapped later  ￼
+    * “Not mapped” should only be used for deliberate decisions not to map  ￼
+    * Group will review prior “not mapped” entries for accuracy  ￼
+    * Crystal will create standardized vocabulary describing mapping status  ￼
+* Continue completing attribute mappings before expression elements 
 
 ## Bugs that need discussion (35)
 * [Look at them](https://github.com/crystalyragui/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22asynchronous%20discussion%20needed%22), gear up for asynchronous discussion
-
+* Organization code problem (subfield $5)
+    * British Library records include codes (e.g., “UK”) not found in LC MARC Organization Code list  ￼
+    * Current workflow:
+	1.	Pre-processing XSLT mints organizations from LC code list
+	2.	Transform links items to those organizations  ￼
+    * Proposed solution:
+    * Obtain additional code lists (possibly from the British Library) and incorporate them into the pipeline  ￼
+    * Investigate other missing national codes (Canada, Germany, Estonia, etc.)  ￼
+* Carrier type IRIs
+    * Multiple IRIs exist for the same terms because they were created from different MARC contexts  ￼
+    * For access points, only RDA carrier types should be used  ￼
+    * Property mappings (Leader/06 and 008) may need to be remapped to RDA terms  ￼
+* ISBD punctuation handling
+    * Records often contain ISBD punctuation even when encoding flags indicate otherwise  ￼
+    * Decision:
+    * Strip terminal punctuation from subfields (e.g., “ /”, “ :”, etc.)  ￼
+    * Update the punctuation-removal function to cover missing cases  ￼
+* Subfield codes in output
+    * Output currently contains literal MARC subfield markers ($a $b)  ￼
+    * Decision:
+    * Remove subfield codes
+    * Replace with appropriate punctuation instead  ￼
 ## Mapping MARC records identified as describing Aggregate manifestations (35)
 * issues that we need to raise with the group about our  [SES](https://urldefense.com/v3/__https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.4k2wailysyns__;Iw!!K-Hz7m0Vt54!h4m2oPx-xPLza-z5ZIsnLH31AVIp35ke1tc2VuFzJSmZ2PB8R922peerazrefpTzon-0FOwCpZhFKV-xV2K-$) for AP for Aggregating work
 
     * AP provided
     * AP not provided
-
+* Current approach
+    * Begin with work access points for aggregating works  ￼
+    * Use X30 fields or compiled 1XX + 240 headings  ￼
+    * Retain expression attributes because aggregation makes work vs expression ambiguous  ￼
+    * Add a qualifier identifying the entity as an aggregating work  ￼
+* Major issue identified
+    * In many records, the 130/245 first title represents the first work, not the collection  ￼
+    * RDA requires a collective title for aggregate manifestations  ￼
+* Proposed handling
+    * Treat 245 $b preceded by a semicolon as additional work titles  ￼
+    * Combine titles into a collective title string  ￼
+    * Some cases (titles in 245 $c) cannot be algorithmically resolved → post-processing cataloger review required  ￼
+* Open questions
+    * How to distinguish:, first-work title, uniform title, collective title
+    * May require PCC or RSC guidance
 ## Wrap-up (5)
 ### Action items
 * Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment
