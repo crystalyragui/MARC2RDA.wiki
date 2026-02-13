@@ -8,16 +8,20 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
-## Updates
+## Updates (10)
 
-## Mapping MARC records identified as describing Aggregate manifestations
+## Bugs that need discussion (35)
+* Look at them, gear up for asynchronous discussion
+
+## Mapping MARC records identified as describing Aggregate manifestations (35)
 * issues that we need to raise with the group about our  [SES](https://urldefense.com/v3/__https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.4k2wailysyns__;Iw!!K-Hz7m0Vt54!h4m2oPx-xPLza-z5ZIsnLH31AVIp35ke1tc2VuFzJSmZ2PB8R922peerazrefpTzon-0FOwCpZhFKV-xV2K-$) for AP for Aggregating work
 
-AP provided
-AP not provided
+    * AP provided
+    * AP not provided
 
-## Wrap-up
+## Wrap-up (5)
 ### Action items
+* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment
 ### Backburner
 
 # February 6, 2026 (optional working meeting)
