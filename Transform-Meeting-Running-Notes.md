@@ -7,10 +7,21 @@
 * [Augmentation aggregate documentation](https://docs.google.com/document/d/1RRK04-BiG3iWBTScUJX9bJLAOI9AnA47qh8YNspCuJE/edit?usp=drive_link) (does need some updating)
 
 ## Translations
+* Zhuo working on looking at documentation for python libraries
+* Cypress working on getting strings from aggregatePatterns into separate files
+* Zhuo will add ids for coders into the spreadsheet
+* Cypress will put some of the aggregatePatterns lists into the spreadsheet as separate sheets
 
 ## $2
+* We will set up a meeting between Cypress, Doreen, and Deborah in the next few weeks to discuss how to approach this
+* Deborah will get the current spreadsheet into the drive for people to look at
+* Need to figure out the best approach to finding and remediating these (both code and mapping tables)
 
 ## WEM stack -> WM stack
+* Simple augmentation - WEM for aggregated, not aggregating W
+* Augmentation - WEM for aggregated, brief aggregating W
+* Collection aggregating
+* Test CAM in development branch? 
 
 # 2026-02-04
 **Present:Cypress, Doreen, Deborah, Ebe, Matthew, Zhuo, Sarah**<br>
