@@ -10,6 +10,7 @@
 
 ## $2
 
+## WEM stack -> WM stack
 
 # 2026-02-04
 **Present:Cypress, Doreen, Deborah, Ebe, Matthew, Zhuo, Sarah**<br>
