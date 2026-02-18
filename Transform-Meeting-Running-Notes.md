@@ -4,6 +4,7 @@
 **Notes:**<br>
 
 ## Announcements
+* [Augmentation aggregate documentation](https://docs.google.com/document/d/1RRK04-BiG3iWBTScUJX9bJLAOI9AnA47qh8YNspCuJE/edit?usp=drive_link) (does need some updating)
 
 ## Translations
 
