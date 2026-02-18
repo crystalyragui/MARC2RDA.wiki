@@ -1,3 +1,15 @@
+# 2026-02-18
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Announcements
+
+## Translations
+
+## $2
+
+
 # 2026-02-04
 **Present:Cypress, Doreen, Deborah, Ebe, Matthew, Zhuo, Sarah**<br>
 **Absent:**<br>
