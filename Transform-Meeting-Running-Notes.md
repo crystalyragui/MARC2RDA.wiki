@@ -1,7 +1,7 @@
 # 2026-02-18
-**Present:**<br>
+**Present: Cypress, Ebe, Deborah, Doreen, Matt, Zhuo, Sarah**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Cypress**<br>
 
 ## Announcements
 * [Augmentation aggregate documentation](https://docs.google.com/document/d/1RRK04-BiG3iWBTScUJX9bJLAOI9AnA47qh8YNspCuJE/edit?usp=drive_link) (does need some updating)
