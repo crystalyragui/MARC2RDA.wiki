@@ -21,7 +21,7 @@
 * Simple augmentation - WEM for aggregated, not aggregating W
 * Augmentation - WEM for aggregated, brief aggregating W
 * Collection aggregating
-* Test CAM in development branch? 
+* Test CAM in development branch? DF: OK
 
 # 2026-02-04
 **Present:Cypress, Doreen, Deborah, Ebe, Matthew, Zhuo, Sarah**<br>
