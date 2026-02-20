@@ -1,36 +1,116 @@
 # February 20, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:Laura, Sarah C., Crystal, Jian, Ebe, Sita, Deborah, Jorge, Doreen, Zhuo, Xiaoli**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: N/A**<br>
+**Notes: Sarah C.**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
 * Issues & discussions RE: triplestore work go in triplestore repository now, which is private. Crystal will work on documentation for workflows and ways for triplestore and transformation teams to communicate between separate repositories
+  * later triplestore work will be moved to public repositories, probably GraphDB 
+    and Git.
+  * One of the eventual goals for the GraphDB is to have participants take the 
+    records they are creating with M2R online and put them into the GraphDB. 
+    However, we may have to scale up and go to a different triplestore for this.
+    This may be something we'll have to apply for grants to support.
 * Crystal and Sarah are doing a brief presentation for the ALA Core Linked Data Interest Group (LDIG) in March. We'll share the triplestore, m2r online, gloss over what we accomplished in Phase I (and where folks can find deliverables) and discuss our goals for Phase II. It will be pretty brief but a good opportunity to update the community face-to-face (online)
-* Change in transform team meeting frequency
+* Change in transform team meeting frequency (maybe every other week, or once a month until we get more transform work. Cypress will contact transform team about this.)
 * Triplestore meeting for about a month from now--Crystal will send a scheduling poll next week
 * Crystal is scheduling 1:1 meetings with new mappers. Thanks for your patience!
+* Xiaoli shared that PCC has a subcommittee to promote/support linked data 
+  efforts (RDA/RDF as well as BIBFRAME), they are creating a living document with 
+  links to RDA resources that will come out around April: we'd like to add the 
+  GraphDB, M2R online, and the repository with the transform code to this 
+  document.
+* UW has incomplete templates for RDA in Sinopia. They all start with "WA;" UW 
+  doesn't have the resources at the moment to finish these templates, but other 
+  people are free to work on this. We can also explore the potential to batch
+  load RDA records into Wikibase.
+* A comment from Ebe: "NLNZ have all their application profiles up in Toolkit so 
+  these can be used as a basis for templates."
 
 ## Last week's action items (5)
-* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment
-* Crystal will create standardized mapping-status vocabulary  ￼
-* Investigate additional organization code sources (British Library and others)  ￼
-* Continue expression mapping work  ￼
-*  Everyone should regularly review asynchronous discussion issues  ￼
-* Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon)
+* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment: done, Laura added a new status in the drop-down menu: "deprecated", do we still need to distinguish between "not currently mapped" and "not going to map"?
+  * If we were assigned something that was deprecated, we will need to update the
+    status to "deprecated"
+* Crystal will create standardized mapping-status vocabulary: she will do that 
+  this week  ￼
+* Investigate additional organization code sources (British Library and others): we needed to email someone at the British Library about this. Updates from Gordon and Matthew in this [discussion](https://github.com/crystalyragui/MARC2RDA/issues/789). Zhuo will take the lead on this issue. ￼
+* Continue expression mapping work: Deborah will look at ￼
+*  Everyone should regularly review asynchronous discussion issues: you can sort discussions and issues by the label "asynchronous discussion needed" ￼
+* Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon): Deborah recommends that we move forward with what we currently have and make updates as needed.
 
 ## [F&M Tables](https://docs.google.com/spreadsheets/d/14Kwige383yp_eFlFr3AiEgfM2uc9UCS1/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Go over what Deborah/Doreen have done
+  * An RDA element often maps to/can draw from multiple MARC21 fields.
+  * Some MARC21 fields already use RDA vocabularies and codes. When this is the 
+    case, we have set up three mapping tables.
+  * Three mapping tables for content, carrier, and media type with RDA vocabulary 
+    terms. This is vital for translation efforts because then users can switch 
+    between vocabulary terms in their desired language.
+  * Some of the columns have "[Value; Case=N]", this is a note for coders that 
+    means you need to use the phrase in each row in its entirety for the code and
+    not to capitalize words.
+  * third tab on sheet "compare term defs" establishes whether the RDA definition
+    of a term matches the MARC21 definition for the same term. Definitions in
+    green are an exact match between MARC and RDA, definitions in blue are very
+    similar with minor differences, and definitions in red are where Deborah 
+    could not determine whether the definitions are the same.
+  * If the RDA and LC/MARC terms have the same definitions, we can map the MARC
+    to RDA and use RDA IRIs and translations for codes/terms. 
+* Deborah's questions and discussion:
+  * Question: Is it safe to map id.loc.gov terms in LC/MARC vocabularies that 
+    appear in 348$c for musical notation to RDA and use RDA IRIs? Or, do the 
+    definitions not match sufficiently and we should only map to the id.loc.gov
+    URI? Further, do we need to make tables comparing each definition for all 
+    vocabularies, or can we generally trust the definitions to be similar 
+    enough/the same?
+    * Decision: Yes, we should make the term definition comparison tables because
+      it is case-by-case and terms are so variable that we have to check them 
+      individually. It is safe to map the terms when the definitions are 
+      identical, however when they are similar but not the same we'll need to ask
+      subject experts to weigh in.
+    * We can complete these tables with the goal that we will eventually publish 
+      them publicly for all institutions interested in linked data, but don't 
+      have the resources to get this granular.
+  * Could we map to both LOC and RDA, so that institutions could make a decision
+    about which they would like to use? Answer: no because we don't want to 
+    equate terms that have different definitions.
+  * Kyla has expertise with music, so she is likely the best person to weigh in 
+    on this particular table. We should prepare the tables with definitions to 
+    identify which ones are different and then go to people who have specialized 
+    knowledge of different formats to determine whether terms are equivalent
+    between LOC and RDA.
+* Question: If a LOC term is given without an IRI in the record and there is not 
+  a match in RDA (for example, deprecated RDA terms), should we replace the term
+  with the LOC URI, or leave it as the term? 
+  * Decision: we will use the LOC URI, in the case that there is no RDA match.
+* Question: fields 500, 546, and 650 have notes/terms related to notation, but 
+  should these be included in our notation coding?
+  * Decision: we can look at these fields as a clean-up project in the 
+    triplestore. Create an issue/discussion to remind us to do this and 
+    other post-processing/clean up tasks. (also, create a discussion and flag for
+    pre-processing tasks)
+* Have we identified all of the RDA elements that will need mapping tables for 
+  the terms? Answer: The current ones are just expressions, we will also need to 
+  look at elements for works.
+
 * Anyone want to help? Email Deborah
 
 ## Wrap-up (10)
 ### Action items
 * Crystal will upload meeting recordings
+* Add discussions/tags in Github for post-processing and pre-processing tasks 
+  that we want to do.
+* Crystal won't be able to attend the meeting next week, so Deborah will lead the 
+  meeting if Cypress is unable to.
+* Check for updates to issues/discussions between now and the meeting next week.
 ### Backburner
+* Deborah will give us a presentation in the near future on how to use RIMMF and
+  Marc Report. 
 
 # February 13, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
