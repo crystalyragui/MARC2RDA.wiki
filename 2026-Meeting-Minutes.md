@@ -1,3 +1,36 @@
+# February 20, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Issues & discussions RE: triplestore work go in triplestore repository now, which is private. Crystal will work on documentation for workflows and ways for triplestore and transformation teams to communicate between separate repositories
+* Crystal and Sarah are doing a brief presentation for the ALA Core Linked Data Interest Group (LDIG) in March. We'll share the triplestore, m2r online, gloss over what we accomplished in Phase I (and where folks can find deliverables) and discuss our goals for Phase II. It will be pretty brief but a good opportunity to update the community face-to-face (online)
+* Change in transform team meeting frequency
+* Triplestore meeting for about a month from now--Crystal will send a scheduling poll next week
+* Crystal is scheduling 1:1 meetings with new mappers. Thanks for your patience!
+
+## Last week's action items (5)
+* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment
+* Crystal will create standardized mapping-status vocabulary  ￼
+* Investigate additional organization code sources (British Library and others)  ￼
+* Continue expression mapping work  ￼
+*  Everyone should regularly review asynchronous discussion issues  ￼
+* Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon)
+
+## [F&M Tables](https://docs.google.com/spreadsheets/d/14Kwige383yp_eFlFr3AiEgfM2uc9UCS1/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
+* Go over what Deborah/Doreen have done
+* Anyone want to help? Email Deborah
+
+## Wrap-up (10)
+### Action items
+### Backburner
+
 # February 13, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
