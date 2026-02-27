@@ -16,7 +16,7 @@
 * Tynan and Crystal met with Lazaros from Open Knowledge Greece, and they are hosting a Wikibase Suite for us. Hooray! Crystal is in communication with Rick about HTTP things she doesn't understand about domains, and Lazaros is loading properties from RDA Registry into our fancy new Wikibase instance over the weekend. 
 * Crystal met with Sarah for a mapping 1:1 this week, and is meeting with Xiaoli today. Kyla and Jorge are scheduled for next week and week after next, and Crystal still needs to get Ebe on the schedule. If she missed anyone, please reach out!
 
-## Last week's action items (5)
+## Last week's action items (10)
 * Mapping expression categories
   * Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment: done, Laura added a new status in the drop-down menu: "deprecated"
     * Question: **Do we still need to distinguish between "not currently mapped" and "not going to map"**?
@@ -33,17 +33,17 @@
   that we want to do.
 
 ## F&M Tables (30)
-* [Blank template] (https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582)
-* [Scale Designation](https://docs.google.com/spreadsheets/d/1YMmKR3TS0wdBFWLmoFmvelRkMR3CIFWY/edit?gid=332223582#gid=332223582)
-* [Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing) (30)
+* Set up basic tables with RDA terms, codes, and URIs using [Blank template](https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582)
+* Add MARC terms, codes, and URIs, e.g., [Scale Designation](https://docs.google.com/spreadsheets/d/1YMmKR3TS0wdBFWLmoFmvelRkMR3CIFWY/edit?gid=332223582#gid=332223582)
+* Add additional MARC fields from [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378), e.g., [Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing)
 
 ## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Currently, most mappers are working up to column "Source: M2R Mapping". Ebe/Deborah are working on RDA Vocab. Deborah, Doreen, and Sarah are working on F&M tables. 
 * Do not work on columns after "example input files"
-  * New table that is a clean copy of[Mapping expression categories: [Mapping for aggregating works] (https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988)
+  * New table that is a clean copy of "Mapping expression categories": [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988)
 
 
-## Wrap-up (10)
+## Wrap-up (5)
 ### Action items
 ### Backburner
 * Deborah will give us a presentation in the near future on how to use RIMMF and
