@@ -17,23 +17,25 @@
 * Crystal met with Sarah for a mapping 1:1 this week, and is meeting with Xiaoli today. Kyla and Jorge are scheduled for next week and week after next, and Crystal still needs to get Ebe on the schedule. If she missed anyone, please reach out!
 
 ## Last week's action items (5)
-* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment: done, Laura added a new status in the drop-down menu: "deprecated", do we still need to distinguish between "not currently mapped" and "not going to map"?
-  * If we were assigned something that was deprecated, we will need to update the
-    status to "deprecated"
-* Crystal will create standardized mapping-status vocabulary: she will do that 
+* Mapping expression categories
+  * Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment: done, Laura added a new status in the drop-down menu: "deprecated"
+    * Question: **Do we still need to distinguish between "not currently mapped" and "not going to map"**?
+    * If we were assigned something that was deprecated, we will need to update the status to "deprecated"
+  * Crystal will create standardized mapping-status vocabulary: she will do that 
   this week  ￼
+  * Continue expression mapping work ￼
 * Investigate additional organization code sources (British Library and others): we needed to email someone at the British Library about this. Updates from Gordon and Matthew in this [discussion](https://github.com/crystalyragui/MARC2RDA/issues/789). Zhuo will take the lead on this issue. ￼
-* Continue expression mapping work: Deborah will look at ￼
-*  Everyone should regularly review asynchronous discussion issues: you can sort discussions and issues by the label "asynchronous discussion needed" ￼
+* Everyone should regularly review asynchronous discussions & issues: you can filter discussions and issues by searching "asynchronous discussion needed" under Labels ￼
+  * Check for updates to issues/discussions between now and the meeting next week.
 * Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon): Deborah recommends that we move forward with what we currently have and make updates as needed.
 * Crystal will upload meeting recordings
 * Add discussions/tags in Github for post-processing and pre-processing tasks 
   that we want to do.
-* Crystal won't be able to attend the meeting next week, so Deborah will lead the 
-  meeting if Cypress is unable to.
-* Check for updates to issues/discussions between now and the meeting next week.
 
-## [F&M Table for Font Size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing) (30)
+## [F&M Tables]
+* [Blank template] (https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582)
+* [Scale Designation](https://docs.google.com/spreadsheets/d/1YMmKR3TS0wdBFWLmoFmvelRkMR3CIFWY/edit?gid=332223582#gid=332223582)
+* [Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing) (30)
 
 ## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Currently, most mappers are working up to column "Source: M2R Mapping". Ebe/Deborah are working on RDA Vocab. Deborah, Doreen, and Sarah are working on F&M tables. 
