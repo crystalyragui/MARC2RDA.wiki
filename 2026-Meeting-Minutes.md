@@ -1,10 +1,10 @@
 # February 27, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Deborah, Sita, Kyla, Jorge, Doreen, Ebe, Laura, Sarah, Zhuo**<br>
 **Absent: Crystal, Clair**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Kyla**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 * Assign time keeper and note taker
@@ -13,7 +13,10 @@
 * Crystal is working on her action items from last week today, stay tuned. And sorry
 * Clair is returning next week
 * Sarah and Crystal are presenting at the ALA Core Interest Group Week Linked Data Interest Group Session on Thursday. Be there or be square!
+    * https://connect.ala.org/core/discussion/core-linked-data-ig-session-march-5th-10-11-am-ct#bm3ba3b982-9054-436d-b7a5-99d038eb0d74
+    * [Registration Link](https://events.zoom.us/ev/AiMtpXBpLKs6ohw9czqPxzwhSMgU22fywu-WSnPPrdCy4Tg4e8Jd~AooVRdqfHc-sNsACj8aZ_44aKVJyjyWIbNsn3KjDcw88y0ft3wFxAhlC7w)
 * Tynan and Crystal met with Lazaros from Open Knowledge Greece, and they are hosting a Wikibase Suite for us. Hooray! Crystal is in communication with Rick about HTTP things she doesn't understand about domains, and Lazaros is loading properties from RDA Registry into our fancy new Wikibase instance over the weekend. 
+    * We should add a link in the project wiki page when we have this!
 * Crystal met with Sarah for a mapping 1:1 this week, and is meeting with Xiaoli today. Kyla and Jorge are scheduled for next week and week after next, and Crystal still needs to get Ebe on the schedule. If she missed anyone, please reach out!
 
 ## Last week's action items (10)
@@ -22,32 +25,59 @@
     * Question: **Do we still need to distinguish between "not currently mapped" and "not going to map"**?
     * If we were assigned something that was deprecated, we will need to update the status to "deprecated"
   * Crystal will create standardized mapping-status vocabulary: she will do that 
-  this week  ￼
-  * Continue expression mapping work ￼
+  this week
+  * Continue expression mapping work
+  * Still need to discuss the M2R coding status column in the Expr Attributes sheet
 * Investigate additional organization code sources (British Library and others): we needed to email someone at the British Library about this. Updates from Gordon and Matthew in this [discussion](https://github.com/crystalyragui/MARC2RDA/issues/789). Zhuo will take the lead on this issue. ￼
-* Everyone should regularly review asynchronous discussions & issues: you can filter discussions and issues by searching "asynchronous discussion needed" under Labels ￼
+* Everyone should regularly review asynchronous discussions & issues: you can filter discussions and issues by searching "asynchronous discussion needed" under Labels
   * Check for updates to issues/discussions between now and the meeting next week.
+  * Can apply a label in the issues to filter when searching the issues.
+  * We have a 'meeting discussion needed' label that we should add to those that need synchronous conversation, and we should regularly check that label to add to agendas!
+  * Anyone can add/edit these issues and labels!
 * Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon): Deborah recommends that we move forward with what we currently have and make updates as needed.
 * Crystal will upload meeting recordings
-* Add discussions/tags in Github for post-processing and pre-processing tasks 
-  that we want to do.
+* Add discussions/tags in Github for post-processing and pre-processing tasks that we want to do - need Crystal to explain this one
 
 ## F&M Tables (30)
 * Set up basic tables with RDA terms, codes, and URIs using [Blank template](https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582)
 * Add MARC terms, codes, and URIs, e.g., [Scale Designation](https://docs.google.com/spreadsheets/d/1YMmKR3TS0wdBFWLmoFmvelRkMR3CIFWY/edit?gid=332223582#gid=332223582)
 * Add additional MARC fields from [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378), e.g., [Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing)
 
+* Deborah provided a walkthrough of these steps - instructions in the spreadsheet
+* Crosswalking MARC vocabulary terms and codes to RDA vocabulary terms and codes where they are used in MARC fields
+* Tab in spreadsheet for comparing terms and definitions - have to go through and determine if the terms & definitions match. If they do, they can be equated. Otherwise, we have to decide if it is safe to map or if the definitions do not match
+* Sidenote - don't have a method of tracking who's doing what for this side project at this point
+* Some of this requires detective work - determining what MARC fields have that information and if it has a vocabulary - either in an example or from the marc field/subfield proposal, etc. 
+* These tables are so that the coders can determine what to do with these values
+* Doreen is going to adjust the templates and instructions
+* Let Deborah know if you want to work on this
+
 ## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Currently, most mappers are working up to column "Source: M2R Mapping". Ebe/Deborah are working on RDA Vocab. Deborah, Doreen, and Sarah are working on F&M tables. 
 * Do not work on columns after "example input files"
   * New table that is a clean copy of "Mapping expression categories": [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988)
 
+* These columns tell the coders what 'mode' in the code to use to apply these property mappings to that type of resource (single expression manifestation, augmentations, etc.)
+* New table corresponds with the mapping expressions table but de-dups the RDA elements
+* Can elements that apply to expressions that are *aggregated* be applied to an *aggregating work* (as either representative expression or note on work)?
+* [Guidance in toolkit on what aggregating work is](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-bd1f1ef9-978c-34ee-8881-acc1500130b9#section_rdaId_section_bmb_j23_m2b)
+* We need to provide as much information as possible into the aggregating work description
+    * [RDA Toolkit on representative expressions](https://access.rdatoolkit.org/Guidance/Index?externalId=en-US_ala-39db8725-25e2-3bcf-8a45-7ef37ec38c90)
+    * The representative expressions of the aggregating work are the aggregated expressions, *not* the aggregating expression
+    * values of representative expression elements for an aggregating work are derived from one or more expressions that are aggregated
+    * With each element, we have to decide if it will be mapped to the aggregating work or not.
+    * Subfield $3 might indicate which expression something applies to? Needs more discussion
+        * e.g. book intended for children w/ additional materials for teacher
+    * People can download the spreadsheet and do this work locally, then we can discuss if we should map and why 
+
 
 ## Wrap-up (5)
 ### Action items
+* Download [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988) and look at the representative expressions
 ### Backburner
 * Deborah will give us a presentation in the near future on how to use RIMMF and
   Marc Report. 
+* $3 and representative expressions
 
 
 # February 20, 2026
