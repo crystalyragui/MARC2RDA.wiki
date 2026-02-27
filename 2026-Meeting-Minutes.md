@@ -1,6 +1,55 @@
 # February 20, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Crystal, Clair**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+* Assign time keeper and note taker
+
+## Updates (10)
+* Crystal is working on her action items from last week today, stay tuned. And sorry
+* Clair is returning next week
+* Sarah and Crystal are presenting at the ALA Core Interest Group Week Linked Data Interest Group Session on Thursday. Be there or be square!
+* Tynan and Crystal met with Lazaros from Open Knowledge Greece, and they are hosting a Wikibase Suite for us. Hooray! Crystal is in communication with Rick about HTTP things she doesn't understand about domains, and Lazaros is loading properties from RDA Registry into our fancy new Wikibase instance over the weekend. 
+* Crystal met with Sarah for a mapping 1:1 this week, and is meeting with Xiaoli today. Kyla and Jorge are scheduled for next week and week after next, and Crystal still needs to get Ebe on the schedule. If she missed anyone, please reach out!
+
+## Last week's action items (5)
+* Laura will go through the element assignment page and strike through the struck-through elements to streamline element assignment: done, Laura added a new status in the drop-down menu: "deprecated", do we still need to distinguish between "not currently mapped" and "not going to map"?
+  * If we were assigned something that was deprecated, we will need to update the
+    status to "deprecated"
+* Crystal will create standardized mapping-status vocabulary: she will do that 
+  this week  ￼
+* Investigate additional organization code sources (British Library and others): we needed to email someone at the British Library about this. Updates from Gordon and Matthew in this [discussion](https://github.com/crystalyragui/MARC2RDA/issues/789). Zhuo will take the lead on this issue. ￼
+* Continue expression mapping work: Deborah will look at ￼
+*  Everyone should regularly review asynchronous discussion issues: you can sort discussions and issues by the label "asynchronous discussion needed" ￼
+* Aggregate manifestation access point problem remains open for next meeting (Consult with Adam and Gordon): Deborah recommends that we move forward with what we currently have and make updates as needed.
+* Crystal will upload meeting recordings
+* Add discussions/tags in Github for post-processing and pre-processing tasks 
+  that we want to do.
+* Crystal won't be able to attend the meeting next week, so Deborah will lead the 
+  meeting if Cypress is unable to.
+* Check for updates to issues/discussions between now and the meeting next week.
+
+## [F&M Table for Font Size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing) (30)
+
+## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Currently, most mappers are working up to column "Source: M2R Mapping". Ebe/Deborah are working on RDA Vocab. Deborah, Doreen, and Sarah are working on F&M tables. 
+* Who can work on columns after "example input files"?
+* Walk through an example of these columns, make sure mappers and coders will exchange adequate information for code to be drafted from this table?
+
+## Wrap-up (10)
+### Action items
+### Backburner
+* Deborah will give us a presentation in the near future on how to use RIMMF and
+  Marc Report. 
+
+
+# February 20, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:Laura, Sarah C., Crystal, Jian, Ebe, Sita, Deborah, Jorge, Doreen, Zhuo, Xiaoli**<br>
 **Absent:**<br>
 **Time: N/A**<br>
