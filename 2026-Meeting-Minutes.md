@@ -32,15 +32,16 @@
 * Add discussions/tags in Github for post-processing and pre-processing tasks 
   that we want to do.
 
-## [F&M Tables]
+## F&M Tables (30)
 * [Blank template] (https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582)
 * [Scale Designation](https://docs.google.com/spreadsheets/d/1YMmKR3TS0wdBFWLmoFmvelRkMR3CIFWY/edit?gid=332223582#gid=332223582)
 * [Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing) (30)
 
-## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+## [Mapping Expressions Categories Table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (30)
 * Currently, most mappers are working up to column "Source: M2R Mapping". Ebe/Deborah are working on RDA Vocab. Deborah, Doreen, and Sarah are working on F&M tables. 
-* Who can work on columns after "example input files"?
-* Walk through an example of these columns, make sure mappers and coders will exchange adequate information for code to be drafted from this table?
+* Do not work on columns after "example input files"
+  * New table that is a clean copy of[Mapping expression categories: [Mapping for aggregating works] (https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988)
+
 
 ## Wrap-up (10)
 ### Action items
