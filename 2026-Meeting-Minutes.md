@@ -41,14 +41,17 @@
 
 ## [String encoding schemes_SES.20250808_2](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.vsmjyzvzu3l1__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L-Qdi7Uq$) (20)
 * Manifestation
-        * [[BUG] Transform deduplication of manifestations](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/776__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6LwUXLqoi$): My suggestion "Should we add font size to our Manifestation SES as another qualifier, after Carrier type ?" 
-        * New Issue: [Font size: Phase II #794](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/794__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_0pthwh$)
-        * New F&M: [F&M: Font size](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0*gid=0__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_D9y_ED$)
+  * [[BUG] Transform deduplication of manifestations](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/776__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6LwUXLqoi$): My suggestion "Should we add font size to our Manifestation SES as another qualifier, after Carrier type ?" 
+
+  * New Issue: [Font size: Phase II #794](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/794__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_0pthwh$)
+
+   * New F&M: [F&M: Font size](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0*gid=0__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_D9y_ED$)
         * Question: should this be part of the access point, or just the IRI? How would that impact coding?
         * Answer: for disambiguation and deduplication purposes we should add it to both the access point and IRI so that manifestations have different
           aps. We'll have to change the code either way as we will either have to add it to the ap and then the code will also pick it up for the IRI, 
           or we have to add it to the IRI. 
-        * Question: Need an order for "[Carrier qualifiers](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*bookmark=id.u6mebrn1tjkk__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L9FOkwET$)"
+
+  * Question: Need an order for "[Carrier qualifiers](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*bookmark=id.u6mebrn1tjkk__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L9FOkwET$)"
         * It doesn't matter what order these qualifiers are in, but we need to decide on a standardized order.
         * Question: How do we handle large print vs. giant print? Most giant print materials are designated as "large print" in font size. The MARC 
           record may have a note that clarifies that the resource is actually giant print, but we don't know how catalogers generally approach giant 
