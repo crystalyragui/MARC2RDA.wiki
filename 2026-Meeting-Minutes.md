@@ -52,22 +52,21 @@
           or we have to add it to the IRI. 
 
   * Question: Need an order for "[Carrier qualifiers](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*bookmark=id.u6mebrn1tjkk__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L9FOkwET$)"
-        * It doesn't matter what order these qualifiers are in, but we need to decide on a standardized order.
-        * Question: How do we handle large print vs. giant print? Most giant print materials are designated as "large print" in font size. The MARC 
+* It doesn't matter what order these qualifiers are in, but we need to decide on a standardized order.
+* Question: How do we handle large print vs. giant print? Most giant print materials are designated as "large print" in font size. The MARC 
           record may have a note that clarifies that the resource is actually giant print, but we don't know how catalogers generally approach giant 
           print materials.
-
-          * There's no way to determine whether a resource is giant print or large print based on the font size in a MARC record, but we want to avoid
+  * There's no way to determine whether a resource is giant print or large print based on the font size in a MARC record, but we want to avoid
             merging two manifestations.
 
-          * We could ask users to make sure that giant print materials have a note in pre-processing, however most libraries that carry giant print are
+  * We could ask users to make sure that giant print materials have a note in pre-processing, however most libraries that carry giant print are
             public libraries and don't have a metadata librarian to do this work. We should expect that public libraries don't have the resources to do 
             any pre-processing, at all. 
 
-          * We could ask public libraries for more test data that include giant and large print, to see how the records look and how the transformation
+  * We could ask public libraries for more test data that include giant and large print, to see how the records look and how the transformation
             handles them.
 
-          * Write SPARQL queries to pull giant and large print resources in the test data to see what they look like, and how they are differentiated.
+  * Write SPARQL queries to pull giant and large print resources in the test data to see what they look like, and how they are differentiated.
 
 ## [Mapping for aggregating works](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988*gid=1064352988__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6Lw0Qgx5d$) (20)
 * Representative expression elements can be applied to an aggregating work of which there is only one.
