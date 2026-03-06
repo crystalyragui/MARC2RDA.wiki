@@ -1,10 +1,10 @@
 # March 6, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Laura, Crystal, Deborah, Clair, Ebe, Jian, Cypress, Sarah, Sita**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Jian**<br>
+**Notes: Sarah**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
@@ -15,6 +15,13 @@
     * Needed for F&M table construction and coding. 
     * Would this be useful for catalogers? If so, which columns for a public list (F&M tables are private)
 * Crystal drafted a [vocabulary](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1463598056#gid=1463598056&range=55:59) for us to use with Source:M2R Mapping in the Mapping expression categories table
+  * We'll need to decide whether we want to create a specific term for conditions that are in "delete" tabs in the Phase I field-by-field tables, or if these should just be "not mapped" or "n/a". 
+* Daylight savings is on Sunday in the U.S., so the meeting time will change for everyone outside of the U.S.
+  Crystal will send updated meeting times.
+* Getty gave a very interesting presentation on Linked Data at ALA Core Week for LDIG. They presented in the Bibliographic Conceptual Models interest
+  group. We should watch the recording once it is up.
+* If you have an issue/discussion that you want to bring to the meeting, you can use the "meeting discussion needed" tag. Crystal uses this tag to make the agenda for meetings.
+* There's a WikiHackathon in May, Clair can work on the WikiBase Cloud then and get some other people working on it, as well.
 
 ## Last week's action items (10)
 * Download [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988) and look at the representative expressions
@@ -37,12 +44,39 @@
         * [[BUG] Transform deduplication of manifestations](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/776__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6LwUXLqoi$): My suggestion "Should we add font size to our Manifestation SES as another qualifier, after Carrier type ?" 
         * New Issue: [Font size: Phase II #794](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/794__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_0pthwh$)
         * New F&M: [F&M: Font size](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0*gid=0__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_D9y_ED$)
+        * Question: should this be part of the access point, or just the IRI? How would that impact coding?
+        * Answer: for disambiguation and deduplication purposes we should add it to both the access point and IRI so that manifestations have different
+          aps. We'll have to change the code either way as we will either have to add it to the ap and then the code will also pick it up for the IRI, 
+          or we have to add it to the IRI. 
         * Question: Need an order for "[Carrier qualifiers](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*bookmark=id.u6mebrn1tjkk__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L9FOkwET$)"
+        * It doesn't matter what order these qualifiers are in, but we need to decide on a standardized order.
+        * Question: How do we handle large print vs. giant print? Most giant print materials are designated as "large print" in font size. The MARC 
+          record may have a note that clarifies that the resource is actually giant print, but we don't know how catalogers generally approach giant 
+          print materials.
+          * There's no way to determine whether a resource is giant print or large print based on the font size in a MARC record, but we want to avoid
+            merging two manifestations.
+          * We could ask users to make sure that giant print materials have a note in pre-processing, however most libraries that carry giant print are
+            public libraries and don't have a metadata librarian to do this work. We should expect that public libraries don't have the resources to do 
+            any pre-processing, at all. 
+          * We could ask public libraries for more test data that include giant and large print, to see how the records look and how the transformation
+            handles them.
+          * Write SPARQL queries to pull giant and large print resources in the test data to see what they look like, and how they are differentiated.
 
 ## [Mapping for aggregating works](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988*gid=1064352988__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6Lw0Qgx5d$) (20)
+         * Representative expression elements can be applied to an aggregating work of which there is only one.
+         * Question: How do we want to apply elements to an aggregating work? Are we applying elements generally to the entire collection, or does an 
+           element only apply to specific pieces of the collection?
+         * We'll take 40 minutes in the meeting next week to look at aggregating works and do the mapping for a few examples so that everyone can get a
+           better grip on it and then we can make decisions.
 
 ## Wrap-up (5)
 ### Action items
+* Crystal will send updated times for meetings to account for Daylight savings in the U.S.
+* Crystal will send a GitHub repo invite to Clair.
+* Everyone can continue work on the mapping expression table -- if you need to make an issue/discussion and don't know which to make, the [Decisions Index](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1463598056#gid=1463598056&range=55:59) has guidelines on the difference between an issue and discussion.
+* We'll take another look at mapping aggregating works next week.
+* Crystal will schedule meetings for the translation and Triplestore teams.
+* Transformation team will meet next week at Wednesday at 8:00 PT. 
 
 ### Backburner
 
