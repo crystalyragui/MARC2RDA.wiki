@@ -40,6 +40,7 @@
     * [Aspect ratio designation](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378*gid=1282199378&range=5:9__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L4lFpFmK$)
 
 ## [String encoding schemes_SES.20250808_2](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.vsmjyzvzu3l1__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L-Qdi7Uq$) (20)
+
     * Manifestation
         * [[BUG] Transform deduplication of manifestations](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/776__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6LwUXLqoi$): My suggestion "Should we add font size to our Manifestation SES as another qualifier, after Carrier type ?" 
         * New Issue: [Font size: Phase II #794](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/794__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_0pthwh$)
