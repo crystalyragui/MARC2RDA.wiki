@@ -25,7 +25,7 @@
     * Still working on instructions for setting up tables, with help from Ebe and Sarah
     * Expression elements
         * Basic tables with RDA terms, codes and URIs have been set up for Expression elements. Thank you Doreen
-        * Once instructions are completed, we will need volunteers to set up tables for adding MARC terms, codes, and URIs for Works and Expressions
+        * Once instructions are completed, we will need volunteers to set up tables for adding MARC terms, codes, and URIs for Works and Manifestations
             * First, we need: M2R mapping spreadsheets added for the fields with F&M tables ([Mapping expression categories](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378*gid=1282199378&range=2:4__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L7KdJBg9$))
             * Review of feasibility of using fields that have not been mapped by spreadsheets (See Agenda item Aspect ratio designation)              
 ## Mapping expression categories (15)
