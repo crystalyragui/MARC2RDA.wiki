@@ -1,3 +1,51 @@
+# March 6, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Sarah and Crystal presented at ALA Core Week for LDIG yesterday
+* New table:
+ [Elements & Vocabularies](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736*gid=625041736__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L3fS1puJ$) connects the [RDA vocabularies](https://urldefense.com/v3/__https:/www.rdaregistry.info/termList/__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L4y1SUZp$) to their associated RDA elements. Also includes associated [LC LDS vocabularies](https://urldefense.com/v3/__https:/id.loc.gov/index.html__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6Lyz512Y6$) (in progress)
+    * Needed for F&M table construction and coding. 
+    * Would this be useful for catalogers? If so, which columns for a public list (F&M tables are private)
+
+## Last week's action items (10)
+* Download [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988) and look at the representative expressions
+* Crystal will create standardized mapping-status vocabulary
+* Continue expression mapping work
+* Still need to discuss the M2R coding status column in the Expr Attributes sheet
+* F&M Tables
+    * Still working on instructions for setting up tables, with help from Ebe and Sarah
+    * Expression elements
+        * Basic tables with RDA terms, codes and URIs have been set up for Expression elements. Thank you Doreen
+        * Once instructions are completed, we will need volunteers to set up tables for adding MARC terms, codes, and URIs for Works and Expressions
+            * First, we need: M2R mapping spreadsheets added for the fields with F&M tables ([Mapping expression categories](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378*gid=1282199378&range=2:4__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L7KdJBg9$))
+            * Review of feasibility of using fields that have not been mapped by spreadsheets (See Agenda item Aspect ratio designation)              
+## Mapping expression categories (15)
+* Approve MARC fields for RDA vocabulary terms
+    * [Aspect ratio designation](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378*gid=1282199378&range=5:9__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L4lFpFmK$)
+
+## [String encoding schemes_SES.20250808_2](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*heading=h.vsmjyzvzu3l1__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L-Qdi7Uq$) (20)
+    * Manifestation
+        * [[BUG] Transform deduplication of manifestations](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/776__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6LwUXLqoi$): My suggestion "Should we add font size to our Manifestation SES as another qualifier, after Carrier type ?" 
+        * New Issue: [Font size: Phase II #794](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/issues/794__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_0pthwh$)
+        * New F&M: [F&M: Font size](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0*gid=0__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L_D9y_ED$)
+        * Question: Need an order for "[Carrier qualifiers](https://urldefense.com/v3/__https:/docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit*bookmark=id.u6mebrn1tjkk__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L9FOkwET$)"
+
+## [Mapping for aggregating works](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988*gid=1064352988__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6Lw0Qgx5d$) (20)
+
+## Wrap-up (5)
+### Action items
+
+### Backburner
+
+
 # February 27, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
@@ -8,6 +56,7 @@
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 * Assign time keeper and note taker
+
 
 ## Updates (10)
 * Crystal is working on her action items from last week today, stay tuned. And sorry
