@@ -14,6 +14,7 @@
  [Elements & Vocabularies](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736*gid=625041736__;Iw!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L3fS1puJ$) connects the [RDA vocabularies](https://urldefense.com/v3/__https:/www.rdaregistry.info/termList/__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6L4y1SUZp$) to their associated RDA elements. Also includes associated [LC LDS vocabularies](https://urldefense.com/v3/__https:/id.loc.gov/index.html__;!!K-Hz7m0Vt54!hadBl6LYAwxzXlKNFh3yPA8NfeeruTUQsjX_NvL5S_SXZPd_SRQqPduo6Zw0yU7Lw9YJCB2uI_N6Lyz512Y6$) (in progress)
     * Needed for F&M table construction and coding. 
     * Would this be useful for catalogers? If so, which columns for a public list (F&M tables are private)
+* Crystal drafted a [vocabulary](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1463598056#gid=1463598056&range=55:59) for us to use with Source:M2R Mapping in the Mapping expression categories table
 
 ## Last week's action items (10)
 * Download [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988#gid=1064352988) and look at the representative expressions
