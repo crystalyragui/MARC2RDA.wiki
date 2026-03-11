@@ -6,9 +6,13 @@
 ## Translation
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1Bd2mZbRsZ8AoHgSjcMLVd0WmToWlYQZa/edit?gid=571587690#gid=571587690)
    * Regex and capitalization
+      * First tab has source of items - just files
+      * Put these there
    * Including punctuation
    * Adding new lists
    * What is manual vs programmed
+
+* Zhuo 
 
 ## $2
 * First steps
