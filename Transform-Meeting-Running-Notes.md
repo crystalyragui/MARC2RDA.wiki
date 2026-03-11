@@ -4,8 +4,14 @@
 **Notes:**<br>
 
 ## Translation
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1Bd2mZbRsZ8AoHgSjcMLVd0WmToWlYQZa/edit?gid=571587690#gid=571587690)
+   * Regex and capitalization
+   * Including punctuation
+   * Adding new lists
+   * What is manual vs programmed
 
 ## $2
+* First steps
 
 # 2026-02-18
 **Present: Cypress, Ebe, Deborah, Doreen, Matt, Zhuo, Sarah**<br>
