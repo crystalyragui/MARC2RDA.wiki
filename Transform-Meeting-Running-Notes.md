@@ -13,6 +13,9 @@
 ## $2
 * First steps
 
+## Bugs
+* Fix in main branch
+
 # 2026-02-18
 **Present: Cypress, Ebe, Deborah, Doreen, Matt, Zhuo, Sarah**<br>
 **Absent:**<br>
