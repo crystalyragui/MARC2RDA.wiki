@@ -1,28 +1,55 @@
 # March 13, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Cypress, Emily, Alicia, Ebe, Deborah, Sarah, Adam, Kyla, Jorge**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Introductions (5)
 
 ## Updates (10)
+* We have a few new recruits! Emily is interested in joining the transformation team and Alicia may join the triplestore team
+* Email sent out to triplestore team for scheduling next meeting
 
 ## Phase II Planning Review (20)
 * Decide sequence for reviewing mapping sub-parts in detail
+* Reviewed [Phase II Master Plan](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing)
+* All elements will have an F&M table
+    * Deborah currently working on vocabulary types, will design mapping types
+* [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=112629380670879360049&rtpof=true&sd=true) table identifies what applies to types of aggregates
+    * Kyla and Xiaoli have volunteered to work on this
+* Break up into teams
+* Rework to make it more understandable to public and transform team at the end
+* Repeat process for Works and some for Manifestations
+* Possibly rework Phase I mapping to match this format
+* Transform - not reasonable to do transform as mapping is happening.
+    * Transform will focus on debugging and translation work
+* Triplestore
+    * Plenty to work on. May want to wait on developing an interface
+
+* Once a few F&M tables are set up, mapping and transformaton team will meet to make sure it works for everybody
 
 ## Assign teams for mapping parts
+* Teams in Phase II master plan doc
 
-## Go over one aspect of mapping (Deborah's choice)
+## [Mapping for aggregating works](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=112629380670879360049&rtpof=true&sd=true)
+* The coders will use this table to know which elements apply to which types of aggregates and their entities
+* What attributes for expression can be applied to the aggregating work (e.g. collection aggregating work) as a rep ex or note
+* Discussed key of expression and other music specific properties
+* Related agents for expressions
 
 ## Wrap-up (5)
 ### Action items
-### Backburner
+* Work on stuff for the team you are on/sign up for the team(s) you want to be on
+* Deborah, Crystal, Cypress, Ebe - review master plan
+* Cypress and Emily will touch base and begin onboarding Emily
+* Next three meetings look at each phase II plan mapping aspect in detail
+* Adam will look for examples for key of expression - multiple keys in a MARC record describing a collection work
 
+### Backburner
 # March 6, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
