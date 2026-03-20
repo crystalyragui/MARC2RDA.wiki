@@ -32,15 +32,19 @@
 * Discussed that numerical aspect ratios (1.33:1, 1.85:1) are separate from aspect ratio designations
 * **Decision:** We would map both values for complex terms like "anamorphic widescreen." Instead of choosing one over the other, we decided to extract RDA IRI for "widescreen" while also including the more granular LC IRI for "anamorphic" to preserve detailed information for users.
  
-### Musical Notation / Form of Notated Movement Discussion
-* Reviewed MARC field 348 (which covers two RDA elements in one field)
-* Discussed 546$b for musical notation terms
-* From PCC URIs and MARC Implementation Group, Adam noted their work mapping every MARC field to $0/$1 usage. Adam will give Deborah the file later.
-* Form of Notated Movement is a brand new element for choreographic notation
-  * MARC has a proposal pending for a new field for this element
-  * Currently, such information could be recorded in 546$b or 655$a
-  * Can look for movement notation terms in 546$b and 655$a if exact terms from registries appear
+### Form of Musical Notation Discussion
+* We discussed the mapping of **field 348**, which was specifically designed for musical notation. 
+* **Mapping IRIs:** Concerns were raised regarding how to identify the correct property when IRIs are present without clear subfield definitions. Adam noted that the **PCC URIs and MARC implementation test group** has mapped these fields and can provide guidance on the use of $0 and $1. 
+* **Best Practices:** To avoid ambiguity, the team recommended **repeating the field** for multiple values rather than grouping them, ensuring each IRI clearly applies to its corresponding subfield.
+* **Legacy Sources:** 
+    * **Field 546 subfield $b:** Historically used for notation terms before field 348 existed; we think it is **reliable** for extraction if RDA terms are found.
+    * **Field 655 (Index Term):** While mentioned in discussion papers, Kyla **rarely see these terms** in field 655.
 
+### Form of Notated Movement Discussion
+* This was identified as a **brand new RDA concept** relating to choreographic notation (e.g., scores for movement).
+* **New MARC Field:** A specific field for notated movement has been **recently approved**, but technical details and implementation are still being finalized. 
+* Until the new field is widely adopted, we will "fish" for these terms in **fields 546$b and 655$a. 
+* **Reliability:** The group agreed that choreographic notation terms are **sufficiently unique** that if they are found in these fields, they can be confidently mapped to the "notated movement" property rather than being confused with musical notation.
 
 ## If time, (Did not get to them)
 * Laura’s Discussion [Form of Notated Movement (Discussion #798)](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/798__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3Qf2nIWHk$)
