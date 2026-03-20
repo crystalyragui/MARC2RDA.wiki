@@ -53,12 +53,12 @@
 
 ## Wrap-up
 * Phase 2 Master Plan document shared with current team assignments
-* Reminder that the Mapping Expression Categories table is more difficult for those who didn't do Phase 1 mapping—Phase 1 mappers encouraged to help move this work along
+* Reminder that the Mapping Expression Categories table is more difficult for those who didn't do Phase 1 mapping. Phase 1 mappers encouraged to help move this work along
 ### Action items
 * Crystal will upload the zoom recording from last week.
-* Kyla to look for examples of musical notation fields
+* Kyla to look for MARC examples of musical notation fields
 * Laura to continue investigating Form of Notated Movement/choreographic notation property (already assigned)
-* Deborah to tidy up and share the document tracking RDA Toolkit instruction inconsistencies
+* Deborah can tidy up and share the document tracking RDA Toolkit instruction inconsistencies. Volunteers are welcomed.
 * All: Continue filling out the expression categories table
 * All: Review Phase 2 Master Plan and sign up for/switch teams as desired (volunteer basis)
 
