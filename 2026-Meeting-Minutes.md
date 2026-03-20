@@ -28,9 +28,9 @@
 * Reviewed MARC fields 250 (edition statement), 520, and 538 (system details) for aspect ratio terms
 * Found examples of "full screen," "widescreen," "anamorphic" in the 538 field
 * Agreed that 538 is a reliable source for extracting aspect ratio designation terms
-* For terms without RDA equivalents (anamorphic, pan and scan), will map to LC IRIs
 * Need to handle variants (fullscreen vs. full screen, widescreen vs. wide screen)
 * Discussed that numerical aspect ratios (1.33:1, 1.85:1) are separate from aspect ratio designations
+* **Decision:** We would map both values for complex terms like "anamorphic widescreen." Instead of choosing one over the other, we decided to extract RDA IRI for "widescreen" while also including the more granular LC IRI for "anamorphic" to preserve detailed information for users.
  
 ### Musical Notation / Form of Notated Movement Discussion
 * Reviewed MARC field 348 (which covers two RDA elements in one field)
