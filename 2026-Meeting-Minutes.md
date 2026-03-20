@@ -12,7 +12,16 @@
 * Triplestore team meeting scheduled for next Wednesday
 * Adam provided key examples from last week, and looped in Cate
 
-## Phase II Mapping
+## [Mapping Expression Categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* We'll not re-evaluate past mappings today
+* Focus on reviewing the viability of each MARC element when more than one element is listed for an RDA element as a reliable source of data for the RDA element. Beginning with the RDA elements that have associated vocabularies
+* To do this, we will look at the MARC instructions, and the RDA vocabulary terms and where they or codes for them appear in MARC fields.
+* If we are not certain about how the MARC instructions have actually been applied, we can look for some examples from the LC 2022 file of records using MARC Report.
+
+## If time,
+* Laura’s Discussion [Form of Notated Movement (Discussion #798)](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/798__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3Qf2nIWHk$)
+* Crystal's [255 $a Mapping from NLNZ in Mapping Expression Categories Table #782](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/782__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QQAz6c3C$) (additional scale information)
+* [Re-Evaluate 377 Inclusion in Mapping #781](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/781__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QdOMLb0h$) (377 associated language)
 
 ## Wrap-up
 ### Action items
