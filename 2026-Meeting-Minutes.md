@@ -1,16 +1,22 @@
 # March 20, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250319T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Doreen, Cypress, Deborah, Laura, Ebe, Jian, Kyla, Sarah, Zhuo, adam, Jorge, Sita, Crystal<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Water Cooler/Agenda Review/Roles for Meeting (5)
 
 ## Updates (10)
-* Triplestore team meeting scheduled for next Wednesday
+* Triplestore team meeting scheduled for next Wednesday at 2pm Eastern Time.
 * Adam provided key examples from last week, and looped in Cate
+    * MLA (Music Library Association) community is leaving it up to individual institutions to decide whether to add the 380-384 fields
+    * Some catalogers are adding these fields but not many
+    * Multiple 384s can be recorded for a single work when the tonal center varies (e.g., first movement is minor, second movement is major)
+* Discussion on inconsistency in RDA Toolkit instructions for different expression elements (content type vs. key of expression vs. language of expression)
+  * Deborah started a document tracking what different sources say about each element
+  * Suggestion that this confusion may warrant feedback to the RSC (RDA Steering Committee)
 
 ## [Mapping Expression Categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * We'll not re-evaluate past mappings today
@@ -18,14 +24,43 @@
 * To do this, we will look at the MARC instructions, and the RDA vocabulary terms and where they or codes for them appear in MARC fields.
 * If we are not certain about how the MARC instructions have actually been applied, we can look for some examples from the LC 2022 file of records using MARC Report.
 
-## If time,
+### Aspect Ratio Designation Discussion
+* Reviewed MARC fields 250 (edition statement), 520, and 538 (system details) for aspect ratio terms
+* Found examples of "full screen," "widescreen," "anamorphic" in the 538 field
+* Agreed that 538 is a reliable source for extracting aspect ratio designation terms
+* For terms without RDA equivalents (anamorphic, pan and scan), will map to LC IRIs
+* Need to handle variants (fullscreen vs. full screen, widescreen vs. wide screen)
+* Discussed that numerical aspect ratios (1.33:1, 1.85:1) are separate from aspect ratio designations
+ 
+### Musical Notation / Form of Notated Movement Discussion
+* Reviewed MARC field 348 (which covers two RDA elements in one field)
+* Discussed 546$b for musical notation terms
+* From PCC URIs and MARC Implementation Group, Adam noted their work mapping every MARC field to $0/$1 usage. Adam will give Deborah the file later.
+* Form of Notated Movement is a brand new element for choreographic notation
+  * MARC has a proposal pending for a new field for this element
+  * Currently, such information could be recorded in 546$b or 655$a
+  * Can look for movement notation terms in 546$b and 655$a if exact terms from registries appear
+
+
+## If time, (Did not get to them)
 * Laura’s Discussion [Form of Notated Movement (Discussion #798)](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/798__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3Qf2nIWHk$)
 * Crystal's [255 $a Mapping from NLNZ in Mapping Expression Categories Table #782](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/782__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QQAz6c3C$) (additional scale information)
 * [Re-Evaluate 377 Inclusion in Mapping #781](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/781__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QdOMLb0h$) (377 associated language)
 
 ## Wrap-up
+* Phase 2 Master Plan document shared with current team assignments
+* Reminder that the Mapping Expression Categories table is more difficult for those who didn't do Phase 1 mapping—Phase 1 mappers encouraged to help move this work along
 ### Action items
+* Crystal will upload the zoom recording from last week.
+* Kyla to look for examples of musical notation fields
+* Laura to continue investigating Form of Notated Movement/choreographic notation property (already assigned)
+* Deborah to tidy up and share the document tracking RDA Toolkit instruction inconsistencies
+* All: Continue filling out the expression categories table
+* All: Review Phase 2 Master Plan and sign up for/switch teams as desired (volunteer basis)
+
 ### Backburner
+* Further investigation of whether "standard format" = "full screen format" (1.33:1) for aspect ratio mapping
+* Document what different communities/sources say about each expression element to identify inconsistencies for potential RSC feedback
 
 # March 13, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20251107T183000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264)** <br>
