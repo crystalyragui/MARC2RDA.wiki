@@ -29,9 +29,26 @@
 
 ## Mapping for aggregating works - Deborah (20)
 * [spreadsheet](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true)
+**Poll created:** Crystal made a [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform) based on Deborah's draft. Everyone should respond. Will discuss next week.
 
 ## [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) (40)
 * go back to what we were reviewing last week
+* Deborah added a column from a PCC document on coding changes from original RDA for monographs. Request: email Deborah with any additional MARC-to-RDA mapping sources.
+* Need a tracking system for element-by-element status — help welcome.
+* MARC record examples needed in advance of meetings for efficient decision-making.
+
+**Elements reviewed:**
+
+* **Color:** Not working on: specific colors never standard in 300 $b.
+* **Form of Tactile Notation:** Skipped. Not processing tactile records currently.
+* **Form of Musical Notation:** Will check 348 $a/$b, 250, 251, 254, and 300 $a/$e. Need examples.
+* **Interactivity Mode:** Only known source is 500 $a (Other examples?). Will investigate MARC 341.
+* **Scale / Scale Designation: There is consensus.**
+    * 255 $a is the source for both "scale" and "scale designation." It should **not** map to "additional scale information" (despite NLNZ's approach), and 245 should not be used as a scale source.
+    * **Deciding which RDA element:** If 255 $a contains a numeric ratio (e.g., 1:24,000), map to "scale." If no numbers, map to "scale designation." The abbreviation "ca." should be programmatically converted to "approximately" per RDA instructions.
+    * **Future refinement:** MARC 034 contains coded numeric scale data that is more reliable for distinguishing scale types (vertical, horizontal, linear) can be used later.
+    * **Legacy terms:** Many non-standard scale terms exist in 255 $a. Match to RDA vocabulary terms where possible via the F&M table (already set up); anything unmatched gets recorded as an unstructured description.
+* We are going to work on elements without vocabularies next time.
 
 # Wrap-up (5)
 ### Action items
