@@ -30,7 +30,7 @@
 ## Mapping for aggregating works - Deborah (20)
 * [spreadsheet](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true)
 
-## Mapping expression categories (40)
+## [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) (40)
 * go back to what we were reviewing last week
 
 # Wrap-up (5)
