@@ -34,8 +34,8 @@
 ## [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) (40)
 * go back to what we were reviewing last week
 * Deborah added a column from a PCC document on coding changes from original RDA for monographs. Request: email Deborah with any additional MARC-to-RDA mapping sources.
-* Need a tracking system for element-by-element status — help welcome.
-* MARC record examples needed in advance of meetings for efficient decision-making.
+* Need a tracking system for element-by-element status ; help welcome.
+* MARC record examples might be needed in advance of meetings for efficient decision-making.
 
 **Elements reviewed:**
 
@@ -53,6 +53,8 @@
 # Wrap-up (5)
 ### Action items
 * Everyone: Fill out the [Mapping for aggregating works](https://forms.gle/X9YmjuaMzGyLXkMdA) poll from Deborah
+* Everyone: Finish remaining 4 expression attributes.
+* Laura and Crystal(?): Post to LD4 Arts Slack on choreographic notation contacts or reach out to colleagues.
 ### Backburner
 
 # March 20, 2026
