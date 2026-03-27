@@ -16,7 +16,7 @@
 
 ## Action items from last week (5)
 * Crystal will upload the zoom recording from last week.
-* Kyla to look for MARC examples of musical notation fields
+* Kyla to look for MARC examples of musical notation fields: [Done: See this folder](https://drive.google.com/drive/folders/1y3UZb1coK0NBWedWYsI1HwKzJHvtjB5s?usp=drive_link)
 * Laura to continue investigating Form of Notated Movement/choreographic notation property (already assigned)
 * Deborah can tidy up and share the document tracking RDA Toolkit instruction inconsistencies. Volunteers are welcomed.
 * All: Continue filling out the expression categories table
