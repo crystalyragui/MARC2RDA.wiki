@@ -1,4 +1,40 @@
 # March 20, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates (10)
+* Update from GitHub: On April 24 we'll start using GitHub Copilot interaction data for AI model training unless you opt out. [Review this update](https://gh.io/AAzfaht) and manage your preferences in your [GitHub account settings](https://github.com/settings/copilot/features).
+* Triplestore team met last week
+* Crystal is working on building out our GitHub workflows for Phase II. Will send a draft to CP and GD then to the rest of the group in the next couple of weeks.
+* Crystal will move 2024 meeting recordings off GitHub in the next month to make space. She will also start migrating recordings from the UW OneDrive to an external hard drive. If you need access to a pre-2025 recording, send Crystal an email and she will get it to you :)
+
+## Action items from last week (5)
+* Crystal will upload the zoom recording from last week.
+* Kyla to look for MARC examples of musical notation fields
+* Laura to continue investigating Form of Notated Movement/choreographic notation property (already assigned)
+* Deborah can tidy up and share the document tracking RDA Toolkit instruction inconsistencies. Volunteers are welcomed.
+* All: Continue filling out the expression categories table
+* All: Review Phase 2 Master Plan and sign up for/switch teams as desired (volunteer basis)
+
+## Discussions & issues (20) * hard time limit! if we don't get to everything that is ok.
+* Laura’s Discussion [Form of Notated Movement (Discussion #798)](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/798__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3Qf2nIWHk$)
+* Crystal's [255 $a Mapping from NLNZ in Mapping Expression Categories Table #782](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/782__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QQAz6c3C$) (additional scale information)
+* [Re-Evaluate 377 Inclusion in Mapping #781](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/781__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QdOMLb0h$) (377 associated language)
+
+## Mapping for aggregating works - Deborah (45)
+* [spreadsheet](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true)
+
+# Wrap-up (5)
+### Action items
+### Backburner
+
+# March 20, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250319T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:** Doreen, Cypress, Deborah, Laura, Ebe, Jian, Kyla, Sarah, Zhuo, adam, Jorge, Sita, Crystal<br>
