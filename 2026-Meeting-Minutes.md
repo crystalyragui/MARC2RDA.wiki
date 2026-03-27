@@ -27,8 +27,11 @@
 * Crystal's [255 $a Mapping from NLNZ in Mapping Expression Categories Table #782](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/782__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QQAz6c3C$) (additional scale information)
 * [Re-Evaluate 377 Inclusion in Mapping #781](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/781__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3QdOMLb0h$) (377 associated language)
 
-## Mapping for aggregating works - Deborah (45)
+## Mapping for aggregating works - Deborah (20)
 * [spreadsheet](https://docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true)
+
+## Mapping expression categories (40)
+* go back to what we were reviewing last week
 
 # Wrap-up (5)
 ### Action items
