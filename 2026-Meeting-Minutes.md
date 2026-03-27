@@ -20,7 +20,7 @@
 * Laura to continue investigating Form of Notated Movement/choreographic notation property (already assigned)
 * Deborah can tidy up and share the document tracking RDA Toolkit instruction inconsistencies. Volunteers are welcomed.
 * All: Continue filling out the expression categories table
-* All: Review Phase 2 Master Plan and sign up for/switch teams as desired (volunteer basis)
+* All: Review [Phase 2 Master Plan](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=drive_link) and sign up for/switch teams as desired (volunteer basis)
 
 ## Discussions & issues (20) * hard time limit! if we don't get to everything that is ok.
 * Laura’s Discussion [Form of Notated Movement (Discussion #798)](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/discussions/798__;!!K-Hz7m0Vt54!lTd6p596ahSaF0ZxUcXDBcuA4vcrfeHhRkUyCknSh74mdnTAt69Ldzw94En0QYtCiCO5xphrzaG3Qf2nIWHk$)
