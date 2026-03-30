@@ -1,6 +1,8 @@
+This workflow index is meant to be comprehensive, covering all teams and aspects of the M2R Project. It was updated significantly in April 2026.
+
 # I. Documentation
 
-## I.A. Spreadsheet
+## I.A. Phase I Mapping Spreadsheet
 ### I.A.1. "Delete" status
 Reasons for not mapping a row/justifications for recording "Delete" should go in "Notes--Uncategorized" column, not in "Justification for Mapping" column.
 
@@ -22,15 +24,16 @@ Do not comment on spreadsheets in Google Sheets. Comments, discussions, and issu
 **I.A.4.c.** Updated [Instructions](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#spreadsheet-instructions) to include formatting for MARCTagCondition cells and corresponding value cells.<br>
 **I.A.4.d.** Added [table](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions#operators) with prescribed syntax operators.
 
-### I.A.5. Finished Spreadsheets
+### I.A.5. Finished Phase I Mapping Spreadsheets
 Mapping Spreadsheets that are finished should move rows with final statuses other than "done" to new sheets in the workbook to reduce redundancy and improve readability e.g. move deleted rows to a new “Deleted” sheet within the workbook. See [issue](https://github.com/crystalyragui/MARC2RDA/issues/475).
 
 ## I.B. Versioning
-### I.B.1. GitHub Version Control
-The project will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of the mapping spreadsheets over time.
+### I.B.1. GitHub Version Control <br>
+**I.B.1.a.** The project will rely on GitHub’s versioning control, and refrain from adding new columns/notes to record different iterations of individual spreadsheets or tables over time. <br>
+**I.B.1.b.** Updated versions of the transformation code suitable for experimental use will be published as GitHub Releases.
 
-### I.B.2. Draft Versions in Google Sheets
-Draft versioning will rely on Google Sheets, with frequent semi-automated pushes to GitHub by University of Washington staff.
+### I.B.2. Draft Versions in Google Drive
+Draft versioning will rely on Google, with frequent semi-automated pushes to GitHub for relevant mapping spreadsheets and tables.
 
 <br><br>
 # II. Priorities
@@ -44,7 +47,7 @@ Draft versioning will rely on Google Sheets, with frequent semi-automated pushes
 **II.B.1.a.** Phase I of the project focused on initial mapping of BSR Milestone on singleton Work-Expression entities (non-aggregates) and simple augmentation aggregates, with aggregates and serials integrated in Phase II.
 
 <br><br>
-# III. Workflow
+# III. Workflows
 
 ## III.A. GitHub
 ### III.A.1. Push / pull requests
@@ -56,8 +59,8 @@ This project uses issues to identify, track, and briefly discuss discrete pieces
 ### III.A.2. Closed issues
 When an issue is closed, if it isn't self-explanatory, a note and link will be included to the related decisions recorded in the decisions index at the time of issue-closing.
 
-### III.A.3. Issue Phases: Mapping and Initial Transformation
-**III.A.3.a.** Project issues begin in the "to-do" category of the GitHub project, and are prioritized using Milestones.
+### III.A.3. Issue Phases: Mapping and Transformation: Phase I
+**III.A.3.a.** Project issues begin in the "to-do" category of the GitHub project, and are prioritized using Milestones and Labels.
 
 **III.A.3.b.** Issues are self-assigned, and moved to "in progress" category at that time.
 
@@ -75,7 +78,7 @@ When an issue is closed, if it isn't self-explanatory, a note and link will be i
 
 **III.A.3.i.** Once Transformers have re-checked issues with the "code re-check" label and made any needed updates to the code, remove the re-check label when done.
 
-### III.A.4. Issue Phases: Transformation Review
+### III.A.4. Issue Phases: Phase I: Transformation Review
 **III.A.4.a.** Transformation Review issues begin in the "Transformation Review To-Do" category of the GitHub project and are assigned an appropriate milestone, along with labels "Transformation Review To-Do" and "Input Data Needed". Other labels can be assigned as appropriate for sorting. Each issue includes links to the corresponding initial mapping and transformation issue, mapping spreadsheet, and input and output from the field-by-field testing done at the time of transformation by the coders.
 
 **III.A.4.b.** Project team members: Crystal, Adam, or Deborah supply input test data to review issues either together or in groups.<br>
