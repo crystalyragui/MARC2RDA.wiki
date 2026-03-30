@@ -31,10 +31,19 @@
    * If Zhuo needs to re-organize/redesign spreadsheet as he works on the python code, that is fine
    * Crystal will schedule translation specific meeting between translation coders and Jorge
       * Will use Wednesday meeting time
-   * 
    
 ## $2
 * First steps
+   * Start with 3XXs
+   * Do some comparison, see what's happening in the mapping tables from phase I and in the code
+   * Is it better to check code first?
+      * Difficult to do without the mapping to guide how to understand the code
+      * Code, even for one mapping of $2, may be divided across files
+   * We do need to do some comparison from mapping to code
+   * Approach on this depends on who works on it
+   * Existing $2 documentation is in the decisions index
+   * Need to work with whoever is going to work on this to determine workflow
+   * Cypress will check in with Doreen
 
 ## Bugs
 * Fix in main branch
