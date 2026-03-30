@@ -1,24 +1,47 @@
 # 2026-03-11
 **Present:**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Cypress**<br>
 
 ## Translation
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1Bd2mZbRsZ8AoHgSjcMLVd0WmToWlYQZa/edit?gid=571587690#gid=571587690)
-   * Regex and capitalization
+   * Cypress working on pulling terms from aggregatePatterns.xml and placing them in lookup lists
+   * Also put all the aggregate lookups into their own folder in development branch
+   * still figuring out naming conventions and organization in the XML files
+
+   * Regex and capitalization - how to implement in spreadsheet and XML files
       * First tab has source of items - just files
-      * Put these there
-   * Including punctuation
+      * Since regex and capitalization are file-specific not item-specific, put in this first tab
+      * Python code will use first tab to set up files and top elements
+      * Then use combined list tab to add each term as subelement
+
+      * Question about where regex appears in these terms
+         * need to think about regex and spaces etc. when creating the ids in the spreadsheet
+         * need instructions for translators on how to translate terms with regex
+      * 'Used in phrase' terms need to have the whole phrase in order to use programmatically
+      
    * Adding new lists
-   * What is manual vs programmed
+      * New lists are added to the spreadsheet manually
+      * Need to rename the new list XML files - they didn't come from Deborah's original tables
+      * Each spreadsheet tab needs the same column names and numbers of columns so it can be copy-pasted into the combined list tabs
+      * Need to discuss combining 110 $a and $b 'United States. Congress' at some point
+      * XSLT has function starts-with(), matches(), contains() which do different types of comparisons
+      * May be useful to add new attribute and column for list type
 
-* Zhuo 
-
+   * If Zhuo needs to re-organize/redesign spreadsheet as he works on the python code, that is fine
+   * Crystal will schedule translation specific meeting between translation coders and Jorge
+      * Will use Wednesday meeting time
+   * 
+   
 ## $2
 * First steps
 
 ## Bugs
 * Fix in main branch
+
+## Next meeting
+* F&M tables
+
 
 # 2026-02-18
 **Present: Cypress, Ebe, Deborah, Doreen, Matt, Zhuo, Sarah**<br>
