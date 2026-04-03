@@ -1,3 +1,45 @@
+# April 3, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Cypress, Jian**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Water Cooler/Agenda Review/Roles for Meeting (5)
+
+## Updates
+* Crystal will be working on updates to workflows for all three teams in the next couple of weeks
+
+## Action items from last week
+* Mapping expression categories: still some "in progress" and unassigned expression elements in the Element Assignment tab
+* Mapping for aggregating works: Kyla working on document tracking RDA Toolkit policy statement inconsistencies
+    * TK condition/a value of options for recording a value of RepEx when a work is an aggregating work (Poll) - two people filled it out. if you have an opinion, please fill it out today
+* Deborah: report on discussion with Gordon about the options
+
+## Mapping expression categories 
+* Interactivity mode: examples: 500 interactivity LC 2022.txt|655$aInteractivemultimedia LC 2022.txt|245$hInteractive LC 2022.txt - too old a use?
+* Possible: 655$a LC Genre/Form terms 
+    * Audio interactive games
+    * Hypertext fiction
+    * Choose-your-own story comics
+    * Choose-your-own stories
+* Form of music notation
+    * Hits: 546$b; 348 $c; 250 $a
+    * No hits: 251$a; 254$a; 300$a
+    * 300$e MusNot_Phase1.txt
+    * Other
+* Scale
+    * 255$aScale_Phase1.txt
+    * 255$a_034Scale Phase 1.txt
+
+## Mapping for aggregating works
+* Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
+
+## Wrap-up
+### Action Items
+### Backburner
+
 # March 27, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
