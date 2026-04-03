@@ -14,16 +14,16 @@
 ## Action items from last week
 * Mapping expression categories: still some "in progress" and unassigned expression elements in the Element Assignment tab
 * Mapping for aggregating works: Kyla working on document tracking RDA Toolkit policy statement inconsistencies
-    * TK condition/a value of options for recording a value of RepEx when a work is an aggregating work (Poll) - two people filled it out. if you have an opinion, please fill it out today
+    * TK condition/a value of options for recording a value of RepEx when a work is an aggregating work ([Poll](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform?usp=sharing&ouid=106066247188335830400)) - two people filled it out. if you have an opinion, please fill it out today
 * Deborah: report on discussion with Gordon about the options
 
-## Mapping expression categories 
-* Interactivity mode: examples: 500 interactivity LC 2022.txt|655$aInteractivemultimedia LC 2022.txt|245$hInteractive LC 2022.txt - too old a use?
-* Possible: 655$a LC Genre/Form terms 
-    * Audio interactive games
-    * Hypertext fiction
-    * Choose-your-own story comics
-    * Choose-your-own stories
+## [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) 
+* [Interactivity mode](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?gid=1282199378#gid=1282199378&range=77:78): examples: [500 interactivity LC 2022.txt](https://drive.google.com/file/d/1Lf_qR7Qrr_JkqRpX__vWX-3DRk-qF7c1/view?usp=drive_link)|[655$aInteractivemultimedia LC 2022.txt](https://drive.google.com/file/d/1Fzg8_P_eUaIkks0XvAcwlaVmgP6-W6ry/view?usp=drive_link)|[245$hInteractive LC 2022.txt](https://drive.google.com/file/d/1xpJ-xScgomTwRB9r0CF2helWKkyHk_-y/view?usp=drive_link) - too old a use?
+* Possible: 655$a LC Genre/Form terms [LCGFT](https://id.loc.gov/authorities/genreForms.html)
+    * [Audio interactive games](http://id.loc.gov/authorities/genreForms/gf2022026060)
+    * [Hypertext fiction](http://id.loc.gov/authorities/genreForms/gf2014026381)
+    * [Choose-your-own story comics](http://id.loc.gov/authorities/genreForms/gf2022026022)
+    * [Choose-your-own stories](http://id.loc.gov/authorities/genreForms/gf2014026259)
 * Form of music notation
     * Hits: 546$b; 348 $c; 250 $a
     * No hits: 251$a; 254$a; 300$a
