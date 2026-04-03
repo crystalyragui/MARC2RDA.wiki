@@ -24,11 +24,12 @@
     * [Hypertext fiction](http://id.loc.gov/authorities/genreForms/gf2014026381)
     * [Choose-your-own story comics](http://id.loc.gov/authorities/genreForms/gf2022026022)
     * [Choose-your-own stories](http://id.loc.gov/authorities/genreForms/gf2014026259)
-* Form of music notation
+* [Form of music notation](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?gid=1282199378#gid=1282199378&range=51:53)
     * Hits: 546$b; 348 $c; 250 $a
     * No hits: 251$a; 254$a; 300$a
     * 300$e MusNot_Phase1.txt
     * Other
+    * See: [Finding & Mapping Form of musical notation](https://docs.google.com/spreadsheets/d/14Kwige383yp_eFlFr3AiEgfM2uc9UCS1/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Scale
     * 255$aScale_Phase1.txt
     * 255$a_034Scale Phase 1.txt
