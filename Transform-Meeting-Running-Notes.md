@@ -9,7 +9,7 @@
 
 
 ## Translation
-* Look at [working documents](https://drive.google.com/drive/u/1/folders/1-Y2odrSVldHSoo8C-Lj8Ah5Q1tfWIhOB)
+* Look at [working spreadsheet](https://docs.google.com/spreadsheets/d/1ouI1sJSxRxWndKhcTmM_tejseyxI2dN8/edit?usp=sharing&ouid=112629380670879360049&rtpof=true&sd=true)
 
 
 
