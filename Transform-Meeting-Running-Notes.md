@@ -1,3 +1,18 @@
+# 2026-04-07
+**Present:**<br>
+**Absent: Crystal, Deborah**<br>
+**Notes:**<br>
+
+## Updates
+* Please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLScT8iLnJ4pSJe-hPqnBMgoeFgrPVz85groZH8_ZqXFAhrqV2Q/viewform?usp=header) with your availability to help with figuring out transformation work
+* We will be updating the bug workflow process for when to close issues, Crystal is working on developing this
+
+
+## Translation
+* Look at [working documents](https://drive.google.com/drive/u/1/folders/1-Y2odrSVldHSoo8C-Lj8Ah5Q1tfWIhOB)
+
+
+
 # 2026-03-11
 **Present:**<br>
 **Absent:**<br>
