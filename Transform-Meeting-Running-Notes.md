@@ -10,7 +10,10 @@
 
 ## Translation
 * Look at [working spreadsheet](https://docs.google.com/spreadsheets/d/1ouI1sJSxRxWndKhcTmM_tejseyxI2dN8/edit?usp=sharing&ouid=112629380670879360049&rtpof=true&sd=true)
-
+   * Question about ids and terms that are in other languages but not English - check with translation team
+   * Talked about generating ids - using file name and numeric
+   * However, id may not be necessary in the spreadsheet, what about just maintaining them in the XML files?
+   * Cypress will add regex and case markers to the working file
 
 
 # 2026-03-11
