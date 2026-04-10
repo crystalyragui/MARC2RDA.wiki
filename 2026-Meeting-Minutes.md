@@ -16,7 +16,13 @@
 * Mapping expression categories: still some "in progress" and unassigned expression elements in the Element Assignment tab
 * Mapping for aggregating works: Kyla working on document tracking RDA Toolkit policy statement inconsistencies
     * TK condition/a value of options for recording a value of RepEx when a work is an aggregating work ([Poll](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform?usp=sharing&ouid=106066247188335830400)) - two people filled it out. if you have an opinion, please fill it out today
-* Deborah: report on discussion with Gordon about the options
+    * Discussion about the poll:
+    * Cypress: Is the poll asking about creating metadata in official RDA linked data, or about how to actually transform old MARC metadata?
+    * Laura suggested adding a choice for "if all aggregated expressions are the same content type, record it." Crystal added that as an option in the poll.
+    * Concern: that a machine likely can't determine predominance (e.g., a coffee table book with images and text — which is dominant?). Crystal agreed that's a problem to solve after the survey.
+    * everyone should fill out the poll, even if they don't have a strong opinion. It's okay to select "other" and write "I don't know, I'm not a cataloger." Deborah can then compare the number of responses to the number of project participants and know that everyone at least looked at it and thought about it, which makes it easier for the group to move forward.
+    * Consensus: fill out the poll to see if there's a dominant answer; if not, further discussion needed. Even if no
+* Deborah: report on discussion with Gordon about the options; next week?
 
 ## [Mapping expression categories](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) 
 * [Interactivity mode](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?gid=1282199378#gid=1282199378&range=77:78): examples: [500 interactivity LC 2022.txt](https://drive.google.com/file/d/1Lf_qR7Qrr_JkqRpX__vWX-3DRk-qF7c1/view?usp=drive_link)|[655$aInteractivemultimedia LC 2022.txt](https://drive.google.com/file/d/1Fzg8_P_eUaIkks0XvAcwlaVmgP6-W6ry/view?usp=drive_link)|[245$hInteractive LC 2022.txt](https://drive.google.com/file/d/1xpJ-xScgomTwRB9r0CF2helWKkyHk_-y/view?usp=drive_link) - too old a use?
@@ -34,6 +40,11 @@
 * Scale
     * 255$aScale_Phase1.txt
     * 255$a_034Scale Phase 1.txt
+
+### Next table: Work properties mapping table
+- Once expression attributes are done, a similar table needs to be created for mapping work categories.
+- Anyone can do this: export all work properties from the RDA registry as CSV, then sort by range (no range = attribute) into category tabs. ~608 active work properties (slightly more than the 516 expressions).
+- Note: CSV download from the RDA registry appears to be broken (XML works). May need to email the RDA registry team about it, or scrape the data.
 
 ## Mapping for aggregating works
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
