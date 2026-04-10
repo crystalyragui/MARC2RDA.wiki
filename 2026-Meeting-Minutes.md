@@ -10,6 +10,7 @@
 
 ## Updates
 * Crystal will be working on updates to workflows for all three teams in the next couple of weeks
+* Transformation team [availability form](https://docs.google.com/forms/d/e/1FAIpQLScT8iLnJ4pSJe-hPqnBMgoeFgrPVz85groZH8_ZqXFAhrqV2Q/viewform?usp=header)
 
 ## Action items from last week
 * Mapping expression categories: still some "in progress" and unassigned expression elements in the Element Assignment tab
