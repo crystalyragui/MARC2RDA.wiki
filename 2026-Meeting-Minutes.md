@@ -42,12 +42,21 @@
     * 255$a_034Scale Phase 1.txt
 
 ### Next table: Work properties mapping table
-- Once expression attributes are done, a similar table needs to be created for mapping work categories.
-- Anyone can do this: export all work properties from the RDA registry as CSV, then sort by range (no range = attribute) into category tabs. ~608 active work properties (slightly more than the 516 expressions).
-- Note: CSV download from the RDA registry appears to be broken (XML works). May need to email the RDA registry team about it, or scrape the data.
+* Once expression attributes are done, a similar table needs to be created for mapping work categories.
+* Anyone can do this: export all work properties from the RDA registry as CSV, then sort by range (no range = attribute) into category tabs. ~608 active work properties (slightly more than the 516 expressions).
+* Note: CSV download from the RDA registry appears to be broken (XML works). May need to email the RDA registry team about it, or scrape the data.
 
 ## Mapping for aggregating works
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
+
+### Repo Co-ownership 
+* **Cypress** will be given co-admin/settings access to the repository for long-term sustainability. 
+* Crystal will check how many people can be given admin roles — wants to avoid single or dual points of failure.
+
+### GitHub Organization
+* Since the project now has two repositories (main + triple store), organization makes sense?
+* The project already has content copyrighted under the MARC-to-RDA project name. 
+* Crystal and Cypress will look into setting up an organization. 
 
 ## Wrap-up
 ### Action Items
@@ -58,6 +67,9 @@
 * Transformation team fill out Cypress' availability form.
 * Cypress and Crystal look into creating organization for this project on the GitHub. 
 * All - sign up for remaining unassigned items in the expression spreadsheet.
+* Potentially hear from Deborah on:
+    * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
+    * Discuss remaining mapping expression category items with the group.
 
 ### Backburner
 
