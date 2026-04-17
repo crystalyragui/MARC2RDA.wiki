@@ -11,7 +11,7 @@
 ## Updates (5)
 
 ### Action Items from last week (10)
-* Crystal send poll out to everybody again. Even if no opinion, comment I am not a cataloger. 
+* Crystal [send poll out](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform?usp=sharing&ouid=106066247188335830400) to everybody again. Even if no opinion, comment I am not a cataloger. 
 * Crystal provide workflow updates for all 3 teams by end of month.
 * Crystal make sure Dee is on the GitHub repo, project participant list and project roster. 
 * Crystal email Gordon inviting him to join meetings anytime to discuss representative expressions on aggregating works.
