@@ -1,3 +1,34 @@
+# April 17, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Updates
+
+### Action Items from last week
+* Crystal send poll out to everybody again. Even if no opinion, comment I am not a cataloger. 
+* Crystal provide workflow updates for all 3 teams by end of month.
+* Crystal make sure Dee is on the GitHub repo, project participant list and project roster. 
+* Crystal email Gordon inviting him to join meetings anytime to discuss representative expressions on aggregating works.
+* Transformation team fill out Cypress' availability form.
+* Cypress and Crystal look into creating organization for this project on the GitHub. 
+* All - sign up for remaining unassigned items in the expression spreadsheet.
+* Potentially hear from Deborah on:
+    * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
+    * Discuss remaining mapping expression category items with the group.
+
+## Mapping for aggregating works
+* Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
+
+## F&M Tables
+
+## Wrap-up 
+### Action items
+### Backburner
+
 # April 10, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
