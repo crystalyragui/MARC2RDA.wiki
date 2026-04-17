@@ -26,6 +26,10 @@
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
 
 ## F&M Tables (45)
+[F&MV Templates Instructions](https://docs.google.com/document/d/1kb4cvFy44Ngv0gdBPyhBF7EiQ_5uQJlwezLDRjyap3o/edit?tab=t.0#heading=h.jxcjiuzi6j7)
+[F&MV Blank template](https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582) (F&MV)
+[F&MV: Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0#gid=0) (completed table)
+[Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736) (E&V)
 
 ## [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15)
 
