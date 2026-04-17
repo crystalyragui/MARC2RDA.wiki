@@ -6,9 +6,11 @@
 **Time:**<br>
 **Notes:**<br>
 
-## Updates
+## Roles for meeting/agenda review (10)
 
-### Action Items from last week
+## Updates (5)
+
+### Action Items from last week (10)
 * Crystal send poll out to everybody again. Even if no opinion, comment I am not a cataloger. 
 * Crystal provide workflow updates for all 3 teams by end of month.
 * Crystal make sure Dee is on the GitHub repo, project participant list and project roster. 
@@ -20,12 +22,12 @@
     * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
     * Discuss remaining mapping expression category items with the group.
 
-## Mapping for aggregating works
+## Mapping for aggregating works (15)
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
 
-## F&M Tables
+## F&M Tables (45)
 
-## Wrap-up 
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
