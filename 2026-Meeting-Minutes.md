@@ -22,7 +22,7 @@
     * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
     * Discuss remaining mapping expression category items with the group.
 
-## Mapping for aggregating works - tabled until next week
+## [Mapping Expression elements for aggregating works]([Mapping Expression elements for aggregating works](https://docs.google.com/presentation/d/1ltYXZBxIX5rjIJoZcaRqoMMDlZuKSxIl/edit?slide=id.p1#slide=id.p1)) - tabled until next week
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
 
 ## F&M Tables (45)
