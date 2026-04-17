@@ -22,10 +22,12 @@
     * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
     * Discuss remaining mapping expression category items with the group.
 
-## Mapping for aggregating works (15)
+## Mapping for aggregating works - tabled until next week
 * Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
 
 ## F&M Tables (45)
+
+## [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15)
 
 ## Wrap-up (5)
 ### Action items
