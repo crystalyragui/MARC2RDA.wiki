@@ -39,8 +39,8 @@ Crystal will add column(s) for Assignments and workflow to this table (she did).
 
 Following the instructions, Deborah demo-ed the Compare Terms tab in a F&M table - RDA vocabulary terms can be copied en masse from the Registry and pasted in, but LC terms in id.loc.gov can be pasted but need to be individually opened to capture definition and scope notes if any.  If the definitions have even a slight difference that might be significant, highlight it with red text, but if it doesn't seem significant you can choose "near match" as the comparison.  These choices will be reviewed before the table as a whole is marked as "done".  The status columns are being reviewed by Deborah.
 
-Doreen asked what to do if the term relationships are more complex than a simple 1:1 relationship.  Two possibilities - there is a Discussion ([text](https://github.com/crystalyragui/MARC2RDA/discussions/801
-)    
+Doreen asked what to do if the term relationships are more complex than a simple 1:1 relationship.  Two possibilities - there is a Discussion ([Setting up F&MV tables from a Blank template: Questions & Answers #801](https://github.com/crystalyragui/MARC2RDA/discussions/801
+) where questions like this can be asked, if the situation needs more discussion, create an Issue for that table.  Crystal is setting up a workflow that will probably use Issues for these tables and other projects   
 
 
 ## [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15)
