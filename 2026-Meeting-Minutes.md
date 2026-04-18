@@ -29,10 +29,10 @@
 ## F&M Tables (45)
 Deborah went over the workflow and documentation for the Finding and Mapping Vocabularies work.  The tables will be for public consumption.  Documents:  
 
-*[F&MV Templates Instructions](https://docs.google.com/document/d/1kb4cvFy44Ngv0gdBPyhBF7EiQ_5uQJlwezLDRjyap3o/edit?tab=t.0#heading=h.jxcjiuzi6j7)
-*[F&MV Blank template](https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582) (F&MV)
-*[F&MV: Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0#gid=0) (completed table)
-*[Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736) (E&V)
+* [F&MV Templates Instructions](https://docs.google.com/document/d/1kb4cvFy44Ngv0gdBPyhBF7EiQ_5uQJlwezLDRjyap3o/edit?tab=t.0#heading=h.jxcjiuzi6j7)
+* [F&MV Blank template](https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582#gid=332223582) (F&MV)
+* [F&MV: Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0#gid=0) (completed table)
+* [Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736) (E&V)
 
 As we encounter potential use or mapping of LC, RDA or other value vocabularies in reviewing mappings, a table needs to be created.  Follow the Templates Instructions in detailed order.  The Elements & Vocabularies spreadsheet has a list of all elements related to vocabularie(F&M tables created to date. so check first to see if a table has been created before making a new one.  If there isn't a table there, make a copy of the Blank template in the same Google drive folder (Non-mapping Materials/Attribute fields/Finding and Mapping RDA Elements), give it a title as per instructions, put a link to it in Elements & Vocabularies 
 
