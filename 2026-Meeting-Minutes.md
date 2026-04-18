@@ -18,7 +18,7 @@
 * Crystal email Gordon inviting him to join meetings anytime to discuss representative expressions on aggregating works. -- he knows he is invited anytime
 * Transformation team fill out Cypress' availability form.  -- Done?
 * Cypress and Crystal look into creating organization for this project on the GitHub. -- in progress 
-* All - sign up for remaining unassigned items in the expression spreadsheet.
+* All - sign up for remaining unassigned items in the expression spreadsheet. -- every Expression attribute is assigned
 * Potentially hear from Deborah on:
     * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions). -- not this meeting
     * Discuss remaining mapping expression category items with the group.  -- all are assigned, 2-3 remain
@@ -37,20 +37,24 @@ Deborah went over the workflow and documentation for the Finding and Mapping Voc
 As we encounter potential use or mapping of LC, RDA or other value vocabularies in reviewing mappings, a table needs to be created.  Follow the Templates Instructions in detailed order.  The Elements & Vocabularies spreadsheet has a list of all elements related to vocabularie(F&M tables created to date. so check first to see if a table has been created before making a new one.  If there isn't a table there, make a copy of the Blank template in the same Google drive folder (Non-mapping Materials/Attribute fields/Finding and Mapping RDA Elements), give it a title as per instructions, put a link to it in Elements & Vocabularies tab Elements Matched to Vocabs tab, F&M LINK column.  
 Crystal will add column(s) for Assignments and workflow to this table (she did).  
 
-Following the instructions, Deborah demo-ed the Compare Terms tab in a F&M table - RDA vocabulary terms can be copied en masse from the Registry and pasted in, but LC terms in id.loc.gov can be pasted but need to be individually opened to capture definition and scope notes if any.  If the definitions have even a slight difference that might be significant, highlight it with red text, but if it doesn't seem significant you can choose "near match" as the comparison.  These choices will be reviewed before the table as a whole is marked as "done".
+Following the instructions, Deborah demo-ed the Compare Terms tab in a F&M table - RDA vocabulary terms can be copied en masse from the Registry and pasted in, sort alphabetically by term, LC terms in id.loc.gov can be pasted but need to be individually opened to capture definition and scope notes if any.  If the definitions have even a slight difference that might be significant, highlight it with red text, but if it doesn't seem significant you can choose "near match" as the comparison.  These choices will be reviewed before the table as a whole is marked as "done".
 
 The Registry may be difficult to access the first time - browser may give a security warning but usually there's a way to work around this in the browser - it's a known problem.  
 
-The status columns in Elements & Vocabularies are being reviewed by Deborah.  Also, only one tag associated with an RDA element is to be identified in the F & M table column header - Deborah will have to think about how to handle multiple tags that could be mapped to an RDA element vocabulary.  
+The status columns in Elements & Vocabularies are being reviewed by Deborah to see if more or less are needed.  Also, only one tag associated with an RDA element is to be identified in the F & M table column header - Deborah will have to think about how to handle multiple tags that could be mapped to an RDA element vocabulary.  
 
 Doreen asked what to do if the term relationships are more complex than a simple 1:1 relationship.  Two possibilities - there is a Discussion ([Setting up F&MV tables from a Blank template: Questions & Answers #801](https://github.com/crystalyragui/MARC2RDA/discussions/801
-) where questions like this can be asked, if the situation needs more discussion, create an Issue for that table.  Crystal is setting up a workflow that will probably use Issues for these tables and other projects.  Crystal talked a bit about her plans for workflow tracking in GitHub for Phase 2 - using subprojects, issues...  she plans to have these worked out, discussed and approved by the steering committee in the next 2 1/2 weeks .  Deborah will be "out" for 5 weeks starting May 5.     
+) where questions like this can be asked, if the situation needs more discussion, create an Issue for that table.  Crystal is setting up a workflow that will probably use Issues for these tables and other projects. She plans to have workflow tracking in Github worked out, discussed and approved by the steering committee in the next 2 1/2 weeks .  Deborah will be "out" for 5 weeks starting May 5.     
 
 
-## [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15) We ended up not having a lot of time to discuss this, but Deborah suggested looking at the table between now and next meeting.  It's similar to the table for mapping expression elements that we are almost done with.  Anyone with time available could choose to work on element mapping or F&M table work.  We discussed whether a column for BIBFRAME conversion specs from PCC would be useful or not.  Ebe will populate the 
+## Mapping Work elements
+Table is set up [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15) We ended up not having a lot of time to discuss this, but Deborah suggested looking at the table between now and next meeting.  It's similar to the table for mapping expression elements that we are almost done with.    We will discuss next time, whether a column for BIBFRAME RDA in MARC specs from PCC would be useful or not.  Ebe will populate the NLNZ column.  Once this is started, anyone with time available could choose to work on element mapping or F&M table work.  We will not record any mappings from 500 tags.  
 
 ## Wrap-up (5)
 ### Action items
+* Deborah to decide how status columns will be used for F&M table workflow in Elements & Vocabularies.
+* Deborah to decide how to handle vocabularies used in multiple MARC tags.  
+*
 ### Backburner
 
 # April 10, 2026
