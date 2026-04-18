@@ -34,7 +34,13 @@ Deborah went over the workflow and documentation for the Finding and Mapping Voc
 * [F&MV: Font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?gid=0#gid=0) (completed table)
 * [Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736) (E&V)
 
-As we encounter potential use or mapping of LC, RDA or other value vocabularies in reviewing mappings, a table needs to be created.  Follow the Templates Instructions in detailed order.  The Elements & Vocabularies spreadsheet has a list of all elements related to vocabularie(F&M tables created to date. so check first to see if a table has been created before making a new one.  If there isn't a table there, make a copy of the Blank template in the same Google drive folder (Non-mapping Materials/Attribute fields/Finding and Mapping RDA Elements), give it a title as per instructions, put a link to it in Elements & Vocabularies 
+As we encounter potential use or mapping of LC, RDA or other value vocabularies in reviewing mappings, a table needs to be created.  Follow the Templates Instructions in detailed order.  The Elements & Vocabularies spreadsheet has a list of all elements related to vocabularie(F&M tables created to date. so check first to see if a table has been created before making a new one.  If there isn't a table there, make a copy of the Blank template in the same Google drive folder (Non-mapping Materials/Attribute fields/Finding and Mapping RDA Elements), give it a title as per instructions, put a link to it in Elements & Vocabularies tab Elements Matched to Vocabs tab, F&M LINK column.  
+Crystal will add column(s) for Assignments and workflow to this table (she did).  
+
+Following the instructions, Deborah demo-ed the Compare Terms tab in a F&M table - RDA vocabulary terms can be copied en masse from the Registry and pasted in, but LC terms in id.loc.gov can be pasted but need to be individually opened to capture definition and scope notes if any.  If the definitions have even a slight difference that might be significant, highlight it with red text, but if it doesn't seem significant you can choose "near match" as the comparison.  These choices will be reviewed before the table as a whole is marked as "done".  The status columns are being reviewed by Deborah.
+
+Doreen asked what to do if the term relationships are more complex than a simple 1:1 relationship.  Two possibilities - there is a Discussion ([text](https://github.com/crystalyragui/MARC2RDA/discussions/801
+)    
 
 
 ## [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629) - (15)
