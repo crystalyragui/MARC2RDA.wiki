@@ -1,29 +1,30 @@
 # April 17, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:**Crystal, Doreen, Laura, Ebe, Deborah, Jian Ping, Jorge Gomez, Dee, Kyla <br>
 **Absent:**<br>
-**Time: Ebe **<br>
-**Notes: Laura**<br>
+**Time:** Ebe<br>
+**Notes:** Laura<br>
 
 ## Roles for meeting/agenda review (10)
 
 ## Updates (5)
+* question from Laura about status of issue for tag 348 Notated Music Characteristics which was mapped but not coded - Crystal says not to worry, will be incorporated into new Phase 2 workflow for RDA properties, F&M tables, etc.  
 
 ### Action Items from last week (10)
-* Crystal [send poll out](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform?usp=sharing&ouid=106066247188335830400) to everybody again. Even if no opinion, comment I am not a cataloger. 
-* Crystal provide workflow updates for all 3 teams by end of month.
-* Crystal make sure Dee is on the GitHub repo, project participant list and project roster. 
-* Crystal email Gordon inviting him to join meetings anytime to discuss representative expressions on aggregating works.
-* Transformation team fill out Cypress' availability form.
-* Cypress and Crystal look into creating organization for this project on the GitHub. 
+* Crystal [send poll out](https://docs.google.com/forms/d/e/1FAIpQLSdFZhrY9xrrgjamqVI-yx1EP404-KPiYef5bLXJzER_MimI7w/viewform?usp=sharing&ouid=106066247188335830400) to everybody again. Even if no opinion, comment I am not a cataloger. -- This didn't happen, but she will send this week.
+* Crystal provide workflow updates for all 3 teams by end of month. -- working on it.
+* Crystal make sure Dee is on the GitHub repo, project participant list and project roster.  -- done. 
+* Crystal email Gordon inviting him to join meetings anytime to discuss representative expressions on aggregating works. -- he knows he is invited anytime
+* Transformation team fill out Cypress' availability form.  -- Done?
+* Cypress and Crystal look into creating organization for this project on the GitHub. -- in progress 
 * All - sign up for remaining unassigned items in the expression spreadsheet.
 * Potentially hear from Deborah on:
-    * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions).
-    * Discuss remaining mapping expression category items with the group.
+    * discussion with Gordon about recording a value of RepEx when a work is an aggregating work (representative expressions). -- not this meeting
+    * Discuss remaining mapping expression category items with the group.  -- all are assigned, 2-3 remain
 
 ## [Mapping Expression elements for aggregating works](https://docs.google.com/presentation/d/1ltYXZBxIX5rjIJoZcaRqoMMDlZuKSxIl/edit?slide=id.p1#slide=id.p1)) - tabled until next week
-* Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work
+* Report on discussion with Gordon about recording a value of RepEx when a work is an aggregating work -- next week?
 
 ## F&M Tables (45)
 [F&MV Templates Instructions](https://docs.google.com/document/d/1kb4cvFy44Ngv0gdBPyhBF7EiQ_5uQJlwezLDRjyap3o/edit?tab=t.0#heading=h.jxcjiuzi6j7)
