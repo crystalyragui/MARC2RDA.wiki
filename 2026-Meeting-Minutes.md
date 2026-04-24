@@ -53,7 +53,20 @@ Look at some of the tables
 
 ## Wrap-up
 ### Action items
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Continue setting up GitHub organization and issues infrastructure; break out every element into its own issue with links to relevant tables.
+* Crystal: Contact Kate Geirhart and Casey Mullen about form of notated movement mapping.
+* Deborah: Fix the element assignment list (not all elements are currently listed); update before next week.
+* Deborah: Add link to expression mapping instructions in the work element mapping tab.
+* Deborah: Add archive folder for rewritten F&MV tables.
+* Laura: Fill in the Source: PCC column in the work element mapping table.
+* Ebe: Fill in the Source: NLNZ R2M column.
+* Work on the Source: M2R mapping column for work elements, starting from the top, prioritizing elements with associated RDA vocabularies.
+* Continue F&MV tables and re-check F&MV table instructions before starting work (new steps added, marked in purple).
+
 ### Backburner
+* Developing a consistent "mapping language" or standardized way to represent all mappings across phases 1 and 2; to be addressed toward the end of Phase 2.
+* 501(c)(3) status and project infrastructure decisions; planning committee to discuss.
 
 # April 17, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
