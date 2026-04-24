@@ -1,6 +1,59 @@
 # April 17, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (10)
+
+## Updates (5)
+* [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$). A number of tables have been created since last week. Thanks to Doreen and anyone else who has done any. We aren't currently tracking ownership, but we probably should do so, so as to give kudos to those who do the work.
+* Due to increased responsibilities at her primary job, Xiaoli needed to step back from the project. Thanks for your work Xiaoli!
+* Will not be discussing recording a value of RepEx when a work is an aggregating work, i.e., [Mapping for aggregating works](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988*gid=1064352988__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HNKCJhp8$). The work group has met and is still discussing next steps. We will return to this in mid June.
+
+
+## Action items from last week (5)
+* Crystal provide workflow updates for all 3 teams by end of month. -- working on it.
+* Cypress and Crystal look into creating organization for this project on the GitHub. -- in progress 
+
+## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (20 min.) 
+* Deborah to add a few steps to the instructions, based on the work done in the last week. So, if you are feeling comfortable about creating tables without having to look at the instructions, check for new instructions when you first start working on a table.
+* Coding F&M Tables
+ 
+
+## [Mapping variant terms](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/discussions/801*discussioncomment-16672005__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HFPsuIHQ$) (5 min.)
+
+* [F&MV: configuration of playback channels](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/11GuXD4Xdr30VKiWEbmKDHhuzZ_mZhgSi/edit?gid=599146257*gid=599146257__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HNg2XfM9$)
+
+
+* If so, will this approach work for coding?
+
+* [F&M: Aspect ratio designation](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1YIj-mhO5hmvB4adEXLwAC6fzIcEs5Qag/edit?gid=332223582*gid=332223582__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HAOCLy6r$)
+
+ 
+
+## Mapping work elements (30)
+* [Element Assignment](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=78832401*gid=78832401__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HF7FsL4h$). I have set up the assignment page. The instructions for filling out the [Source M2R coding column](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629&range=J:J__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HLiTegHi$) are the same as for the Expression table [How to fill out M2R Mapping column](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md*stage-3-fill-out-m2r-mapping-column-january-february-2025__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HDOSyOnL$)
+* I am working on the "[Searched MARC](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629&range=F:F__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HMIM8cMt$)" column (for MARC fields, subfields/positions found via the M21 Bib Format manual and other searches) and might have what I have found finished before I leave, but it will need checking. And others should feel free to add whatever they find anywhere else--just add a NOTE with their initials and give a link to their source (to the MARC Bib field if that was their source, otherwise to wherever said that the field could be used) 
+* I have also been working on the [Source: TK >> Element Reference](https://urldefense.com/v3/__https:/access.rdatoolkit.org/__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HHYCTNJ0$) column using the Registry [Alignment from RDA elements to MARC 21 Bibliographic encodings](https://urldefense.com/v3/__https:/www.rdaregistry.info/Aligns/alignRDA2M21B.html__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCPzvWzt$). Just in case there are some useful pointers there.
+Ebe is going to fill in the [Source: NLNZ](https://urldefense.com/v3/__https:/access.rdatoolkit.org/Document/Document?documentId=d7809696-408f-4f53-b361-1222d8062037__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HAy_Zl6n$)[R2M](https://urldefense.com/v3/__https:/access.rdatoolkit.org/Document/Document?documentId=d7809696-408f-4f53-b361-1222d8062037__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HAy_Zl6n$) column
+Is anyone willing to fill in the [Source: PCC](https://urldefense.com/v3/__https:/www.loc.gov/aba/pcc/sct/documents/Changes-from-Original-RDA-for-Monographs-Report.pdf*h.8dmgxvk8pyz4__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HAKtEbk4$) column (Provides links to "MARC Coding Changes" section of PCC "Changes from Original RDA for Monographs")
+* Has anyone come up with any other sources that tell us which MARC element they will use to encode an RDA element?
+Is it worth providing a link to the transformation coding m2r-… .xsl folder that contains the main coding for the mapping from the mapping spreadsheet instructions?
+* The main thing for everyone to work on is the [Source: M2R](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HN8pJ-S8$) [mapping](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HN8pJ-S8$) column, preferably starting at the top and working your way down the list, beginning with the elements that have associated RDA Vocabs so that we can create F&M tables
+Ignore F&M Table column
+## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (if any time is left over)
+Look at some of the tables
+
+## Wrap-up
+### Action items
+### Backburner
+
+# April 17, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**Crystal, Doreen, Laura, Ebe, Deborah, Jian Ping, Jorge Gomez, Dee, Kyla <br>
 **Absent:**<br>
 **Time:** Ebe<br>
