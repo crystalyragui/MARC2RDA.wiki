@@ -31,7 +31,7 @@
 * Where variants appear: In designated RDA fields (340 with subfield 2 starting with "rda"), terms should match exactly. Variants are more likely in free-text fields (520, 538, 500).
 
 ## Coding F&M Tables
-* Cyprus raised several questions about coding the F&M tables, using [text](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=drive_link) as an example.
+* Cyprus raised several questions about coding the F&M tables, using [font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=drive_link) as an example.
 * **Validation scope:** Crystal confirmed validation is out of scope for this project (consistent with an earlier decision). If it has "rdaregistry.info" in it, use it. Validation may be revisited in Phase 3
 
 * **The 340 field** Field 340 contains multiple subfields for different properties. A subfield $0 or $1 can't be reliably matched to a specific property when multiple subfields are present. **Decision:** The 340 will need to be treated similarly to the 336/337/338 fields; checking the entire string for each element. This means a field-level coding table for the 340 specifically, beyond just the F&M table.
