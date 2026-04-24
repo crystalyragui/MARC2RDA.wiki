@@ -9,30 +9,34 @@
 ## Roles for meeting/agenda review (10)
 
 ## Updates (5)
-* [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$). A number of tables have been created since last week. Thanks to Doreen and anyone else who has done any. We aren't currently tracking ownership, but we probably should do so, so as to give kudos to those who do the work.
+* [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$). A number of tables have been created since last week. Thanks to Doreen and anyone else who has done any. We aren't currently tracking ownership, but we probably should do so, so as to give kudos to those who do the work. Crystal suggested using GitHub issues to track who has done what, rather than maintaining separate tracking lists in multiple places.
 * Due to increased responsibilities at her primary job, Xiaoli needed to step back from the project. Thanks for your work Xiaoli!
 * Will not be discussing recording a value of RepEx when a work is an aggregating work, i.e., [Mapping for aggregating works](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1kFDWe1Df_RBzvy2WTOlO6aWx5ICUMvEP/edit?gid=1064352988*gid=1064352988__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HNKCJhp8$). The work group has met and is still discussing next steps. We will return to this in mid June.
 
 
 ## Action items from last week (5)
-* Crystal provide workflow updates for all 3 teams by end of month. -- working on it.
+* Crystal provide workflow updates for all 3 teams by end of month. -- working on it. Crystal plans to finish a first pass next week and send it to Cyprus, then the planning committee, and then to the full team for review.
 * Cypress and Crystal look into creating organization for this project on the GitHub. -- in progress 
 
 ## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (20 min.) 
 * Deborah to add a few steps to the instructions, based on the work done in the last week. So, if you are feeling comfortable about creating tables without having to look at the instructions, check for new instructions when you first start working on a table.
-* Coding F&M Tables
- 
+* A new archive folder will be added to store tables created from the old template. 
 
 ## [Mapping variant terms](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/discussions/801*discussioncomment-16672005__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HFPsuIHQ$) (5 min.)
 
 * [F&MV: configuration of playback channels](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/11GuXD4Xdr30VKiWEbmKDHhuzZ_mZhgSi/edit?gid=599146257*gid=599146257__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HNg2XfM9$)
-
-
 * If so, will this approach work for coding?
-
 * [F&M: Aspect ratio designation](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1YIj-mhO5hmvB4adEXLwAC6fzIcEs5Qag/edit?gid=332223582*gid=332223582__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HAOCLy6r$)
+* The approach: RDA terms map to RDA IRIs. If an LC definition matches, it also maps to the RDA IRI. If there's a mismatch, the LC term maps to the LC IRI as a separate source. For variant spellings (such "full screen" / "fullscreen"), both forms are included using a double bar (||) meaning "or," so coders know to code for both terms.
+* Where variants appear: In designated RDA fields (340 with subfield 2 starting with "rda"), terms should match exactly. Variants are more likely in free-text fields (520, 538, 500).
 
- 
+## Coding F&M Tables
+* Cyprus raised several questions about coding the F&M tables, using font size as an example.
+* **Validation scope:** Crystal confirmed validation is out of scope for this project (consistent with an earlier decision). If it has "rdaregistry.info" in it, use it. Validation may be revisited in Phase 3
+
+* **The 340 field** Field 340 contains multiple subfields for different properties. A subfield $0 or $1 can't be reliably matched to a specific property when multiple subfields are present. **Decision:** The 340 will need to be treated similarly to the 336/337/338 fields; checking the entire string for each element. This means a field-level coding table for the 340 specifically, beyond just the F&M table.
+
+* **Hardcoding vs. lookup functions:** Some mappings are simpler to hardcode (such as 008 position 23 = "d" always maps to "large print" for font size) rather than running through a lookup table. **Decision:** Deborah confirmed that the non-designated-vocabulary fields (additional MARC fields beyond the standard RDA fields) are intended to be hardcoded field-by-field. The F&M table lookup function will apply to RDA terms/codes/IRIs and LC terms/codes/IRIs; the rest will be hardcoded as conditions in the code.
 
 ## Mapping work elements (30)
 * [Element Assignment](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=78832401*gid=78832401__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HF7FsL4h$). I have set up the assignment page. The instructions for filling out the [Source M2R coding column](https://urldefense.com/v3/__https:/docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629&range=J:J__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HLiTegHi$) are the same as for the Expression table [How to fill out M2R Mapping column](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md*stage-3-fill-out-m2r-mapping-column-january-february-2025__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HDOSyOnL$)
