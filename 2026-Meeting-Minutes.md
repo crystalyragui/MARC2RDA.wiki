@@ -1,10 +1,10 @@
 # April 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Deborah, Jorge, Laura, Cypress, Dee, Ebe, Jian, Kyla, Doreen<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review (10)
 
@@ -31,7 +31,7 @@
 * Where variants appear: In designated RDA fields (340 with subfield 2 starting with "rda"), terms should match exactly. Variants are more likely in free-text fields (520, 538, 500).
 
 ## Coding F&M Tables
-* Cyprus raised several questions about coding the F&M tables, using font size as an example.
+* Cyprus raised several questions about coding the F&M tables, using [text](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=drive_link) as an example.
 * **Validation scope:** Crystal confirmed validation is out of scope for this project (consistent with an earlier decision). If it has "rdaregistry.info" in it, use it. Validation may be revisited in Phase 3
 
 * **The 340 field** Field 340 contains multiple subfields for different properties. A subfield $0 or $1 can't be reliably matched to a specific property when multiple subfields are present. **Decision:** The 340 will need to be treated similarly to the 336/337/338 fields; checking the entire string for each element. This means a field-level coding table for the 340 specifically, beyond just the F&M table.
@@ -48,23 +48,24 @@ Is anyone willing to fill in the [Source: PCC](https://urldefense.com/v3/__https
 * Has anyone come up with any other sources that tell us which MARC element they will use to encode an RDA element?
   * PCC metadata guidance documents were discussed but considered difficult to use, they are PDFs, not well organized for our purposes. Crystal will check with Adam, who has been working on them. General consensus: probably not worth mining. 
 * Is it worth providing a link to the transformation coding m2r-… .xsl folder that contains the main coding for the mapping from the mapping spreadsheet instructions?
+  * Did not discuss
 * The main thing for everyone to work on is the [Source: M2R](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HN8pJ-S8$) [mapping](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HN8pJ-S8$) column, preferably starting at the top and working your way down the list, beginning with the elements that have associated RDA Vocabs so that we can create F&M tables
 Ignore F&M Table column
-## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (if any time is left over)
+  * Status tracking discussion: Crystal plans to move tracking to GitHub issues in the next couple of weeks, with each element getting its own issue. Current spreadsheet tracking is fine for now.
+## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (if any time is left over; Did not get to it)
 Look at some of the tables
 
 ## Wrap-up
 ### Action items
+* Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
+* Continue working on F&MV Tables (check updated instructions before starting)
 * Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
-* Crystal: Continue setting up GitHub organization and issues infrastructure; break out every element into its own issue with links to relevant tables.
-* Crystal: Contact Kate Geirhart and Casey Mullen about form of notated movement mapping.
-* Deborah: Fix the element assignment list (not all elements are currently listed); update before next week.
-* Deborah: Add link to expression mapping instructions in the work element mapping tab.
+* Crystal: Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
 * Deborah: Add archive folder for rewritten F&MV tables.
 * Laura: Fill in the Source: PCC column in the work element mapping table.
-* Ebe: Fill in the Source: NLNZ R2M column.
-* Work on the Source: M2R mapping column for work elements, starting from the top, prioritizing elements with associated RDA vocabularies.
-* Continue F&MV tables and re-check F&MV table instructions before starting work (new steps added, marked in purple).
+* Ebe: Fill in the Source: NLNZ column.
+
+Next week topic: TBD
 
 ### Backburner
 * Developing a consistent "mapping language" or standardized way to represent all mappings across phases 1 and 2; to be addressed toward the end of Phase 2.
