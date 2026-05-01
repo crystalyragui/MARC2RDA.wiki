@@ -1,30 +1,68 @@
 # May 1, 2026
+# May 1, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Deborah, Laura, Dee, Ebe, Emily, Kyla**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br>
 
 ## Roles for meeting/agenda review (10)
 
 ## Updates (5)
+* Planning committee meeting later today to discuss trajectory and planning of project
+* Phase II master plan not quite ready for review
+* Laura finished her expression properties
+* Cypress working on figuring out coding for fmv tables
 
 ## To-do from last week (5)
 
+### Still to-do/in progress
+* Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
+* Continue working on F&MV Tables (check updated instructions before starting)
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
+* Ebe: Fill in the Source: NLNZ column.
+
+### Done
+* Deborah: Add archive folder for rewritten F&MV tables.
+* Laura: Fill in the Source: PCC column in the work element mapping table.
+
+
+Discussed the PCC MGD files. They aren't done so it may be too much work to search these PDFs when they aren't even completed. Not worth the time.
+
+Changes document might be worth looking at for source:PCC column.
+
 ## [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy6UWl7Zt$) (5 min)
 
-* 1. I added fields from the [Source: Registry RDA to MARC 21 Bib](https://urldefense.com/v3/__https://www.rdaregistry.info/Maps/mapRDA2M21B.html__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEyz8YUYP-$) to see whether any of those fields are feasible for providing usable values for mapping. If multiple sources of encoding guidance give the same field as a source of data for mapping for an RDA element, then that should make that field more likely to be useful.
+1. Deborah added fields from the [Source: Registry RDA to MARC 21 Bib](https://urldefense.com/v3/__https://www.rdaregistry.info/Maps/mapRDA2M21B.html__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEyz8YUYP-$) to see whether any of those fields are feasible for providing usable values for mapping. If multiple sources of encoding guidance give the same field as a source of data for mapping for an RDA element, then that should make that field more likely to be useful.
 
-* 2. Volunteers can start self-assigning and filling in the [Source: M2R mapping](https://urldefense.com/v3/__https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy3s2y74J$) column whenever they are ready to do so. Remember that instructions are at [How to fill out M2R Mapping column](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md*stage-3-fill-out-m2r-mapping-column-january-february-2025__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HDOSyOnL$)
+2. Volunteers can start self-assigning and filling in the [Source: M2R mapping](https://urldefense.com/v3/__https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy3s2y74J$) column whenever they are ready to do so. Remember that instructions are at [How to fill out M2R Mapping column](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md*stage-3-fill-out-m2r-mapping-column-january-february-2025__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HDOSyOnL$)
 
- 
+* New column - Source: registry RDA to MARC 21 Bib
+* Laura filled in the Source:pcc column
+* Discussed the Work-SKOS tab and subjects, Laura will work on this
+
+* 'Approved Marc. filled in last' column is new. This is where we decide what we approve, and will not be filled in yet.
+    * Is this duplicIative of status column? We could change drop down to indicate approved or not approved in status
+    * Moved this column to the end, and will need further discussion
+
+* We need to be cautious about changing column names and definitions so that everyone is able to work on these
+* Lots of discussion about workflow and use of these tables
+    * F&M table for each element
+    * Person who does F&M table integrates phase I documentation and the tables we're working on now.
+    * We need mapping issues (element by element)
+    * And transformation issues for each f&m table that are marc field by marc field
+* either need to translate phase I format into phase II format or phase II format into phase I format.
+
 
 ## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (5 min for #1 and #2; … min for #3)
 
 * 1. I added RDA Alternate Label and LC Variant Term columns to the Compare term definitions tab and the Mapping table of the [F&MV Blank template](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582*gid=332223582__;Iw!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy9y_OuiP$). Those columns need to be added to the tables that have already been created.
+    * need to compare definition of 'variant term' in RDA and LC
 
 * 2. I added an archive folder to the [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) folder to put all the old versions of the tables, when it is easier to start over than to update an existing table.
+
 
 * 3. We can look at some tables that have already been created, to get people accustomed to how they are filled out and to encourage volunteers to fill them out.
 
@@ -36,8 +74,11 @@
 
 ## Wrap-up (5)
 ### Action items
+* Continue working on mapping work element source:m2r mapping column
+* Continue doing F&MV tables - setting up and filling out
+* Cypress, Deborah, and Crystal will meet about project organization
+* 
 ### Backburner
-
 # April 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
