@@ -1,3 +1,43 @@
+# May 1, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (10)
+
+## Updates (5)
+
+## To-do from last week (5)
+
+## [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy6UWl7Zt$) (5 min)
+
+* 1. I added fields from the [Source: Registry RDA to MARC 21 Bib](https://urldefense.com/v3/__https://www.rdaregistry.info/Maps/mapRDA2M21B.html__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEyz8YUYP-$) to see whether any of those fields are feasible for providing usable values for mapping. If multiple sources of encoding guidance give the same field as a source of data for mapping for an RDA element, then that should make that field more likely to be useful.
+
+* 2. Volunteers can start self-assigning and filling in the [Source: M2R mapping](https://urldefense.com/v3/__https://drive.google.com/drive/folders/0AADaSAA_Nl-vUk9PVA__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy3s2y74J$) column whenever they are ready to do so. Remember that instructions are at [How to fill out M2R Mapping column](https://urldefense.com/v3/__https:/github.com/crystalyragui/MARC2RDA/blob/main/Instructions/README.md*stage-3-fill-out-m2r-mapping-column-january-february-2025__;Iw!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HDOSyOnL$)
+
+ 
+
+## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (5 min for #1 and #2; … min for #3)
+
+* 1. I added RDA Alternate Label and LC Variant Term columns to the Compare term definitions tab and the Mapping table of the [F&MV Blank template](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/10NmGkCnpncBu0MjemmiiwGXIrfQ7Dmwe/edit?gid=332223582*gid=332223582__;Iw!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEy9y_OuiP$). Those columns need to be added to the tables that have already been created.
+
+* 2. I added an archive folder to the [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) folder to put all the old versions of the tables, when it is easier to start over than to update an existing table.
+
+* 3. We can look at some tables that have already been created, to get people accustomed to how they are filled out and to encourage volunteers to fill them out.
+
+ 
+
+## [Mapping expression elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378__;!!K-Hz7m0Vt54!mJq5BmUijSN-g0uNpz8fDtb2nxCqmuX_8CyYzFpikUmvzXh_Zy2JHDhfJ0zaGXNPL-R8vVq6bpDEywCHTmWg$) (… min)
+
+* 1. We can check the reliability of some more of the fields that have been added as possible sources of values for mapping to RDA elements. The group can continue with this process while I am away.
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
 # April 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
