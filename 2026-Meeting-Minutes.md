@@ -15,7 +15,7 @@
 
 
 ## Action items from last week (5)
-* Crystal provide workflow updates for all 3 teams by end of month. -- working on it. Crystal plans to finish a first pass next week and send it to Cyprus, then the planning committee, and then to the full team for review.
+* Crystal provide workflow updates for all 3 teams by end of month. -- working on it. Crystal plans to finish a first pass next week and send it to Cypress, then the planning committee, and then to the full team for review.
 * Cypress and Crystal look into creating organization for this project on the GitHub. -- in progress 
 
 ## [F&MV Tables](https://urldefense.com/v3/__https:/drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE__;!!K-Hz7m0Vt54!k9IZ6d2OHEO_SCK8GG_miPmCvKEHO6vUb7rBC9mKKyn8aSA4IbFrk4I3-MYh4WhMbyixo884GFd8HCuR2mSe$) (20 min.) 
