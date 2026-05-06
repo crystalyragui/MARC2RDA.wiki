@@ -3,6 +3,9 @@
 **Absent:**<br>
 **Notes:**<br>
 
+## Updates
+* Thanks everyone for filling out the availability form!
+* [Phase II master plan](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing) (in progress)
 ## Bug Workflow
 
 ## Translation check-in
