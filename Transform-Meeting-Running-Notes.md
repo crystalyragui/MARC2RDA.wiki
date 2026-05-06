@@ -1,18 +1,54 @@
 # 2026-05-05
-**Present:**<br>
-**Absent:**<br>
+**Present:** Cypress, Dave, Crystal, Emily, Doreen, Zhuo, Ebe <br>
+**Absent: Deborah, Sarah**<br>
 **Notes:**<br>
+
+## Introductions
+* Welcome Emily!
 
 ## Updates
 * Thanks everyone for filling out the availability form!
 * [Phase II master plan](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing) (in progress)
+    * Take a look at the transformation and translation sections to see what work is going on, where you might fit in and work on things
+    * Also good to look at what other teams are up to
+    * Element coding = field-by-field coding in Phase I
+    * Aggregate type pipeline = modes (if you need info on modes, look at the introduction to the transformation slide deck/recording in this [Google Drive Folder](https://drive.google.com/drive/folders/1-1bZGnrPMPM-D2xI5XCwDExfmKkkmAK0?usp=drive_link))
+    * Deduplication needs its own workstream--Emily B. will be taking this piece over from Cypress
 ## Bug Workflow
+* Triplestore team wants to re-load output into GraphDB to test bug fixes
+* A new workflow with "triplestore reset" label has been used
+* When we've finished coding, we should add the "coded" label and also "triplestore reset pending". Don't close the issues until triplestore team has approved. 
+* Gives us another layer of testing 
 
 ## Translation check-in
+* Zhuo worked on Python code to transform spreadsheets to XML. Committed to development branch
+* [Commit 9d8e8e1](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?tab=t.0#bookmark=id.s2916i5noevq)
+* For now, the code should work with current spreadsheets
+* Put in fake data for demonstration on Spanish terms
+* Cypress checked, looks great. XML files look how she hoped. Yay!
+* Next step, Cypress finish adding things/getting all aggregates terms into files (June 3)
+* Then, it will be ready for someone to go in and translate
+* Cypress will write instructions, Crystal will translate into Spanish (prior to June 3 if possible)
 
 ## FMV tables
+* For reference: [F&MV Font Size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=sharing)
+* Workflow tracking: as F&MV tables are completed, mappers will create issues for each field-element pair which will move through the project management workflow in GitHub
+* Similar issue workflow for field-by-field mapping, but linking to field-by-field tables
+* When new mappings are encountered for the same field-element pair, the same issue will be used again (reopened if needed), using "code re-check" label
+* Once main functions are written for FMV, Cypress and Emily will get going on the access points deduplication stuff
 
 ## Transform questions
+* Can coding happen while F&MV tables are being set up?
+  - Table needs to be complete before we code it
+  - Manually being added to an XML file
+  - If things are added/removed, we then need to go back into transform
+  - Simultaneous mapping and coding can introduce errors
+
+## Action items
+* Cypress will add aggregates terms/cases, get everything into XML documents for translations
+* Cypress will write instructions for translators in English, Crystal will translate them into Spanish
+* Cypress will write instructions for coding from F&MV
+* Then, Emily will start to take over deduplication/access points from Cypress
 
 # 2026-04-07
 **Present:**<br>
