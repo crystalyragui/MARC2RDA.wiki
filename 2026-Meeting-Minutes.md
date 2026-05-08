@@ -9,6 +9,7 @@
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
+* Crystal looking into 501C(3) 501C(4) thinking about incorporating in WA State/US
 
 ## To-do from last week (5)
 * Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
