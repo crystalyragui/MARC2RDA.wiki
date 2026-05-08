@@ -1,7 +1,7 @@
 # May 8, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Laura, Cypress, Ebe, Jian, Jorge, Doreen<br>
 **Absent:**<br>
 **Time:** Jian<br>
 **Notes:** Doreen<br>
@@ -32,16 +32,15 @@
 * **Terminology:** Crystal used the project/subproject/workstream/work-package/work-packet hierarchy : open to suggestions if anyone has better terminology.
 * **Sub-project 5 (Deduplication) placement:** Cypress noted it may end up being post-Phase 2 since it combines triple store and transform work. Group agreed to let it "cook" before deciding whether it lives as a standalone sub-project or as a work stream inside transformation. Depends in part on whether dedup stays in the demo triple store or moves into the transform tool itself.
   * Laura raised concerns about IRI generation and data-sharing implications when others reuse the tool. Current IRIs are experimental and not meant to be reused.
-* **Aggregates mapping : Cypress's question:** in the mapping aggregating works table, `mapsRepX` maps to *what* — is the assumption always the aggregating work? To be clarified later; Crystal added a note in the doc.
-  * Deborah/Laura noted some of this is still in flux because the group is still working out whether they'll use rep-ex or representative expressions; Deborah is preparing a PowerPoint to bring to the group on related questions.
+* **Aggregates mapping : Cypress's question:** in the mapping aggregating works table, `mapsRepX` maps to *what* : is the assumption always the aggregating work? To be clarified later; Crystal added a note in the doc.
 * **Decision tracking — significant open question (Laura):** Need a way to record decisions for each option in the mapping tables (e.g., "this MARC field isn't worth mapping because the data is too hard to extract") with a review process. Phase 1 had similar discussions but it's unclear where decisions were recorded. Group discussed:
   * Walking through every element as a group isn't feasible (too time-consuming).
   * Approach instead: handle case-by-case as elements come up (e.g., for degree-granting institution, check the deleted/delete tab).
   * For Phase 1 elements with no aggregate-specific change needed: no Phase 2 issue required unless mapping changes.
   * Laura will draft thoughts on a decision-tracking workflow once she can see the tables clearly; Crystal added a placeholder note in the master plan.
   * Cypress proposed adding a column to the mapping work elements table indicating whether each category is actually being mapped/used.
-* **Condition syntax revision:** Crystal will seriously revise condition syntax in the mapping tables to consistently indicate mode (single expression, manifestation, collection aggregating work, etc.) so additional logic can be applied cleanly. Conditions to go in the existing hidden columns.
-* **GitHub wikis vs. GitHub Pages:** Cypress clarified — work streams will be documented on GitHub *wiki* pages, not GitHub Pages (which is the live website feature). Crystal will create the wiki pages; transform-related wikis will need Cypress's review.
+* **Condition syntax revision:** Crystal will revise condition syntax in the mapping tables to consistently indicate mode (single expression, manifestation, collection aggregating work, etc.) so additional logic can be applied cleanly. Conditions to go in the existing hidden columns.
+* **GitHub wikis vs. GitHub Pages:** Cypress clarified : work streams will be documented on GitHub *wiki* pages, not GitHub Pages (which is the live website feature). Crystal will create the wiki pages; transform-related wikis will need Cypress's review.
 * **Translation sub-project scope:** Phase 2 focuses only on the aggregates portion (using natural language in non-English to identify aggregates). Broader translation (fields, then outputs/notes/access points) is Phase 3+.
 * **Spanish testing records:** Crystal will email Jorge separately about exporting sample Spanish records from his institution for aggregates testing (after the transformation list for aggregates is done). Subject to whatever export rights Jorge's institution allows.
 * **Manifestation properties (aggregates):** Crystal doesn't expect significant changes during Phase 2 since aggregation doesn't much affect manifestation description — possibly add a category indicating aggregate type to each manifestation output. Laura noted there are a lot of properties; group may try an automated approach (e.g., extract from spreadsheets) rather than manual review.
@@ -52,58 +51,20 @@
 **Does everyone have work/is everything being worked on that can be**
 
 * Most work streams have people assigned (see master plan for current team rosters).
-* Laura added herself to the F&MV tables team — wants to do one to learn the process so she can build new ones during mapping when needed.
-* Laura also expressed interest in joining data provenance and tagging along with SPARQL queries (but doesn't want to be spread too thin).
-* Bixby interested in tagging along with SPARQL; Crystal will brush up SPARQL skills too.
-* Sarah wrapping up her degree (graduating June) and starting a new job — working asynchronously where possible; Cypress noted she'll have more time once graduated.
-* Jorge has a team of students he's starting to assemble for translation work.
-* Jorge has been added to the Drive but may not yet have access — Crystal to confirm.
-* No one reported being without work.
 
-**Wrap-up**
-
+## Wrap-up
 * Crystal will finalize the master plan with Cypress, then send to the planning team for edits, then to this group for approval before building out workflow tracking.
 * If approval comes through before next meeting, Crystal will send an email so the team can review changes async.
 * Cypress will finish her section this weekend and email Crystal.
-* Crystal thanked everyone for their patience — Phase 2 is more complicated than Phase 1.
-
-**Action items**
-
-* Crystal: Send 501(c)(3) vs 501(c)(4) proposal to planning committee, then to larger group.
-* Crystal: Finalize master plan with Cypress; send to planning team, then back to this group.
-* Crystal: Email Jorge about Spanish sample records for aggregates testing.
-* Crystal: Create GitHub issue template for SPARQL query requests.
-* Crystal: Revise condition syntax for aggregates mapping to consistently indicate mode.
-* Crystal: Create GitHub wiki pages for each work stream (transform wikis to be reviewed by Cypress).
-* Crystal: Beef up F&MV table instructions with project-management detail.
-* Crystal: Confirm Jorge's access to the Drive.
-* Cypress: Finish her section of the master plan this weekend; email Crystal.
-* Cypress: Add translation section to the master plan doc.
-* Cypress: Decide whether she wants to be a sub-project lead for de-duplication.
-* Laura: Send Crystal her thoughts on a decision-tracking workflow once able to view the tables clearly.
-* Laura: Take 1–2 F&MV tables when able.
-* Deborah: Prepare PowerPoint on rep-ex / representative expression questions for the group.
-* Jorge: Look into exporting sample Spanish records from his institution (rights/access permitting).
-* Ebe: Continue Source: NLNZ column; confirm data provenance lead role.
-* All: Continue mapping work elements (Source: M2R column, prioritizing RDA Vocabs).
-* All: Continue F&MV tables — check updated instructions first; add yourself to teams in the master plan as desired.
-* All: Review master plan once circulated and provide comments before next meeting.
-
-**Backburner**
-
-* 501(c)(3) vs 501(c)(4) decision and incorporation paperwork — pending proposal and planning committee review.
-* De-duplication sub-project placement (Phase 2 work stream vs. post-Phase 2 sub-project) — let it cook.
-* IRI generation approach and implications for external institutional reuse.
-* Decision-tracking workflow for "not worth doing" MARC fields — Laura to draft; group to clarify how/when/who decides.
-* Re-reviewing Phase 1 mapping decisions with fresh eyes given new vocabularies — handle case-by-case, not systematically.
-* Aggregates manifestation properties — possible automated extraction approach.
-* Migrating Google Drive to independent storage — contingent on nonprofit status.
-* Broader translation work beyond aggregates (fields, outputs, NLP) — Phase 3+.
-* Yang-Hsiang potentially returning to help with some work later.
-## Does everyone have work/is everything being worked on that can be
-
-## Wrap-up
 ### Action items
+**Action items**
+* All: Continue mapping work elements.
+* All (F&MV Group): Continue F&MV tables : check updated instructions first.
+* All: Add yourself to work stream teams in the master plan as desired.
+* All: Review master plan once circulated; provide comments before next meeting.
+* Crystal: Finalize master plan with Cypress; circulate to planning team, then this group.
+* Crystal: Send 501(c)(3)/501(c)(4) proposal to planning committee.
+* Cypress: Finish Transformation master plan section this weekend; add translation section.
 ### Backburner
 
 # May 1, 2026
