@@ -65,6 +65,8 @@
 * Crystal: Finalize master plan with Cypress; circulate to planning team, then this group.
 * Crystal: Send 501(c)(3)/501(c)(4) proposal to planning committee.
 * Cypress: Finish Transformation master plan section this weekend; add translation section.
+* Jorge: Look into exporting sample Spanish records for testing.
+
 ### Backburner
 
 # May 1, 2026
