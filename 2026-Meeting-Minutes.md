@@ -1,14 +1,32 @@
 # May 8, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: Cypress, Crystal, Deborah, Laura, Dee, Ebe, Emily, Kyla**<br>
+**Present:**<br>
 **Absent:**<br>
-**Time: Ebe**<br>
-**Notes: Cypress**<br>
+**Time:**<br>
+**Notes:**<br>
 
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
+
+## To-do from last week (5)
+* Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
+* Continue working on F&MV Tables (check updated instructions before starting)
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
+* Ebe: Fill in the Source: NLNZ column.
+* Continue working on mapping work element source:m2r mapping column
+* Continue doing F&MV tables - setting up and filling out
+* Cypress, Deborah, and Crystal will meet about project organization
+
+## Master Plan informal review (30)
+
+## Does everyone have work/is everything being worked on that can be
+
+## Wrap-up
+### Action items
+### Backburner
 
 # May 1, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
