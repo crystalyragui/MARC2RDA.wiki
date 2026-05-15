@@ -23,6 +23,8 @@
 ## FMV Tables (15)
 * 'Other marc fields' column mapping and coding
 
+## Translation decisions (10)
+
 ## Wrap-up (5)
 
 ### Action items
