@@ -24,10 +24,12 @@
 * 'Other marc fields' column mapping and coding
 
 ## Translation decisions (10)
+## Master Plan Review (15)
+* [Google Document](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing)
 
 ## Wrap-up (5)
-
 ### Action items
+### Backburner
 
 # May 8, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
