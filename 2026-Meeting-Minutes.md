@@ -1,3 +1,32 @@
+# May 15, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda assembly (10)
+
+## Updates (5)
+
+## To-do from last week (15)
+* All: Continue mapping work elements.
+* All (F&MV Group): Continue F&MV tables : check updated instructions first.
+* All: Add yourself to work stream teams in the master plan as desired.
+* All: Review master plan once circulated; provide comments before next meeting.
+* Crystal: Finalize master plan with Cypress; circulate to planning team, then this group.
+* Crystal: Send 501(c)(3)/501(c)(4) proposal to planning committee.
+* Cypress: Finish Transformation master plan section this weekend; add translation section.
+* Jorge: Look into exporting sample Spanish records for testing.
+
+## FMV Tables (15)
+* 'Other marc fields' column mapping and coding
+
+## Wrap-up (5)
+
+### Action items
+
 # May 8, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
