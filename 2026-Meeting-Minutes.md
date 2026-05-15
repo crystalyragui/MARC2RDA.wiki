@@ -9,6 +9,7 @@
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
+* Crystal needs to miss this meeting next week--can anyone else facilitate?
 
 ## To-do from last week (15)
 * All: Continue mapping work elements.
