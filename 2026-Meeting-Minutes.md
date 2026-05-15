@@ -1,25 +1,43 @@
+# No meeting May 22
 # May 15, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Ebe, Laura, Deborah, Kyla**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Cypress, Crystal**<br>
 
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
 * Crystal needs to miss this meeting next week--can anyone else facilitate?
+    * For CALMA AI in metadata discussion!
+* Cypress also is missing next week's meeting
+* Other people are attending CALMA presentation and/or cannot attend
+* No meeting next week! 
 
 ## To-do from last week (15)
 * All: Continue mapping work elements.
+    * Crystal made sure all column headings are identical between Work and Expression tables
+    * MGDs still say not finalized, so we probably don't want to use these
+    * Crystal will ping Adam on GitHub discussion to ask about other potential pcc documentation
+    * Crystal will take another look at the status column dropdown options
+    * Need people to work on the mapping work elements spreadsheet
 * All (F&MV Group): Continue F&MV tables : check updated instructions first.
 * All: Add yourself to work stream teams in the master plan as desired.
 * All: Review master plan once circulated; provide comments before next meeting.
+    * We will have a poll for everyone to approve/look at the plan
+    * General 2-year plan for the phase, but those goal posts can move
+    * Putting timelines on phase II will be difficult, we're working on the hard stuff. We can revisit/check in on timelines periodically.
 * Crystal: Finalize master plan with Cypress; circulate to planning team, then this group.
 * Crystal: Send 501(c)(3)/501(c)(4) proposal to planning committee.
+    * Crystal has done more research on this. Different options with different benefits/requirements
+    * 501c3 would give us a lot of rights to be an organization
+    * 501c4 is lower effort but might meet our needs
 * Cypress: Finish Transformation master plan section this weekend; add translation section.
+    * Done!
 * Jorge: Look into exporting sample Spanish records for testing.
+    * Crystal has asked Jorge for this
 
 ## FMV Tables (15)
 * 'Other marc fields' column mapping and coding
@@ -27,9 +45,17 @@
 ## Translation decisions (10)
 ## Master Plan Review (15)
 * [Google Document](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing)
+* Crystal will be working on issue creation for font size and sending this out for people to look at
+* Talked through workflow and issue creation
+* Cypress run transform section by transform team
 
 ## Wrap-up (5)
+* No meeting next week!
 ### Action items
+* Everyone continue with mapping work elements spreadsheet and FMV tables
+* Cypress continue working on code/translation/etc.
+* Everyone review master plan - poll will be sent out for approving the plan
+
 ### Backburner
 
 # May 8, 2026
