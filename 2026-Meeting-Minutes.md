@@ -20,7 +20,16 @@
 * Everyone review master plan - poll will be sent out for approving the plan
 
 ## Co-working time
-- [Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
+### [Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
+* Purpose of Source: M2R coding column
+   * Status or link to template in code
+   * What does Phase II mean in the field spreadsheets? 
+   * Discussed 538$a aspect ratio
+   * What does the status mean? 'Reviewed' - we've decided to map, or we've decided point blank either yes or no.
+* We need a review workflow and instructions
+   * Can we do this level of reviewing without example files?
+   * Need a way to identify if further mapping needs to take place or if it has been completed in phase I
+* Finished up with looking at 518$a
 
 ## Wrap-up (5)
 ### Action items
