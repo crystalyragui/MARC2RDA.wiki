@@ -9,6 +9,7 @@
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
+* Phase II master plan - please [vote](https://docs.google.com/forms/d/e/1FAIpQLScEm6ez3O_ypFGWq1A78UqA0L0_j3wu_6NYwZZUtGpGEWZ85Q/viewform)
 * Progress being made on translation portion of transform
 * Early testing of CAM aggregates work and manifestation in transform being reviewed by Triplestore team - [issue](https://github.com/crystalyragui/MARC2RDA/issues/804)
 * Crystal updated the Mapping elements tables for [works](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) and [expressions](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) to be consistent with one another as far as columns, column headings, format, and general instructions. She took down the outdated instructions from the first iteration of the tables and replaced them with a new draft [here](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions).
