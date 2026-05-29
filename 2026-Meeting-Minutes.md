@@ -21,6 +21,7 @@
 * Everyone review master plan - poll will be sent out for approving the plan
 
 ## Co-working time
+- [Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378)
 
 ## Wrap-up (5)
 ### Action items
