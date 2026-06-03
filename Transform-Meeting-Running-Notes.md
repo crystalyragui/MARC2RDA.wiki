@@ -1,19 +1,21 @@
 # 2026-06-03
-**Present:**<br>
+**Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes:** Doreen<br>
 
 ## Updates
 * Cypress will add aggregates terms/cases, get everything into XML documents for translations - done!
 * Cypress will write instructions for translators in English, Crystal will translate them into Spanish - Cypress' part still in progress, want to get XML docs into spreadsheet first
-* Cypress will write instructions for coding from F&MV - in progress, Cypress needs renewed Oxygen license (also in progress)
-* CAM WM stack set up for triplestore team - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/804)
+* Cypress will write instructions for coding from F&MV - in progress, Cypress needs renewed Oxygen license (also in progress). If the license takes too long, Cypress can explore other tools for coding so this is not blocked for long.
+* CAM WM stack set up for triplestore team - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/804) Cypress worked with Gordon and Deborah to get the collection, aggregates, work, and manifestation stack set up so the triplestore team can review it and see how it looks based on the aggregates code and the augmentation-aggregates work started in Phase I. Posted as an issue so people can catch up on their own time; it is all in the development branch.
 
 ## Translations
 * Emily willing to help with getting XML into spreadsheets for translation
 
 ## Bugs
 * Most remaining need asynchronous discussion - can we get that on main meeting agenda?
+* **Punctuation bug** marked ready for coder self-assignment. Matt fixed the main issues; Gordon found a couple more. Some of it may be possible to normalize and some may not. It would be helpful if someone wanted to dive into how the code handles punctuation and self-assign. If a coder picks it up and more discussion is needed, a discussion label can be added.
+* **2 bugs** are tagged "asynchronous discussion needed" but nothing has been moving on them. Proposal: put these on the agenda for Friday's main meeting to get eyes on them, since bug work is good to pick up while people are waiting on transformation work. 
 
 ## F&M 34X coding
 > Can we apply that coding for all of the MARC fields above that are used for multiple RDA elements; e.g.:
@@ -21,6 +23,20 @@
 > * If $2 contains an LC source AND a term or code appears in any subfield of that field, map it as the rdaIRI or the lcURI as instructed in the table
 > * If an rdaIRI appears in $0 or $1, map it to the appropriate element based on the IRI given
 > * If an lcURI appears in $0 or $1, map it to the appropriate element based on the URI given, and as the rdaIRI or the lcURI as instructed in the table
+
+* Deborah went through the F&MV tables and found the 34X fields that have different subfields drawing on different vocabularies, where the $0 and $1 could apply to any of them. 
+* The full set of mapping rules and decisions is in **[issue #807](https://github.com/crystalyragui/MARC2RDA/issues/807)** ("FMV for 34X fields - multiple vocabularies apply to field"). 
+
+* Key discussion points and decisions:
+* **RDA lookups vs LC lookups:** for RDA, search the RDA-provided XML lookup files (these can be refreshed automatically via script when RDA adds terms). For LC, use the XML versions of the FMV tables, which must be updated manually when RDA or LC add terms that need mapping.
+* **$2 matching:** the group considered requiring a specific RDA code or matching on "contains rda" rather than "begins with rda." The settled rule is "begins with 'rda'," allowing for a malformed $2 by still searching the applicable RDA vocabularies.
+* **Codes are never mapped** as a value; this had been tried once before and looked wrong. Values of 'other' and 'unspecified' are also not mapped.
+* **IRI validation (rdaIRI in $0/$1):** use the RDA IRI as given and do not check that the IRI actually exists. Rationale: if an IRI is wrong, leaving it in means it surfaces and can be corrected later in post-processing; if it is dropped, the information is gone forever.
+* If $0 or $1 is not LC or RDA but contains 'http', use the RDA property based on whether there is only one other controlled subfield in the field (usually non-numeric; 340 has some free-text fields). This mirrors what was done with the 340 in Phase I.
+
+**Action items:**
+* Cypress to work on the 34X coding; will email if anything is unclear or missing.
+* **[issue #807](https://github.com/crystalyragui/MARC2RDA/issues/807)** created to track these decisions.
 
 # 2026-05-05
 **Present:** Cypress, Dave, Crystal, Emily, Doreen, Zhuo, Ebe <br>
