@@ -10,6 +10,10 @@
 * CAM WM stack set up for triplestore team - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/804)
 
 ## Translations
+* Emily willing to help with getting XML into spreadsheets for translation
+
+## Bugs
+* Most remaining need asynchronous discussion - can we get that on main meeting agenda?
 
 ## F&M 34X coding
 > Can we apply that coding for all of the MARC fields above that are used for multiple RDA elements; e.g.:
