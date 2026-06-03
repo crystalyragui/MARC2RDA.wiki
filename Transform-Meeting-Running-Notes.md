@@ -1,4 +1,24 @@
 # 2026-05-05
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Updates
+* Cypress will add aggregates terms/cases, get everything into XML documents for translations - done!
+* Cypress will write instructions for translators in English, Crystal will translate them into Spanish - Cypress' part still in progress, want to get XML docs into spreadsheet first
+* Cypress will write instructions for coding from F&MV - in progress, Cypress needs renewed Oxygen license (also in progress)
+* CAM WM stack set up for triplestore team - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/804)
+
+## Translations
+
+## F&M 34X coding
+> Can we apply that coding for all of the MARC fields above that are used for multiple RDA elements; e.g.:
+> * If $2 begins with ‘rda’ AND a term or code appears in any subfield of that field, map it as the rdaIRI
+> * If $2 contains an LC source AND a term or code appears in any subfield of that field, map it as the rdaIRI or the lcURI as instructed in the table
+> * If an rdaIRI appears in $0 or $1, map it to the appropriate element based on the IRI given
+> * If an lcURI appears in $0 or $1, map it to the appropriate element based on the URI given, and as the rdaIRI or the lcURI as instructed in the table
+
+# 2026-05-05
 **Present:** Cypress, Dave, Crystal, Emily, Doreen, Zhuo, Ebe <br>
 **Absent: Deborah, Sarah**<br>
 **Notes:**<br>
