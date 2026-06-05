@@ -1,27 +1,58 @@
 # June 5, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Deborah, Laura, Jorge, Dee, Ebe, Jian, Kyla, Sita**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ebe**<br>
+**Notes: Cypress**<br>
 
 ## Roles for meeting/agenda assembly (10)
 
 ## Updates (5)
 * Project options
+    * Turning project into research institute at UW iSchool and get resources from them potentially
+        * Could be helpful for exploring Oxygen license, storage space, computing power, etc. 
+        * Crystal getting more information
+
+    * Laura - are we here for just this one project or are there other things/projects the group may want to address?
+    * Want to discuss and think about this more
+    
 * Master plan vote update
+    * Crystal will send out an email to remind people
 
 ## Asynchronous discussion needed Bugs (10)
+* [Link](https://github.com/crystalyragui/MARC2RDA/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22asynchronous%20discussion%20needed%22%20label%3ABUG)
+* Had time to discuss [issue 765](https://github.com/crystalyragui/MARC2RDA/issues/765)
+    * see comment
+
+* Take time to look at [issue 651](https://github.com/crystalyragui/MARC2RDA/issues/651)
 
 ## F&MV tables for LC vocabs (15)
 Do we need to create tables for LC vocabularies that do not have RDA equivalents?
 See: https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=1709365539#gid=1709365539
+* What would be the purpose? To map values from anywhere we can to an lc IRI when no rda vocabulary
+* 4 vocabs with no RDA equivalent vocabularies
+* Yes, because we may map 00X etc. to these IRIs
+* Deborah will take this further and bring back to group
+* Do we need FMV tables for UWLSWD?
 
 ## LC source codes for LC-specific vocabulary terms (10)
 Some vocabulary terms come from an LC vocabulary instead of an RDA vocabulary. Our transformation plan is to map those terms as lcURIs. However, I have only been able to find LC specific source codes for the terms and codes provided in 33X fields.
 
+* [issue](https://github.com/crystalyragui/MARC2RDA/issues/807#issuecomment-4622931814)
+* 348 $b and $d for example
+* RDA code issue, lc source code issue
+
 ## In the last meeting, we talked about needing review workflow and instructions  for the Mapping expression elements table and the Work and Manifestation tables (30)
+* Are instructions clear?
+* What columns should mappers work on?
+* Status is for whether a row has been reviewed
+* Need label for ready for transform and then a coder will create the issues for coding.
+* Who is doing review? 
+* Crystal will create mapping issue for every single element
+* Mappers should not worry about review just yet, work on Work expression source M2R mapping
+* still in progress and not ready for review until Approved MARC is filled out and FMV table is done.
+* Crystal will flesh out instructions more and make everything clear
 
 ## Review F&MV tables (rest, to 11:55 PDT)
 F&MV: interactivity mode. 
@@ -31,11 +62,9 @@ F&MV: Form of notated movement
 
 ## wrap-up (5)
 ### Action items
+* Crystal will send out reminder email for project plan approval
+* Crystal will work on mapping and reviewing instructions
 ### Backburner
-
-
-
-
 
 # May 29, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
