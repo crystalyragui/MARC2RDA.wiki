@@ -1,3 +1,42 @@
+# June 5, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda assembly (10)
+
+## Updates (5)
+* Project options
+* Master plan vote update
+
+## Asynchronous discussion needed Bugs (10)
+
+## F&MV tables for LC vocabs (15)
+Do we need to create tables for LC vocabularies that do not have RDA equivalents?
+See: https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=1709365539#gid=1709365539
+
+## LC source codes for LC-specific vocabulary terms (10)
+Some vocabulary terms come from an LC vocabulary instead of an RDA vocabulary. Our transformation plan is to map those terms as lcURIs. However, I have only been able to find LC specific source codes for the terms and codes provided in 33X fields.
+
+## In the last meeting, we talked about needing review workflow and instructions  for the Mapping expression elements table and the Work and Manifestation tables (30)
+
+## Review F&MV tables (rest, to 11:55 PDT)
+F&MV: interactivity mode. 
+No special MARC field is available for RDA element. Review the proposed fields + examples 
+-	Mapping expression elements: what do the notes mean?
+F&MV: Form of notated movement
+
+## wrap-up (5)
+### Action items
+### Backburner
+
+
+
+
+
 # May 29, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
