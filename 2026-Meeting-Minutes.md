@@ -64,6 +64,8 @@ F&MV: Form of notated movement
 ### Action items
 * Crystal will send out reminder email for project plan approval
 * Crystal will work on mapping and reviewing instructions
+* Cypress will work on ISBD stuff once she has her Oxygen license back :)
+
 ### Backburner
 
 # May 29, 2026
