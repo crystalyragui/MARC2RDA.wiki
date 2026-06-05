@@ -63,7 +63,7 @@ F&MV: Form of notated movement
 ## wrap-up (5)
 ### Action items
 * Crystal will send out reminder email for project plan approval
-* Crystal will work on mapping and reviewing instructions
+* Crystal will work on mapping and reviewing instructions - will test with Aspect ration designation
 * Cypress will work on ISBD stuff once she has her Oxygen license back :)
 * Mappers will work on work elements
 
