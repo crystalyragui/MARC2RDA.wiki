@@ -1,3 +1,88 @@
+# June 12, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present: Crystal, Cypress, Ebe, Kyla**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda assembly (10)
+
+## Updates (5)
+* Crystal presenting a brief overview of project outputs at ALA CORE TSIG next week
+
+## Action items from last week
+* Crystal will send out reminder email for project plan approval
+* Crystal will work on mapping and reviewing instructions - will test with Aspect ration designation
+* Cypress will work on ISBD stuff once she has her Oxygen license back :)
+* Mappers will work on work elements
+
+## [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQG15zYk8$)
+
+- Deborah did some more work on the Source columns but can’t see that any work has been done on the "Source: M2R mapping" column.
+
+- Deborah adding Pattern searches in the “Example files” column, for providing MARC examples of the suggested fields/subfields
+
+## FMV Tables 
+- Doreen and Deborah continue to work on the F&MV tables. We had an issue with the [F&MV: Illustrative Content](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1y-hoBTGBi2repyvISF6kDk5ypyVgbghH/edit?gid=599146257*gid=599146257&range=14:14__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQCFxBPqA$) table re. singular and plural terms, and I would like to get your feedback on this.
+
+## Issue: [Maintenance #810](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/810__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQAo62bij$) (2 min)
+
+- Richard is doing maintenance on the M2R-Project public triplestore . I have let the Triplestore team know.
+ 
+
+## Issue: [Subfield codes appearing in element values #651](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/651__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQDP0BFMc$) (15 min?)
+
+- See issue
+
+  - Subfield codes are included in aggregated statements when no ISBD punctuation is provided. Decision: check for ISBD punctuation and supply it in place of subfield codes if it isn't there.
+
+## [MARC Punctuation Guide for Field Strings](https://urldefense.com/v3/__https://docs.google.com/document/d/1pDTxegsG5gBiicIRfEn9WRCcOxi9nPBk/edit*heading=h.6m9s356zvpze__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQFEfbHRz$)
+
+ 
+
+## Issue: [[BUG] Transform embedded punctuation #765](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/765__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQBJkSueF$)
+
+- See Issue
+
+  - Do we need to write a BUG report for #1? If so, can someone do that?
+
+  - Can we discuss #2 today?
+
+ 
+
+## Issue: [[TRIPLESTORE]: Testing collection aggregate manifestations (CAM) #808](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/808__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQFHhQjlD$)
+
+- We have loaded a larger set of CAM records into the public M2R-Testing triplestore. It could be fun for you to look at the results and would be great if you could provide feedback (at the linked issue) on what you see.
+
+  - go to the [triplestore](https://urldefense.com/v3/__https://marc2rda.info/repository/__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQIG6LM9L$)
+    - click M2R-PROJECT top right
+    - select M2R-TESTING
+
+    - execute Saved SPARQL query: *Search source M21 records
+
+      - pick an example
+
+        - copy the 245$a
+
+  - go to   [M2R-search](https://urldefense.com/v3/__https://marc2rda.info/test/search.html__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQATpplrT$)
+
+    - Chose Search in: M2R-TESTING
+
+    - Paste the title in the Title proper search box
+
+    - Click on the hit in the Hitlist
+
+      - See how the MARC data mapped for the aggregate manifestation
+
+      - Right click on the ‘work manifested’ element value to open the description of the work in a separate window (you may need to try this twice for some reason)
+
+        - See how the MARC data mapped for the aggregating work
+
+## Wrap-up
+### Action items
+### Backburner
+
 # June 5, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
