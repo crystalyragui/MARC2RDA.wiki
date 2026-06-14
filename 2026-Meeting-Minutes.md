@@ -10,11 +10,14 @@
 
 ## Updates (5)
 * Crystal presenting a brief overview of project outputs at ALA CORE TSIG next week
-
+* The proposal was accepted. Crystal will give a quick overview of where the Phase One outputs live and how to access them. With Rick's permission, she would like to show the web transform program Rick built and the related triplestore search/display tool, so attendees can see and open them.
+* Date is June 23rd, online. It is short (roughly 10 to 20 minutes). Anyone who wants to review or collaborate on the presentation should email Crystal.
 ## Action items from last week (5)
 * Crystal will send out reminder email for project plan approval
 * Crystal will work on mapping and reviewing instructions - will test with Aspect ration designation
+* In progress. Instructions will be made more sequential and assigned to specific groups/roles (as Laura suggested), so it is clear which role does what at each stage. Testing of the aspect ratio designation still needs to happen; the project plan will be adjusted after that test.
 * Cypress will work on ISBD stuff once she has her Oxygen license back :)
+* Cypress has her Oxygen license back, so this is in progress or starting shortly.
 * Mappers will work on work elements
 
 ## [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQG15zYk8$) (5)
@@ -22,14 +25,20 @@
 - Deborah did some more work on the Source columns but can’t see that any work has been done on the "Source: M2R mapping" column.
 
 - Deborah adding Pattern searches in the “Example files” column, for providing MARC examples of the suggested fields/subfields
-
+- Status updates: do not use "awaiting review" for this work. The presence of values in the Source M2R mapping column indicates the row has been done. If someone hits a problem, add a question mark to the status (as was done in the Phase One main mapping) rather than using "awaiting review." Crystal will put this in the instructions.
+  - "Approved mark" means the group decided to map it. That is part of the first pass and is reviewed later in the review stage. The approved-mark column is not in use yet.
+  - New workflow: once one element is run through end to end, Crystal will create a GitHub issue per element so progress can be tracked there ("source M2R mapping done," "approved mark done," etc.) and questions discussed in the issue. The missing piece is agreeing the workflow itself; Crystal, Deborah, and Cypress need to settle it first. Dorian's questions from trying the workflow are helpful for finding where it breaks.
+  - Subjects: not in the element assignment yet. Hold off on subjects for now and concentrate on attributes; the group would get tangled up going down the subject road. Dorian will stop work on subjects, pick up attributes, and an element assignment for subjects can be added later.
 ## FMV Tables (10)
-- Doreen and Deborah continue to work on the F&MV tables. We had an issue with the [F&MV: Illustrative Content](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1y-hoBTGBi2repyvISF6kDk5ypyVgbghH/edit?gid=599146257*gid=599146257&range=14:14__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQCFxBPqA$) table re. singular and plural terms, and I would like to get your feedback on this.
+- Doreen and Deborah continue to work on the F&MV tables. We had an issue with the [F&MV: Illustrative Content](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1y-hoBTGBi2repyvISF6kDk5ypyVgbghH/edit?gid=599146257*gid=599146257&range=14:14__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQCFxBPqA$) table re. singular and plural terms, and I would like to get your feedback on this. Here is the [discussion](https://github.com/crystalyragui/MARC2RDA/discussions/801#discussioncomment-16967196).
+- Gordon provided feedback async. Decision: treat the singular terms as acceptable matches. LC plural terms will map to the RDA singular term, the same way other literal LC matches are handled. The plural versions will be added as alternate labels. The singular/plural difference does not break the correspondence between the two.
+ - Clarification on alternate labels: "RDA alternate label" should refer only to alternate labels that come from the RDA registry vocabulary, because those live in the RDA XML lookup files and are searchable for retrieving the IRI. Other alternate labels (such as LC plural forms) need to go in their own column so they can be put into a separate XML file to search.
+- Suggestion: Keep the RDA alternate label column separate and add an "additional alternate label" column in the mapping table. Keep the mapping table itself clean; source detail can be indicated with a note in the comparison/informational tab. Deborah, Cypress, and Doreen can work out the exact columns and how to indicate source.
 
 ## Issue: [Maintenance #810](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/810__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQAo62bij$) (5 min)
 
 - Richard is doing maintenance on the M2R-Project public triplestore . I have let the Triplestore team know.
- 
+- The triplestore will go offline June 12th starting at 5 PM and should be back up by the end of the weekend. Richard will post a note in the issue when it is back online. Nothing further needed from the team.
 
 ## Issue: [Subfield codes appearing in element values #651](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/651__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQDP0BFMc$) (15 min)
 
@@ -37,18 +46,25 @@
 
   - Subfield codes are included in aggregated statements when no ISBD punctuation is provided. Decision: check for ISBD punctuation and supply it in place of subfield codes if it isn't there.
  - [MARC Punctuation Guide for Field Strings](https://urldefense.com/v3/__https://docs.google.com/document/d/1pDTxegsG5gBiicIRfEn9WRCcOxi9nPBk/edit*heading=h.6m9s356zvpze__;Iw!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQFEfbHRz$)
-
- 
+- Deborah provided a list of ISBD punctuation for the affected statement fields (245, 246, 250, 260, 264, 300, 440 and 490 series). The group agreed not to fully reconstruct ISBD: it is too hard to code and supplying it when missing would double up on records that already carry odd punctuation.
+  - Cypress: the 245 currently splits on subfields when there is no ISBD and looks for markers like "=" only when the record indicates ISBD; it never supplies ISBD. This needs to change.
+  - Proposed simpler approach: instead of recreating ISBD, if a subfield code is not preceded by a space and punctuation, insert a consistent separator (e.g., space semicolon space) between pieces.
+  - Three options remain: (1) supply/normalize the punctuation, (2) handle end-of-subfield punctuation (leads into #765), or (3) reconsider aggregating these values into statements at all.
+  - Next step: Deborah is gathering real examples (punctuation present vs absent); Cypress will check what the code is doing and report back next week.
 
 ## Issue: [[BUG] Transform embedded punctuation #765](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/765__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQBJkSueF$) (20)
 
 - See Issue
 
   - Do we need to write a BUG report for #1? If so, can someone do that?
-
   - Can we discuss #2 today?
 
- 
+- Problem: retained end-of-subfield punctuation means an element value does not exactly match an identical value without it, producing duplicate values in the triplestore (for example, the same subject coming from two libraries with different trailing punctuation). This affects essentially all elements coming from MARC subfields that end in punctuation, and matters most for the 245, which is used for de-duping manifestation complete descriptions.
+  - Suggestion: remove trailing punctuation for all elements of subfields that end in punctuation, regardless of the leader/ISBD coding.
+  - On #1 (title ISBD not being removed because ISBD is not indicated in the record): Decision: start here by ignoring the MARC leader / removing that coding condition, and see if it resolves most cases. Test using the markXML records Deborah put in Google Drive (link in the issue) and review the results in RDF, or load to the triplestore and use SPARQL, or pass them through RIMMF/RIPS.
+  - On #2 (removing punctuation preceded by a space and followed by a subfield code): needs a bit more discussion, but agreed in principle. Deborah provided a list of punctuation that can end a subfield. Decision: remove that trailing punctuation, except a period, question mark, or exclamation mark, which remain. We do not add punctuation back, since these are individual values.
+  - Cypress: periods are special. The code can check a period against the abbreviations list (and already checks that it is not preceded by other periods), so a period is only removed when appropriate. Decision: treat a period specially, "period if not abbreviation," checking the abbreviations list. Cypress noted regex can strip everything except a whitelist, so the keep-list can be defined and the rest removed; she will look up the standard punctuation list.
+  - Action: Deborah to add the "period if not abbreviation" note and the list of punctuation to remove to the instructions.
 
 ## Issue: [[TRIPLESTORE]: Testing collection aggregate manifestations (CAM) #808](https://urldefense.com/v3/__https://github.com/crystalyragui/MARC2RDA/issues/808__;!!K-Hz7m0Vt54!kt74Q4NeS464eHVjzSgV8Cn3KH-4Lk29VJhmYRgBD75DHNcP9tLIdOMPOkslyaELvT0Yr5x-GHPEQFHhQjlD$) (Rest)
 
@@ -78,8 +94,23 @@
 
         - See how the MARC data mapped for the aggregating work
 
+- Cypress demoed the public M2R-Testing triplestore live: searching an aggregate record, then viewing the aggregating work, its related entities, and the manifestation.
+  - The demo showed the slash/punctuation issue: a "/" stripped in one expression but not another creates two titles, so one expression ends up with several manifestations (and duplicate titles) due to de-duplication. Traced to one record via the manifestation metadata. Reinforces the punctuation work in #765.
+  - A bad-input record surfaced: country code (place of manifestation) is "xx" but $a says New York. Since 264$a is transcribed it can vary, so the code is fine; just one bad record that got through.
+  - Richard's tool is a prototype, not ready for public release. Showing it at ALA would invite criticism despite the prototype label, and the program itself still has rough edges. Decision: the current public-facing triplestore is enough for now; hold the prototype until Richard decides it is ready.
+  - Gordon's suggested review workflow (per Deborah): open the source MARC record (via his SPARQL query) beside the M2R search results, compare, and check the 979 for the aggregate pattern match, then decide whether it needs tweaking or is an error that got through. Good for casual review.
+
 ## Wrap-up (5)
+Note: Deborah will be away for about 3 months, starting in roughly 10 weeks.
+
 ### Action items
+- Crystal: Send the main planning document and review the ALA Core presentation; anyone interested can review.
+- Crystal: Continue work on the mapping and reviewing instructions: make them more sequential, assign to specific groups/roles, and clarify the "source TK (Toolkit) element reference."
+- Crystal: Test the aspect ratio designation, then adjust the project plan.
+- Everyone: Concentrate on attributes and the "Source: M2R mapping" column; use a question mark in the status if a problem comes up, not "awaiting review."
+- Deborah: Continue adding pattern searches in the "Example files" column for MARC examples.
+- Cypress: Investigate what the code is doing regarding ISBD punctuation for #651 and report back; for #765, start by removing the title ISBD/leader condition and test.
+
 ### Backburner
 
 # June 5, 2026
