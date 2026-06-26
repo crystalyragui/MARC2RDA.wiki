@@ -12,6 +12,7 @@
 * TSIG pre-conference presentation ([slides](https://docs.google.com/presentation/d/1wHtknQK6sXuqLpa2eZBwjnrTWNXTTxDLKNhL1SCOGOE/edit?usp=sharing))
 * Sarah stepping back from project, started a new job post-graduation (Thank you and congratulations, Sarah!)
 * MLIS student Ellie Petersen joining imminently
+* Things we will cover in upcoming meetings
 * Action items from last week:
     * Crystal did the ALA CORE TSIG presentation, with review from Cypress, Ebe, and Deborah (thank you!)
     * Crystal rewrote the mapping and reviewing instructions. We'll go over them in this meeting
