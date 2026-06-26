@@ -1,6 +1,37 @@
 # June 12, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (15)
+* TSIG pre-conference presentation ([slides](https://docs.google.com/presentation/d/1wHtknQK6sXuqLpa2eZBwjnrTWNXTTxDLKNhL1SCOGOE/edit?usp=sharing))
+* Sarah stepping back from project, started a new job post-graduation (Thank you and congratulations, Sarah!)
+* MLIS student Ellie Petersen joining imminently
+* Action items from last week:
+    * Crystal did the ALA CORE TSIG presentation, with review from Cypress, Ebe, and Deborah (thank you!)
+    * Crystal rewrote the mapping and reviewing instructions. We'll go over them in this meeting
+    * Crystal created a [test issue for Aspect ratio designation](https://github.com/crystalyragui/MARC2RDA/issues/811)
+    * Source: M2R mapping progress check
+    * Pattern searches in Example files column (Deborah)
+    * Investigate ISBD punctuation code from #651 and report back, for #765, start by removing the title ISBD/leader condition and test (Cypress)
+
+## Workflow review (30)
+* [Draft workflow for Phase II mapping, take 2](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?usp=sharing)
+
+## FMV Table Instructions (30)
+
+## Wrap-up (5)
+### Action items
+### Backburner
+
+# June 12, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Crystal, Cypress, Ebe, Kyla, Doreen, Jorge, Jian, Deborah, Laura, Sita**<br>
 **Absent:**<br>
 **Time: Jian**<br>
