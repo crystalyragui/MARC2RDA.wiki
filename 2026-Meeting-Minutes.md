@@ -33,7 +33,7 @@
     * **Transform issue evaluation:** Crystal and Cypress evaluate which transform issues are needed, self-assign, set "transform issue evaluation" status, then create field-by-field transformation issues (one per field/element pair) and close the mapping issues. The mapper isn't expected to judge whether coding is needed; Crystal or Cypress decides.
 
 ## FMV Table Instructions (30)
-* Not discussed.
+* Not discussed given only about 7 empty FMV tables are left now.
 
 ## Wrap-up (5)
 ### Action items
