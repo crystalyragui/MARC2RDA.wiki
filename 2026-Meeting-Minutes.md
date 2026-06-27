@@ -1,10 +1,10 @@
 # June 26, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Doreen, Crystal, Deborah, Jorge, Cypress, Ebe, Jian, Kyla, Dee<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review (5)
 
@@ -13,21 +13,37 @@
 * Sarah stepping back from project, started a new job post-graduation (Thank you and congratulations, Sarah!)
 * MLIS student Ellie Petersen joining imminently
 * Things we will cover in upcoming meetings
+    * Plan to fit in demos, roughly one per meeting: RIMMF, Sinopia, MARC report, and M2R online.
 * Action items from last week:
     * Crystal did the ALA CORE TSIG presentation, with review from Cypress, Ebe, and Deborah (thank you!)
     * Crystal rewrote the mapping and reviewing instructions. We'll go over them in this meeting
     * Crystal created a [test issue for Aspect ratio designation](https://github.com/crystalyragui/MARC2RDA/issues/811)
     * Source: M2R mapping progress check
     * Pattern searches in Example files column (Deborah)
-    * Investigate ISBD punctuation code from #651 and report back, for #765, start by removing the title ISBD/leader condition and test (Cypress)
+    * Investigate ISBD punctuation code from #651 and report back, for #765, start by removing the title ISBD/leader condition and test (Cypress; in progress)
 
 ## Workflow review (30)
 * [Draft workflow for Phase II mapping, take 2](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?usp=sharing)
+    * Crystal rewrote most of the workflow based on feedback. It's now sequential with clearer roles, and all statuses across the project board and spreadsheets were revamped to match, with new statuses added to show where each item is in the process.
+    * **Statuses for mapping issues:** to do, in progress, ready for approved mark, approved mark first pass, awaiting review, review in progress, almost done / waiting for decision, ready for FM, FM in progress, ready for FM review, ready for mapping spreadsheet update, mapping spreadsheet update in progress, ready for transform issue evaluation. Multiple statuses can now be assigned to one item (e.g. needs a decision while also in another state); remove a status once it no longer applies.
+    * **Decisions and disagreements:** complete the data type/object column, make agreed changes, review changes. If unresolved, take it to an asynchronous poll/vote for about a week (with the option to abstain), then bring it back the following week.
+    * **Examples:** the example files column is optional; examples are never required. If consulted, the first-pass person or the group at review can add them. Example records will be stored in an "examples" folder on Google Drive (not in the FMV examples tab, which was an experiment). Deborah can demo generating examples via MARC report next time; revisit at the next meeting whether examples are added all at once or by the approved-mark person.
+    * **FM / FMV evaluation (Deborah):** Deborah decides whether FM/FMV tables are needed and links them. Vocab tables are already done; non-vocab ones wait until approved mark is decided. Needed → status "ready for FM" (unless already done); not needed → "ready for mapping spreadsheet update"; in progress → link table and set status accordingly.
+    * **Mapping spreadsheet update:** Crystal is the backstop to ensure all get done and will do many; Laura and others who did Phase I mapping can help. Self-assign, set "mapping spreadsheet update in progress," update the field-by-field spreadsheets for the transform team. Don't repeat info from the FM tables; link to them instead. If no changes are needed, note it in the issue rather than adding to the spreadsheet.
+    * **Transform issue evaluation:** Crystal and Cypress evaluate which transform issues are needed, self-assign, set "transform issue evaluation" status, then create field-by-field transformation issues (one per field/element pair) and close the mapping issues. The mapper isn't expected to judge whether coding is needed; Crystal or Cypress decides.
 
 ## FMV Table Instructions (30)
+* Not discussed.
 
 ## Wrap-up (5)
 ### Action items
+* Crystal: send a poll about attendance for next week (July 3rd observed US holiday) and decide whether to meet.
+* Crystal: create element-mapping issues for expressions and works (assigning current assignees and best-guess statuses). When assigned, check that the status is right and that items are in fact ready for approved mark.
+* Crystal: mark the old assignment tab "deprecated" and gray out elements that now have issues, leaving the rest live during the migration.
+* Everyone to keep filling the Source / M2R mapping column, focusing on the work table, and self-assign on GitHub issues.
+* Deborah: important to qualifier columns for works (what would be added to a work to qualify it as a boundary element) to support de-duping; fuller discussion in the future.
+* Cypress to continue #651 and #765.
+
 ### Backburner
 
 # June 12, 2026
