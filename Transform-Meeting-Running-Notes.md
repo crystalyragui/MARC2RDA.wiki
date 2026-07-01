@@ -17,6 +17,10 @@
 * [535 issues with repeating subfields](https://github.com/crystalyragui/MARC2RDA/issues/896)
 * [Category property normalization issues](https://github.com/crystalyragui/MARC2RDA/issues/766)
 
+## Punctuation issues - issue #765 and #651
+* https://github.com/crystalyragui/MARC2RDA/issues/765
+* https://github.com/crystalyragui/MARC2RDA/issues/651
+
 # 2026-06-03
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
 **Absent:**<br>
