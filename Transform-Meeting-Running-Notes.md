@@ -1,3 +1,22 @@
+# 2026-07-01
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+
+## Updates/Check-in
+* Cypress has been working on various transform issues. Still keeping an eye on FMV code and translation. 
+
+## Mapping and Transform Workflow
+
+## 34X - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/807)
+
+## Bugs
+* Review of process to assign yourself
+
+* [Access points should only use first occurence of non-repeatable subfields in a field](https://github.com/crystalyragui/MARC2RDA/issues/897)
+* [535 issues with repeating subfields](https://github.com/crystalyragui/MARC2RDA/issues/896)
+* [Category property normalization issues](https://github.com/crystalyragui/MARC2RDA/issues/766)
+
 # 2026-06-03
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
 **Absent:**<br>
