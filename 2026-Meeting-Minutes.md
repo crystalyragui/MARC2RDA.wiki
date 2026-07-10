@@ -9,6 +9,7 @@
 ## Roles for meeting/agenda review (5)
 
 ## Updates (15)
+* Crystal needs to attend a family funeral on the 24th: can anyone else facilitate that meeting? 
 
 ## Review to-do items from last month (15)
 
