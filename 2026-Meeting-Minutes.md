@@ -16,18 +16,13 @@
 * Using MARC Report for creating text reports of examples for MARC fields/subfields that may carry RDA element values (populating the "Example files" column in the WEM element mapping tables)
 
 ## Mapping Work elements reviews using example files (30)
+* FMV tables that are or could be used as qualifiers for WEM, such as the Elements & Vocabularies table. These are the ones that should be finished first and have  ready for coding.
+
 
 ## Wrap-up notes
 ### Backburner
 ### Action items
  
-
-I’d also like to do a few Reviews, using the Example files I have provided in the [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!nqN_MQzXzLZKVEYd3ZJ99r5M1X6WwRFDGzcWcnEIXW4WWQC_55kOzw4XzlOa3b9Ez73cBkQilDiakVldK5Rn$) table.
-
- 
-
-And I would like to identify the FMV tables that are or could be used as qualifiers for WEM, using the  [Elements & Vocabularies](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736*gid=625041736__;Iw!!K-Hz7m0Vt54!nqN_MQzXzLZKVEYd3ZJ99r5M1X6WwRFDGzcWcnEIXW4WWQC_55kOzw4XzlOa3b9Ez73cBkQilDiakbwk8ihC$) table. These are the ones we should finish first, ready for coding.
-
 # July 3, 2026
 
 NO MEETING
