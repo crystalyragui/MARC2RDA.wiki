@@ -1,3 +1,37 @@
+# July 10, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Cypress,**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (15)
+
+## Review to-do items from last month (15)
+
+## MARC Report Tutorial (30)
+* Using MARC Report for creating text reports of examples for MARC fields/subfields that may carry RDA element values (populating the "Example files" column in the WEM element mapping tables)
+
+## Mapping Work elements reviews using example files (30)
+
+## Wrap-up notes
+### Backburner
+### Action items
+ 
+
+I’d also like to do a few Reviews, using the Example files I have provided in the [Mapping work elements](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629*gid=1160434629__;Iw!!K-Hz7m0Vt54!nqN_MQzXzLZKVEYd3ZJ99r5M1X6WwRFDGzcWcnEIXW4WWQC_55kOzw4XzlOa3b9Ez73cBkQilDiakVldK5Rn$) table.
+
+ 
+
+And I would like to identify the FMV tables that are or could be used as qualifiers for WEM, using the  [Elements & Vocabularies](https://urldefense.com/v3/__https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736*gid=625041736__;Iw!!K-Hz7m0Vt54!nqN_MQzXzLZKVEYd3ZJ99r5M1X6WwRFDGzcWcnEIXW4WWQC_55kOzw4XzlOa3b9Ez73cBkQilDiakbwk8ihC$) table. These are the ones we should finish first, ready for coding.
+
+# July 3, 2026
+
+NO MEETING
+
 # June 26, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
