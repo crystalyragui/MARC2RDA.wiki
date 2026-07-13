@@ -1,10 +1,10 @@
 # July 10, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent: Cypress,**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Laura, Ebe, Jian, Jorge, Kyla, Sita, Ying-Hsiang, Doreen**<br>
+**Absent: Cypress, Crystal**<br>
+**Time: Jian**<br>
+**Notes: Doreen**<br>
 
 ## Roles for meeting/agenda review (5)
 
@@ -15,10 +15,30 @@
 
 ## MARC Report Tutorial (30)
 * Using MARC Report for creating text reports of examples for MARC fields/subfields that may carry RDA element values (populating the "Example files" column in the WEM element mapping tables)
+*Full walkthrough is in the zoom video recording and the [slide deck](https://docs.google.com/presentation/d/1KE53repvlVuXJljprUyjiO24HzYaBZIZ/edit?usp=sharing&ouid=106714091339250708921&rtpof=true&sd=true); notes below capture only the decisions and takeaways.*
+- **Purpose:** use MARC Report to build text reports of examples for MARC fields/subfields that may carry RDA element values, to populate the "Example files" column in the WEM element mapping tables. Examples let the team judge whether a field/subfield actually works for a mapping and whether conditions are needed.
+- **Recommended file:** run against the large complete file. Small files do not give a good sample; the full run takes ~10 minutes. Links to the two files are on slide 4 of slide deck.
+- **Software notes:** MARC Report is now free to download and includes a portable installer that runs from a thumb drive (useful where libraries restrict downloads). MARC Edit is an acceptable alternative if it produces similar example output.
+- **Output handling:** once a review is done, the report is uploaded to the web examples folder on Google Drive and the link pasted into the relevant WEM element table.
+- **Field 518 (Laura's question):** parked as a complete review to revisit with simpler sample records. Open question on how to handle data about the *finding* of a physical object, and whether terms like "captured" / "executed" introduce ambiguity, before writing transform conditions.
 
 ## Mapping Work elements reviews using example files (30)
 * FMV tables that are or could be used as qualifiers for WEM, such as the Elements & Vocabularies table. These are the ones that should be finished first and have  ready for coding.
+* the intended column work could not be completed without Crystal and Cypress. 
 
+**Access point qualifiers**
+- Start with elements containing a value usable as an access point qualifier. Qualifiers should come from controlled vocabularies, since free-text values are unreliable for matching.
+- Last year's access point decisions (manifestation, single-work expressions, works) need revisiting. Manifestation had to be constructed by the team (no MARC access point exists) from a preferred title plus qualifiers such as date, edition statement, carrier type, encoding format (e.g., PDF, XML), and 347 / 300$a terms.
+- **Category of work** rejected as a blanket qualifier (would appear on every entity, behaves more like a subject); may still help in limited cases.
+- **Aspect ratio designation** (expression element): use both the MARC terms (full-screen / mixed-aspect / wide-screen) and LC's additional terms, mapped to the RDA vocabulary. In an access point the *term* is used, not the IRI. Likely useful only as a third or fourth qualifier in limited situations.
+
+**Entity boundaries**
+- Laura: is the same film in a different aspect ratio a different expression? The RDA Toolkit gives principles, not a fixed list, so the application profile must decide. Different catalogers may draw the boundary differently, which is why a community application profile is needed. To be settled.
+
+**IRIs, matching, and de-duplication**
+- The application profile must specify the *order* of controlled-vocabulary elements, because the AP is concatenated and lowercased to generate the entity IRI. Without a fixed order, IRIs for the same entity differ and fail to match, defeating de-duplication in the triple store.
+- **New idea (relayed by Deborah from Gordon):** an element can be excluded from the displayed access point but still appended to the IRI (concatenated, normalized) for matching. The value stays visible in the description, so it is not hidden. Helps avoid overly long access points while still preventing duplicates. See the [SES document](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit#heading=h.vsmjyzvzu3l1), which currently covers the access point string encoding scheme.
+- **Comment from Laura**: You could filter for specific terms/IRI for category of work or expression before applying them as qualifier. Deborah agreed: It would have to be based on our application profile for SES.
 
 ## Wrap-up notes
 ### Backburner
