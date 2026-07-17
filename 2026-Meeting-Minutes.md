@@ -1,19 +1,23 @@
 # July 17, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Cypress, Crystal, Deborah, Ebe, Sita, Kyla, Jian, Laura**<br>
+**Absent: Jorge**<br>
+**Time: Ebe**<br>
+**Notes: Crystal**<br>
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
 * Cypress needs to reschedule the upcoming transform meeting. If you want to attend, please fill out this [when2meet](https://www.when2meet.com/?37504028-FGOhi) as soon as possible
+* Crystal sent out triplestore and planning team polls this morning
 
 ## Approved MARC for expression elements - explanation (15)
+* Next step is "Approved MARC"
+* Today, take it from "Ready for Approved MARC" through to "Awaiting Review" or "Ready for FM"
 
 ## Approved MARC for expression elements - working time (30)
+* [Mapping expression elements table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?rtpof=true&gid=1282199378#gid=1282199378)
 
 ## Review together (30)
 
