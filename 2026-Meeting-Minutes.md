@@ -15,6 +15,7 @@
 ## Approved MARC for expression elements - explanation (15)
 * Next step is "Approved MARC"
 * Today, take it from "Ready for Approved MARC" through to "Awaiting Review" or "Ready for FM"
+* Discussion of when to indicate a FMV table is needed (See: [Elements & Vocabularies Table](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true))
 
 ## Approved MARC for expression elements - working time (30)
 * [Mapping expression elements table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?rtpof=true&gid=1282199378#gid=1282199378)
