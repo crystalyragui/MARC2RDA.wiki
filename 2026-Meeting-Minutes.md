@@ -11,6 +11,7 @@
 ## Updates (5)
 * Cypress needs to reschedule the upcoming transform meeting. If you want to attend, please fill out this [when2meet](https://www.when2meet.com/?37504028-FGOhi) as soon as possible
 * Crystal sent out triplestore and planning team polls this morning
+* Last week's (internal) meeting recording is [here](https://drive.google.com/drive/folders/1m-kauDD89MyuWs9Fp-ZO635rzRWSETv3?usp=drive_link)
 
 ## Approved MARC for expression elements - explanation (15)
 * Next step is "Approved MARC"
