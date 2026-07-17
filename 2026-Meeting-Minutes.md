@@ -9,6 +9,7 @@
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
+* Cypress needs to reschedule the upcoming transform meeting. If you want to attend, please fill out this [when2meet](https://www.when2meet.com/?37504028-FGOhi) as soon as possible
 
 ## Approved MARC for expression elements - explanation (15)
 
