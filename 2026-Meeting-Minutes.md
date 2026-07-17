@@ -17,6 +17,9 @@
 * Today, take it from "Ready for Approved MARC" through to "Awaiting Review" or "Ready for FM"
     * See [instructions here](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?tab=t.0#bookmark=id.pv84xer0biq5)
 * Discussion of when to indicate a FMV table is needed (See: [Elements & Vocabularies Table](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true))
+* Assess: What are the values that this element needs? 
+* Go to the MARC document page cell, and go to the MARC field. Look for your value
+* A way of double-checking the work that was done in the first place
 
 ## Approved MARC for expression elements - working time (30)
 * [Mapping expression elements table](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?rtpof=true&gid=1282199378#gid=1282199378)
