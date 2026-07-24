@@ -1,3 +1,79 @@
+# July 24, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+* [M2R-search](https://marc2rda.info/test/search.html) now shows element labels and vocabulary terms in any language for which TK has translations.
+* Crystal will be sending out a work poll to project members soon for an update on
+    * Approx. how many hours per week you can spend on the project
+    * Whether you prefer to be assigned work, rather than doing self-assigning?
+* Cypress re. coding for mapping from FMV tables is ready; still working on instructions for mappers. Then need FMV tables to be ready for coding
+
+## Punctuation (10 min.)
+* Issue:[ Subfield codes appearing in element values #651](https://github.com/crystalyragui/MARC2RDA/issues/651#issuecomment-5035155961): Retaining, replacing, or adding punctuation in aggregated statements (250, 260, 264, 200, 440, 490)
+* If ISBD punctuation is not present before a subfield code:
+     * but other punctuation is, then should we:
+         * retain it
+         * or replace it with ISBD punctuation (see the[ MARC Punctuation Guide for Field Strings](https://docs.google.com/document/d/1pDTxegsG5gBiicIRfEn9WRCcOxi9nPBk/edit#heading=h.6m9s356zvpze); see the instructions above?
+     * but if no punctuation is present, should we add:
+         * ISBD punctuation
+         * or our separating punctuation for qualifiers ' : '
+         * or another character (since these are not qualifiers), e.g., ' | '
+
+## Short term priorities for deduping entity descriptions (30)
+Because we use our Access points as the basis for our IRIs for entity MDS (metadata description sets),  our focus has been and will continue to be on the following:
+
+    * Fix end of subfield value punctuation
+    * SES for APs:[ String encoding schemes_SES](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit#heading=h.vsmjyzvzu3l1) needs enhancements
+        * Needs list of current APs for WEM and Agents, and their qualifiers
+        * Needs additional qualifiers to be identified
+            * see column in[ Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736&range=K:K)
+        * Needs values for those qualifiers to be made available from:
+            * WEM Element tables ([Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378) &[ Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629)); need:
+                * "M2R mapping column filled in for:
+                    * Work table: attributes and other tabs
+                    * Expression table: other tabs
+                * "Approved MARC" column filled in
+                * All Field/subfields reviewed and ready for:
+                    * Adding to FMV tables
+                    * M2R mapping spreadsheets
+                        * Adding if not done
+                        * Revising if review shows it is nec
+            * [FMV Tables](https://drive.google.com/drive/folders/1cgaYKmaQwKiuDG2WFZtDpv8CCTnNy5zE) (Vocab tables) need
+                * Proof reading for minor glitches, questions indicated, needs completion, etc.
+                * Reviewing for:
+                    * RDA specific fields
+                    * Other fields
+            * FMNV Tables (Non-Vocab tables)
+                * Can any AP qualifiers be
+                    * Structured descriptions, e.g., terms that are not from a vocabulary; dates
+                    * Unstructured descriptions
+## Approve and review something simple ()
+* Steps
+        * Approve
+            * Steps: Phase II mapping workflow
+                * III.B.[ Source: M2R Mapping (Mapping team)](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?tab=t.0#bookmark=id.n44wt275dlzf)
+                * II.B.[ Project statuses for mapping issues](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?tab=t.0#bookmark=id.o3fozw7f5lfk)
+        * Review
+            * Phase II mapping workflow:[ Review (Group)](https://docs.google.com/document/d/1cPTEp4KUo9F_1xRFknNLnmEkfWxhOYxpXLsewb4PalU/edit?tab=t.0#bookmark=id.76mhmvw07dia)
+
+    * [Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378):
+        * [Award](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
+        * [Form of musical notation](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
+
+    * [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629):
+        * [academic degree](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629&range=2:2)
+## Wrap-up (5)
+### Backburner
+### Action items
+
+
 # July 17, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
