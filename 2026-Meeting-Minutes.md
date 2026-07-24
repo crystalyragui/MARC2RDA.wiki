@@ -27,7 +27,7 @@
          * or another character (since these are not qualifiers), e.g., ' | '
 
 ## Short term priorities for deduping entity descriptions (30)
-Because we use our Access points as the basis for our IRIs for entity MDS (metadata description sets),  our focus has been and will continue to be on the following:
+* Because we use our Access points as the basis for our IRIs for entity MDS (metadata description sets),  our focus has been and will continue to be on the following:
 
     * Fix end of subfield value punctuation
     * SES for APs:[ String encoding schemes_SES](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit#heading=h.vsmjyzvzu3l1) needs enhancements
