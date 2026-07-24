@@ -13,6 +13,7 @@
 * Crystal will be sending out a work poll to project members soon for an update on
     * Approx. how many hours per week you can spend on the project
     * Whether you prefer to be assigned work, rather than doing self-assigning?
+* Crystal has said that she will hold one-on-one mapping sessions with any interested mapping team member to get going on the "Approved MARC" step; throughout late July and August
 * Cypress re. coding for mapping from FMV tables is ready; still working on instructions for mappers. Then need FMV tables to be ready for coding
 
 ## Punctuation (10 min.)
