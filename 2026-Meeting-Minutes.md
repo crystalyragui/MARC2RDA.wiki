@@ -54,7 +54,7 @@ Because we use our Access points as the basis for our IRIs for entity MDS (metad
                 * Can any AP qualifiers be
                     * Structured descriptions, e.g., terms that are not from a vocabulary; dates
                     * Unstructured descriptions
-## Approve and review something simple ()
+## Approve and review something simple (30)
 * Steps
         * Approve
             * Steps: Phase II mapping workflow
