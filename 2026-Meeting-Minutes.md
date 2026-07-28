@@ -72,8 +72,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
         *  We were uncertain of status assignment if no FMV or FMNV is involved and mapping has already been reviewed and coded in Phase I and no changes are indicated.  Is it "done" or is there another layer of review (maybe for the code, which was reviewed in Phase I)?
         *  We are also uncertain if FMV/FMNV is indicated but mapping table also needs updating - how/when do we assign statuses after review so nothing falls through cracks?
 
-    *The following items were not reviewed due to time - maybe next meeting?
-
+    * The following items were not reviewed due to time - maybe next meeting?  Meanwhile Deborah is working on a detailed step-by-step scenario for the Review stage
         * [Form of musical notation](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
 
     * [Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629):
