@@ -38,7 +38,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
         * Needs additional qualifiers to be identified
             * see column in[ Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736&range=K:K)
             * Note - resolve what properties are entity boundaries -- aspect ratio?  (post-comment, see RDA Expression which explicitly says it is == la)
-        * Needs values for those qualifiers to be made available from:
+        * Needs values for those qualifiers to be made available - and "mined" if not specifically fielded, if feasible - from:
             * WEM Element tables ([Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378) &[ Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629)); need:
                 * "M2R mapping column filled in for:
                     * Work table: attributes and other tabs
@@ -69,7 +69,10 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
 
     * [Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378):
         * [Award](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
+        *  We were uncertain of status assignment if no FMV or FMNV is involved and mapping has already been reviewed and coded in Phase I and no changes are indicated.  Is it "done" or is there another layer of review (maybe for the code, which was reviewed in Phase I)?
+        *  We are also uncertain if FMV/FMNV is indicated but mapping table also needs updating - how/when do we assign statuses after review so nothing falls through cracks?
 
+There was not time to review these items - maybe next time?
 
         * [Form of musical notation](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
 
