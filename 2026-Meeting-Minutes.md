@@ -37,6 +37,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
         * Needs list of current APs for WEM and Agents, and their qualifiers
         * Needs additional qualifiers to be identified
             * see column in[ Elements & Vocabularies](https://docs.google.com/spreadsheets/d/1YKOFuwdt6ie9NZ9O7VZYF0JyZL5Z-QJo/edit?gid=625041736#gid=625041736&range=K:K)
+            * Note - resolve what properties are entity boundaries -- aspect ratio?  (post-comment, see RDA Expression which explicitly says it is == la)
         * Needs values for those qualifiers to be made available from:
             * WEM Element tables ([Mapping expression elements](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378) &[ Mapping work elements](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629)); need:
                 * "M2R mapping column filled in for:
