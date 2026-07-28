@@ -72,7 +72,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
         *  We were uncertain of status assignment if no FMV or FMNV is involved and mapping has already been reviewed and coded in Phase I and no changes are indicated.  Is it "done" or is there another layer of review (maybe for the code, which was reviewed in Phase I)?
         *  We are also uncertain if FMV/FMNV is indicated but mapping table also needs updating - how/when do we assign statuses after review so nothing falls through cracks?
 
-There was not time to review these items - maybe next time?
+    *The following items were not reviewed due to time - maybe next meeting?
 
         * [Form of musical notation](https://docs.google.com/spreadsheets/d/1KACL_nBqdzq60k-kJIDi5DzYhHHAo6Mw/edit?pli=1&gid=1282199378#gid=1282199378&range=10:10)
 
@@ -83,7 +83,8 @@ There was not time to review these items - maybe next time?
 ### Action items
 * Crystal will send out a poll on time commitment
 * Cypress will send out a poll on punctuation
-* Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table. 
+* Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table.
+* Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation.   
 
 
 # July 17, 2026
