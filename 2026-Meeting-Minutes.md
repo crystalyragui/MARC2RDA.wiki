@@ -84,6 +84,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
 * Cypress will send out a poll on punctuation
 * Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table.
 * Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation.   
+* When the MARC files to use with MARC report are available, Deborah will put "clickable" links in the meeting notes when she did the tutorial (July 10) or share them in some other way if she prefers.  
 
 
 # July 17, 2026
