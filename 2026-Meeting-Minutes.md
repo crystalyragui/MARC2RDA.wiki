@@ -1,10 +1,10 @@
-# July 24, 2026
+11# July 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present:**<br>Cypress, Deborah, Laura, Ebe, Sita, Kyla, Jian
+**Absent:**<br>Crystal, Jorge
+**Time:**<br>Ebe
+**Notes:**<br>Laura
 
 ## Roles for meeting/agenda review (5)
 
@@ -15,6 +15,7 @@
     * Whether you prefer to be assigned work, rather than doing self-assigning?
 * Crystal has said that she will hold one-on-one mapping sessions with any interested mapping team member to get going on the "Approved MARC" step; throughout late July and August
 * Cypress re. coding for mapping from FMV tables is ready; still working on instructions for mappers. Then need FMV tables to be ready for coding
+* Laura installed MARC Report and had trouble reaching the links in the documentation for files to find examples from.  Deb0rah said the files were temporarily offline but should be available now. She'll put clickable links in the meeting notes for the MARC Report session.  
 
 ## Punctuation (10 min.)
 * Issue:[ Subfield codes appearing in element values #651](https://github.com/crystalyragui/MARC2RDA/issues/651#issuecomment-5035155961): Retaining, replacing, or adding punctuation in aggregated statements (250, 260, 264, 200, 440, 490)
