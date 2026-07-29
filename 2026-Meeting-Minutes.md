@@ -140,10 +140,10 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
 *Full walkthrough is in the zoom video recording and the [slide deck](https://docs.google.com/presentation/d/1KE53repvlVuXJljprUyjiO24HzYaBZIZ/edit?usp=sharing&ouid=106714091339250708921&rtpof=true&sd=true); notes below capture only the decisions and takeaways.*
 - **Purpose:** use MARC Report to build text reports of examples for MARC fields/subfields that may carry RDA element values, to populate the "Example files" column in the WEM element mapping tables. Examples let the team judge whether a field/subfield actually works for a mapping and whether conditions are needed.
 - **Recommended file:** run against the large complete file. Small files do not give a good sample; the full run takes ~10 minutes. Links to the two files are on slide 4 of slide deck and here:<br>
--- m2r-phase1-complete.mrc (compilation of UW, NLNZ, and LC records)<br>
+* m2r-phase1-complete.mrc (compilation of UW, NLNZ, and LC records)<br>
 Download from: <br>[https://marcofquality.com/pages/m2r-phase1-complete.zip](https://marcofquality.com/pages/m2r-phase1-complete.zip)<br>
--- m2r979.mrc (SEM, AAMnotAW records; what actually loaded to the triplestore)<br>
-Download from: [https://marcofquality.com/pages/m2r.979.mrc.zip](https://marcofquality.com/pages/m2r.979.mrc.zip_<br>
+* m2r979.mrc (SEM, AAMnotAW records; what actually loaded to the triplestore)<br>
+Download from: [https://marcofquality.com/pages/m2r.979.mrc.zip](https://marcofquality.com/pages/m2r.979.mrc.zip_)<br>
 - **Software notes:** MARC Report is now free to download and includes a portable installer that runs from a thumb drive (useful where libraries restrict downloads). MARC Edit is an acceptable alternative if it produces similar example output.
 - **Output handling:** once a review is done, the report is uploaded to the web examples folder on Google Drive and the link pasted into the relevant WEM element table.
 - **Field 518 (Laura's question):** parked as a complete review to revisit with simpler sample records. Open question on how to handle data about the *finding* of a physical object, and whether terms like "captured" / "executed" introduce ambiguity, before writing transform conditions.
