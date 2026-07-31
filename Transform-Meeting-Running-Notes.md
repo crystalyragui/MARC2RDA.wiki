@@ -1,7 +1,7 @@
 # 2026-07-31
-**Present:**<br>
+**Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes:** Doreen<br>
 
 ## Updates/Check-in
 * Cypress has been working on various transform issues and FMV coding
@@ -10,11 +10,25 @@
 
 ## Mapping and Transform Workflow
 * [Project board](https://github.com/users/crystalyragui/projects/2/views/1)
-
+    * Crystal walked through the mapping-to-transform workflow on the project board. Each element gets a mapping issue, and each status corresponds to a column on the board.
+    * Mapping flow: to do, in progress, ready for approved MARC first pass, then awaiting review (a second mapper reviews). Open questions go to a parking lot.
+    * When an element has a vocabulary, an FM&V table is created, linked, and completed.
+    * "Ready for mapping spreadsheet updates" means the FN tables and spreadsheet columns are done, and a mapper goes back into the original field-by-field spreadsheet to confirm it agrees.
+    * The element then moves to "ready for transform evaluation." Crystal creates transformation issues per MARC field since the code is organized by MARC field. Rejected fields get no transformation issue.
+    * Coders self-assign from the "ready for transform" column. Each issue will link to the table, the MARC field mapping spreadsheet, and any FN tables needed.
+    * Only a coder should move an issue from "ready for transform" to done.
+    * For fields already coded in phase one that are being revisited (including fields no longer being mapped), Crystal will add the "code recheck" label alongside the transform label. This applies to any mapping change between phases 1 and 2.
+    * Crystal is setting up 1:1s with mappers and is happy to walk coders through the mapping work anytime.
 ## Bugs
 * Review of process to assign yourself
-
+    * Find bug issues under Issues, filtered by the "bug" label. Ready ones carry the "ready for coder self assignment" label.
+    * To take a bug: remove "ready for coder self assignment" and add "bug fix in progress."
+    * Once fixed and tested on your end, remove that label and add "triple store reset pending" rather than closing the issue. The triple store team resets and verifies the fix against the data before it is closed.
+    * Cypress is auto-assigned to all bugs for notification purposes only; ignore that assignment.
+    * Questions can go to whoever opened the issue.
 * [Access points should only use first occurence of non-repeatable subfields in a field](https://github.com/crystalyragui/MARC2RDA/issues/897)
+   * Non-repeatable subfields were being repeated in MARC access points. Cypress fixed the agent access point to grab only the first occurrence of non-repeatable subfields, which can serve as the model. The same fix is needed for the remaining access points for agents and works. Must be done in the main branch; instructions are in the issue.
+   * Doreen self-assigned herself to this issue.
 * [535 issues with repeating subfields](https://github.com/crystalyragui/MARC2RDA/issues/896)
 * [Category property normalization issues](https://github.com/crystalyragui/MARC2RDA/issues/766)
 
@@ -22,6 +36,9 @@
 * https://github.com/crystalyragui/MARC2RDA/issues/765
 * https://github.com/crystalyragui/MARC2RDA/issues/651
 * [poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
+    * Not ready to work on yet, but Cypress is looking for someone interested to take punctuation on.
+    * The poll will go out in the main meeting to decide how punctuation should be handled. Coding begins once that is decided, and the issues will then be marked "ready for coder self assignment."
+    * Deborah clarified this concerns the aggregate (aggregation) statements, not the access points. Cypress will add that clarification and an example to the poll before the next meeting.
 
 # 2026-06-03
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
