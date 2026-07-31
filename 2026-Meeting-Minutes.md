@@ -44,6 +44,7 @@
 * Discussed point of identifiers while looking at manifestation in M2R-Search
 * Make sure review things get into GitHub - put where you think it makes sense, we can always move issues and discussions around
 * No inverses makes things complicated in triplestore
+* Discussed UWLSWD vocabs
 
 ## Wrap-up (5)
 ### Action items
