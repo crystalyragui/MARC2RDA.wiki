@@ -1,10 +1,10 @@
 # July 31, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Cypress, Deborah, Ellie, Jian, Jorge, Ebe, Doreen, Laura**<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Jian**<br>
+**Notes: Cypress**<br>
 
 ## Roles for meeting/agenda review (5)
 
@@ -13,24 +13,44 @@
 ## Updates (5)
 * [Punctuation poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
 * Crystal setting up 1:1's with mappers, email if you'd like one!
+* 3 more meetings with Deborah before her vacation! Will start doing more working meetings
+* Cypress is on vacation the next two Fridays!
 
 ## Action items (ongoing) (5)
-* Punctuation
-* Crystal will send out a poll on time commitment
-* Cypress will send out a poll on punctuation
-* Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table.
-* Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation.   
-* When the MARC files to use with MARC report are available, Deborah will put "clickable" links in the meeting notes when she did the tutorial (July 10) or share them in some other way if she prefers.  
+* Punctuation ✔
+* Crystal will send out a poll on time commitment - in progress
+* Cypress will send out a poll on punctuation ✔
+* Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table - will be happening in the next couple of months
+* Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation
+    * dual purpose - mapping issues go from 'ready for transform evaluation' to 'done'
+    * Transform issues go from 'transformation in progress' to 'done'
+    * See [project board](https://github.com/users/crystalyragui/projects/2)
+    * so if there is no FM, does it go straight to ready for mapping spreadsheet update?
+        * yes
+    * and if no changes need to be made to the spreadsheet or transform, does it go straight to 'ready for transform issue evaluation'?
+        * yes
+* When the MARC files to use with MARC report are available, Deborah will put "clickable" links in the meeting notes when she did the tutorial (July 10) or share them in some other way if she prefers ✔
 
 ## Phase II Workflow & Priorities (20)
 * Step by step instructions are finalized enough for us to get going
 * Crystal will move them to our Instructions area today
+* Crystal will make a tab in the wiki for current priorities
+* Crystal will meet with Ying-Hsiang about de-duplication work
+    * She will loop Deborah and Cypress in on this
+* See [Phase II Master plan](https://docs.google.com/document/d/1VgylIHF8Sio3EqGzDIQJqHMVloDXO3UCgitIbuOpcks/edit?usp=sharing)
 
-## M2R-Search & RIMM6 for Review (45)
+## M2R-Search & RIMMF6 for Review (45)
 * See [steps](https://docs.google.com/document/d/1KOydVkDlGvNhxs1A8SzFxsOBbOz0M6GB/edit)
+* Discussed point of identifiers while looking at manifestation in M2R-Search
+* Make sure review things get into GitHub - put where you think it makes sense, we can always move issues and discussions around
+* No inverses makes things complicated in triplestore
 
 ## Wrap-up (5)
 ### Action items
+* Crystal will move phase II workflow to our Instructions area today
+* Crystal will make a tab in the wiki for current priorities
+
+
 ### Backburner
 
 # July 24, 2026
