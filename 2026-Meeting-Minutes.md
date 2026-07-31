@@ -1,4 +1,17 @@
-11# July 24, 2026
+# July 31, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+* [Punctuation poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
+
+# July 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:Cypress, Deborah, Laura, Ebe, Sita, Kyla, Jian**<br>
