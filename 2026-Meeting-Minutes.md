@@ -8,8 +8,30 @@
 
 ## Roles for meeting/agenda review (5)
 
+## Introductions (5)
+
 ## Updates (5)
 * [Punctuation poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
+* Crystal setting up 1:1's with mappers, email if you'd like one!
+
+## Action items (ongoing)
+* Punctuation
+* Crystal will send out a poll on time commitment
+* Cypress will send out a poll on punctuation
+* Deborah and (? Crystal?) will fill in the Qualifier column in Elements and Vocabularies table.
+* Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation.   
+* When the MARC files to use with MARC report are available, Deborah will put "clickable" links in the meeting notes when she did the tutorial (July 10) or share them in some other way if she prefers.  
+
+## Phase II Workflow & Priorities
+* Step by step instructions are finalized enough for us to get going
+* Crystal will move them to our Instructions area today
+
+## M2R-Search & RIMM6 for Review
+* See [steps](https://docs.google.com/document/d/1KOydVkDlGvNhxs1A8SzFxsOBbOz0M6GB/edit)
+
+## Wrap-up
+### Action items
+### Backburner
 
 # July 24, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
