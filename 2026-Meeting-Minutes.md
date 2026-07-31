@@ -178,7 +178,7 @@ A poll will be sent.  It will refer those who don't understand to the meeting re
     * m2r-phase1-complete.mrc (compilation of UW, NLNZ, and LC records)<br>
 Download from: <br>[https://marcofquality.com/pages/m2r-phase1-complete.zip](https://marcofquality.com/pages/m2r-phase1-complete.zip)<br>
     * m2r979.mrc (SEM, AAMnotAW records; what actually loaded to the triplestore)<br>
-Download from: [https://marcofquality.com/pages/m2r.979.mrc.zip](https://marcofquality.com/pages/m2r.979.mrc.zip_)<br>
+Download from: [https://marcofquality.com/pages/m2r.979.mrc.zip][(https://marcofquality.com/pages/m2r.979.mrc.zip](https://marcofquality.com/pages/m2r.979.mrc.zip))<br>
 - **Software notes:** MARC Report is now free to download and includes a portable installer that runs from a thumb drive (useful where libraries restrict downloads). MARC Edit is an acceptable alternative if it produces similar example output.
 - **Output handling:** once a review is done, the report is uploaded to the web examples folder on Google Drive and the link pasted into the relevant WEM element table.
 - **Field 518 (Laura's question):** parked as a complete review to revisit with simpler sample records. Open question on how to handle data about the *finding* of a physical object, and whether terms like "captured" / "executed" introduce ambiguity, before writing transform conditions.
