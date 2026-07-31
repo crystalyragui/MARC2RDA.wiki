@@ -14,7 +14,7 @@
 * [Punctuation poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
 * Crystal setting up 1:1's with mappers, email if you'd like one!
 
-## Action items (ongoing)
+## Action items (ongoing) (5)
 * Punctuation
 * Crystal will send out a poll on time commitment
 * Cypress will send out a poll on punctuation
@@ -22,14 +22,14 @@
 * Discuss with Crystal the meaning of status label "Done" in the issue and clarify workflow for various scenarios after Review in the documentation.   
 * When the MARC files to use with MARC report are available, Deborah will put "clickable" links in the meeting notes when she did the tutorial (July 10) or share them in some other way if she prefers.  
 
-## Phase II Workflow & Priorities
+## Phase II Workflow & Priorities (20)
 * Step by step instructions are finalized enough for us to get going
 * Crystal will move them to our Instructions area today
 
-## M2R-Search & RIMM6 for Review
+## M2R-Search & RIMM6 for Review (45)
 * See [steps](https://docs.google.com/document/d/1KOydVkDlGvNhxs1A8SzFxsOBbOz0M6GB/edit)
 
-## Wrap-up
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
