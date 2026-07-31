@@ -1,14 +1,14 @@
-# 2026-07-01
+# 2026-07-31
 **Present:**<br>
 **Absent:**<br>
 **Notes:**<br>
 
 ## Updates/Check-in
-* Cypress has been working on various transform issues. Still keeping an eye on FMV code and translation. 
+* Cypress has been working on various transform issues and FMV coding
+* I encourage coders to try and attend one or two main meetings - it is important to understand what the mappers are doing so that we can implement it in the code
+* [M2R-Search](https://marc2rda.info/search.html)
 
 ## Mapping and Transform Workflow
-
-## 34X - see [issue](https://github.com/crystalyragui/MARC2RDA/issues/807)
 
 ## Bugs
 * Review of process to assign yourself
@@ -20,6 +20,7 @@
 ## Punctuation issues - issue #765 and #651
 * https://github.com/crystalyragui/MARC2RDA/issues/765
 * https://github.com/crystalyragui/MARC2RDA/issues/651
+* [poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)
 
 # 2026-06-03
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
