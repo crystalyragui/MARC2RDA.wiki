@@ -1,10 +1,10 @@
 # August 7, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
-**Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Present: Deborah, Crystal, Ebe, Jian, Adam, Laura, Ellie**<br>
+**Absent: Cypress, Sita, Doreen, Zhuo, Ying-Hsiang**<br>
+**Time: Ebe**<br>
+**Notes: Deborah**<br>
 
 ## Roles for meeting/agenda review (5)
 
@@ -16,21 +16,54 @@
 * Crystal proposing Wikibase RDA/RDF cataloging workshop for SWIB
 * Crystal can attend IFLA in person next year. Probably want to do a presentation there. If you're going too let's collaborate
 * Next week is Deborah's last synchronous meeting until December
+* Crystal now has access to Oxygen (via her iSchool account) for use on the project. She can give licenses to students on the M2R project as well--email her for access!
+* Crystal has added [Current Project Priorities](https://github.com/crystalyragui/MARC2RDA/wiki/Current-Project-Priorities)
 
 ## Action items (ongoing) (5)
 
 ## Stored MARC Records (5)
 * Suggestion made to move stored MARC records from output as note on (metadata) manifestation to a separate online store. Set up as viewing only, not for downloading purposes
 * See: [[TRIPLESTORE]: Testing load scaling and filtering](https://github.com/crystalyragui/MARC2RDA/issues/901#issuecomment-5180730100)#901
+* Suggestion **approved** by group
 
 ## Remove “F” from MARC field tags in displays (5)
 
 * A suggestion has been made to strip "F" from MARC field tags in stored MARC records output by processing.
 * See: [[TRIPLESTORE]: Display of MARC record as metadata includes "F" before MARC field tags #902](https://github.com/crystalyragui/MARC2RDA/issues/902)
+* Suggestion **approved** by group
+* DF suggested that CP could "grey out" the coding that added the letter, in case it was needed again in the future
 
 ## Updating our [String encoding schemes_SES](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) (20)
 
 * We need a new version of our current SES for access points. This is essential for deduplication progress
+* Lower case terms for vocabularies used as qualifiers (aside from proper nouns)
+* OK to map 245$a$n$p + =$b + ;$b as Title proper?
+* What about initial articles in 245 $a
+  a. Map as title of manifestation with and without
+  b. Map as access point for manifestation
+    a. With?
+    b. Without?
+    c. Both?
+  d. What about ellipses at the start of a 245$a
+    a. Map as title of manifestation with and without
+    b. Map as access point for manifestation
+      a. With?
+      b. Without?
+      c. Both?
+* CY set up discussion: [String Encoding Scheme Discussion #903](https://github.com/crystalyragui/MARC2RDA/discussions/903)
+  * These and other questions in 'red' will be added here for asynchronous and/or meeting discussion
+  * The document will be discussed in later Group meetings and:
+  * Missing instructions for Items, Agents, Places, Timespans added
+* Individuals can study the paper and add questions here for asynchronous and/or meeting discussion
+* Kyla will develop a shortened version formatted as a table, with:
+  * Entities
+  * Base AP:
+    * RDA element
+    * MARC
+  * Qualifiers
+    * RDA element
+    * MARC
+    * Including new ones identified as useful for various content or carrier types, etc., as they are identified
 
 ## Mapping 100% MARC (15)
 
@@ -39,6 +72,11 @@
   * the transform of approx. 50% of records will look reasonably complete
   * the remaining 50% will look wonky, but will be improved as mapping and coding continues
 * This will get a "skeleton" of WEM up for records we want to process for Phase II
+
+### Notes
+* Warning notices about the test/alpha/wonky triplestore will be posted prominently and stated early and often in any presentations using the same
+* The Alpha version of M2R-PROJECT will be updated in synch with the Beta version
+* CY, CP, DF to meet and discuss before bringing a more fully formed proposal to the group
 
 ## Identifying the parallel expressions in a record for a parallel aggregate (rest)
 
@@ -51,8 +89,17 @@
   * 1XX + 24X + 1st 041 code
   * 1XX + 24X + 2nd 041 code
 
+### Notes:
+* Q: what about records with multiple 041$a AND multiple works?
+* A: A: Such records should be identified by the Aggregates patterns as CAM (collection aggregates) not PAM (parallel aggregates). If they do get through the net and if each 7XX does not have its own $l then each 7XX without $l will be given as a separate expression for each 041$a present. Contributing libraries should make every effort to ensure that each 7XX has its own $l added in legacy records and new records going forward.
+* See examples at: [PAM Questions--a work in progress](https://docs.google.com/document/d/1H3VqOpzZaw9et6_iUf0qtV-TLvMpAmhp/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true)
+
 ## Wrap-up (5)
 ### Action items
+* Crystal will finish adding mapping work elements issues to GitHub today (this is done)
+* All will fill out punctuation and hours/work assignment polls
+* Continue mapping work elements
+* Schedule 1:1 mapping sessions
 
 # July 31, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
