@@ -97,7 +97,7 @@
 ## Wrap-up (5)
 ### Action items
 * Crystal will finish adding mapping work elements issues to GitHub today (this is done)
-* All will fill out punctuation and hours/work assignment polls
+* All will fill out [Punctuation poll](https://docs.google.com/forms/d/e/1FAIpQLSdZgAe1viXf7V5id5zDqVsSlhP_l090-x_mlr2p-h9DgQ9TzA/viewform?usp=header)and Hours/work assignment poll
 * Continue mapping work elements
 * Schedule 1:1 mapping sessions
 
