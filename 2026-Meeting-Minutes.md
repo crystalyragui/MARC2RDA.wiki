@@ -1,3 +1,59 @@
+# August 7, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+* Working with iSchool to see about options for storage of project triplestore data. Email Crystal if you're interested in what's happening, she's working with Rick and Gordon currently.
+* Crystal has a training September 11, meeting canceled
+* Email Crystal for a 1:1 mapping session if you haven't already and you want one!
+* Fill out the punctuation survey and time/work assignment survey
+* Crystal proposing Wikibase RDA/RDF cataloging workshop for SWIB
+* Crystal can attend IFLA in person next year. Probably want to do a presentation there. If you're going too let's collaborate
+* Next week is Deborah's last synchronous meeting until December
+
+## Action items (ongoing) (5)
+
+## Stored MARC Records (5)
+* Suggestion made to move stored MARC records from output as note on (metadata) manifestation to a separate online store. Set up as viewing only, not for downloading purposes
+* See: [[TRIPLESTORE]: Testing load scaling and filtering](https://github.com/crystalyragui/MARC2RDA/issues/901#issuecomment-5180730100)#901
+
+## Remove “F” from MARC field tags in displays (5)
+
+* A suggestion has been made to strip "F" from MARC field tags in stored MARC records output by processing.
+* See: [[TRIPLESTORE]: Display of MARC record as metadata includes "F" before MARC field tags #902](https://github.com/crystalyragui/MARC2RDA/issues/902)
+
+## Updating our [String encoding schemes_SES](https://docs.google.com/document/d/19EcRA7YTDa6_-nrmpYc-VbfP1Z4nx8GQ/edit?usp=sharing&ouid=100554980581177083034&rtpof=true&sd=true) (20)
+
+* We need a new version of our current SES for access points. This is essential for deduplication progress
+
+## Mapping 100% MARC (15)
+
+* A suggestion has been made that we should try to push a sample file of every MARC record through the transformation code and load the results to a separate Experimental triplestore for public viewing alongside the current public triplestore “M2R-PROJECT”
+* Estimates are that under current processing:
+  * the transform of approx. 50% of records will look reasonably complete
+  * the remaining 50% will look wonky, but will be improved as mapping and coding continues
+* This will get a "skeleton" of WEM up for records we want to process for Phase II
+
+## Identifying the parallel expressions in a record for a parallel aggregate (rest)
+
+* How can we reliably identify the parallel expressions in a record that we have identified as describing a parallel aggregate:
+
+* When 7XX I2=2 fields are present:
+  * all with language subfields
+  * one without a language subfield, one or more with them
+  * When no 7XX I2=2 fields are present, but 041 language codes are:
+  * 1XX + 24X + 1st 041 code
+  * 1XX + 24X + 2nd 041 code
+
+## Wrap-up (5)
+### Action items
+
 # July 31, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
