@@ -6,11 +6,11 @@
 **Time:**<br>
 **Notes:**<br>
 
-## Roles for meeting/agenda review (5)
+## Roles for meeting/agenda review (10)
 
 ## Updates (5)
 
-## [Mapping Manifestation Elements Table](https://docs.google.com/spreadsheets/d/1fmrU9jiIRFrxlK-Ox77ZgZ_r649xT60Z/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+## [Mapping Manifestation Elements Table](https://docs.google.com/spreadsheets/d/1fmrU9jiIRFrxlK-Ox77ZgZ_r649xT60Z/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (45)
 * Ready: RDA Element Label, RDA curie column
 * Needs checking: Datatype, Source: Searched MARC
   * Source: Searched MARC: is the MARC field/subfield/position a reliable source of data for this element? Check RDA definition for the element against the MARC field instructions and examples. If in doubt about suitability check the Example file provided. If still in doubt, bring to the group in a later meeting
@@ -20,11 +20,13 @@
 * Source: M2R Coding: leave for now
 * RDA Vocab: volunteer needed to copy link from elements & vocabularies table to its appropriate element
 
-## Reviewing Expression and work tables
+## Reviewing Expression and work tables (5)
 * Approved MARC-first pass
 * If this workflow is not clear, please email Crystal to set up a 1:1! 
 
-## Wrap-up
+## How data provenance works (15)
+
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
