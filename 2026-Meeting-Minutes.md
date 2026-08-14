@@ -1,3 +1,33 @@
+# August 14, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+
+## [Mapping Manifestation Elements Table](https://docs.google.com/spreadsheets/d/1fmrU9jiIRFrxlK-Ox77ZgZ_r649xT60Z/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Ready: RDA Element Label, RDA curie column
+* Needs checking: Datatype, Source: Searched MARC
+  * Source: Searched MARC: is the MARC field/subfield/position a reliable source of data for this element? Check RDA definition for the element against the MARC field instructions and examples. If in doubt about suitability check the Example file provided. If still in doubt, bring to the group in a later meeting
+* Source: TK optional to add
+* Volunteer needed: NLNZ R2M, Source: PCC
+* Source: M2R Mapping: follow current instructions
+* Source: M2R Coding: leave for now
+* RDA Vocab: volunteer needed to copy link from elements & vocabularies table to its appropriate element
+
+## Reviewing Expression and work tables
+* Approved MARC-first pass
+* If this workflow is not clear, please email Crystal to set up a 1:1! 
+
+## Wrap-up
+### Action items
+### Backburner
+
 # August 7, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
