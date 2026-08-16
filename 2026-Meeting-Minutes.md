@@ -35,13 +35,13 @@
 * Approved MARC-first pass
 * If this workflow is not clear, please email Crystal to set up a 1:1! 
 * **Two-step workflow:** proof mark = first pass judging if a MARC field is a reliable source; review = a *different* person confirms before it advances
-* **Red rows** (element maps to structured description, not an IRI) are expected and handled by the FMB table; no action needed
+* **Red rows** (element maps to structured description, not an IRI) are expected and handled by the FMV table; no action needed
 * **Reminder: No comments in Drive tables;** all comments go in GitHub issues
 
 ## How data provenance works (15)
 * Demo deferred (meeting ran long); scheduled as a future-meeting topic
 
-## Workflow: Approved Mark → Ready for FM → Mapping Spreadsheet Update
+## Workflow: Approved Mark → Ready for FMV → Mapping Spreadsheet Update
 * Review must be done by someone other than the first-pass author
 * **Crystal owns mapping-spreadsheet updates** (others trained later only if they did the mapping work)
 * **Conditions:** new condition = new row; if too complex, record in the GitHub issue and reference from approved mark
