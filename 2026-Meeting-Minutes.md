@@ -1,15 +1,21 @@
 # August 14, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Laura, Deborah, Ebe, Jian, Kyla, sita, Doreen<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review (10)
 
 ## Updates (5)
-
+* **Recording source** on hold pending further discussion (tied to data provenance; cannot proceed until that is resolved)
+  * New status created: "On hold pending further discussion" (aka "Discussion needed") so parked items don't look stalled as "In progress"
+* **Deborah in NZ:** participates asynchronously and joins only non-main-group meetings
+* **WikiBase workshop for SWIB:** Crystal will run official RDA cataloging session; plans a short project showcase demonstrating an RDA application profile in RDA/RDF
+* **[BSR official RDA metadata application profile](https://docs.google.com/spreadsheets/d/1CvP8oRkJI0Yr8n3EbUAjSznQa6evl7bHYdEoFsDgJ5E/edit?gid=0#gid=0):** PCC draft/beta open for feedback
+  * Crystal submitted extensive feedback; form only takes one small item at a time (requires BSR element name per submission)
+* **[NLNZ document](https://access.rdatoolkit.org/Document/Document?documentId=d7809696-408f-4f53-b361-1222d8062037)** raised as another official-RDA resource; Ebe noted this is public, no need to log in. 
 ## [Mapping Manifestation Elements Table](https://docs.google.com/spreadsheets/d/1fmrU9jiIRFrxlK-Ox77ZgZ_r649xT60Z/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) (45)
 * Ready: RDA Element Label, RDA curie column
 * Needs checking: Datatype, Source: Searched MARC
@@ -19,15 +25,31 @@
 * Source: M2R Mapping: follow current instructions
 * Source: M2R Coding: leave for now
 * RDA Vocab: volunteer needed to copy link from elements & vocabularies table to its appropriate element
+* **Searched MARC is the priority column.** Check RDA definition against MARC field instructions/examples to judge if the field/subfield/position is reliable; use Example files when unsure
+* **How to fill Searched MARC:** AI only matches exact terms and misses much (MARC vs RDA wording). Resolved: tackle collaboratively (manual + search + AI), cataloging expertise required
+* **Source: TK worthwhile?** Overlaps M2R mapping. Resolved: optional; if done, do the whole column at once, not per-element
+* **Deleted rows** reconsidered case-by-case, not automatically; 500 note field undependable unless from a controlled vocabulary
+* **Clarification: verify datatype/object per row** (at least one was wrong); Searched MARC column is still raw
 
 ## Reviewing Expression and work tables (5)
 * Approved MARC-first pass
 * If this workflow is not clear, please email Crystal to set up a 1:1! 
+* **Two-step workflow:** proof mark = first pass judging if a MARC field is a reliable source; review = a *different* person confirms before it advances
+* **Red rows** (element maps to structured description, not an IRI) are expected and handled by the FMB table; no action needed
+* **Reminder: No comments in Drive tables;** all comments go in GitHub issues
 
 ## How data provenance works (15)
+* Demo deferred (meeting ran long); scheduled as a future-meeting topic
+
+## Workflow: Approved Mark → Ready for FM → Mapping Spreadsheet Update
+* Review must be done by someone other than the first-pass author
+* **Crystal owns mapping-spreadsheet updates** (others trained later only if they did the mapping work)
+* **Conditions:** new condition = new row; if too complex, record in the GitHub issue and reference from approved mark
 
 ## Wrap-up (5)
+* **Possible topic for next meeting** Co-working / working session; Crystal suggested next week could be co-working time to go through some of the flagged (red) questions in the work and expression tables together, rather than a formal agenda.
 ### Action items
+* **Crystal**:create GitHub issues for all manifestation elements; update spreadsheets after FM reviews
 ### Backburner
 
 # August 7, 2026
