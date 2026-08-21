@@ -1,3 +1,31 @@
+# August 21, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Deborah, Cypress, Ellie**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+* Scheduling poll for main meeting coming soon: of course, Crystal's new job has a required meeting at exactly the same time
+* Crystal is scheduling 1:1 mapping sessions with Ellie and Sita. If anyone else would like one, email Crystal
+
+## Questions from Deborah (15)
+* Visiting with NLNZ folks next week. They hope to have M2R spreadsheets ready to share with her by then
+* OK for her to share a copy of our WEM mapping spreadsheets with them? Just static copies
+* Do these need a similar CC-BY-SA license, or something different?
+* Attribution: "The MARC2RDA Project"?
+* Are we still happy with the licence we chose during Phase I?
+
+## Co-working session (rest)
+* See [Current Project Priorities](https://github.com/crystalyragui/MARC2RDA/wiki/Current-Project-Priorities)
+
+## Wrap-up (10)
+### Action Items
+### Backburner 
+
 # August 14, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
