@@ -100,6 +100,8 @@ _Gordon Dunsire is an independent consultant who lives in Edinburgh, Scotland. H
 **Leonardo Emiliano Flores Bocanegra, Translation Contributor**<br>
 _I am a 21-year-old undergraduate student pursuing a Bachelor's Degree in Library and Information Science at the Faculty of Philosophy and Letters of the National Autonomous University of Mexico (UNAM). Currently, I am completing my social service at the Central Library of UNAM in the Continuing Education Department. In this role, I support several faculty members in the development and coordination of academic activities, contributing to educational and institutional projects.  Also, I support Dr. Jorge Briseño in pedagogical activities and academic initiatives. I possess an intermediate level of English comprehension, which enables me to consult academic literature and access professional resources in English. My academic interests are centered on research, particularly topics related to the relationship between libraries and their social environment, the role of information services in community development, and the impact of libraries on education and society. I am committed to continuous learning, academic collaboration, and the advancement of library and information services that contribute to social development and knowledge dissemination._
 <br><br>
+**-Cerberus Forbes, Transformation Contributor**<br>
+<br><br>
 **-Deborah Fritz [tmqdeborah](https://github.com/tmqdeborah), Mapping and Transformation and Triplestore Contributor**<br>
 _Deborah Fritz is a semi-retired cataloging trainer who lives in Florida. She was formerly the president of TMQ Inc., a small company that provided training and software for catalogers. She is the co-author of "MARC21 for everyone", author of "Cataloging with AACR2 & MARC21", and co-developer of MARC Report, MARC Review, and MARC Global (quality control and global editing tools for MARC records), and RIMMF (a tool for creating and editing data compliant with RDA) all of which are now available free of charge. She was the former Chair of the RSC Aggregates Working Group and is currently a member of the RSC Technical Working Group._
 <br><br>
@@ -132,6 +134,8 @@ _Zhuo Pan is currently a Resource Description Resident Librarian at Duke Univers
 <br><br>
 **-Cypress Payne [cspayne](https://github.com/cspayne), Conversion Project Manager**<br>
 _Cypress Payne (she/her/hers) is the Metadata and Cataloging Librarian at West Virginia University. She earned her Master of Library and Information Science at the University of Washington-Seattle and holds a bachelor's degree in computer science. She leads the transformation in the MARC21 to RDA project._
+<br><br>
+**-Ellie Petersen, Mapping Contributor**<br>
 <br><br>
 **-Evelyn Aislinn Rodriguez Valencia, Translation Contributor**<br>
 _My name is Evelyn Aislinn Rodriguez Valencia. I'm 22 years old and a student at the National Autonomous University of Mexico. I am currently pursuing a Bachelor's degree in Library and Information Studies, and I am about to begin my fifth semester. I love my major and everything it involves. I am passionate about organization and discipline, two qualities and virtues that define me. I work as a teaching assistant for Professor Jorge Gómez Briseño, an opportunity that greatly enriches both my academic and professional development._
