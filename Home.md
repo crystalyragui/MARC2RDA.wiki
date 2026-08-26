@@ -20,7 +20,7 @@ MARC21 Bibliographic library data is siloed, with variations across communities 
 ## Contributing
 [Instructions folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Instructions)<br>
 [Working documents folder](https://github.com/crystalyragui/MARC2RDA/tree/main/Working%20Documents)<br>
-We are currently holding 90-minute working meetings via Zoom every week. Email crystalyragui@gmail.com for Zoom link and calendar invite.<br>
+We are currently holding 90-minute working meetings via Zoom every week. Email cec23@uw.edu for Zoom link and calendar invite.<br>
 ### Communication
 Please post and discuss issues [here.](https://github.com/crystalyragui/MARC2RDA/issues)<br>
 [Create a new issue](https://github.com/crystalyragui/MARC2RDA/issues/new)<br>
