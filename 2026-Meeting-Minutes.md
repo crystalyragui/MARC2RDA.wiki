@@ -1,26 +1,63 @@
 # September 18, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Laura, Kyla, Cerberus, Dee, Ebe, Ellie, Sita**<br>
 **Absent: Deborah**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time: Ellie**<br>
+**Notes: Cypress**<br>
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (10)
+* Update your notifications! From the main page of the MARC2RDA repo, select 'watch' at the top right and change notification preferences to 'all activity'. Can also go to repo settings and change this. Can also set up custom notifications.
+    * See demo in meeting recording
+    * Crystal recommends creating a folder in your email for when things get busy
+        * Also a demo in the meeting recording of how to do this in Outlook
+        
 * SWIB & LD4 workshops
+    * Crystal and Ellie doing SWIB workshop on cataloging in RDA, using wikibase. Will point people to our GitHub repo and triplestore
+    * Crystal will do something similar at LD4 in a few weeks
+    * Super simple application profiles in wikibase
+    * https://uwischool531.wikibase.cloud/wiki/Main_Page - anyone can make login and play with this. Feedback on application profiles is welcome
 * Working on translation!
+    * Cypress, Deborah, Jorge, and Crystal exchanging emails to discuss and smooth out process and get it underway
+    * [Discussion](https://github.com/crystalyragui/MARC2RDA/discussions/1108)
 
 ## Category of Work Discussion (30)
 * Catch up on discussion in [this issue](https://github.com/crystalyragui/MARC2RDA/issues/877)
 * We won't make a decision without Gordon, Deborah, and Adam, but we will likely need to discuss this at length and maybe do an asynchronous poll if we can't come to a consensus
 * Does anyone have questions or comments about this?
+* Category of work is showing up everywhere in our mapping - many different MARC fields
+* Mapping over from everywhere we can vs. the usefulness of category of work and it's use as a qualifier for work access points
+* Some of these fields have categories not just of work, but of expression and manifestation
+* Questions:
+    * Should genre/form data be included in RDA data?
+    * What is a genre or form?
+    * LCGFT not suitable because it has terms relating to multiple entities, not just work
+
+* Conversation about 655
+    * Without mapping each LCGFT term to its associated entity, we can't really use this as a 'category of' property
+    * Mapping this would require regular updates as LCGFT is added to, unless we convince LC to do this and have it as part of their metadata about each term
+    * BIBFRAME LC extension ontology is usesing genre/form as a property that is used in work, instance, or item
+    * We have places we can get category of work - fixed fields, 380
+    * We need to reevaluate 655, etc.
+    * Cypress question - can we take the same approach as with person - moving to related person of manifestation and make it always a category of manifestation?
+    * category of rda entity = A type to which an RDA entity belongs.
+    * What about making list of those that are category of manifestation and category of expression and the rest default to category of work?
+    * What about the MARC and RBMS vocabularies?
+* Big question: We've got genre/form terms in MARC21 how do we put them appropriately into RDA/RDF?
+* Keep an eye on this discussion
 
 ## Revisit current priorities & track progress (30)
+- [Current project priorities](https://github.com/crystalyragui/MARC2RDA/wiki/Current-Project-Priorities)
+- Cypress working on getting work to transform team members! Sorry for the delay!
+- Next transform meeting will hopefully be mid-October at the latest!
+- Laura got PCC column populated in the work table and looked over searched MARC column
+- Kyla planning to work on finding examples soon!
+
 ### Examples
-* Look for keywords in addition to checking fields
-* Example example: https://github.com/crystalyragui/MARC2RDA/issues/823
+* Look for keywords in free text fields in addition to checking the RDA fields
+* Capture information property from Laura for 518: https://github.com/crystalyragui/MARC2RDA/issues/823
 
 ## Wrap-up (10)
 ### Action items
