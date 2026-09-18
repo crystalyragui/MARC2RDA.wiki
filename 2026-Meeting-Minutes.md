@@ -58,6 +58,8 @@
 ### Examples
 * Look for keywords in free text fields in addition to checking the RDA fields
 * Capture information property from Laura for 518: https://github.com/crystalyragui/MARC2RDA/issues/823
+* Regular expressions help discussion - https://github.com/crystalyragui/MARC2RDA/discussions/1109
+   * https://regex101.com/ is also helpful!
 
 ## Wrap-up (10)
 ### Action items
