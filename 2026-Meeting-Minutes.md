@@ -61,6 +61,7 @@
 
 ## Wrap-up (10)
 ### Action items
+* Crystal will look at scheduling poll and see about co-working sessions
 ### Backburner
 
 
