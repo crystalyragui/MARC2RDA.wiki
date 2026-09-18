@@ -18,6 +18,9 @@
 * Does anyone have questions or comments about this?
 
 ## Revisit current priorities & track progress (30)
+### Examples
+* Look for keywords in addition to checking fields
+* Example example: https://github.com/crystalyragui/MARC2RDA/issues/823
 
 ## Wrap-up (10)
 ### Action items
