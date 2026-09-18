@@ -1,3 +1,29 @@
+# September 18, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent: Deborah**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (10)
+* SWIB & LD4 workshops
+* Working on translation!
+
+## Category of Work Discussion (30)
+* Catch up on discussion in [this issue](https://github.com/crystalyragui/MARC2RDA/issues/877)
+* We won't make a decision without Gordon, Deborah, and Adam, but we will likely need to discuss this at length and maybe do an asynchronous poll if we can't come to a consensus
+* Does anyone have questions or comments about this?
+
+## Revisit current priorities & track progress (30)
+
+## Wrap-up (10)
+### Action items
+### Backburner
+
+
 # September 4, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20250327T173000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
