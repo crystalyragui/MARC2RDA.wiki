@@ -1,10 +1,11 @@
 # Phase II
-_Last updated: July 31, 2026_ <br>
+_Last updated: September 18, 2026_ <br>
 ## Top Priorities (Need to do now)
 1. Source: M2R Mapping column for mapping work elements table (mapping team members)
-2. Populate examples for Mapping expression elements table (Crystal, Laura)
+2. Populate examples for Mapping expression elements table (Crystal, Laura, Kyla)
 3. Debugging/punctuation problems (Cypress & transformation team)
 4. Mint "stub" work and expression entities for every manifestation type to allow all records to pass through the transform (Cypress)
+5. Searched MARC column for mapping manifestation elements table (Laura)
 
 ## Second Priorities (After above are complete)
 1. Approved MARC column for mapping work elements and mapping expression elements tables (mapping team members: set up 1:1 with Crystal if you could use some training)
