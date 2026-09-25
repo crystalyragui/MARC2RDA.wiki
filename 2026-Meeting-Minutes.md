@@ -1,10 +1,10 @@
 # September 25, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Cypress, Laura, Adam, Dee, Ebe, Ellie, Jian, Kyla, Ying-Hsiang, Doreen<br>
 **Absent:**<br>
 **Time:**<br>
-**Notes:**<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review (5)
 
@@ -29,7 +29,7 @@
 * FM / FMV tables
     * No FMV table issues yet
     * Doreen commented on the aspect-ratio-designation property issue instead of opening a separate FMV table issue. Fine for now
-    * FM table project management to be handled in a future meeting (Deborah, Crystal, Doreen, Cyprus, Kyla)
+    * FM table project management to be handled in a future meeting (Deborah, Crystal, Doreen, Cypress, Kyla)
 
 ## Category of work update
 * has related entity of manifestation --> skos:Concept
@@ -51,7 +51,7 @@
     * Question: do we have a list / preferred order of qualifiers?
         * Called the string encoding scheme; it's the project's own, not PCC's. RDA has no string encoding scheme
         * Draft exists in the folders but not finalized. Crystal to check with Deborah; loop Ebe into that meeting (relates to Australian guidance)
-    * Cyprus: approach looks workable code-wise
+    * Cypress: approach looks workable code-wise
 ## Examples
 * Crystal adding examples option to status column on mapping elements tables so folks adding examples don't duplicate work
     * New status is `examples in progress` (a status, not a new column). Not added to issue tracking (no fixed point, doesn't always happen). Crystal to add it to all tables
@@ -954,7 +954,7 @@ F&MV: Form of notated movement
 ## To-do from last week (5)
 * Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
 * Continue working on F&MV Tables (check updated instructions before starting)
-* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cypress for review, then to the planning committee.
 * Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
 * Ebe: Fill in the Source: NLNZ column.
 * Continue working on mapping work element source:m2r mapping column
@@ -1024,7 +1024,7 @@ F&MV: Form of notated movement
 ### Still to-do/in progress
 * Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
 * Continue working on F&MV Tables (check updated instructions before starting)
-* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cypress for review, then to the planning committee.
 * Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
 * Ebe: Fill in the Source: NLNZ column.
 
@@ -1117,7 +1117,7 @@ Changes document might be worth looking at for source:PCC column.
 * Where variants appear: In designated RDA fields (340 with subfield 2 starting with "rda"), terms should match exactly. Variants are more likely in free-text fields (520, 538, 500).
 
 ## Coding F&M Tables
-* Cyprus raised several questions about coding the F&M tables, using [font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=drive_link) as an example.
+* Cypress raised several questions about coding the F&M tables, using [font size](https://docs.google.com/spreadsheets/d/1RWz-EHNhzfDufS5ZVpRFYnyGWzQYYNYB15gcaRwwt4E/edit?usp=drive_link) as an example.
 * **Validation scope:** Crystal confirmed validation is out of scope for this project (consistent with an earlier decision). If it has "rdaregistry.info" in it, use it. Validation may be revisited in Phase 3
 
 * **The 340 field** Field 340 contains multiple subfields for different properties. A subfield $0 or $1 can't be reliably matched to a specific property when multiple subfields are present. **Decision:** The 340 will need to be treated similarly to the 336/337/338 fields; checking the entire string for each element. This means a field-level coding table for the 340 specifically, beyond just the F&M table.
@@ -1145,7 +1145,7 @@ Look at some of the tables
 ### Action items
 * Continue working on mapping work elements (Source: M2R column, top down, prioritizing elements with RDA Vocabs)
 * Continue working on F&MV Tables (check updated instructions before starting)
-* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cyprus for review, then to the planning committee.
+* Crystal: Finish first pass of Phase 2 master plan / project management document next week; send to Cypress for review, then to the planning committee.
 * Crystal: Crystal: Continue working on GitHub organization; planning committee meeting soon to discuss project infrastructure (Google Drive, hosting, status)
 * Deborah: Add archive folder for rewritten F&MV tables.
 * Laura: Fill in the Source: PCC column in the work element mapping table.
