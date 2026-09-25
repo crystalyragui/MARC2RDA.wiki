@@ -9,23 +9,75 @@
 ## Roles for meeting/agenda review (5)
 
 ## Updates (10)
-* LD4 workshop is next week
+* LD4 workshop is next week; [Sign up Link](https://2026ld4.sched.com/event/2XIPW/cataloging-with-official-rda-in-wikibase-cloud)
+    * Tuesday September 29, 2026 1:00pm - 3:00pm EDT
+    * Crystal: come if you can, there will be lots of RDA/RDF questions you all can help answer
 * Coworking sessions scheduled: all teams welcome, no agenda just time set aside to work
+    * Crystal scheduled several (some on Thursdays) based on availability. 
+    * Anyone can schedule one and invite others, not just Crystal
+    * Invites sent; Crystal will fix any that were missed
 * Storage option needed for examples files aside from Google Drive
+    * Drive running low. 
+    * GitHub: 2 GB limit, too small for the large files
+    * markedrda.info: unclear whether it offers file storage
+    * Plan: zip meeting recordings, move to Crystal's external hard drive, available on request. Frees Drive space for examples
 * Crystal working on double checking that there's an issue for each element
+    * If you hit an element with no issue, create one from the existing templates or move on to the next
+    * Dee already ran through a list, missing issues rare (only one occurrence)
 * Deborah starting to think about diachronic works
 * Crystal & Ying-Hsiang going to work on detailed/technical planning for entity deduplication soon
+* FM / FMV tables
+    * No FMV table issues yet
+    * Doreen commented on the aspect-ratio-designation property issue instead of opening a separate FMV table issue. Fine for now
+    * FM table project management to be handled in a future meeting (Deborah, Crystal, Doreen, Cyprus, Kyla)
 
 ## Category of work update
 * has related entity of manifestation --> skos:Concept
 * List specific values which are important enough to pull out as additions to access points
-
+* Decision: use `has related entity of manifestation` to hold these values
+    * Make ghost SKOS concepts (as done for subjects), carrying source labels (LCGFT, RBMS genre/form, MARC genre terms, AAT) + stringified URIs
+    * SKOS concepts have minted IRIs
+* Why not `category of manifestation`:
+    * 655 (LCGFT etc.) mixes categories of work, expression, and manifestation (even item-level for rare books)
+    * `has related entity of manifestation` is broad enough to be accurate for all of them; `category of manifestation` would often be wrong
+    * Mapping every term to its correct entity would need huge lookup tables (LCGFT + AAT + RBMS + Wikidata + Homosaurus, etc.), too much, maybe over the storage limit
+* Deborah to run the approach by Gordon (questioned the data's value, suggested a note on manifestation instead). Catalogers strongly disagree with dropping it
+* Adam question: how do retrospective mappings relate to new RDA-native data, where form of work is recorded properly?
+    * Answer: handle in post-processing (OpenRefine). Pull all `has related entity of manifestation` statements, order by URI/term, reassign concept by concept. Easier than coding into the transform
+* Automation: skepticism about AI doing the reassignment reliably; likely human. Edge cases (artists' books, work vs. manifestation) need judgment
+* List specific values which are important enough to pull out as additions to access points
+    * Compromise (Crystal & Deborah): keep everything in `has related entity of manifestation`, and keep an internal list of specific work/expression/manifestation values worth pulling out as access point additions (e.g., motion picture, maps)
+    * Pull those from the resulting RDA/RDF regardless of source (leader, fixed fields, 655, etc.). Repeated RDF statements dedupe
+    * Question: do we have a list / preferred order of qualifiers?
+        * Called the string encoding scheme; it's the project's own, not PCC's. RDA has no string encoding scheme
+        * Draft exists in the folders but not finalized. Crystal to check with Deborah; loop Ebe into that meeting (relates to Australian guidance)
+    * Cyprus: approach looks workable code-wise
 ## Examples
 * Crystal adding examples option to status column on mapping elements tables so folks adding examples don't duplicate work
-* Need for running a report to get data out of the examples for something like a fixed field value/simple/predictable subfield values in order to be able to show the data out of our records
+    * New status is `examples in progress` (a status, not a new column). Not added to issue tracking (no fixed point, doesn't always happen). Crystal to add it to all tables
+    * Example file assessment values: needed / not needed / blank (nobody has assessed yet) / link (when they exist), mirroring the FMV table
+* Need for running a report to get data out of the examples for something like a fixed field value / simple, predictable subfield values, in order to show the data out of our records
+    * Do we always need examples/reports? (Laura) No
+    * When cut-and-dry (esp. coded fields), mark `not needed`. Anyone can flip to `needed` and request examples later. Low-stakes, reversible
+    * Want a clear way for people to request examples
+* Deborah in touch with someone (possibly UK) strong with MarcEdit who offered to help with example files
+* Running reports (MarcEdit)
+    * ~20 min per run against 10M+ records, no early error feedback.
+    * Windows/Mac friction (Parallels eats memory); MarcEdit is Windows-centric
+* Regular expressions in MarcEdit
+    * Help button in each utility menu; "specify a pattern to match records" gives a regex/pattern cheat sheet
+    * MarcEdit uses a specific regex flavor, so generic AI help can mislead
+    * Widget in the lower-right enlarges the help font
+    * No written instructions for example files yet; Deborah's slides could be linked from GitHub
+* New discussion spaces: [FM tables](https://github.com/crystalyragui/MARC2RDA/discussions/1106) (Deborah), [translation-issues Q&A](https://github.com/crystalyragui/MARC2RDA/discussions/1108) Note: this one is closed, [regex question](https://github.com/crystalyragui/MARC2RDA/discussions/1109)
 ## Wrap-up
 ### Action items
+* Crystal: zip video/meeting recordings and move to external hard drive to free Drive space
+* Crystal: add `examples in progress` status to all mapping element tables
+* Crystal & Deborah: run the `has related entity of manifestation` + SKOS concept approach by Gordon
+* Contributors: create mapping issues from templates when missing; use the element issue for FMV items in the meantime
 ### Backburner
+
 
 # September 18, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
