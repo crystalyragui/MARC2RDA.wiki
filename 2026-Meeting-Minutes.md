@@ -11,7 +11,6 @@
 ## Updates (10)
 * LD4 workshop is next week
 * Coworking sessions scheduled: all teams welcome, no agenda just time set aside to work
-* Crystal adding examples option to status column on mapping elements tables so folks adding examples don't duplicate work
 * Storage option needed for examples files aside from Google Drive
 * Crystal working on double checking that there's an issue for each element
 * Deborah starting to think about diachronic works
@@ -21,6 +20,9 @@
 * has related entity of manifestation --> skos:Concept
 * List specific values which are important enough to pull out as additions to access points
 
+## Examples
+* Crystal adding examples option to status column on mapping elements tables so folks adding examples don't duplicate work
+* Need for running a report to get data out of the examples for something like a fixed field value/simple/predictable subfield values in order to be able to show the data out of our records
 ## Wrap-up
 ### Action items
 ### Backburner
