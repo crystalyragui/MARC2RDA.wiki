@@ -75,7 +75,7 @@
 * Crystal: zip video/meeting recordings and move to external hard drive to free Drive space
 * Crystal: add `examples in progress` status to all mapping element tables
 * Crystal & Deborah: run the `has related entity of manifestation` + SKOS concept approach by Gordon
-* Contributors: create mapping issues from templates when missing; use the element issue for FMV items in the meantime
+* All: create mapping issues from templates when missing; use the element issue for FMV items in the meantime
 ### Backburner
 
 
