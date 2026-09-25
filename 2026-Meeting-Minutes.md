@@ -1,3 +1,30 @@
+# September 25, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (10)
+* LD4 workshop is next week
+* Coworking sessions scheduled: all teams welcome, no agenda just time set aside to work
+* Crystal adding examples option to status column on mapping elements tables so folks adding examples don't duplicate work
+* Storage option needed for examples files aside from Google Drive
+* Crystal working on double checking that there's an issue for each element
+* Deborah starting to think about diachronic works
+* Crystal & Ying-Hsiang going to work on detailed/technical planning for entity deduplication soon
+
+## Category of work update
+* has related entity of manifestation --> skos:Concept
+* List specific values which are important enough to pull out as additions to access points
+
+## Wrap-up
+### Action items
+### Backburner
+
 # September 18, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
