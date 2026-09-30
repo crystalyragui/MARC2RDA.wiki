@@ -60,13 +60,13 @@
     * Do we always need examples/reports? (Laura) No
     * When cut-and-dry (esp. coded fields), mark `not needed`. Anyone can flip to `needed` and request examples later. Low-stakes, reversible
     * Want a clear way for people to request examples
-* Deborah in touch with someone (possibly UK) strong with MarcEdit who offered to help with example files
-* Running reports (MarcEdit)
+* Deborah in touch with someone (possibly UK) strong with MARC Report who offered to help with example files
+* Running reports (Marc Report)
     * ~20 min per run against 10M+ records, no early error feedback.
-    * Windows/Mac friction (Parallels eats memory); MarcEdit is Windows-centric
-* Regular expressions in MarcEdit
+    * Windows/Mac friction (Parallels eats memory); Marc Report is Windows-centric
+* Regular expressions in Marc Report
     * Help button in each utility menu; "specify a pattern to match records" gives a regex/pattern cheat sheet
-    * MarcEdit uses a specific regex flavor, so generic AI help can mislead
+    * Marc Report uses a specific regex flavor, so generic AI help can mislead
     * Widget in the lower-right enlarges the help font
     * No written instructions for example files yet; Deborah's slides could be linked from GitHub
 * New discussion spaces: [FM tables](https://github.com/crystalyragui/MARC2RDA/discussions/1106) (Deborah), [translation-issues Q&A](https://github.com/crystalyragui/MARC2RDA/discussions/1108) Note: this one is closed, [regex question](https://github.com/crystalyragui/MARC2RDA/discussions/1109)
