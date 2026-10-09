@@ -1,6 +1,27 @@
 # September 25, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Time:**<br>
+**Notes:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (10)
+* Transform meetings scheduled for 3rd Thursday of each month at 11 am Eastern. First one is Oct 22nd. Reach out to Cypress if you need an invite and did not receive one
+* One-on-one meetings scheduled for transform work onboarding for some newer team members for next week
+
+## Transform GitHub issues (10)
+* See [1114](https://github.com/crystalyragui/MARC2RDA/issues/1114)
+
+## Wrap-up
+### Action items
+### Backburner
+
+# September 25, 2026
+**[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:** Crystal, Cypress, Laura, Adam, Dee, Ebe, Ellie, Jian, Kyla, Ying-Hsiang, Doreen<br>
 **Absent:**<br>
 **Time:**<br>
