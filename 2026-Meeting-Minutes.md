@@ -14,6 +14,7 @@
 
 ## Transform GitHub issues (10)
 * See https://github.com/crystalyragui/MARC2RDA/issues/1114, https://github.com/crystalyragui/MARC2RDA/issues/1115, https://github.com/crystalyragui/MARC2RDA/issues/1116
+* Cypress needs project permissions to add to the project board
 
 ## Wrap-up
 ### Action items
