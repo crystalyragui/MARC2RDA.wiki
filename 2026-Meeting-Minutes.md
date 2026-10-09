@@ -13,7 +13,7 @@
 * One-on-one meetings scheduled for transform work onboarding for some newer team members for next week
 
 ## Transform GitHub issues (10)
-* See [1114](https://github.com/crystalyragui/MARC2RDA/issues/1114)
+* See https://github.com/crystalyragui/MARC2RDA/issues/1114, https://github.com/crystalyragui/MARC2RDA/issues/1115, https://github.com/crystalyragui/MARC2RDA/issues/1116
 
 ## Wrap-up
 ### Action items
