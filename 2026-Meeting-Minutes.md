@@ -1,4 +1,4 @@
-# September 25, 2026
+# October 9, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
@@ -11,10 +11,15 @@
 ## Updates (10)
 * Transform meetings scheduled for 3rd Thursday of each month at 11 am Eastern. First one is Oct 22nd. Reach out to Cypress if you need an invite and did not receive one
 * One-on-one meetings scheduled for transform work onboarding for some newer team members for next week
+* CY & YHH met to talk about deduplication, are doing some experimentation with workflows and will check in with CP before proposing path forward to group
+* Crystal will schedule another triplestore meeting soon so we can get on same page about what work needs to be done
+* Deborah has been working on outreach with folks from NSZL who might join project soon. Might not be able to make it to meetings, so will likely be asynchronous meetups
 
 ## Transform GitHub issues (10)
 * See https://github.com/crystalyragui/MARC2RDA/issues/1114, https://github.com/crystalyragui/MARC2RDA/issues/1115, https://github.com/crystalyragui/MARC2RDA/issues/1116
 * Cypress needs project permissions to add to the project board
+
+## Action items from past weeks review (15)
 
 ## Wrap-up
 ### Action items
