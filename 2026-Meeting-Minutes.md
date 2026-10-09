@@ -1,25 +1,41 @@
 # October 9, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Crystal, Kyla, Ebe, Cerberus, Cypress, Laura, Dee, Ellie, Jorge**<br>
 **Absent:**<br>
 **Time:**<br>
 **Notes:**<br>
 
 ## Roles for meeting/agenda review (5)
+Kyla taking notes
+no timekeeper because we're likely to be short
 
 ## Updates (10)
-* Transform meetings scheduled for 3rd Thursday of each month at 11 am Eastern. First one is Oct 22nd. Reach out to Cypress if you need an invite and did not receive one
+* Transform meetings scheduled for 3rd Thursday of each month at 11 am Eastern. First one is Oct 22nd. Reach out to Cypress if you need an invite and did not receive one. Thank you to Cypress!
 * One-on-one meetings scheduled for transform work onboarding for some newer team members for next week
-* CY & YHH met to talk about deduplication, are doing some experimentation with workflows and will check in with CP before proposing path forward to group
-* Crystal will schedule another triplestore meeting soon so we can get on same page about what work needs to be done
-* Deborah has been working on outreach with folks from NSZL who might join project soon. Might not be able to make it to meetings, so will likely be asynchronous meetups
+* CY & YHH met to talk about deduplication, are doing some experimentation with workflows and will check in with CP before proposing path forward to group. Working on existing access point deduplication using qualifiers. YHH will be trying out further deduplication using AI tools Splink and Jev(?). CUrrently putting together test data set to figure out what workflow might look like, then they will run it by Cypress then the full group. This will be fully separate from the Transform. Will require full human oversight, will not work without a human. Trying to compile test data but it's hard with Deb and Richard in NZ because they don't have access to their full computer storage.
+* Crystal will schedule another triplestore meeting soon so we can get on same page about what work needs to be done. Has been poky. [two people] have been working on tutothis.
+* Deborah has been working on outreach with folks from NSZL (National Library of Hungary) who might join project soon. Might not be able to make it to meetings, so will likely be asynchronous meetups
+* LD4 was good, lots of interest in CY's workshop. If you want to make another application profile for a different format, tell CY and she'll put a video tutorial on her Youtube.
 
 ## Transform GitHub issues (10)
 * See https://github.com/crystalyragui/MARC2RDA/issues/1114, https://github.com/crystalyragui/MARC2RDA/issues/1115, https://github.com/crystalyragui/MARC2RDA/issues/1116
-* Cypress needs project permissions to add to the project board
+* Cypress needs project permissions to add to the project board - nope, just a glitch.
+* CY will figure out how to make CP an administrator on all Github projects. Admin permissions should do this, unless you're part of a bigger institutional thing that overrules individual settings. Is this because it's a personal project (attached to CY's personal account)? Google tells us that you cannot have multiple owners of a personal project. If we become a 501c4, we might be able to become a separate group Github. Would be ideal if there were several owners of the repository.
+* Phase 2 - not yet able to create issues but CP is creating test issues to set up for future work
 
 ## Action items from past weeks review (15)
+* Category of work update - CY and DF not yet run this by Gordon, CY will do next week
+* CY in the process of moving meeting recordings over to external hard drive and backup on UW OneDrive. Once that is done, she will zip them in a way that makes sense and then putting zip files back in Github.
+** Laura suggest AWS. CY has a student who has a relative at AWS, may be able to ask about free space there. CY thinks maybe UW iSchool might be able to help here too.
+** Cerberus can help with zipping, so CY will bring hard drive to class to hand off.
+* CY did set up coworking sessions. If you want to schedule your own, please feel free to ping this group and invite others.
+* Crystal is setting up meetings with Deborah about diachronic works. If you are interested, tell CY. Ebe, Ellie, Dee, and Kyla are interested. Xiaoli is no longer on this project but she is a serials cataloguer, maybe talk to her.
+* CY will also set a meeting about string encoding schemes and deduping. Add Kyla, Ebe, Laura, and all students, Adam Schiff.
+* FM Tables meeting will be Deborah, Kyla, Doreen, Crystal, Cypress
+* Deborah just made a change to the tables - column for RDA Vocab OR LC Vocab. If there is a different specified vocab in MARC, how/should we indiate this? Cypress: is that vocabulary accessible as XML data so we can retrieve IRIs? Laura - for ones that are not accessible? CYpress - we will make a concept and provide source that the concept is coming from. We can use any term with an IRI. Does Homosaurus have an API? or XML version available? Then we can use it. Yes, Homosaurus is in XML so we could do lookups in Homosaurus. Will need to have this conversation with Deborah. Homos385, 386, 650, 655, 380(?)aurus will appear in 385, 386, 650, 655, 380(?) fields. THis function willy be low priority for the Transform team, but we may be able to use this functionality to import other international vocabularies in the future so worth doing.
+
+
 
 ## Wrap-up
 ### Action items
