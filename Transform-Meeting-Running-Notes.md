@@ -8,6 +8,7 @@
 
 ## FMV table coding and issues
 * https://docs.google.com/document/d/1bSTd7pxjkZugVmSxuZ3lLr_dilNavWlFxigJ17pNB68/edit?usp=sharing
+* Ebe is going to look into turning FMV tables into XML automatically!
 
 ## Work assignment
 * Cypress send out email to transform team about work than can be done
