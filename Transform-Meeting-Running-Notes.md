@@ -1,12 +1,16 @@
 # 2026-10-22
-**Present:**<br>
-**Notes:**<br>
+**Present: Cypress, Doreen, Ebe**<br>
+**Notes: Cypress**<br>
 
 ## Check in
+* Cypress - getting FMV table stuff coded, writing instructions, onboarding people
+* Doreen - working with Deborah on cleaning up FMV tables and adding new things, adding LC vocab tables, filling out source cells
 
 ## FMV table coding and issues
+* https://docs.google.com/document/d/1bSTd7pxjkZugVmSxuZ3lLr_dilNavWlFxigJ17pNB68/edit?usp=sharing
 
 ## Work assignment
+* Cypress send out email to transform team about work than can be done
 
 # 2026-07-31
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
