@@ -1,3 +1,13 @@
+# 2026-10-22
+**Present:**<br>
+**Notes:**<br>
+
+## Check in
+
+## FMV table coding and issues
+
+## Work assignment
+
 # 2026-07-31
 **Present:** Cypress, Crystal, Ebe, Deborah, Dave, Doreen<br>
 **Absent:**<br>
