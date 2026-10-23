@@ -19,6 +19,8 @@
 * Meetings being scheduled
 * Waiting for response from GD on category of work
 
+## Laura Question on language of expression (15)
+
 ## Group Activity (until 5 minutes left)
 * Mapping Manifestation Elements table
 * Identify elements useful as qualifiers
