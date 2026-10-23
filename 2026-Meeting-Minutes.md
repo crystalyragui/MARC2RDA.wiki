@@ -1,29 +1,29 @@
 # October 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present: **<br>
+**Present:**<br>
 **Absent:**<br>
 **Time:**<br>
 **Notes:**<br>
 
 ## Roles for meeting/agenda review (5)
 
-## Updates
+## Updates (5)
 * Crystal doing a Phase II update for BCMIG (ALA Core) November 11/12. Anyone want to help with draft? 45 minutes plus Q&A
 * GraphDB update happening tomorrow/next day
 * Crystal scheduling sub-meetings this afternoon--if you haven't filled out the scheduling survey yet and it was emailed to you, please do so ASAP
 
-## To-Do items from prior weeks
+## To-Do items from prior weeks (5)
 * Vocabularies to add & when: talk further with DF when she comes back. For now, RDA or id.loc vocabularies
 * Meeting recording transers: CY lost the hard drive, bought another and will hand off to CF Tuesday for compression
 * Meetings being scheduled
 * Waiting for response from GD on category of work
 
-## Group Activity
+## Group Activity (until 5 minutes left)
 * Mapping Manifestation Elements table
 * Identify elements useful as qualifiers
 
-## Wrap-up
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
