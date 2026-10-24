@@ -1,17 +1,18 @@
 # October 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Ebe, Cypress, Laura, Cerberus, Dee, Ellie, Sita, Ying-Hsiang, Doreen<br>
 **Absent:**<br>
-**Time:**<br>
-**Notes:**<br>
+**Time:** Ebe<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
-* Crystal doing a Phase II update for BCMIG (ALA Core) November 11/12. Anyone want to help with draft? 45 minutes plus Q&A
-* GraphDB update happening tomorrow/next day
-* Crystal scheduling sub-meetings this afternoon--if you haven't filled out the scheduling survey yet and it was emailed to you, please do so ASAP
+* **BCMIG (ALA Core) Phase II talk** — Crystal presenting a Phase II update on Nov 11/12, 45 min + 15 min Q&A. Hosted by Cypress and Dee (Doreen). Volunteers to help draft/proofread: Dee, Ebe, Ellie, Cerberus. Cypress will proofread the transform details for accuracy. Nothing drafted yet beyond the proposal. The three new/newer members may coordinate on Discord.
+* **GraphDB update** — Rick updating the triple store tomorrow and the next day; down a few hours. Reach a good stopping point first, and check in with Rick on when it'll be back up.
+* **Sub-meeting scheduling** — Crystal scheduling sub-meetings this afternoon. If you were emailed the scheduling survey and haven't filled it out, do so ASAP (incl. Gordon).
+* **Sita's news (Netherlands)** — The library has moved to an entity-based environment and is in the phase of converting Pica(?) to RDA; also building a new cataloging app. No online documentation or announcement yet. Sita was at the kickoff and only saw a conversion and the cataloging app. RDA knowledge there isn't deep (known mainly as cataloging guidelines); Sita will ask questions to the group as they come up.
 
 ## To-Do items from prior weeks (5)
 * Vocabularies to add & when: talk further with DF when she comes back. For now, RDA or id.loc vocabularies
@@ -19,14 +20,51 @@
 * Meetings being scheduled
 * Waiting for response from GD on category of work
 
-## Laura Question on language of expression (15)
+## Laura's Question on language of expression (15)
+* Running sample reports surfaced 6XX fields (e.g., 600 with $t, and $l) being treated under language of expression.
+* **Resolution:** We create related works only, not expressions or related expressions, so 600 $l is not used to mint an expression. At most it sits in the access point. Language of expression as a property applies to the primary expression being described, not to a subject work.
+* **Why they're in the expression table:** Pulled in during earlier searching; the main table holds everything ever done. Flagged for re-evaluation.
+* **Follow-ups (Laura):**
+  * Check whether the 6XX → language-of-expression link is "source-searched MARC" rather than an M2R mapping; the current source attribution looks inaccurate and should be corrected.
+  * Verify against the headings mapping table, where it appeared only once and only as a relationship to the subject.
+  * Review GitHub issues for anything related. No examples need to be run; the source just needs to be clearer.
 
 ## Group Activity (until 5 minutes left)
-* Mapping Manifestation Elements table
+* Went through the manifestation attributes to decide which are useful as qualifiers (verdicts: Yes / Test / No). Manifestations first because Ying-Hsiang is starting de-duping with manifestations.
+
 * Identify elements useful as qualifiers
+**Yes (use as qualifier)**
+* Carrier type — always present
+* Broadcast standard — PCC core for moving images; regional. Open question for Kyla: is it regularly recorded? Crystal will update this once Cate gets back to her.
+* Date of manifestation — use 008, fall back to 260/264; copyright date (4 digits) as last resort; whatever date lands in our code is the qualifier
+* Designation of edition (and designation of named revision of edition) — OCLC uses it for automated dup detection; fields 250 / 254
+* Font size — large-print vs regular (font size, not font point size)
+* Generation — master / derivative / duplicate negative; needed to tell microform manifestations apart
+* Regional encoding
+
+**Test**
+* Encoding format — PDF vs ePub is a meaningful difference
+* Sound content — rare, but useful to flag a silent vs sound version
+* Other title information — possibly more useful at expression level; worth testing
+
+**No**
+* See spreadsheet
+* Stopped at Series statement
+
+**To confirm with Cate / Deborah**
+* Broadcast standard recording practice in North America (Sue/Cate)
+* Sound-recording characteristics and groove pitch
 
 ## Wrap-up (5)
-### Action items
+## Action items
+* Same action items as prior week.
+* Crystal: resave recordings to the new hard drive; hand off to Cerberus Tuesday for compression.
+* Crystal: schedule sub-meetings this afternoon.
+* Crystal: move the Qualifier column before Status in the spreadsheet at the end of the meeting.
+* Crystal: check with Gordon on category of work after a week.
+* Crystal: update Broadcast Standard and others once Cate gets back to her.
+* Laura: email Deborah directly about her question (which examples can be skipped and which can't). Deborah has a UK "examples guru" lined up who now has access to the documentation, so Laura may not need to run all examples herself.
+
 ### Backburner
 
 # October 9, 2026
