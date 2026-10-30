@@ -1,17 +1,25 @@
 # October 30, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:** Crystal, Ebe, Cypress, Laura, Cerberus, Dee, Ellie, Sita, Ying-Hsiang, Doreen<br>
+**Present:**<br>
 **Absent:**<br>
-**Time:** Ebe<br>
-**Notes:** Doreen<br>
+**Time:**<br>
+**Notes:**<br>
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (10)
 
-## Deduplication Demo (60)
+## Examples (20)
+* UK examples guru can't help right now
+* It's up to whoever is working on examples to decide whether examples are helpful for a given field or not. Follow your heart! Examples folks should also feel free to decide how much output to post as a .txt file
+* Anyone else interested in helping? Deborah happy to do another run-through on how to use MARC Report 
 
+## Deduplication Chat (45)
+
+## Wrap-up (10)
+### Action items
+### Backburner
 
 # October 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
