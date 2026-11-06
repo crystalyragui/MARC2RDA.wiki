@@ -23,14 +23,14 @@
 Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 
 **Absent:**<br>
-**Time:**<br> Ebe
+**Time:**<br>Ebe
 
-**Notes:**<br> Dee
+**Notes:**<br>Dee
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (10)
-* BCMIG (ALA Core) Phase II talk — Crystal presenting a Phase II update on Nov 12, 45 min + 15 min Q&A
+* BCMIG (ALA Core) Phase II talk — Crystal presenting a Phase II update on Nov 12, 11:00 AM Central Standard Time (CST), 45 min + 15 min Q&A
 * Triplestore is back up
 * Deborah has conducted outreach and four librarians from the National Library of Hungary are joining our project
 
