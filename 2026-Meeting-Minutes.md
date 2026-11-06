@@ -27,9 +27,17 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 ## Deduplication Chat (45)
 * https://moj-analytical-services.github.io/splink/index.html
 * https://en.wikipedia.org/wiki/Jev_(AI_model)
-* Ying-Hsiang wants us to use the traansform to give him feedback to improve a [manifestation-level?] answer set (rules, clearer policy and more consistent labels, test and compare what the transform already does vs. Splink vs Jev AI validations); testing feasibility of different workflows.
+* Ying-Hsiang wants us to use the transform to give him feedback to improve a [manifestation-level?] answer set (rules, clearer policy and more consistent labels, test and compare what the transform already does vs. Splink vs Jev AI validations); testing feasibility of different workflows.
 * He is using a Splink python code package. Splink narrows and can compare 166 million pairs to find if there is any duplication. After comparing the whole record set, Splink statistically matches and gets a model score to help us consider a desirable cut-off score (e.g., ≥0.90) for the model score.
 * After Splink, can test using Jev AI model for comparing which one is more efficient at finding the duplicates. 
+* Discussion of how he/we train an AI model. Do we want to replace Jev with an open source model?
+* Have you looked at llama? The code to build the model is open source (with restrictions on commercial use for very large entities, certain fields of endeavor, and users in the European Union). Will need to find out if using a Llama model someone else built, will it eat and keep the data you feed it. Will need to watch out for copyright when using any AI.
+* We will put decisions of what implementation(s), if any, to a vote.
+* Some concerns raised: Watch for records that are duplicated (perhaps same manifestation) because coming from different sources (e.g., international record versus a local-country record). Then there is the IRI minted duplication problem? And then association of work/manifestation?
+Is the project looking at North American context b/c nearly all records will have OCLC but take outside (e.g., NZ) may not have OCLC numbers (and our sets are internationally sourced) and so the OCLC number may not be an indicator for deduplication.
+Watch out for when [date?] record entered b/c if library not a merge-library the records may not have been updated.
+
+
 
 ## Wrap-up (10)
 ### Action items
