@@ -27,6 +27,9 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 ## Deduplication Chat (45)
 * https://moj-analytical-services.github.io/splink/index.html
 * https://en.wikipedia.org/wiki/Jev_(AI_model)
+* Discussion for deduplication workflow and transform/Splink/Jev AI
+https://github.com/crystalyragui/MARC2RDA/discussions/1121
+
 * Ying-Hsiang wants us to use the transform to give him feedback to improve a [manifestation-level?] answer set (rules, clearer policy and more consistent labels, test and compare what the transform already does vs. Splink vs Jev AI validations); testing feasibility of different workflows.
 * He is using a Splink python code package. Splink narrows and can compare 166 million pairs to find if there is any duplication. After comparing the whole record set, Splink statistically matches and gets a model score to help us consider a desirable cut-off score (e.g., ≥0.90) for the model score.
 * After Splink, can test using Jev AI model for comparing which one is more efficient at finding the duplicates. 
