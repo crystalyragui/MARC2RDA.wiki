@@ -11,6 +11,8 @@
 
 ## Updates (10)
 * Rick working on updates to M2R-Search
+   * [M2R Search](https://marc2rda.info/search.html)
+   * [M2R Search-internal](https://marc2rda.info/search-dev.html)
 * Crystal [drafted BCMIG presentation](https://canva.link/37z90zn4v05oi7u) and sent draft to volunteers
    * Please join the ALA Core Bibliographic Conceptual Models Interest Group (BCMIG) 2026 Fall Event on November 12 at 11:00 AM Central Standard Time (CST) for an update on the MARC21 Bibliographic to LRM/RDA/RDF Mapping and Transformation Project, Phase II. Please register to attend [online](https://urldefense.com/v3/__https:/ala-events.zoom.us/meeting/register/fLWpF57GRHOBbhajoEkmOg__;!!K-Hz7m0Vt54!ndmesw9P-p7TH7esF6zQdrwmVI59uCWHnQQZLrvKZVphDcMyhke8fHnTF2GmmW35hUlKs-n3Vl7IzieJfNOpI_jXb18$).
 * Crystal & Ellie are working on a SWIB workshop on Official RDA
