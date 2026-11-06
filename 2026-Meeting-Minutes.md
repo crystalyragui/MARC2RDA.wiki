@@ -6,6 +6,7 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 
 **Absent:**<br>
 **Time:**<br> Ebe
+
 **Notes:**<br> Dee
 
 ## Roles for meeting/agenda review (5)
