@@ -3,6 +3,7 @@
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present:**<br>
 Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
+
 **Absent:**<br>
 **Time:**<br> Ebe
 **Notes:**<br> Dee
