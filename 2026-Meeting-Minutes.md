@@ -34,13 +34,13 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 * Have you looked at llama? The code to build the model is open source (with restrictions on commercial use for very large entities, certain fields of endeavor, and users in the European Union). Will need to find out if using a Llama model someone else built, will it eat and keep the data you feed it. Will need to watch out for copyright when using any AI.
 * We will put decisions of what implementation(s), if any, to a vote.
 * Some concerns raised: Watch for records that are duplicated (perhaps same manifestation) because coming from different sources (e.g., international record versus a local-country record). Then there is the IRI minted duplication problem? And then association of work/manifestation?
-Is the project looking at North American context b/c nearly all records will have OCLC but take outside (e.g., NZ) may not have OCLC numbers (and our sets are internationally sourced) and so the OCLC number may not be an indicator for deduplication.
+Project will need to look beyond North American context b/c nearly all records will have OCLC but some (e.g., NZ) may not have OCLC numbers (and our sets are internationally sourced) and so the OCLC number may not be an indicator for deduplication.
 Watch out for when [date?] record entered b/c if library not a merge-library the records may not have been updated.
-
 
 
 ## Wrap-up (10)
 ### Action items
+* Link for November 12, Thursday BCMIG (ALA Core) Phase II talk
 ### Backburner 
 * M2R Project Sub-Committee and Topical Meetings
 
