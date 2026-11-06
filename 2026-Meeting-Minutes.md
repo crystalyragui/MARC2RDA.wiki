@@ -18,6 +18,8 @@
 * Crystal & Ellie are working on a SWIB workshop on Official RDA
 
 ## Qualifier identification 
+* Manifestations & expressions first pass = done
+* Started works
 
 ## Wrap-up
 ### Backburner
@@ -39,7 +41,7 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 ## Updates (10)
 * BCMIG (ALA Core) Phase II talk — Crystal presenting a Phase II update on Nov 12, 11:00 AM Central Standard Time (CST), 45 min + 15 min Q&A. Please [join online](https://urldefense.com/v3/__https://ala-events.zoom.us/meeting/register/fLWpF57GRHOBbhajoEkmOg__;!!K-Hz7m0Vt54!ijeaz9sKV3ybAGo8TP43aniJW1eRYbmUfYCdw4HJ4rayk39Be21YCd6kzPwTp1TtTbZwcSJEH2pQMGB8vts2NKr6Aak$) if you can!
 * Triplestore is back up
-* Deborah has conducted outreach and four librarians from the National Library of Hungary are joining our project
+* Deborah has conducted outreach and five librarians from the National Library of Hungary are joining our project
 
 ## Examples (20)
 * UK examples guru can't help right now
@@ -55,7 +57,7 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 * Discussion for deduplication workflow and transform/Splink/Jev AI
 https://github.com/crystalyragui/MARC2RDA/discussions/1121
 
-* Ying-Hsiang wants us to use the transform to give him feedback to improve a [manifestation-level?] answer set (rules, clearer policy and more consistent labels, test and compare what the transform already does vs. Splink vs Jev AI validations); testing feasibility of different workflows.
+* Ying-Hsiang wants us to use the transform to give him feedback to improve a manifestation-level answer set (rules, clearer policy and more consistent labels, test and compare what the transform already does vs. Splink vs Jev AI validations); testing feasibility of different workflows.
 * He is using a Splink python code package. Splink narrows and can compare 166 million pairs to find if there is any duplication. After comparing the whole record set, Splink statistically matches and gets a model score to help us consider a desirable cut-off score (e.g., ≥0.90) for the model score.
 * After Splink, can test using Jev AI model for comparing which one is more efficient at finding the duplicates. 
 * Discussion of how he/we train an AI model. Do we want to replace Jev with an open source model?
@@ -70,7 +72,7 @@ Watch out for when [date?] record entered b/c if library not a merge-library the
 ### Action items
 * Link for November 12, Thursday BCMIG (ALA Core) Phase II talk
 ### Backburner 
-* M2R Project Sub-Committee and Topical Meetings
+* M2R Project Sub-Committee and Topical Meetings (When Deborah returns)
 
 # October 23, 2026
 **[See time zone conversion](https://www.timeanddate.com/worldclock/converter.html?iso=20260918T203000&p1=234&p2=155&p3=136&p4=250&p5=4558&p6=26&p7=16&p8=396&p9=264&p10=179&p11=101)** <br>
