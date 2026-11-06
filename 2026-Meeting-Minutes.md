@@ -25,6 +25,8 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 * All should email Deb with questions about “I want to run through x, help?”
 
 ## Deduplication Chat (45)
+* https://moj-analytical-services.github.io/splink/index.html
+* https://en.wikipedia.org/wiki/Jev_(AI_model)
 
 ## Wrap-up (10)
 ### Action items
