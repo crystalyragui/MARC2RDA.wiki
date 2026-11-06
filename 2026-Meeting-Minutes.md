@@ -21,8 +21,8 @@ Ying-Hsiang, Crystal, Ebe, Deborah, Laura, Jian, Kyla, Dee, Lane
 * It's up to whoever is working on examples to decide whether examples are helpful for a given field or not. Follow your heart! Examples folks should also feel free to decide how much output to post as a .txt file
 * Anyone else interested in helping? Deborah happy to do another run-through on how to use MARC Report 
 * Smaller test file download link: [https://rimmf.com/pages/m2r.979.mrc.zip](https://urldefense.com/v3/__https:/rimmf.com/pages/m2r.979.mrc.zip__;!!K-Hz7m0Vt54!lk8IjlZyRtXpuBOnBxxEuQi7Xdko0hsZ8UEs-TMZnpkEmqB1T5UkETIwR3tbc9Lh0O2feQ3UOJZaRq6RJwla$)
-* Kyla can help with examples on the manifestation spreadsheet. Crystal doing examples on works spreadsheet (Ebe will join in a fortnight). Laura is also working on this. Deb asks for each to notify directly to each other.   
-* All should email Deb with questions about “I want to run through x, help?”
+* Kyla can help with examples on the manifestation spreadsheet. Crystal doing examples on works spreadsheet (Ebe will join in a fortnight). Laura is also working on this. Deborah asks for each to notify directly to each other.   
+* All should email Deborah with questions about “I want to run through x, help?”
 
 ## Deduplication Chat (45)
 * https://moj-analytical-services.github.io/splink/index.html
