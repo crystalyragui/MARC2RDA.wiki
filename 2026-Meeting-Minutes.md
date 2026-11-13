@@ -8,7 +8,7 @@
 ## Roles for meeting/agenda review ()
 
 ## Updates
-* Crystal presented Phase I at BCMIG (recording should be out soon)
+* Crystal presented Phase II at BCMIG (recording should be out soon)
 * Pull request for development branch done - it is up to date on changes made in main!
 * Also, bug fixes are happening
 
