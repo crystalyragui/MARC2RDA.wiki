@@ -9,9 +9,17 @@
 
 ## Updates
 * Crystal presented Phase II at BCMIG (recording should be out soon)
-* Pull request for development branch done - it is up to date on changes made in main!
-* Also, bug fixes are happening
+* Cypress: Pull request for development branch done - it is up to date on changes made in main!
+    * Done via command line without accidentally merging into main; now documented/repeatable for next time
+* Cypress: Also, bug fixes are happening (fixing current bugs is surfacing more bugs, but progress is being made)
 * Ellie and Crystal are hosting [an RDA/RDF workshop at SWIB26](https://forum.swib.org/t/hands-on-cataloging-workshop-official-rda-in-a-wikibase-cloud-sandbox/1731?u=crystalyragui)
+* Crystal: External hard drive for the meeting-recording compression workflow finally delivered to Cerberus
+* FAQ page: group agreed to create an FAQ on the GitHub Wiki so edits are easy. Ebb to start the page. Plan: draft FAQ responses in a Google doc, review/edit/comment collaboratively, then vote or use an approval process before posting anything to the wiki as a group statement. Would like Gordon's edits before posting. FAQ can include addressing BIBFRAME deficiencies as the group sees them.
+    * BIBFRAME question keeps coming up (e.g. "why not use BIBFRAME?"). Points raised: you can put RDA into BIBFRAME but can't extract RDA from it; RDA plays nicer because it's more detailed. Can refer back to the detailed RDA-to-BIBFRAME mapping already done.
+* Cypress: BCMIG recording + slides (should be sent out once posted; check in ~a week if nothing heard)
+* Possible Past BCMIG recordings: 2025-03-05 session: Using a reference ontology to address misalignments between BIBFRAME and RDA/LRM ontologies [Link](https://connect.ala.org/core/viewdocument/2025-03-05-session-using-a-referen?CommunityKey=d801b25e-e898-49ca-bb61-bcefd6825a65&tab=librarydocuments)
+* Navigating Between the LRM/RDA and BIBFRAME Resource Entities by  Damian Iseminger and On Bibframe Hubs: 2023 Version by Kevin Ford [Link](https://connect.ala.org/core/discussion/recording-available-from-summer-2023-session-on-bibframe-hubs)
+
 
 ## Laura question
 
