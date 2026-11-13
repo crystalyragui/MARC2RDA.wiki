@@ -1,37 +1,75 @@
 # November 13, 2026
 **[See time zone conversion: NOTE: Seattle just had daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present:** Crystal, Laura, Cerberus, Cypress, Ebe, Ellie, Kyla<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes:** Doreen<br>
 
 ## Roles for meeting/agenda review ()
 
 ## Updates
 * Crystal presented Phase II at BCMIG (recording should be out soon)
-* Cypress: Pull request for development branch done - it is up to date on changes made in main!
+* Cypress: Pull request for development branch done. It is up to date on changes made in main!
     * Done via command line without accidentally merging into main; now documented/repeatable for next time
 * Cypress: Also, bug fixes are happening (fixing current bugs is surfacing more bugs, but progress is being made)
 * Ellie and Crystal are hosting [an RDA/RDF workshop at SWIB26](https://forum.swib.org/t/hands-on-cataloging-workshop-official-rda-in-a-wikibase-cloud-sandbox/1731?u=crystalyragui)
 * Crystal: External hard drive for the meeting-recording compression workflow finally delivered to Cerberus
-* FAQ page: group agreed to create an FAQ on the GitHub Wiki so edits are easy. Ebb to start the page. Plan: draft FAQ responses in a Google doc, review/edit/comment collaboratively, then vote or use an approval process before posting anything to the wiki as a group statement. Would like Gordon's edits before posting. FAQ can include addressing BIBFRAME deficiencies as the group sees them.
+* FAQ page: group agreed to create an FAQ on the GitHub Wiki so edits are easy. Ebe to start the page. Plan: draft FAQ responses in a Google doc, review/edit/comment collaboratively, then vote or use an approval process before posting anything to the wiki as a group statement. Would like Gordon's edits before posting. FAQ can include addressing BIBFRAME deficiencies as the group sees them.
     * BIBFRAME question keeps coming up (e.g. "why not use BIBFRAME?"). Points raised: you can put RDA into BIBFRAME but can't extract RDA from it; RDA plays nicer because it's more detailed. Can refer back to the detailed RDA-to-BIBFRAME mapping already done.
 * Cypress: BCMIG recording + slides (should be sent out once posted; check in ~a week if nothing heard)
 * Possible Past BCMIG recordings: 2025-03-05 session: Using a reference ontology to address misalignments between BIBFRAME and RDA/LRM ontologies [Link](https://connect.ala.org/core/viewdocument/2025-03-05-session-using-a-referen?CommunityKey=d801b25e-e898-49ca-bb61-bcefd6825a65&tab=librarydocuments)
-* Navigating Between the LRM/RDA and BIBFRAME Resource Entities by  Damian Iseminger and On Bibframe Hubs: 2023 Version by Kevin Ford [Link](https://connect.ala.org/core/discussion/recording-available-from-summer-2023-session-on-bibframe-hubs)
-
+* Navigating Between the LRM/RDA and BIBFRAME Resource Entities by Damian Iseminger and On Bibframe Hubs: 2023 Version by Kevin Ford [Link](https://connect.ala.org/core/discussion/recording-available-from-summer-2023-session-on-bibframe-hubs)
 
 ## Laura question
+* Laura asked whether the LD4 workshop was recorded. Kyla answered: yes, it was recorded, but individual presentations haven't been divided up and likely won't be. Kyla's co-chair is working on it. Kyla will report back when it's available, and people interested can be invited to the SWIB session on Monday instead.
 
 ## Finish qualifier ID's first round for works
-
-## Action item round-up
+Worked through remaining qualifiers for works. Decisions:
+* **Declination / right ascension** : test; recorded as a combo for celestial material (star charts). Prefer 034 (structured, also in 255 but 034 easier to transform). Few people here catalog star charts.
+* **Dissertation/thesis info (502)** : no (Deborah already said no); adds nothing beyond title/author/access point.
+* **Duration of representative expression (387)** : no / too far removed if based on expression info.
+* **Frequency** : yes from 006 and 008 (mapped to RDA frequency vocabulary); value "K"(?) has no RDA equivalent, use the SWD/semantic-web vocabulary for that one. Don't pull from 310/321 (free-text, inconsistent). May later grab mapped string values from 3XX fields if an FMV table is built.
+* **Medium of performance of choreographic content of rep. expression** : no, not in MARC yet (not in 387; future field 364 via a MAC paper, won't appear until ~early next year).
+* **Medium of performance of musical content of rep. expression (382)** : in MARC, but hard to turn into a qualifier (complex field, multiple 382s possible, punctuation acrobatics). Flagged to explore other ways to distinguish works; worth testing in statistical matching.
+* **Nature of content** : no.
+* **Numbering of parts** : already part of main access point (130/245), not a separate qualifier.
+* **Projection of cartographic content** - no (inconsistently/incorrectly recorded; better data elsewhere).
+* **Recording source** : no (Deborah said no); confirm with map/sound-recording catalogers (Cate for sound recordings).
+* **Scale of representative expression** - no / not reliably recorded; representative-expression concept too new for legacy data.
+* **System of organization** : no (archival works are unique by definition).
+* **Work nomens** (title, ISSN, opus number, serial number, thematic index number, etc.) : generally no; if needed as qualifiers they're already in the 240. Can use whatever we want as qualifiers, but these are already captured.
+* **Places**: use 034 (coordinates); use 052 (coded, consistent in maps); test 370 (place of origin of work) but say no to the rest (651 too variable, related place of work too broad, 255/370 not trusted/under-implemented). Subfield b = sub-area, can't repeat; keep separate areas distinct with human merge where needed.
+* **Place of capture** : no (representative expression). 
+* **Latitude/longitude** : yes. Not doing strings of coordinate pairs.
+* **Time span**: related time span of work : no (too broad). 
+* **Date of work** : yes, but depends on source: good from 240/033; note that date of work "cannot map safely from anywhere : 046 in phase two" per the string-encoding-schemes doc. 046 with first indicator 1 refers to the work. Legacy data hasn't distinguished work vs. expression, so both may appear; accepted that output won't be 100% correct and sometimes needs human review. Proceed (go for it) on 243/245 subfields and acknowledge the limitation.
+* **Year degree granted** : no / not needed; same issue as publication date, unstructured and hard to pull reliably.
+* Conclusion: first round of qualifier IDs for works is **done** (none of the remaining items were needed as qualifiers).
 
 ## Co-working time
+* Not enough time left to make a good start, so skipped for today.
+* Thursday afternoon co-working sessions haven't been working out (schedule conflicts). Anyone can schedule and invite others to informal co-working sessions, any day/time. Crystal may set up a standing Zoom room (e.g. Thursday mornings) that others can use even if she can't attend.
 
 ## Wrap-up
 ### Action items
+* Crystal to post a schedule of which sub-meetings happen when (sub-meetings will run as the second halves of this regular meeting).
+* Crystal to send a general scheduling update (no meeting on the 27th, Indigenous Peoples' Day).
+* Crystal to follow up with Gordon on Category of work (still no reply; check the RDA list / discussion first).
+* Crystal to update Broadcast Standard and others once Cate gets back to her (Cate was sick when first asked, so it likely fell off her plate).
+* Crystal to ask Cate to review the recording-source qualifier for sound recordings (no one present catalogs these).
+* Laura and Ebe to continue the list of categories of work and their sources, beginning with the 006 (ongoing; goal is to identify the ones to use as qualifiers, not capture all).
+* Ebe to start the FAQ page on the wiki; others to draft responses in a Google doc for group review before posting.
+* Ebe to hunt down the URL for the older BCMIG BIBFRAME-vs-LRM recording (Dan / Kevin Ford), add to notes if found. Doreen added a few possible ones.
+* Kyla to report back when the LD4 workshop recording is available.
+* Crystal to send the SWIB workshop announcement email.
+* Cypress to check in on the BCMIG recording + slides in ~a week if nothing received.
+* Deborah to advise on which vocabularies to include in the tables when she's back (currently just LC/RDA); add to next agenda.
+* Still working on examples.
+
 ### Backburner
+* Publishing a piece on informed choice / BIBFRAME deficiencies, potentially linked from marctorda.info FAQ
+* Future field 364 (medium of performance of choreographic content) - revisit once in MARC
+* Explore alternative ways to distinguish musical works beyond 382
 
 # November 6, 2026
 **[See time zone conversion: NOTE: Seattle just had daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
