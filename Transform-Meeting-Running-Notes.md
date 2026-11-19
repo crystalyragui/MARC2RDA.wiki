@@ -4,10 +4,14 @@
 
 ## Check in
 * Cypress - working on FMV table stuff, bugs
+* Doreen - planning to work on FMV stuff for Deborah soon :)
+* Ebe - still planning to look at FMV tables into XML
+* Ellie - working on getting XML terms into translation files
 
 ## Work assignment
 * Go through bugs
-* Translation/aggregates code (to be onboarded in the new year)
+   * all bugs looked at
+* Translation/aggregates code (to be onboarded in the new year) - Ellie interested
 
 # 2026-10-22
 **Present: Cypress, Doreen, Ebe**<br>
