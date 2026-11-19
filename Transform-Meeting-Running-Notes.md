@@ -1,3 +1,14 @@
+# 2026-11-19
+**Present:**<br>
+**Notes:**<br>
+
+## Check in
+* Cypress - working on FMV table stuff, bugs
+
+## Work assignment
+* Go through bugs
+* Translation/aggregates code (to be onboarded in the new year)
+
 # 2026-10-22
 **Present: Cypress, Doreen, Ebe**<br>
 **Notes: Cypress**<br>
