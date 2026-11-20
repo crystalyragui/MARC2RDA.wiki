@@ -14,6 +14,19 @@
 ## File compression (5)
 
 ## Previous action items
+* Crystal to post a schedule of which sub-meetings happen when (sub-meetings will run as the second halves of this regular meeting).
+* Crystal to send a general scheduling update (no meeting on the 27th, Indigenous Peoples' Day).
+* Crystal to follow up with Gordon on Category of work (still no reply; check the RDA list / discussion first).
+* Crystal to update Broadcast Standard and others once Cate gets back to her (Cate was sick when first asked, so it likely fell off her plate).
+* Crystal to ask Cate to review the recording-source qualifier for sound recordings (no one present catalogs these).
+* Laura and Ebe to continue the list of categories of work and their sources, beginning with the 006 (ongoing; goal is to identify the ones to use as qualifiers, not capture all).
+* Ebe to start the FAQ page on the wiki; others to draft responses in a Google doc for group review before posting.
+* Ebe to hunt down the URL for the older BCMIG BIBFRAME-vs-LRM recording (Dan / Kevin Ford), add to notes if found. Doreen added a few possible ones.
+* Kyla to report back when the LD4 workshop recording is available.
+* Crystal to send the SWIB workshop announcement email.
+* Cypress to check in on the BCMIG recording + slides in ~a week if nothing received.
+* Deborah to advise on which vocabularies to include in the tables when she's back (currently just LC/RDA); add to next agenda.
+* Still working on examples.
 
 ## Wrap-up
 ### Action items
