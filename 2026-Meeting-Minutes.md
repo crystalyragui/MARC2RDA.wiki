@@ -64,6 +64,7 @@
   * these terms do come from a VES, but they mix category of work, exp, man
   * Where would we post it? Talk to ALA publishing? RDA toolkit - community resources (behind paywall)? RDA registry?
   * Can we move the UWLSWD vocabs? Transfer DOI ownership?
+* Crystal created triplestore SPARQL request for works with more than one metadata work describing it, to review for possible incorrect merges
 
 ## Wrap-up
 ### Action items
