@@ -57,7 +57,13 @@
 * Ebe - what if we try fixed fields as first pass
 * Separately, need to reevaluate what we are mapping as category of work
   * e.g. 655
-
+* Cypress - has triplestore team seen works that are incorrectly merged?
+  * Not yet
+  * Need to look at output - do we actually need more qualifiers for works? Are they getting merged improperly?
+* Ebe - if we create a VES, why can't we then put it on our wiki and tell people they can use it?
+  * these terms do come from a VES, but they mix category of work, exp, man
+  * Where would we post it? Talk to ALA publishing? RDA toolkit - community resources (behind paywall)? RDA registry?
+  * Can we move the UWLSWD vocabs? Transfer DOI ownership?
 
 ## Wrap-up
 ### Action items
