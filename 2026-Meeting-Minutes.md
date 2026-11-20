@@ -8,7 +8,7 @@
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
-
+* [Crystal's wikibase cloud RDA cataloging videos](https://youtube.com/playlist?list=PLKru5NgeiH20&si=sHkk7M0E0PfBP2O2)
 ## File compression (5)
 
 ## Wrap-up
