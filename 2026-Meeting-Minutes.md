@@ -10,7 +10,10 @@
 ## Updates (5)
 * No meeting next week (Indigenous People's Day)
 * [Crystal's wikibase cloud RDA cataloging videos](https://youtube.com/playlist?list=PLKru5NgeiH20&si=sHkk7M0E0PfBP2O2)
+
 ## File compression (5)
+
+## Previous action items
 
 ## Wrap-up
 ### Action items
