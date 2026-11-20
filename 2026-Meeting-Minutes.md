@@ -7,7 +7,7 @@
 
 ## Roles for meeting/agenda review (5)
 
-## Updates(5)
+## Updates (5)
 
 ## File compression (5)
 
