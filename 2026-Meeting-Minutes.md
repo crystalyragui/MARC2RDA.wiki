@@ -51,6 +51,12 @@
 * Crystal checked in with Ying-Hsiang
    * Crystal, Cypress, Deborah, and Ying-Hsiang should have a meeting about qualifiers and de-duplication
 
+# Category of work
+* As property or qualifier? Focusing on qualifier
+* Need to track what fields, subfields, positions we are getting this data from for transform
+* Ebe - what if we try fixed fields as first pass
+
+
 ## Wrap-up
 ### Action items
 * Crystal to post a schedule of which sub-meetings happen when (sub-meetings will run as the second halves of this regular meeting).
