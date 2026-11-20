@@ -55,6 +55,8 @@
 * As property or qualifier? Focusing on qualifier
 * Need to track what fields, subfields, positions we are getting this data from for transform
 * Ebe - what if we try fixed fields as first pass
+* Separately, need to reevaluate what we are mapping as category of work
+  * e.g. 655
 
 
 ## Wrap-up
