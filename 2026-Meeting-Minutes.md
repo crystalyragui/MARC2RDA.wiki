@@ -13,27 +13,42 @@
 * Transform team doing things!
   * Bugs waiting for triplestore reset
   * Translation code will be worked on once Deborah returns
+* [BCMIG summer 2023 link](https://connect.ala.org/core/discussion/recording-available-from-summer-2023-session-on-bibframe-hubs) (thanks Ebe)
 
 ## File compression (5)
 * Can recordings be compressed to be smaller? Yes. 
 * Screen will still be readable
 * Cloud-based and hard drive storage for compressed videos
 * Still want some on google drive
+* Crystal can compress videos before uploading to make workflow easier
 
 ## Previous action items
 * Crystal to post a schedule of which sub-meetings happen when (sub-meetings will run as the second halves of this regular meeting).
+   * In progress
 * Crystal to send a general scheduling update (no meeting on the 27th, Indigenous Peoples' Day).
+   * Done!
 * Crystal to follow up with Gordon on Category of work (still no reply; check the RDA list / discussion first).
+   * Still to-do
 * Crystal to update Broadcast Standard and others once Cate gets back to her (Cate was sick when first asked, so it likely fell off her plate).
+   * Still to-do
 * Crystal to ask Cate to review the recording-source qualifier for sound recordings (no one present catalogs these).
+   * Still to-do
 * Laura and Ebe to continue the list of categories of work and their sources, beginning with the 006 (ongoing; goal is to identify the ones to use as qualifiers, not capture all).
+   * Still to-do
 * Ebe to start the FAQ page on the wiki; others to draft responses in a Google doc for group review before posting.
+   * Still to-do
+   * Should this be sorted in Google docs first? Yes.
+   * Ebe will create Google doc
 * Ebe to hunt down the URL for the older BCMIG BIBFRAME-vs-LRM recording (Dan / Kevin Ford), add to notes if found. Doreen added a few possible ones.
+   * In notes from last week
 * Kyla to report back when the LD4 workshop recording is available.
 * Crystal to send the SWIB workshop announcement email.
 * Cypress to check in on the BCMIG recording + slides in ~a week if nothing received.
+   * Not out yet
 * Deborah to advise on which vocabularies to include in the tables when she's back (currently just LC/RDA); add to next agenda.
 * Still working on examples.
+* Crystal checked in with Ying-Hsiang
+   * Crystal, Cypress, Deborah, and Ying-Hsiang should have a meeting about qualifiers and de-duplication
 
 ## Wrap-up
 ### Action items
