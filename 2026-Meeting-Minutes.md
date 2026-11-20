@@ -78,6 +78,7 @@
 * Deborah to advise on which vocabularies to include in the tables when she's back (currently just LC/RDA); add to next agenda.
 * Still working on examples.
 * Crystal, Cypress, Deborah, and Ying-Hsiang should have a meeting about qualifiers and de-duplication
+* Ebe will reach out to folks about category of work VES
 
 ### Backburner
 * Still:
