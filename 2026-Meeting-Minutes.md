@@ -5,7 +5,11 @@
 **Absent:**<br>
 **Notes:**<br>
 
-## Roles for meeting/agenda review ()
+## Roles for meeting/agenda review (5)
+
+## Updates(5)
+
+## File compression (5)
 
 ## Wrap-up
 ### Action items
