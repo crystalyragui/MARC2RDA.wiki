@@ -10,8 +10,15 @@
 ## Updates (5)
 * No meeting next week (Indigenous People's Day)
 * [Crystal's wikibase cloud RDA cataloging videos](https://youtube.com/playlist?list=PLKru5NgeiH20&si=sHkk7M0E0PfBP2O2)
+* Transform team doing things!
+  * Bugs waiting for triplestore reset
+  * Translation code will be worked on once Deborah returns
 
 ## File compression (5)
+* Can recordings be compressed to be smaller? Yes. 
+* Screen will still be readable
+* Cloud-based and hard drive storage for compressed videos
+* Still want some on google drive
 
 ## Previous action items
 * Crystal to post a schedule of which sub-meetings happen when (sub-meetings will run as the second halves of this regular meeting).
