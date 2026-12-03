@@ -12,6 +12,13 @@
 
 ## Running to-do from weeks past 
 
+## Proposed schedule for addressing special topics:
+* Today = diachronic works
+* December 11 = diachronic works
+* January 15: SES, Deduplication 
+* January 22: FM tables
+* Separate meetings for Triplestore team and mapping category of work/genre/form
+
 ## Mapping Diachronic Works (60)
 * [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 
