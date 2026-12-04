@@ -1,32 +1,71 @@
 # December 4, 2026
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cypress, Crystal, Deborah, Ebe, Ellie, Jian, Jorge, Kyla, Laura, Sita, Dee**<br>
 **Absent:**<br>
-**Notes:**<br>
+**Notes: Cypress**<br>
+**Time: Crystal**<br>
 
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
 * No meetings xmas day or new year's day (check in on surrounding dates)
+* We will meet as normal on the 18th and Jan. 8th
+* No transform meeting Dec. 17th - Cypress will send out email to transform team
+* No updates on presentation recording links
 
 ## Running to-do from weeks past (10)
+* We will go over scheduling in this meeting
+* General scheduling update is complete
+* Crystal to follow up with Gordon on Category of work
+   * More activity ikn the discussion
+* Crystal to update Broadcast Standard and others once Cate gets back to her
+* Crystal to ask Cate to review the recording-source qualifier for sound recordings (no one present catalogs these).
+* Laura and Ebe to continue the list of categories of work and their sources, beginning with the 006 (ongoing; goal is to identify the ones to use as qualifiers, not capture all).
+* Ebe to start a google doc for the FAQ page on the wiki; others to draft responses in a Google doc for group review before posting.
+* Deborah to advise on which vocabularies to include in the tables when she's back (currently just LC/RDA); add to next weeks (12/11) agenda.
+* Still working on examples.
+* Crystal checked in with Ying-Hsiang
+   * Crystal, Cypress, Deborah, and Ying-Hsiang should have a meeting about qualifiers and de-duplication
 
-## Proposed schedule for addressing special topics: (5)
-* Today = diachronic works
-* December 11 = diachronic works
-* December 18: mapping questions
-* January 8:
-* January 15:  FM tables
+
+## Proposed schedule for addressing special topics (5)
+* Today: diachronic works
+* December 11: diachronic works (if needed)
+* December 18: diachronic cont. or mapping questions
+* January 8: 
+* January 15: FM tables 
 * January 22: SES, Deduplication
 * Separate meetings for Triplestore team and mapping category of work/genre/form
+    * how to alert triplestore team that we need a reload and when MARC data changes in the input
 
 ## Mapping Diachronic Works (60)
 * [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Deborah walked us through the document (see recording)
+* Question: Is it a new work when the extension plan changes or is closed? 
+    * Yes
+* Work element 'extension plan'
+    * tells us what kind of diachronic work (or static work) we are dealing with
+* Diachronic works do not exist on their own - they are also a collection, aggregating, or single work
+* Difference between collection work and collection aggregating work
+    * collection items (collection work) vs. collecting i.e. aggregating expressions (collection aggregating work)
+* https://www.rdaregistry.info/termList/RDAExtensionPlan/
+* Discussed multipart monographs as static and diachronic
+* Ebe in chat: A difference in plan is indicated by a change in any of these aims and objectives:
+   * scope or editorial policy
+   * genre or literary form
+   * target audience
+   * style
+* How to code this - use/re-use aggregate patterns
+* Add thoughts and questions as comments in document above
+* NLNZ has made extension plan required
+* Remember WEM-lock for diachronic works
 
-## Wrap-up (5)
+## Wrap-up
 ### Action items
+* Review [Document](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) and add comments or questions, or in issue (Deborah will set up issue)
 ### Backburner
+* Next week: review new comments and questions on diachronic works
 
 # November 20, 2026
 **[See time zone conversion: NOTE: Seattle just had daylight savings!](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
