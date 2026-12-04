@@ -7,12 +7,12 @@
 
 ## Roles for meeting/agenda review (5)
 
-## Updates
+## Updates (5)
 * No meetings xmas day or new year's day (check in on surrounding dates)
 
-## Running to-do from weeks past 
+## Running to-do from weeks past (10)
 
-## Proposed schedule for addressing special topics:
+## Proposed schedule for addressing special topics: (5)
 * Today = diachronic works
 * December 11 = diachronic works
 * January 15: SES, Deduplication 
@@ -22,7 +22,7 @@
 ## Mapping Diachronic Works (60)
 * [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 
-## Wrap-up
+## Wrap-up (5)
 ### Action items
 ### Backburner
 
