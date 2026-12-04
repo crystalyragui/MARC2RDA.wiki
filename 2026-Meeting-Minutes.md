@@ -15,8 +15,10 @@
 ## Proposed schedule for addressing special topics: (5)
 * Today = diachronic works
 * December 11 = diachronic works
-* January 15: SES, Deduplication 
-* January 22: FM tables
+* December 18: mapping questions
+* January 8:
+* January 15:  FM tables
+* January 22: SES, Deduplication
 * Separate meetings for Triplestore team and mapping category of work/genre/form
 
 ## Mapping Diachronic Works (60)
