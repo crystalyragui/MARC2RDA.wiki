@@ -1,6 +1,25 @@
 # December 4, 2026
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes: Cerberus**<br>
+**Time: Nobody**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+
+## Mapping Diachronic Works (60)
+* [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+
+## Wrap-up
+### Action items
+### Backburner
+
+# December 4, 2026
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
 **Present: Cypress, Crystal, Deborah, Ebe, Ellie, Jian, Jorge, Kyla, Laura, Sita, Dee**<br>
 **Absent:**<br>
 **Notes: Cypress**<br>
