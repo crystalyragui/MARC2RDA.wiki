@@ -1,7 +1,7 @@
 # December 11, 2026
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
-**Present:**<br>
+**Present: Cerberus, Crystal, Cypress, Deborah, Ebe, Jian, Sita**<br>
 **Absent:**<br>
 **Notes: Cerberus**<br>
 **Time: Nobody**<br>
@@ -9,12 +9,37 @@
 ## Roles for meeting/agenda review (5)
 
 ## Updates (5)
+* No updates this week - refer to last week for meeting updates around the holidays
+
+## Running to-do from last week (0)
+* No to-dos, work document has had some additional comments and work
 
 ## Mapping Diachronic Works (60)
 * [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Deborah went over the diachronic works mapping, incl. highlighting work done since last week in the document comments.
+* Thinking grounded in static works, saving aggregating works for later
+* Little work in the toolkit on single works
+* Successive single works and multi-part works extension plans (refer to recording)
+   * Treating each part of a multi-part work as a single static work
+   * Does a new expression as part of an integrating aggregating work constitute a new aggregating work/plan?
+* Diachronic works are more than series and serials - question is whether it is a series of incomplete parts or complete issues
+* Table for extension plan logics is satisfactory for now
+* Determining determinate/indeterminate from MARC records
+   * If we cannot determine, there is a fall back to not define whether the plan is determinate or not
+* Does this need to be added as as category of work?
+* Whole and part discussion
+   * Parts of a work vs. units of a manifestation vs. issues of a serial?
+* Summary:
+   * Pull data from MARC record, put data as a value of an extension plan element
+   * Unstructured descriptions for when we cannot be certain of it being determinate or not
+   * Collection/Aggregating/Single in Category of Work
+      * Also add static, successive, integrating
 
 ## Wrap-up
 ### Action items
+* No action plan for next week for now
+* Column I (Source: PCC) on Mapping Work Elements needs doing 
+* Column J (Source: M2R mapping) on Mapping Manifestation elements needs doing
 ### Backburner
 
 # December 4, 2026
