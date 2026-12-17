@@ -1,3 +1,38 @@
+# December 18, 2026
+**[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
+**[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
+**Present:**<br>
+**Absent:**<br>
+**Notes:**<br>
+**Time:**<br>
+
+## Roles for meeting/agenda review (5)
+
+## Updates (5)
+* No meetings for the next two weeks--happy holidays, all!
+* Crystal training Cerberus on mapping soon
+* Crystal asked Steve Shadle to help with diachronic works if he's got time and inclination
+* Crystal uploaded November/December meeting recordings to Google Drive (sorry for delay)
+* Category of work mapping saga continues to 2027 :)
+* Crystal bugged Cate Gerhart to get together about music/sound recordings questions
+* Zhuo to return in new year
+
+## Running to-do from last weeks (15)
+* FAQ status?
+* Crystal will schedule meeting between herself, CP, DF, YHH in the new year
+* Laura continues to work on examples
+
+## Priorities Revisit (15)
+
+## Mapping Diachronic Works (60)
+* [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* Continue document review
+* Get a general work plan going and some volunteers
+
+## Wrap-up
+### Action items
+### Backburner
+
 # December 11, 2026
 **[See time zone conversion:](https://www.timeanddate.com/worldclock/converter.html?iso=20261106T213000&p1=234&p2=155&p3=136&p4=250&p5=26&p6=16&p7=264&p8=179&p9=50)** <br>
 **[Meeting norms](https://docs.google.com/document/d/1-KwvzpxD5jumzs93a7UpsfC-qQOjc1qTbulgUnffirc/edit?usp=sharing)**<br>
