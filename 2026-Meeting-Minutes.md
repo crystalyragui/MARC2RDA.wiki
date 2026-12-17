@@ -17,20 +17,20 @@
 ## Mapping Diachronic Works (60)
 * [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
 * Deborah went over the diachronic works mapping, incl. highlighting work done since last week in the document comments.
-* Thinking grounded in static works, saving aggregating works for later
-* Little work in the toolkit on single works
-* Successive single works and multi-part works extension plans (refer to recording)
-   * Treating each part of a multi-part work as a single static work
-   * Does a new expression as part of an integrating aggregating work constitute a new aggregating work/plan?
-* Diachronic works are more than series and serials - question is whether it is a series of incomplete parts or complete issues
-* Table for extension plan logics is satisfactory for now
+* Phase I thinking was grounded in static works, saving aggregating works for later
+* There is very little guidance in the toolkit on single works
+* A successive multi-part work consists of part works that can be a single static work or a multi-part static or successive (refer to recording)
+* A new expression of a successive multi-part work is a new successive multi-part work 
+* Serials are indeterminate successive aggregating works
+* Series can be determinate or indeterminate aggregating works or multi-part works
+* Table for extension plan logic is satisfactory for now
 * Determining determinate/indeterminate from MARC records
-   * If we cannot determine, there is a fall back to not define whether the plan is determinate or not
-* Does this need to be added as as category of work?
+   * If we cannot determine, we will map the value of the extension plan as an unstructured description/literal string, i.e.: "successive plan" or "integrating plan"
+* We will record category of work values: "static work", "successive work", "integrating work"
 * Whole and part discussion
-   * Parts of a work vs. units of a manifestation vs. issues of a serial?
+   * Parts of a work vs. units of a manifestation vs. issues of a serial
 * Summary:
-   * Pull data from MARC record, put data as a value of an extension plan element
+   * Pull data from MARC records and record as values of an extension plan element
    * Unstructured descriptions for when we cannot be certain of it being determinate or not
    * Collection/Aggregating/Single in Category of Work
       * Also add static, successive, integrating
