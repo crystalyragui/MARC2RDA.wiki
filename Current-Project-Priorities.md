@@ -1,7 +1,7 @@
 # Phase II
 _Last updated: September 18, 2026_ <br>
 ## Top Priorities (Need to do now)
-1. Source: M2R Mapping column for mapping work elements table (mapping team members)
+1. [Source: M2R Mapping column](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629&range=J:J) for [mapping work elements table](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) [instructions here](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/Phase%20II.ElementMapping.md) (Sita & Jian)
 2. Populate examples for Mapping expression elements table (Crystal, Laura, Kyla)
 3. Debugging/punctuation problems (Cypress & transformation team)
 4. Mint "stub" work and expression entities for every manifestation type to allow all records to pass through the transform (Cypress)
