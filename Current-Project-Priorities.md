@@ -1,5 +1,5 @@
 # Phase II
-_Last updated: September 18, 2026_ <br>
+_Last updated: December 18, 2026_ <br>
 ## Top Priorities (Need to do now)
 ### Element Mapping
 1. [Source: M2R Mapping column](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?gid=1160434629#gid=1160434629&range=J:J) for [mapping work elements table](https://docs.google.com/spreadsheets/d/1ppXyiLLIsFHboPtAqWXOTXNzLuQ_PeIH/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true) [instructions here](https://github.com/crystalyragui/MARC2RDA/blob/main/Instructions/Phase%20II.ElementMapping.md) (Sita & Jian)
