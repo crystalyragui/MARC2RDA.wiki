@@ -8,7 +8,7 @@
 
 ## Roles for meeting/agenda review (5)
 
-## Updates (5)
+## Updates (10)
 * No meetings for the next two weeks--happy holidays, all!
 * Crystal training Cerberus on mapping soon
 * Crystal asked Steve Shadle to help with diachronic works if he's got time and inclination
@@ -17,17 +17,31 @@
 * Crystal bugged Cate Gerhart to get together about music/sound recordings questions
 * Zhuo to return in new year
 
-## Running to-do from last weeks (15)
+## Running to-do from last weeks (5)
 * FAQ status?
 * Crystal will schedule meeting between herself, CP, DF, YHH in the new year
 * Laura continues to work on examples
 
 ## Priorities Revisit (15)
 
-## Mapping Diachronic Works (60)
-* [Document for review](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
-* Continue document review
-* Get a general work plan going and some volunteers
+## WEM Element Mapping Tables: Qualifier and Vocabulary Column Values (40)
+### How are we feeling about the qualifier values for WEM?
+* Qualifiers are used ["to distinguish the access point from the value of an access point for another entity"](https://urldefense.com/v3/__https://access.rdatoolkit.org/en-US_ala-5ca9e124-575a-3e04-aec3-b04c6a482349/div_xv1_54k_wgb__;!!K-Hz7m0Vt54!lzl80EydjNhRxj0jBpxsviTz6KFWM3YhnIoprUJvfpy82BYW-aZ9p5KC-2WkJ69RW_o6Tku9uwlOHpbW1dIO$)
+* And we use APs to distinguish one entity from another in our deduplication process; so, if an element value is mapped as an AP qualifier it will:
+    * Allow matching when the value is present and the same in two AP
+    * Prevent matching when the value is present and different in two AP, or present in one AP but absent in another AP that is otherwise the same = Match, No Match, Skip
+* So, the qualifier column needs to be expanded to indicate when a value is:
+    * Present and the same in two AP (Match)
+    * Present and different in two AP (Match, No Match, Skip), because it, e.g., is not clear which value to use or words can be given as abbreviations or spelled out
+    * Present in one AP but absent in an AP that is otherwise the same (i.e., it is a Match, No Match, or Skip) because it, e.g., does not apply to the manifestation in hand, was too difficult to choose the appropriate value, wasn't considered important
+* New table from Deborah: 
+
+### Eligible vocabularies for Vocab column (5)
+
+## Mapping Diachronic Works (15)
+* [Document we reviewed this month](https://docs.google.com/document/d/1a-sH7P1PcYUygTNAnIhDyvf9WT3BSrJ2/edit?usp=sharing&ouid=106066247188335830400&rtpof=true&sd=true)
+* [Mapping diachronic works issue](https://github.com/crystalyragui/MARC2RDA/issues/1131)
+* Feedback on decisions listed, have any decisions been missed?
 
 ## Wrap-up
 ### Action items
